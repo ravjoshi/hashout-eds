@@ -1,0 +1,57 @@
+{
+ "url": "https://main--39f437f2--aemcoder.aem.live/ai-engineering",
+ "at": "2026-11-26T20:44:24.515Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 4,
+  "textNodes": 100,
+  "controls": 44,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.showcase-carousel",
+   "path": "div.showcase-carousel > div.showcase-slide > div.showcase-card > h3#context-aware-ai-development",
+   "text": "context-aware ai development",
+   "cutMin": 183,
+   "cutMax": 183
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.showcase-carousel",
+   "path": "div.showcase-carousel > div.showcase-slide > div.showcase-card > p",
+   "text": "ai agents are grounded in each client's own developer guides",
+   "cutMin": 200,
+   "cutMax": 200
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 63,
+   "controls": 39,
+   "total": 0
+  }
+ }
+}

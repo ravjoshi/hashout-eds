@@ -1,0 +1,24 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:24:53.597Z",
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 6,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   ".bg-section-background-light a.cardHoverGlowWrap=.blog-card — no visible unit on the origin side (6 / 6 DOM matches)",
+   "a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (6 / 6 DOM matches)",
+   "a[class*='IconCards_card']=.icon-card, .industries .industries-card — no visible unit on the origin side (6 / 6 DOM matches)",
+   "[class*='Accordion_accordionItem']=.faq__item, .faq .faq-item — no visible unit on the origin side (5 / 5 DOM matches)",
+   "a[class*='ConnectedCapabilityCards_plainTag']=.capability-tag, .capabilities .ca — no visible unit on the origin side (9 / 9 DOM matches)",
+   "[class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

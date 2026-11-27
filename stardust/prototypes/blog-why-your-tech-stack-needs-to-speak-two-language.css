@@ -1,0 +1,52 @@
+/* blog-why-your-tech-stack-needs-to-speak-two-language.css — article (blog detail) archetype.
+   Lifted from the live BlogDetails module (/_next/static/css/ea05944e104a0270.css). */
+:root {
+  --color-light-text: #7f8697;
+  --color-text-color: #777777;
+  --color-fiery-glow: #f0481d;
+  --color-gray-100: #f8f9fa;
+  --color-black: #000000;
+}
+
+/* ---------- hero banner ---------- */
+.blog-hero { position: relative; top: -81px; min-height: 60vh; height: auto; padding-top: 8.75rem; overflow: hidden; color: var(--dark-void); background: var(--color-light-blue); }
+.blog-hero__glow { position: absolute; top: 70%; right: -40%; width: 2078px; height: 121.43px; background: var(--glow-gradient); opacity: .5; filter: blur(60px); transform: rotate(-15deg); }
+.blog-hero__content { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: center; max-width: 1152px; margin: 0 auto; padding: 2rem 1.5rem; }
+.blog-hero__tags { display: flex; flex-wrap: wrap; gap: .5rem; }
+.blog-hero__tag { display: inline-block; width: fit-content; margin-bottom: 2rem; padding: .5rem 1.5rem; border-radius: 16px; background: var(--color-chip-background); color: var(--color-light-text); font-size: .75rem; font-weight: 500; letter-spacing: .05em; }
+.blog-hero h1 { max-width: 73.125rem; margin-bottom: 2rem; font-size: 2rem; font-weight: 500; line-height: 120%; letter-spacing: -.02em; }
+.blog-hero__author { display: flex; align-items: center; }
+.blog-hero__avatar { flex-shrink: 0; width: 3rem; height: 3rem; margin-right: 1rem; border-radius: 50%; background: var(--hash-white); overflow: hidden; }
+.blog-hero__avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.blog-hero__author-name { font-size: 1rem; font-weight: 600; }
+.blog-hero__author-meta { margin-top: .25rem; font-size: .875rem; color: var(--color-text-color); }
+
+/* ---------- article card ---------- */
+.blog-article { position: relative; min-height: 100vh; margin: -33px 1.25rem 96px; overflow: hidden; border: 1px solid var(--color-border); border-radius: 28px; background-color: var(--hash-white); color: var(--dark-void); }
+.blog-article__header { display: flex; align-items: center; padding: 1.75rem; border-bottom: 1px solid var(--color-border); }
+.blog-article__body { padding: 2rem 1.5rem; background: var(--hash-white); }
+.blog-article__body h2 { margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.5rem; font-weight: 500; line-height: 120%; }
+.blog-article__body h3 { margin: 1.5rem 0; font-size: 1.25rem; font-weight: 500; line-height: 120%; }
+.blog-article__body p { margin-bottom: 1rem; font-size: 1rem; font-weight: 400; line-height: 150%; }
+.blog-article__body p a { color: var(--color-fiery-glow); text-decoration: none; }
+.blog-article__body ul { margin-bottom: 3rem; }
+.blog-article__body ul li { margin-left: 1.5rem; margin-bottom: .5rem; font-size: 1rem; font-weight: 400; line-height: 150%; list-style-type: disc; }
+.blog-article__body blockquote { margin: 2rem 0; padding: 1.5rem 2rem; border-left: 4px solid var(--color-fiery-glow); background-color: var(--color-gray-100); font-style: italic; font-size: 1.1rem; line-height: 1.6; color: var(--color-black); }
+.blog-article__body blockquote p { margin: 0; font-weight: 500; }
+.blog-article__body blockquote::before { content: '"'; margin-right: .5rem; font-size: 3rem; line-height: 0; color: var(--color-fiery-glow); opacity: .3; }
+
+@media (min-width: 768px) {
+  .blog-hero { height: auto; min-height: 100vh; padding: 9rem 0; }
+  .blog-hero__glow { top: 40%; right: -20%; }
+  .blog-hero__content { padding: 4rem 2rem; }
+  .blog-hero__tag { font-size: .875rem; }
+  .blog-hero h1 { margin-bottom: 3rem; font-size: 5rem; }
+  .blog-article { max-width: 73.125rem; height: 100%; margin: -10rem auto 6rem; }
+  .blog-article__header { gap: 1.5rem; }
+  .blog-article__read-time { font-size: .875rem; font-weight: 500; letter-spacing: .05em; white-space: nowrap; }
+  .blog-article__body { padding: 3rem 6rem; }
+  .blog-article__body h2 { margin-top: 6rem; font-size: 3.375rem; }
+  .blog-article__body h3 { margin-top: 3rem; font-size: 2rem; }
+  .blog-article__body p { font-size: 1.25rem; }
+  .blog-article__body ul li { margin-bottom: 1rem; font-size: 1.25rem; }
+}

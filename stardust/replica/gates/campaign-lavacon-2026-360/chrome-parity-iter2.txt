@@ -1,0 +1,17 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+chrome-parity @ 360px, tolerance 1px
+  live:  https://hashouttech.com/campaign/lavacon-2026/ (live side from cache stardust/replica/gates/campaign-lavacon-2026-360/chrome-live.json, probed 2026-11-26T12:58:36.356Z — delete the file to re-probe)
+  build: http://localhost:8791/campaign-lavacon-2026-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 1/1 icons
+  region live:  header.Campaigneader_campaignHeader__9TucQ.w-full — outermost <header>, box 0,0 360×65; selector #__next > header
+  region build: header#camp-header.camp-header — outermost <header>, box 0,0 360×65; selector #camp-header
+  🟢 REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)  — accepted: index archetype, 2026-11-26: header turns white on scroll (live Header_scrolled when scrollY > 0; build .is-scrolled, same threshold). Verified identical on both sides with a scroll 0->3000->0 probe (transparent at rest, white when scrolled). chrome-parity reads the live header before Next.js hydration attaches the listener and the build after its listener ran, so the scrolled state differs only by instrument timing.
+
+■ footer: ✓ parity — 15 paired of 15/15 texts, 6/6 icons
+  region live:  footer.CampaignFooter_campaignFooter__c38Vk.flex — outermost <footer>, box 0,9533 360×900; selector #__next > footer
+  region build: footer.camp-footer — outermost <footer>, box 0,9606 360×900; selector body > footer
+  advisory     REGION OFFSET: page Δy +73px (9533→9606) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 1 advisory group(s), 1 accepted — run crop-compare (pass bar item 5) to confirm in pixels.

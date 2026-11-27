@@ -1,0 +1,210 @@
+/* services — service cards (stardust/prototypes/canon.css § services cards + card hover glow) */
+.services {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.services .services-head {
+  width: 100%;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.services .services-heading {
+  width: 100%;
+  margin-bottom: 1rem;
+  color: #000;
+  font-family: var(--font-satoshi-variable);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.services .services-heading :is(h1, h2, h3) {
+  margin-bottom: 0;
+  font: inherit;
+}
+
+.services .services-body {
+  max-width: 46rem;
+  margin: 0 auto;
+  color: var(--color-secondary-75);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+  white-space: pre-line;
+}
+
+.services .services-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.services .glow-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.services .glow-card-glow {
+  position: absolute;
+  bottom: -1.6875rem;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 3.4375rem;
+  filter: blur(25px);
+  pointer-events: none;
+}
+
+.services .glow-card-glow span {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  filter: blur(25px);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.services .glow-card-glow span:nth-child(1) {
+  background: linear-gradient(93deg, var(--color-fiery) 18.43%, var(--color-lavender) 43.9%,
+    var(--color-electric-eel) 103.68%);
+}
+
+.services .glow-card-glow span:nth-child(2) {
+  background: linear-gradient(93deg, var(--color-lavender) 20.87%, var(--color-fiery) 60%,
+    var(--color-electric-eel) 100%);
+  transition-delay: 80ms;
+}
+
+.services .glow-card-glow span:nth-child(3) {
+  background: linear-gradient(93deg, var(--color-cotton-ball) 19.44%, var(--color-lavender) 50%,
+    var(--color-fiery) 100%);
+  transition-delay: 0.16s;
+}
+
+.services .glow-card:hover .glow-card-glow span,
+.services .glow-card:focus-within .glow-card-glow span {
+  opacity: 1;
+}
+
+.services .glow-card:hover .glow-card-turn {
+  transform: rotate(-45deg);
+  transition: transform 0.3s ease;
+}
+
+.services .service-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 250px;
+  padding: 0;
+  border-radius: 24px;
+  background: var(--color-light-blue);
+  box-shadow: var(--shadow);
+}
+
+.services .service-card-inner {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.25rem;
+  height: 100%;
+  overflow: hidden;
+}
+
+.services .service-card-text {
+  padding: 1.5rem;
+}
+
+.services .service-card-title {
+  margin-bottom: 0.5rem;
+  color: var(--color-secondary);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.services .service-card-title :is(h2, h3, h4) {
+  font: inherit;
+}
+
+.services .service-card-desc {
+  color: rgb(55 65 81);
+}
+
+.services .service-card-desc p {
+  min-height: 120px;
+  margin-bottom: 1rem;
+}
+
+.services .service-card-icon {
+  margin-top: auto;
+}
+
+.services .service-card-icon > div {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+.services .service-card-icon img {
+  display: inline-block;
+}
+
+@media (width >= 768px) {
+  .services {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .services .services-head {
+    margin-bottom: 4rem;
+    text-align: center;
+  }
+
+  .services .services-heading {
+    margin-bottom: 1.5rem;
+    font-size: 3.375rem;
+  }
+
+  .services .services-body {
+    font-size: 1.125rem;
+  }
+
+  .services .services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1024px) {
+  .services .service-card {
+    padding: 1.5rem;
+  }
+
+  .services .service-card-inner {
+    flex-direction: row;
+    justify-content: normal;
+  }
+
+  .services .service-card-text {
+    padding: 0;
+  }
+
+  .services .service-card-icon > div {
+    right: 0.25rem;
+    bottom: 0.25rem;
+  }
+}
+
+/* no-icon variant (campaign problem cards: the live ServicesSection renders no arrow on
+   this template — stardust/prototypes/campaign-lavacon-2026.css § problem cards).
+   Variant-scoped, additive. */
+.services.no-icon .service-card-icon {
+  display: none;
+}

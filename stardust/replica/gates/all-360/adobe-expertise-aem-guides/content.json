@@ -1,0 +1,6271 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-26T20:42:10.003Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/adobe-expertise/aem-guides/",
+  "at": "2026-11-26T20:42:09.419Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 14333,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.Header_header__MwWvM.flex > div.Header_logoContainer__dC_In.flex-shrink-0 > a.undefined.flex",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.block-wrapper.w-full > div.HeroBanner_heroBannerContainerV4__c7H1G > img.HeroBanner_heroBgImage___M_4f",
+    "x": 16,
+    "y": 65,
+    "w": 328,
+    "h": 792,
+    "text": "hero background",
+    "file": "hero-banner-v4-bg"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBanner_contentGridV4__IVoNG > div.HeroBanner_titleColumnV4__Wg4F7 > h1.HeroBanner_heroTitleV4__iTt99.font-satoshi",
+    "x": 36,
+    "y": 182,
+    "w": 288,
+    "h": 173,
+    "level": 1,
+    "text": "the right partner for enterprise content with aem guides"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBanner_contentGridV4__IVoNG > div.HeroBanner_descriptionColumnV4__EhjOo > p.font-satoshi.HeroBanner_descriptionV4__G1oTb",
+    "x": 36,
+    "y": 379,
+    "w": 288,
+    "h": 144,
+    "text": "We help enterprises modernize, unify, and scale their documentation platforms us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBanner_descriptionColumnV4__EhjOo > div.HeroBanner_ctaWrapperV4__u8Agd.aos-init > a.Button_primaryCTAButton__KTs6k.HeroBanner_primaryCtaV4__ijluT",
+    "x": 36,
+    "y": 619,
+    "w": 288,
+    "h": 51,
+    "text": "talk to an expert",
+    "href": "/lets-talk"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBanner_descriptionColumnV4__EhjOo > div.HeroBanner_ctaWrapperV4__u8Agd.aos-init > a.Button_primaryCTAButton__KTs6k.HeroBanner_secondaryCtaV4__mWqhc",
+    "x": 36,
+    "y": 686,
+    "w": 288,
+    "h": 53,
+    "text": "view case studies",
+    "href": "/insights"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ClientBannerImageGallery_marqueeTrackBase__3ZB2G.ClientBannerImageGallery_horizontal__dE_es > div.ClientBannerImageGallery_clientCard__LCL8N > img",
+    "x": -13,
+    "y": 973,
+    "w": 64,
+    "h": 28,
+    "text": "jll",
+    "file": "JLL_fe5fca74d9"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ClientBannerImageGallery_marqueeTrackBase__3ZB2G.ClientBannerImageGallery_horizontal__dE_es > div.ClientBannerImageGallery_clientCard__LCL8N > img",
+    "x": 119,
+    "y": 970,
+    "w": 64,
+    "h": 34,
+    "text": "jefferson",
+    "file": "image_15_1536a436c8"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.FeatureCards_featureCards__Rc7_k > div.FeatureCards_featureCards__container__arsFQ.relative > img.FeatureCards_featureCards__backgroundImage__gx8A7",
+    "x": 21,
+    "y": 1166,
+    "w": 318,
+    "h": 1809,
+    "text": "background",
+    "file": "bg.4df1ad7d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FeatureCards_featureCards__card__IXqNE.FeatureCards_featureCards__card--left__UJbj6 > div.undefined.w-full > img.w-full.h-full",
+    "x": 62,
+    "y": 1461,
+    "w": 236,
+    "h": 153,
+    "text": "card_hero",
+    "file": "Feature_Card_Hero_4395073c6e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FeatureCards_featureCards__card__IXqNE.FeatureCards_featureCards__card--left__UJbj6 > div.p-5.md:p-6 > h3.FeatureCards_featureCards__cardTitle__JRbGO.FeatureCards_featureCards__cardTitle--large__3GngL",
+    "x": 82,
+    "y": 1634,
+    "w": 196,
+    "h": 48,
+    "level": 3,
+    "text": "adobe platform mastery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.p-5.md:p-6 > div.FeatureCards_featureCards__markdown__pVMKN > p",
+    "x": 82,
+    "y": 1706,
+    "w": 196,
+    "h": 157,
+    "text": "With over a decade of hands-on experience across Adobe platforms, we design and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.p-5.md:p-6 > div.FeatureCards_featureCards__markdown__pVMKN > p",
+    "x": 82,
+    "y": 1887,
+    "w": 196,
+    "h": 157,
+    "text": "Our deep platform expertise ensures your AEM Guides implementation is"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FeatureCards_featureCards__card__IXqNE.undefined > div.w-9.h-9 > img.object-contain",
+    "x": 94,
+    "y": 2146,
+    "w": 36,
+    "h": 36,
+    "text": "article_logo",
+    "file": "Article_c0bc15dfee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FeatureCards_featureCards__card__IXqNE.undefined > div.flex.flex-col > h4.FeatureCards_featureCards__cardTitle__JRbGO.FeatureCards_featureCards__cardTitle--small__m5tVh",
+    "x": 94,
+    "y": 2206,
+    "w": 172,
+    "h": 24,
+    "level": 4,
+    "text": "content expertise"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.FeatureCards_featureCards__markdown__pVMKN > p",
+    "x": 94,
+    "y": 2254,
+    "w": 172,
+    "h": 246,
+    "text": "We bring deep, in-house expertise across structured and unstructured content. Fr"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FeatureCards_featureCards__card__IXqNE.undefined > div.w-9.h-9 > img.object-contain",
+    "x": 94,
+    "y": 2626,
+    "w": 36,
+    "h": 32,
+    "text": "tree_logo",
+    "file": "tree_structure_4777c8d64e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FeatureCards_featureCards__card__IXqNE.undefined > div.flex.flex-col > h4.FeatureCards_featureCards__cardTitle__JRbGO.FeatureCards_featureCards__cardTitle--small__m5tVh",
+    "x": 94,
+    "y": 2683,
+    "w": 172,
+    "h": 48,
+    "level": 4,
+    "text": "proven aem guides specialists"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.FeatureCards_featureCards__markdown__pVMKN > p",
+    "x": 94,
+    "y": 2755,
+    "w": 172,
+    "h": 246,
+    "text": "We have been delivering AEM Guides programs for over two years and work closely "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex-1.flex > div.ExpertConnect_expert-connect__person-wrapper__kuYO6.relative > img.w-full.h-auto",
+    "x": 90,
+    "y": 8486,
+    "w": 180,
+    "h": 222,
+    "text": "janine",
+    "file": "janine_latest_90d6f33c60"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.block-wrapper.ho-container > div > h2.text-heading2.md:text-heading1",
+    "x": 20,
+    "y": 9151,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "customer success: motilal oswal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 69,
+    "y": 9326,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 171,
+    "y": 9326,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_contentSection__4aPUX > div.DocumentCards_meta__yOVqe > span.DocumentCards_date___n1E_.DocumentCards_rightTag__flpef",
+    "x": 53,
+    "y": 9372,
+    "w": 227,
+    "h": 36,
+    "text": "2025-08-05 . 10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > h2.DocumentCards_title__LmJDz",
+    "x": 53,
+    "y": 9448,
+    "w": 252,
+    "h": 260,
+    "level": 2,
+    "text": "how motilal oswal cut page load times by 94%, using hashout to transform cx"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > p.DocumentCards_description__zBKlp",
+    "x": 53,
+    "y": 9724,
+    "w": 252,
+    "h": 68,
+    "text": "How AEM helped a global brand transform their digital presence."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > button.Button_primaryCTAButton__KTs6k.mt-auto",
+    "x": 53,
+    "y": 9808,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 69,
+    "y": 10008,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 171,
+    "y": 10008,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_contentSection__4aPUX > div.DocumentCards_meta__yOVqe > span.DocumentCards_date___n1E_.DocumentCards_rightTag__flpef",
+    "x": 53,
+    "y": 10054,
+    "w": 227,
+    "h": 36,
+    "text": "2025-07-10 . 10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > h2.DocumentCards_title__LmJDz",
+    "x": 53,
+    "y": 10130,
+    "w": 252,
+    "h": 426,
+    "level": 2,
+    "text": "how swinburne university boosted their digital capabilities and development velocity by streamlining adobe solutions wit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > p.DocumentCards_description__zBKlp",
+    "x": 53,
+    "y": 10572,
+    "w": 252,
+    "h": 116,
+    "text": "How Hashout helped Swinburne University enhance their digital infrastructure and"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > button.Button_primaryCTAButton__KTs6k.mt-auto",
+    "x": 53,
+    "y": 10704,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 69,
+    "y": 10904,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 171,
+    "y": 10904,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_contentSection__4aPUX > div.DocumentCards_meta__yOVqe > span.DocumentCards_date___n1E_.DocumentCards_rightTag__flpef",
+    "x": 53,
+    "y": 10950,
+    "w": 113,
+    "h": 36,
+    "text": "2024-12-12"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > h2.DocumentCards_title__LmJDz",
+    "x": 53,
+    "y": 11026,
+    "w": 252,
+    "h": 343,
+    "level": 2,
+    "text": "how citrix created a simple, scalable product documentation experience—and cut costs 65%—with hashout tech"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > p.DocumentCards_description__zBKlp",
+    "x": 53,
+    "y": 11385,
+    "w": 252,
+    "h": 92,
+    "text": "\"How Hashout helped Citrix create a streamlined and cost-effective product docum"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > button.Button_primaryCTAButton__KTs6k.mt-auto",
+    "x": 53,
+    "y": 11493,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 69,
+    "y": 11694,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_tags__jNbzd > div.DocumentCards_tag__tjIJG > span",
+    "x": 171,
+    "y": 11694,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_contentSection__4aPUX > div.DocumentCards_meta__yOVqe > span.DocumentCards_date___n1E_.DocumentCards_rightTag__flpef",
+    "x": 53,
+    "y": 11740,
+    "w": 227,
+    "h": 36,
+    "text": "2023-05-10 . 10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > h2.DocumentCards_title__LmJDz",
+    "x": 53,
+    "y": 11816,
+    "w": 252,
+    "h": 301,
+    "level": 2,
+    "text": "how straumann's digital marketing team turned campaign insights into well-qualified leads"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > p.DocumentCards_description__zBKlp",
+    "x": 53,
+    "y": 12133,
+    "w": 252,
+    "h": 92,
+    "text": "How Straumann's Digital Marketing Team Turned Campaign Insights into Well-Qualif"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.DocumentCards_card__PwUG7 > div.DocumentCards_contentSection__4aPUX > button.Button_primaryCTAButton__KTs6k.mt-auto",
+    "x": 53,
+    "y": 12241,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.pt-12.flex > button.Button_multiColorCtaButton__G3QtP",
+    "x": 59,
+    "y": 12394,
+    "w": 243,
+    "h": 54,
+    "text": "view all case studies"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.rounded-t-[24px].md:rounded-t-[80px] > div.flex.flex-col > h1.text-2xl.md:text-[54px]",
+    "x": 24,
+    "y": 12536,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 12535,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > strong",
+    "x": 24,
+    "y": 12564,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 12564,
+    "w": 278,
+    "h": 59,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 12694,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 12745,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 12775,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 12805,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 12835,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 12936,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 12986,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13016,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13046,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13076,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13106,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13136,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 13237,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13287,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13317,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13347,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13377,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13407,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13437,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 13538,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13589,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13619,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13649,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13679,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13709,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13739,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13890,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13920,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13950,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 13980,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 14010,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > a",
+    "x": 24,
+    "y": 14103,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 24,
+    "y": 14103,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "Hashout_Logo_SVG_fc3b3ba449"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > img",
+    "x": 24,
+    "y": 14146,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "adobe_logo_655_f86d7f840c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 192,
+    "y": 14103,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "iso_27001_ac461745c1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 270,
+    "y": 14103,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "soc2_43ca94b69a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 77,
+    "y": 14205,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 151,
+    "y": 14205,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 232,
+    "y": 14205,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 124,
+    "y": 14247,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 124,
+    "y": 14247,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "linked_In_57b6e8445c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 190,
+    "y": 14247,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 190,
+    "y": 14247,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "twitter_c1607611fc"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 79,
+    "controls": 42,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.FeatureCards_featureCards__container__arsFQ.relative",
+     "path": "div.FeatureCards_featureCards__card__IXqNE.undefined > div.flex.flex-col > div.FeatureCards_featureCards__markdown__pVMKN > p",
+     "text": "we have been delivering aem guides programs for over two yea",
+     "cutMin": 6,
+     "cutMax": 6
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/adobe-expertise/aem-guides",
+  "at": "2026-11-26T20:42:09.907Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 14331,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-logo > p > a",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-hashout-logo > img",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "",
+    "file": "hashout-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pg-hero-bg > picture > img",
+    "x": 16,
+    "y": 65,
+    "w": 328,
+    "h": 792,
+    "text": "hero background",
+    "file": "media_1475d2bef3248e95eec4462e2d9818d852"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pg-hero-title-col > div.pg-hero-title.aos-init > h1#the-right-partner-for-enterprise-content-with-aem-guides",
+    "x": 36,
+    "y": 183,
+    "w": 288,
+    "h": 173,
+    "level": 1,
+    "text": "the right partner for enterprise content with aem guides"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pg-hero-desc-col > div.pg-hero-desc.aos-init > p",
+    "x": 36,
+    "y": 380,
+    "w": 288,
+    "h": 144,
+    "text": "We help enterprises modernize, unify, and scale their documentation platforms us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pg-hero-ctas.aos-init > p.button-wrapper > a.button.primary",
+    "x": 36,
+    "y": 620,
+    "w": 288,
+    "h": 51,
+    "text": "talk to an expert",
+    "href": "/lets-talk"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pg-hero-ctas.aos-init > p.button-wrapper > a.button.secondary",
+    "x": 36,
+    "y": 687,
+    "w": 288,
+    "h": 51,
+    "text": "view case studies",
+    "href": "/insights"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.logo-marquee-card > picture > img",
+    "x": -41,
+    "y": 975,
+    "w": 112,
+    "h": 25,
+    "text": "strauman",
+    "file": "media_1911b0ca6caecc148b80d92fbfca6cf425"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.logo-marquee-card > picture > img",
+    "x": 103,
+    "y": 970,
+    "w": 112,
+    "h": 35,
+    "text": "citrix",
+    "file": "media_1b50f2f60684ab230782cf2debdbedc0d2"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.logo-marquee-card > picture > img",
+    "x": 247,
+    "y": 955,
+    "w": 112,
+    "h": 64,
+    "text": "swinburne",
+    "file": "media_1bf24f89566192ac71a34cfcdc78b603c6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-inner > div.feature-cards-title.aos-init > p",
+    "x": 45,
+    "y": 1190,
+    "w": 270,
+    "h": 115,
+    "text": "Modernizing Technical Content with AEM Guides"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 62,
+    "y": 1370,
+    "w": 236,
+    "h": 153,
+    "text": "card_hero",
+    "file": "media_1abd463b53ecfb838194c01971c3d0a447"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-card.feature-cards-card-large > div.feature-cards-body > h3#adobe-platform-mastery",
+    "x": 82,
+    "y": 1543,
+    "w": 196,
+    "h": 48,
+    "level": 3,
+    "text": "adobe platform mastery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-body > div.feature-cards-copy > p",
+    "x": 82,
+    "y": 1615,
+    "w": 196,
+    "h": 157,
+    "text": "With over a decade of hands-on experience across Adobe platforms, we design and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-body > div.feature-cards-copy > p",
+    "x": 82,
+    "y": 1796,
+    "w": 196,
+    "h": 157,
+    "text": "Our deep platform expertise ensures your AEM Guides implementation is"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 94,
+    "y": 2055,
+    "w": 36,
+    "h": 36,
+    "text": "article_logo",
+    "file": "media_105d761abf4a113496bcb72e39a8fe5883"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-card.feature-cards-card-small > div.feature-cards-body > h4#content-expertise",
+    "x": 94,
+    "y": 2115,
+    "w": 172,
+    "h": 24,
+    "level": 4,
+    "text": "content expertise"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-body > div.feature-cards-copy > p",
+    "x": 94,
+    "y": 2163,
+    "w": 172,
+    "h": 246,
+    "text": "We bring deep, in-house expertise across structured and unstructured content. Fr"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 94,
+    "y": 2525,
+    "w": 36,
+    "h": 32,
+    "text": "tree_logo",
+    "file": "media_19c5cb51a3d5a4a51a781f504de3408743"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-card.feature-cards-card-small > div.feature-cards-body > h4#proven-aem-guides-specialists",
+    "x": 94,
+    "y": 2583,
+    "w": 172,
+    "h": 48,
+    "level": 4,
+    "text": "proven aem guides specialists"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-cards-body > div.feature-cards-copy > p",
+    "x": 94,
+    "y": 2655,
+    "w": 172,
+    "h": 246,
+    "text": "We have been delivering AEM Guides programs for over two years and work closely "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-intro.aos-init > div.feature-grid-heading > h2#multiple-systems-multiple-teams",
+    "x": 20,
+    "y": 3071,
+    "w": 320,
+    "h": 77,
+    "level": 2,
+    "text": "multiple systems. multiple teams."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-intro.aos-init > div.feature-grid-heading > h2#one-content-strategy",
+    "x": 20,
+    "y": 3148,
+    "w": 320,
+    "h": 38,
+    "level": 2,
+    "text": "one content strategy."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-intro.aos-init > div.feature-grid-body > p",
+    "x": 20,
+    "y": 3210,
+    "w": 320,
+    "h": 128,
+    "text": "Large enterprises often operate with multiple content systems and siloed authori"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 55,
+    "y": 3437,
+    "w": 36,
+    "h": 36,
+    "text": "fastforward",
+    "file": "media_12cf94ca533975b31613c9524e29c49bc3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card.aos-init > div.feature-card-title > h3#faster-publishing-cycles",
+    "x": 55,
+    "y": 3505,
+    "w": 251,
+    "h": 25,
+    "level": 3,
+    "text": "faster publishing cycles"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 55,
+    "y": 3617,
+    "w": 36,
+    "h": 36,
+    "text": "recycle",
+    "file": "media_16776c6115f7e06df26b90214da043bc16"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card.aos-init > div.feature-card-title > h3#better-reuse-and-consistency",
+    "x": 55,
+    "y": 3685,
+    "w": 251,
+    "h": 50,
+    "level": 3,
+    "text": "better reuse and consistency"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 55,
+    "y": 3822,
+    "w": 36,
+    "h": 36,
+    "text": "openailogo",
+    "file": "media_17827a20297f4913dea4d668eb6f78fb3c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card.aos-init > div.feature-card-title > h3#ai-ready-and-llm-ready-content-foundations",
+    "x": 55,
+    "y": 3890,
+    "w": 251,
+    "h": 50,
+    "level": 3,
+    "text": "ai-ready and llm-ready content foundations"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 55,
+    "y": 4028,
+    "w": 36,
+    "h": 36,
+    "text": "listmagnifyingglass",
+    "file": "media_142a3de0329208fdd0adf1396ceda32b37"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card.aos-init > div.feature-card-title > h3#seo-friendly-content-for-better-discoverablity",
+    "x": 55,
+    "y": 4096,
+    "w": 251,
+    "h": 50,
+    "level": 3,
+    "text": "seo-friendly content for better discoverablity"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 55,
+    "y": 4233,
+    "w": 36,
+    "h": 36,
+    "text": "handpointing",
+    "file": "media_1f930bc15093c6c9a76cdabbf11cbea0e0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card.aos-init > div.feature-card-title > h3#measurable-content-performance-and-engagement",
+    "x": 55,
+    "y": 4301,
+    "w": 251,
+    "h": 75,
+    "level": 3,
+    "text": "measurable content performance and engagement"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 55,
+    "y": 4463,
+    "w": 36,
+    "h": 36,
+    "text": "arrowsoutsimple",
+    "file": "media_1dad7d27475b6f46ff38011c76a49aa882"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card.aos-init > div.feature-card-title > h3#scalable-governance-and-workflows",
+    "x": 55,
+    "y": 4531,
+    "w": 251,
+    "h": 50,
+    "level": 3,
+    "text": "scalable governance and workflows"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 55,
+    "y": 4668,
+    "w": 36,
+    "h": 36,
+    "text": "flowarrow",
+    "file": "media_1fb0d9d260acdc7fa2bb8cfd866975e676"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card.aos-init > div.feature-card-title > h3#integrations-through-pipelines-with-various-other-systems-and-ccms-platforms",
+    "x": 55,
+    "y": 4736,
+    "w": 251,
+    "h": 100,
+    "level": 3,
+    "text": "integrations through pipelines with various other systems and ccms platforms"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-heading > h2#on-zoomin-and-planning-your-next-move",
+    "x": 53,
+    "y": 5000,
+    "w": 254,
+    "h": 115,
+    "level": 2,
+    "text": "on “zoomin” and planning your next move?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h2#on-zoomin-and-planning-your-next-move > em > strong",
+    "x": 105,
+    "y": 4999,
+    "w": 142,
+    "h": 40,
+    "text": "“Zoomin”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-body > p",
+    "x": 53,
+    "y": 5139,
+    "w": 254,
+    "h": 205,
+    "text": "If you are on Zoomin and looking for a modern, enterprise-grade alternative, AEM"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-heading > h2#stuck-on-a-legacy-ccms",
+    "x": 53,
+    "y": 5368,
+    "w": 254,
+    "h": 77,
+    "level": 2,
+    "text": "stuck on a legacy ccms?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-body > p",
+    "x": 53,
+    "y": 5468,
+    "w": 254,
+    "h": 154,
+    "text": "We have been designing and delivering solutions on AEM Guides for multiple enter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-body > p",
+    "x": 53,
+    "y": 5646,
+    "w": 254,
+    "h": 179,
+    "text": "Our years of deep, hands-on experience with the platform have helped us create p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-body > p",
+    "x": 53,
+    "y": 5849,
+    "w": 254,
+    "h": 77,
+    "text": "We take a consultative, roadmap-driven approach to help you modernize the right "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-heading > h2#docshub-for-aem-guides",
+    "x": 53,
+    "y": 5950,
+    "w": 254,
+    "h": 77,
+    "level": 2,
+    "text": "docshub for aem guides"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-body > p",
+    "x": 53,
+    "y": 6051,
+    "w": 254,
+    "h": 179,
+    "text": "is a lightweight experience layer that turns AEM Guides content into a modern, i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-body > p",
+    "x": 53,
+    "y": 6254,
+    "w": 254,
+    "h": 102,
+    "text": ", organizations face a choice between rigid templates or costly custom builds th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-col.aos-init > div.insights-body > p",
+    "x": 53,
+    "y": 6380,
+    "w": 254,
+    "h": 205,
+    "text": ", DocsHub bridges the gap between structured DITA content and a high-performing,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insights-cta.aos-init > p.button-wrapper > a.button.primary",
+    "x": 53,
+    "y": 6609,
+    "w": 254,
+    "h": 70,
+    "text": "talk to an aem guides expert",
+    "href": "/lets-talk"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bonus-inner.aos-init > div.bonus-kicker.aos-init > h2#agentic-ai",
+    "x": 20,
+    "y": 6808,
+    "w": 320,
+    "h": 48,
+    "level": 2,
+    "text": "agentic ai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bonus-head > div.bonus-subtitle.aos-init > h3#make-product-knowledge-ready-for-agentic-ai",
+    "x": 45,
+    "y": 6913,
+    "w": 270,
+    "h": 108,
+    "level": 3,
+    "text": "make product knowledge ready for agentic ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bonus-content > div.bonus-text.aos-init > p",
+    "x": 45,
+    "y": 7037,
+    "w": 270,
+    "h": 168,
+    "text": "Transform structured, governed technical content into trusted knowledge that AI "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aos-init.aos-animate > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 7487,
+    "w": 320,
+    "h": 70,
+    "text": "assess agentic ai readiness",
+    "href": "/lets-talk"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bonus-media.aos-init > picture > img",
+    "x": 72,
+    "y": 7229,
+    "w": 270,
+    "h": 400,
+    "text": "agentic ai",
+    "file": "media_129bbcae41705cd3e063fcc51687617a56"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-intro.aos-init > div.feature-grid-heading > h2#build-an-ai-ready-product-knowledge-foundation",
+    "x": 20,
+    "y": 7726,
+    "w": 320,
+    "h": 115,
+    "level": 2,
+    "text": "build an ai-ready product knowledge foundation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-intro.aos-init > div.feature-grid-body > p",
+    "x": 20,
+    "y": 7866,
+    "w": 320,
+    "h": 205,
+    "text": "Structured, governed content gives AI systems clearer units, metadata, relations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-body > ul > li",
+    "x": 44,
+    "y": 8094,
+    "w": 296,
+    "h": 26,
+    "text": "Faster publishing cycles"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-body > ul > li",
+    "x": 44,
+    "y": 8128,
+    "w": 296,
+    "h": 26,
+    "text": "Greater reuse and consistency"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-body > ul > li",
+    "x": 44,
+    "y": 8161,
+    "w": 296,
+    "h": 26,
+    "text": "Lower translation and maintenance effort"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-body > ul > li",
+    "x": 44,
+    "y": 8195,
+    "w": 296,
+    "h": 26,
+    "text": "Scalable workflows and governance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-body > ul > li",
+    "x": 44,
+    "y": 8229,
+    "w": 296,
+    "h": 51,
+    "text": "Searchable, SEO-friendly and AI-ready product knowledge"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.expert-person > picture > img",
+    "x": 90,
+    "y": 8483,
+    "w": 180,
+    "h": 222,
+    "text": "janine",
+    "file": "media_1c8cc784000578eb75d432a07427af2972"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.expert-head > div.expert-heading > h2#talk-to-our",
+    "x": 62,
+    "y": 8737,
+    "w": 236,
+    "h": 29,
+    "level": 2,
+    "text": "talk to our"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.expert-head > div.expert-heading > h2#aem-guides-expert",
+    "x": 62,
+    "y": 8774,
+    "w": 236,
+    "h": 29,
+    "level": 2,
+    "text": "aem guides expert"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.expert-form > p.button-wrapper > a.button.primary",
+    "x": 62,
+    "y": 8910,
+    "w": 236,
+    "h": 70,
+    "text": "connect with janine",
+    "href": "/lets-talk"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.docs-inner > div.docs-title > h2#customer-success-motilal-oswal",
+    "x": 20,
+    "y": 9149,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "customer success: motilal oswal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 69,
+    "y": 9324,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 171,
+    "y": 9324,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-meta > div.doc-card-date > p",
+    "x": 53,
+    "y": 9370,
+    "w": 227,
+    "h": 36,
+    "text": "2025-08-05 . 10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-title > h3#how-motilal-oswal-cut-page-load-times-by-94-using-hashout-to-transform-cx",
+    "x": 53,
+    "y": 9446,
+    "w": 252,
+    "h": 260,
+    "level": 3,
+    "text": "how motilal oswal cut page load times by 94%, using hashout to transform cx"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-desc > p",
+    "x": 53,
+    "y": 9721,
+    "w": 252,
+    "h": 68,
+    "text": "How AEM helped a global brand transform their digital presence."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card > div.doc-card-content > div.btn-primary.doc-card-cta",
+    "x": 53,
+    "y": 9805,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 69,
+    "y": 10006,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 171,
+    "y": 10006,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-meta > div.doc-card-date > p",
+    "x": 53,
+    "y": 10052,
+    "w": 227,
+    "h": 36,
+    "text": "2025-07-10 . 10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-title > h3#how-swinburne-university-boosted-their-digital-capabilities-and-development-velocity-by-streamlining-adobe-solutions-with-hashout",
+    "x": 53,
+    "y": 10128,
+    "w": 252,
+    "h": 426,
+    "level": 3,
+    "text": "how swinburne university boosted their digital capabilities and development velocity by streamlining adobe solutions wit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-desc > p",
+    "x": 53,
+    "y": 10570,
+    "w": 252,
+    "h": 116,
+    "text": "How Hashout helped Swinburne University enhance their digital infrastructure and"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card > div.doc-card-content > div.btn-primary.doc-card-cta",
+    "x": 53,
+    "y": 10702,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 69,
+    "y": 10902,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 171,
+    "y": 10902,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-meta > div.doc-card-date > p",
+    "x": 53,
+    "y": 10948,
+    "w": 113,
+    "h": 36,
+    "text": "2024-12-12"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-title > h3#how-citrix-created-a-simple-scalable-product-documentation-experienceand-cut-costs-65with-hashout-tech",
+    "x": 53,
+    "y": 11024,
+    "w": 252,
+    "h": 343,
+    "level": 3,
+    "text": "how citrix created a simple, scalable product documentation experience—and cut costs 65%—with hashout tech"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-desc > p",
+    "x": 53,
+    "y": 11383,
+    "w": 252,
+    "h": 92,
+    "text": "\"How Hashout helped Citrix create a streamlined and cost-effective product docum"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card > div.doc-card-content > div.btn-primary.doc-card-cta",
+    "x": 53,
+    "y": 11491,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 69,
+    "y": 11691,
+    "w": 62,
+    "h": 20,
+    "text": "Business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.doc-card-tag-list > li.doc-card-tag > span",
+    "x": 171,
+    "y": 11691,
+    "w": 83,
+    "h": 20,
+    "text": "Technology"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-meta > div.doc-card-date > p",
+    "x": 53,
+    "y": 11737,
+    "w": 227,
+    "h": 36,
+    "text": "2023-05-10 . 10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-title > h3#how-straumanns-digital-marketing-team-turned-campaign-insights-into-well-qualified-leads",
+    "x": 53,
+    "y": 11813,
+    "w": 252,
+    "h": 301,
+    "level": 3,
+    "text": "how straumann's digital marketing team turned campaign insights into well-qualified leads"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card-content > div.doc-card-desc > p",
+    "x": 53,
+    "y": 12130,
+    "w": 252,
+    "h": 92,
+    "text": "How Straumann's Digital Marketing Team Turned Campaign Insights into Well-Qualif"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.doc-card > div.doc-card-content > div.btn-primary.doc-card-cta",
+    "x": 53,
+    "y": 12238,
+    "w": 252,
+    "h": 70,
+    "text": "download document"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.btn-multicolor > p > em",
+    "x": 83,
+    "y": 12409,
+    "w": 195,
+    "h": 19,
+    "text": "VIEW ALL CASE STUDIES"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-intro > div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always",
+    "x": 24,
+    "y": 12534,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 12533,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > strong",
+    "x": 24,
+    "y": 12562,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 12590,
+    "w": 251,
+    "h": 30,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#company",
+    "x": 24,
+    "y": 12692,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 12743,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 12773,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 12803,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 12833,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#what-we-do",
+    "x": 24,
+    "y": 12934,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 12984,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13014,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13044,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13074,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13104,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13134,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#industries",
+    "x": 24,
+    "y": 13235,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13285,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13315,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13345,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13375,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13405,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13435,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#adobe-expertise",
+    "x": 24,
+    "y": 13536,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13587,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13617,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13647,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13677,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13707,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13737,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13888,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13918,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13948,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 13978,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 14008,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 14101,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 24,
+    "y": 14101,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "media_1e4ff117c0faedd945972d1b0650698a42"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 14144,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "media_141e77be76a20baca072fe7402f48d707f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 192,
+    "y": 14101,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "media_146f20e618ce88836fbf7ad78bb11e73b5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 270,
+    "y": 14101,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "media_122c621000b4076cbdf1b6fb6303ae25fc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 77,
+    "y": 14203,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 151,
+    "y": 14203,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 232,
+    "y": 14203,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 124,
+    "y": 14245,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 124,
+    "y": 14245,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_1f97050d8c9f3e2e5a2ac2618d13b25c55"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 190,
+    "y": 14245,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 190,
+    "y": 14245,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_15d9fdee7c931bc0178c1781c81624723f"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 117,
+    "controls": 44,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "the right partner for enterprise content with aem guides",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 3
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 2
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "adobe platform mastery",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 20,
+    "textHidden": 0,
+    "image": 11,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "customer success: motilal oswal",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "how motilal oswal cut page load times by 94%, using hashout to transform cx",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "how swinburne university boosted their digital capabilities and development velocity by streamlining adobe solutions wit",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "how citrix created a simple, scalable product documentation experience—and cut costs 65%—with hashout tech",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "how straumann's digital marketing team turned campaign insights into well-qualified leads",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"view all case studies\" in band \"how straumann's digital marketing team turned campaign insights into well-qualified leads\" (origin y 12394) not on the served page",
+   "band": 7,
+   "n": 1,
+   "text": "view all case studies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"multiple systems. multiple teams.\" (y 3071) has no origin heading",
+   "text": "multiple systems. multiple teams."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"one content strategy.\" (y 3148) has no origin heading",
+   "text": "one content strategy."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"faster publishing cycles\" (y 3505) has no origin heading",
+   "text": "faster publishing cycles"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"better reuse and consistency\" (y 3685) has no origin heading",
+   "text": "better reuse and consistency"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"ai-ready and llm-ready content foundations\" (y 3890) has no origin heading",
+   "text": "ai-ready and llm-ready content foundations"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"seo-friendly content for better discoverablity\" (y 4096) has no origin heading",
+   "text": "seo-friendly content for better discoverablity"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"measurable content performance and engagement\" (y 4301) has no origin heading",
+   "text": "measurable content performance and engagement"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"scalable governance and workflows\" (y 4531) has no origin heading",
+   "text": "scalable governance and workflows"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"integrations through pipelines with various other systems and ccms platforms\" (y 4736) has no origin heading",
+   "text": "integrations through pipelines with various other systems and ccms platforms"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"on “zoomin” and planning your next move?\" (y 5000) has no origin heading",
+   "text": "on “zoomin” and planning your next move?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"stuck on a legacy ccms?\" (y 5368) has no origin heading",
+   "text": "stuck on a legacy ccms?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"docshub for aem guides\" (y 5950) has no origin heading",
+   "text": "docshub for aem guides"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"agentic ai\" (y 6808) has no origin heading",
+   "text": "agentic ai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"make product knowledge ready for agentic ai\" (y 6913) has no origin heading",
+   "text": "make product knowledge ready for agentic ai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"build an ai-ready product knowledge foundation\" (y 7726) has no origin heading",
+   "text": "build an ai-ready product knowledge foundation"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"talk to our\" (y 8737) has no origin heading",
+   "text": "talk to our"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"aem guides expert\" (y 8774) has no origin heading",
+   "text": "aem guides expert"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"talk to an aem guides expert\" served in band \"adobe platform mastery\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "talk to an aem guides expert"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"assess agentic ai readiness\" served in band \"adobe platform mastery\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "assess agentic ai readiness"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"connect with janine\" served in band \"adobe platform mastery\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "connect with janine"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"adobe platform mastery\": 4 origin → 20 served visible",
+   "band": 2,
+   "origin": 4,
+   "eds": 20,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"adobe platform mastery\": 3 origin → 11 served visible",
+   "band": 2,
+   "origin": 3,
+   "eds": 11,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 17,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 3,
+  "missingButtons": 1,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 23,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 36,
+    "y": 183,
+    "w": 243,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 227,
+    "w": 186,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 270,
+    "w": 252,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 313,
+    "w": 97,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 381,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 405,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 429,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 453,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 477,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 501,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 101,
+    "y": 635,
+    "w": 158,
+    "h": 19
+   },
+   {
+    "x": 101,
+    "y": 703,
+    "w": 158,
+    "h": 19
+   },
+   {
+    "x": 82,
+    "y": 1637,
+    "w": 141,
+    "h": 25
+   },
+   {
+    "x": 82,
+    "y": 1661,
+    "w": 72,
+    "h": 25
+   },
+   {
+    "x": 82,
+    "y": 1711,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1733,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1756,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1778,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1800,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1823,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1845,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1892,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1914,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1936,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1959,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1981,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 2004,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 2026,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2208,
+    "w": 161,
+    "h": 25
+   },
+   {
+    "x": 94,
+    "y": 2258,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2281,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2303,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2326,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2348,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2370,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2393,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2415,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2438,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2460,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2482,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2685,
+    "w": 110,
+    "h": 25
+   },
+   {
+    "x": 94,
+    "y": 2709,
+    "w": 162,
+    "h": 25
+   },
+   {
+    "x": 94,
+    "y": 2759,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2782,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2804,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2827,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2849,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2871,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2894,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2916,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2939,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2961,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 42,
+    "y": 9155,
+    "w": 276,
+    "h": 40
+   },
+   {
+    "x": 84,
+    "y": 9203,
+    "w": 192,
+    "h": 40
+   },
+   {
+    "x": 69,
+    "y": 9326,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 9326,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 9381,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 150,
+    "y": 9381,
+    "w": 114,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 9448,
+    "w": 170,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9490,
+    "w": 223,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9531,
+    "w": 191,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9573,
+    "w": 164,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9614,
+    "w": 157,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9656,
+    "w": 191,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9726,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 9750,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 9824,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 9843,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 10008,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 10008,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 10063,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 150,
+    "y": 10063,
+    "w": 114,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 10130,
+    "w": 228,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10172,
+    "w": 141,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10213,
+    "w": 200,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10255,
+    "w": 92,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10296,
+    "w": 231,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10338,
+    "w": 192,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10380,
+    "w": 156,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10421,
+    "w": 180,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10463,
+    "w": 235,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10504,
+    "w": 189,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10574,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 10598,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 10622,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 10646,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 10720,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 10739,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 10904,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 10904,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 10959,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 11026,
+    "w": 150,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11068,
+    "w": 245,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11110,
+    "w": 240,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11151,
+    "w": 222,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11193,
+    "w": 250,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11234,
+    "w": 243,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11276,
+    "w": 189,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11318,
+    "w": 68,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11387,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 11411,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 11435,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 11509,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 11528,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 11694,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 11694,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 11749,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 150,
+    "y": 11749,
+    "w": 114,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 11816,
+    "w": 251,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11857,
+    "w": 245,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11899,
+    "w": 187,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11940,
+    "w": 149,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11982,
+    "w": 174,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 12024,
+    "w": 206,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 12065,
+    "w": 84,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 12135,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 12159,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 12183,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 12257,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 12276,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 83,
+    "y": 12411,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 12535,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12564,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 295,
+    "y": 12564,
+    "w": 7,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12593,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12702,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12745,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12775,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12805,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12835,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12944,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12986,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13016,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13046,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13076,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13106,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13136,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13245,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13287,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13317,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13347,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13377,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13407,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13437,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13546,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13589,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13619,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13649,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13679,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13709,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13739,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13890,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13920,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13950,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13980,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 14010,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 14205,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 14205,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 14205,
+    "w": 51,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 36,
+    "y": 184,
+    "w": 243,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 228,
+    "w": 186,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 271,
+    "w": 252,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 314,
+    "w": 97,
+    "h": 40
+   },
+   {
+    "x": 36,
+    "y": 382,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 406,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 430,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 454,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 478,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 36,
+    "y": 502,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 101,
+    "y": 636,
+    "w": 158,
+    "h": 19
+   },
+   {
+    "x": 101,
+    "y": 703,
+    "w": 158,
+    "h": 19
+   },
+   {
+    "x": 45,
+    "y": 1189,
+    "w": 180,
+    "h": 40
+   },
+   {
+    "x": 45,
+    "y": 1227,
+    "w": 261,
+    "h": 40
+   },
+   {
+    "x": 45,
+    "y": 1266,
+    "w": 246,
+    "h": 40
+   },
+   {
+    "x": 82,
+    "y": 1542,
+    "w": 141,
+    "h": 25
+   },
+   {
+    "x": 82,
+    "y": 1566,
+    "w": 72,
+    "h": 25
+   },
+   {
+    "x": 82,
+    "y": 1616,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1639,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1661,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1683,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1706,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1728,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1751,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1797,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1819,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1842,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1864,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1886,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1909,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 82,
+    "y": 1931,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2114,
+    "w": 161,
+    "h": 25
+   },
+   {
+    "x": 94,
+    "y": 2164,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2186,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2208,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2231,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2253,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2276,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2298,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2320,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2343,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2365,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2388,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2582,
+    "w": 110,
+    "h": 25
+   },
+   {
+    "x": 94,
+    "y": 2606,
+    "w": 162,
+    "h": 25
+   },
+   {
+    "x": 94,
+    "y": 2656,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2678,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2701,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2723,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2746,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2768,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2790,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2813,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2835,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2857,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 2880,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 55,
+    "y": 3070,
+    "w": 250,
+    "h": 40
+   },
+   {
+    "x": 68,
+    "y": 3109,
+    "w": 224,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 3147,
+    "w": 320,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 3212,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3238,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3264,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3289,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3315,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 55,
+    "y": 3505,
+    "w": 213,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 3685,
+    "w": 148,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 3710,
+    "w": 105,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 3890,
+    "w": 220,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 3915,
+    "w": 180,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4096,
+    "w": 219,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4121,
+    "w": 182,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4301,
+    "w": 178,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4326,
+    "w": 156,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4351,
+    "w": 114,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4531,
+    "w": 227,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4556,
+    "w": 91,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4736,
+    "w": 183,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4761,
+    "w": 246,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4786,
+    "w": 174,
+    "h": 25
+   },
+   {
+    "x": 55,
+    "y": 4811,
+    "w": 85,
+    "h": 25
+   },
+   {
+    "x": 53,
+    "y": 4999,
+    "w": 52,
+    "h": 40
+   },
+   {
+    "x": 105,
+    "y": 4999,
+    "w": 142,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 5037,
+    "w": 190,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 5075,
+    "w": 244,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 5141,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5166,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5192,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5218,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5243,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5269,
+    "w": 193,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5294,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5320,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5367,
+    "w": 151,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 5405,
+    "w": 222,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 5470,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5496,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5522,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5547,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5573,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5598,
+    "w": 133,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5648,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5674,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5699,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5725,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5750,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5776,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5802,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5851,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5877,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5902,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 5949,
+    "w": 182,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 5987,
+    "w": 177,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 6053,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 122,
+    "y": 6053,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6078,
+    "w": 222,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6104,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6129,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6155,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6181,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6206,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6256,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 288,
+    "y": 6256,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6281,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6307,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6333,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6382,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6408,
+    "w": 133,
+    "h": 20
+   },
+   {
+    "x": 186,
+    "y": 6408,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6433,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6459,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6485,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6510,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6536,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 6561,
+    "w": 45,
+    "h": 20
+   },
+   {
+    "x": 94,
+    "y": 6625,
+    "w": 130,
+    "h": 19
+   },
+   {
+    "x": 98,
+    "y": 6644,
+    "w": 121,
+    "h": 19
+   },
+   {
+    "x": 106,
+    "y": 6812,
+    "w": 149,
+    "h": 40
+   },
+   {
+    "x": 45,
+    "y": 6916,
+    "w": 155,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6952,
+    "w": 239,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6988,
+    "w": 115,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 7039,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7063,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7087,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7111,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7135,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7159,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7183,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 80,
+    "y": 7503,
+    "w": 158,
+    "h": 19
+   },
+   {
+    "x": 117,
+    "y": 7522,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 51,
+    "y": 7725,
+    "w": 258,
+    "h": 40
+   },
+   {
+    "x": 38,
+    "y": 7764,
+    "w": 285,
+    "h": 40
+   },
+   {
+    "x": 99,
+    "y": 7802,
+    "w": 162,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 7868,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 7893,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 7919,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 7944,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 7970,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 7996,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 8021,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 8047,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 8096,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 8130,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 8163,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 8197,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 8231,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 8256,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 124,
+    "y": 8736,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 75,
+    "y": 8773,
+    "w": 209,
+    "h": 30
+   },
+   {
+    "x": 103,
+    "y": 8926,
+    "w": 111,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 8946,
+    "w": 56,
+    "h": 19
+   },
+   {
+    "x": 42,
+    "y": 9153,
+    "w": 276,
+    "h": 40
+   },
+   {
+    "x": 84,
+    "y": 9201,
+    "w": 192,
+    "h": 40
+   },
+   {
+    "x": 69,
+    "y": 9324,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 9324,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 9379,
+    "w": 195,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 9446,
+    "w": 170,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9487,
+    "w": 223,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9529,
+    "w": 191,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9571,
+    "w": 164,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9612,
+    "w": 157,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9654,
+    "w": 191,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 9723,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 9747,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 9821,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 9841,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 10006,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 10006,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 10061,
+    "w": 195,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 10128,
+    "w": 228,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10169,
+    "w": 141,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10211,
+    "w": 200,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10253,
+    "w": 92,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10294,
+    "w": 231,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10336,
+    "w": 192,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10377,
+    "w": 156,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10419,
+    "w": 180,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10461,
+    "w": 235,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10502,
+    "w": 189,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 10572,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 10596,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 10620,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 10644,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 10718,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 10737,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 10902,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 10902,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 10957,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 11024,
+    "w": 150,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11066,
+    "w": 245,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11107,
+    "w": 240,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11149,
+    "w": 222,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11191,
+    "w": 250,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11232,
+    "w": 243,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11274,
+    "w": 189,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11315,
+    "w": 68,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11385,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 11409,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 11433,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 11507,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 11526,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 11691,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 171,
+    "y": 11691,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 11746,
+    "w": 195,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 11813,
+    "w": 251,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11855,
+    "w": 245,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11897,
+    "w": 187,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11938,
+    "w": 149,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 11980,
+    "w": 174,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 12021,
+    "w": 206,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 12063,
+    "w": 84,
+    "h": 40
+   },
+   {
+    "x": 53,
+    "y": 12132,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 12156,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 12180,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 120,
+    "y": 12254,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 120,
+    "y": 12274,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 83,
+    "y": 12409,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 12533,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12562,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12590,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12700,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12743,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12773,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12803,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12833,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12942,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 12984,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13014,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13044,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13074,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13104,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13134,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13243,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13285,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13315,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13345,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13375,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13405,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13435,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13544,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13587,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13617,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13647,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13677,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13707,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13737,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13888,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13918,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13948,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 13978,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 14008,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 14203,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 14203,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 14203,
+    "w": 51,
+    "h": 17
+   }
+  ]
+ }
+}

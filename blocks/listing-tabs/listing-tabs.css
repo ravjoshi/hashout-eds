@@ -1,0 +1,157 @@
+/* listing-tabs — TabsWithFilters (stardust/prototypes/insights.css § tabs + filters) */
+
+/* the listing section is a flex column, as the live .listing-block (no margin collapse) */
+main > .section.listing-tabs-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.listing-tabs {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  width: 100%;
+}
+
+.listing-tabs .listing-tabs-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2.25rem;
+  padding-top: 3rem;
+}
+
+.listing-tabs .listing-tabs-tabs {
+  width: auto;
+}
+
+.listing-tabs .listing-tabs-scroll,
+.listing-tabs .listing-filters-section {
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.listing-tabs .listing-tabs-scroll::-webkit-scrollbar,
+.listing-tabs .listing-filters-section::-webkit-scrollbar {
+  display: none;
+}
+
+.listing-tabs .listing-tab-list {
+  display: flex;
+  justify-content: flex-start;
+  gap: 0.5rem;
+}
+
+.listing-tabs .listing-tab {
+  position: relative;
+  padding: 0.75rem 1.5rem;
+  color: rgb(107 114 128);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.listing-tabs .listing-tab:hover,
+.listing-tabs .listing-tab.is-active {
+  color: #000;
+}
+
+.listing-tabs .listing-tab.is-active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  border-radius: 2px;
+  background-color: #000;
+}
+
+.listing-tabs :is(.listing-tab, .listing-filter) strong {
+  font-weight: inherit;
+}
+
+.listing-tabs .listing-filters {
+  width: auto;
+}
+
+.listing-tabs .listing-filters-section {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  border-radius: 20px;
+  background: var(--color-base-default-100, #f4f4f5);
+}
+
+.listing-tabs .listing-filter-list {
+  display: flex;
+  gap: 0.5rem;
+  min-width: max-content;
+}
+
+.listing-tabs .listing-filter {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  color: rgb(75 85 99);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.listing-tabs .listing-filter:hover {
+  background-color: rgb(229 231 235);
+}
+
+.listing-tabs .listing-filter.is-active,
+.listing-tabs .listing-filter.is-active:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+@media (width > 425px) {
+  .listing-tabs .listing-filters {
+    width: fit-content;
+  }
+}
+
+@media (width >= 768px) {
+  .listing-tabs .listing-tabs-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 3rem 0;
+    padding: 1.75rem 0;
+  }
+
+  .listing-tabs .listing-tabs-tabs {
+    max-width: 55%;
+  }
+
+  .listing-tabs .listing-tab-list {
+    gap: 1rem;
+  }
+
+  .listing-tabs .listing-tab {
+    padding: 0.75rem 2.25rem;
+    font-size: 2rem;
+  }
+
+  .listing-tabs .listing-filters {
+    max-width: 35%;
+  }
+
+  .listing-tabs .listing-filters-section {
+    margin-top: 0;
+  }
+
+  .listing-tabs .listing-filter {
+    padding: 0.5rem 1.5rem;
+  }
+}

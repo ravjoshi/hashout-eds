@@ -1,0 +1,20 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:34:47.381Z",
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 2,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "[class*=WorkWithUs_engagementCard]=.work-card — no visible unit on the origin side (4 / 4 DOM matches)",
+   "[class*=MethodologySection_methodologySection__]=.methodology-row — no visible unit on the origin side (5 / 5 DOM matches)"
+  ]
+ }
+}

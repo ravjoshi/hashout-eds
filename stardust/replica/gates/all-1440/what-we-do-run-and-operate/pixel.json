@@ -1,0 +1,342 @@
+{
+  "a": "stardust/replica/gates/all-1440/what-we-do-run-and-operate/origin.png",
+  "b": "stardust/replica/gates/all-1440/what-we-do-run-and-operate/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6570,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 367526,
+  "pct": 4.04,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/what-we-do-run-and-operate/diff.png",
+  "masks": [
+    {
+      "yA": 1272,
+      "h": 176,
+      "yB": 1272
+    },
+    {
+      "yA": 1512,
+      "h": 36,
+      "yB": 1512
+    },
+    {
+      "yA": 3592,
+      "h": 36,
+      "yB": 3592
+    }
+  ],
+  "maskedRows": 248,
+  "textPct": 14.27,
+  "textBoxes": 229,
+  "textPixels": 814513,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 22.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 24.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0
+    },
+    {
+      "y0": 6500,
+      "y1": 6570,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 4.04,
+    "differingPixels": 367526,
+    "compared": {
+      "width": 1440,
+      "height": 6570,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 22.6,
+        "unaligned": 22.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 24.6,
+        "unaligned": 24.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6500,
+        "y1": 6570,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 4.04,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.06%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--39f437f2--aemcoder.aem.live/what-we-do/run-and-operate",
+    "key": {
+      "v": 3,
+      "build": "https://main--39f437f2--aemcoder.aem.live/what-we-do/run-and-operate",
+      "source": "https://hashouttech.com/what-we-do/run-and-operate/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4b7da0a84e4efd41",
+      "options": "8a9d0203c520c6bb",
+      "reference": "ac4221399c7510e9",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6bdc09b9b067acc4",
+      "instruments": "eb81d8f0db728617",
+      "page content": "bb59a558f821d58f",
+      "shared code": "8ee78a359a0dab52",
+      "block expert": "f344ae1a4adaf677",
+      "block impact": "cf99b0f666e43fdd",
+      "block quotes": "28ae9e1ca5ec0729",
+      "block sol-hero": "0f755a25a4ecdd61",
+      "block solutions": "4cfcaaea16c43c1f",
+      "block work": "b1d452dcb254b3dc"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 3,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 8,
+          "textNodes": 88,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.impact-slider",
+            "path": "div.rec-card-content > div.rec-card-main > div.rec-card-quote > p",
+            "text": "\"hashout has been an invaluable partner, providing the techn",
+            "cutMin": 436,
+            "cutMax": 436
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.impact-slider",
+            "path": "div.rec-card-content > div.rec-card-cta > p.button-wrapper > a.button.primary",
+            "text": "let's talk",
+            "cutMin": 436,
+            "cutMax": 436
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 8,
+          "textNodes": 226,
+          "controls": 48,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 12,
+          "within": 24,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-26T18:42:35.436Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:58:21.560Z",
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 2,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "a[class*=OurLeadership_card]=.team-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   "[class*=ContactSection_contactCard__]=.contact-card — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

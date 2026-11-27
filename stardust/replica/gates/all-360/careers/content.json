@@ -1,0 +1,4460 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-26T20:00:17.190Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/careers/",
+  "at": "2026-11-26T20:00:15.790Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10642,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.Header_header__MwWvM.flex > div.Header_logoContainer__dC_In.flex-shrink-0 > a.undefined.flex",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBanner_heroBannerCommon__XSPdW.HeroBanner_heroBannerContainerV2__svM6N > div.HeroBanner_bannerTextContainer__6ZTif.ho-container > h1.HeroBanner_heroTitle__9E_H_.font-satoshi",
+    "x": 20,
+    "y": 273,
+    "w": 320,
+    "h": 96,
+    "level": 1,
+    "text": "why become an adobe architect?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeroBanner_heroBannerCommon__XSPdW.HeroBanner_heroBannerContainerV2__svM6N > div.HeroBanner_bannerTextContainer__6ZTif.ho-container > p.md:text-center.font-satoshi",
+    "x": 20,
+    "y": 369,
+    "w": 320,
+    "h": 226,
+    "text": "Digital disruption, evolving customer expectations, and the relentless pace of i"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurLeadership_headerContainer__2JoeK.mx-auto > div.flex.items-center > button.OurLeadership_navButton__8ASMy.OurLeadership_navButtonDisabled__bxvTn",
+    "x": 228,
+    "y": 2304,
+    "w": 48,
+    "h": 48,
+    "text": "previousicon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > button.OurLeadership_navButton__8ASMy.OurLeadership_navButtonDisabled__bxvTn > img",
+    "x": 228,
+    "y": 2304,
+    "w": 48,
+    "h": 49,
+    "text": "previousicon",
+    "file": "previous-button"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurLeadership_headerContainer__2JoeK.mx-auto > div.flex.items-center > button.OurLeadership_navButton__8ASMy.OurLeadership_navButtonSize__f9pjS",
+    "x": 292,
+    "y": 2304,
+    "w": 48,
+    "h": 48,
+    "text": "nexticon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > button.OurLeadership_navButton__8ASMy.OurLeadership_navButtonSize__f9pjS > img",
+    "x": 292,
+    "y": 2304,
+    "w": 48,
+    "h": 49,
+    "text": "nexticon",
+    "file": "next-button"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.rounded-t-[24px].md:rounded-t-[80px] > div.flex.flex-col > h1.text-2xl.md:text-[54px]",
+    "x": 24,
+    "y": 8845,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 8844,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > strong",
+    "x": 24,
+    "y": 8873,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 8873,
+    "w": 278,
+    "h": 59,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 9004,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9054,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9084,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9114,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9144,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 9245,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9295,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9325,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9355,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9385,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9415,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9445,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 9546,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9597,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9627,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9657,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9687,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9717,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9747,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 9848,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9898,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9928,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9958,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 9988,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 10018,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 10048,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 10199,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 10229,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 10259,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 10289,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 10319,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > a",
+    "x": 24,
+    "y": 10412,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 24,
+    "y": 10412,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "Hashout_Logo_SVG_fc3b3ba449"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > img",
+    "x": 24,
+    "y": 10456,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "adobe_logo_655_f86d7f840c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 192,
+    "y": 10412,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "iso_27001_ac461745c1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 270,
+    "y": 10412,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "soc2_43ca94b69a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 77,
+    "y": 10514,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 151,
+    "y": 10514,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 232,
+    "y": 10514,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 124,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 124,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "linked_In_57b6e8445c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 190,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 190,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "twitter_c1607611fc"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 40,
+    "controls": 37,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/careers",
+  "at": "2026-11-26T20:00:17.090Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10642,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-logo > p > a",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-hashout-logo > img",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "",
+    "file": "hashout-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": -16,
+    "w": 360,
+    "h": 782,
+    "text": "",
+    "file": "media_15a85ab6e6417cdd920e580b4f797eb767"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.car-hero-text > div.car-hero-title.aos-init > h1#why-become-an-adobe-architect",
+    "x": 20,
+    "y": 273,
+    "w": 320,
+    "h": 96,
+    "level": 1,
+    "text": "why become an adobe architect?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.car-hero-text > div.car-hero-desc.aos-init > p",
+    "x": 20,
+    "y": 369,
+    "w": 320,
+    "h": 226,
+    "text": "Digital disruption, evolving customer expectations, and the relentless pace of i"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.car-gallery-header > div.car-gallery-heading.aos-init > h2#were-hiring-dreamers-doers-and-builders",
+    "x": 20,
+    "y": 932,
+    "w": 320,
+    "h": 115,
+    "level": 2,
+    "text": "we’re hiring dreamers, doers, and builders"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.car-gallery-heading.aos-init > h2#were-hiring-dreamers-doers-and-builders > strong",
+    "x": 87,
+    "y": 931,
+    "w": 186,
+    "h": 40,
+    "text": "We’re Hiring"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 41,
+    "y": 1100,
+    "w": 278,
+    "h": 256,
+    "text": "video thumbnail",
+    "file": "media_111470e88f506d5c5e5531b93b87081a33"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.car-gallery-card > div.car-gallery-play-wrap > button.car-gallery-play",
+    "x": 130,
+    "y": 1178,
+    "w": 100,
+    "h": 100,
+    "text": "play"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button.car-gallery-play > span.car-gallery-play-icon > img",
+    "x": 164,
+    "y": 1210,
+    "w": 33,
+    "h": 36,
+    "text": "play",
+    "file": "play-button"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.map-loc-inner.aos-init > div.map-loc-title > h2#strategically-located",
+    "x": 30,
+    "y": 1473,
+    "w": 300,
+    "h": 48,
+    "level": 2,
+    "text": "strategically located"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 1569,
+    "w": 320,
+    "h": 183,
+    "text": "map",
+    "file": "media_1b27a00f00a7ca76d9cc80fa7d7b41bba4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card-top > div.contact-card-title > h3#us",
+    "x": 44,
+    "y": 1824,
+    "w": 26,
+    "h": 40,
+    "level": 3,
+    "text": "us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card-top > div.contact-card-address > p",
+    "x": 160,
+    "y": 1824,
+    "w": 156,
+    "h": 40,
+    "text": "16192 Coastal Hwy, Lewes, DE 19958,"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card-top > div.contact-card-title > h3#india",
+    "x": 44,
+    "y": 1936,
+    "w": 44,
+    "h": 100,
+    "level": 3,
+    "text": "india"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card-top > div.contact-card-address > p",
+    "x": 160,
+    "y": 1936,
+    "w": 156,
+    "h": 100,
+    "text": "Indiqube Aura, Below IBIS hotel, 26/1, Hosur Road, Bommanahalli, Bengaluru, Karn"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card-top > div.contact-card-title > h3#australia",
+    "x": 44,
+    "y": 2108,
+    "w": 77,
+    "h": 60,
+    "level": 3,
+    "text": "australia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card-top > div.contact-card-address > p",
+    "x": 160,
+    "y": 2108,
+    "w": 156,
+    "h": 60,
+    "text": "Suite 475 585 Little Collins Street Melbourne Vic 3000"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-head > div.team-heading.aos-init > p",
+    "x": 20,
+    "y": 2288,
+    "w": 208,
+    "h": 80,
+    "text": "Our Leadership"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-head > div.team-nav > button.team-nav-btn.is-disabled",
+    "x": 228,
+    "y": 2304,
+    "w": 48,
+    "h": 48,
+    "text": "previousicon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-nav > button.team-nav-btn.is-disabled > img",
+    "x": 228,
+    "y": 2304,
+    "w": 48,
+    "h": 49,
+    "text": "previousicon",
+    "file": "previous-button"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-head > div.team-nav > button.team-nav-btn",
+    "x": 292,
+    "y": 2304,
+    "w": 48,
+    "h": 48,
+    "text": "nexticon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-nav > button.team-nav-btn > img",
+    "x": 292,
+    "y": 2304,
+    "w": 48,
+    "h": 49,
+    "text": "nexticon",
+    "file": "next-button"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-track.aos-init > div.team-slot > a.team-card",
+    "x": 20,
+    "y": 2416,
+    "w": 350,
+    "h": 538,
+    "text": "shankar krishnan co-founder and ceo schedule a call",
+    "href": "/in/shankar-krishnan-9780351"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 33,
+    "y": 2429,
+    "w": 324,
+    "h": 320,
+    "text": "shankar krishnan",
+    "file": "media_19d52bf34243ec844d088ce03ed3ed5b89"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-card-info > div.team-card-role-row > button.team-card-li",
+    "x": 313,
+    "y": 2813,
+    "w": 36,
+    "h": 36,
+    "text": "linkedin"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-card-role-row > button.team-card-li > img",
+    "x": 313,
+    "y": 2813,
+    "w": 36,
+    "h": 36,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-card-info > div.team-card-mobile-cta > span.team-card-schedule",
+    "x": 33,
+    "y": 2889,
+    "w": 324,
+    "h": 52,
+    "text": "schedule a call"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-card-mobile-cta > span.team-card-schedule > img",
+    "x": 313,
+    "y": 2905,
+    "w": 20,
+    "h": 21,
+    "text": "phone",
+    "file": "phone"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.culture-bg > picture > img",
+    "x": 20,
+    "y": 3050,
+    "w": 320,
+    "h": 960,
+    "text": "background",
+    "file": "media_15af6baa5d0e0fb6f2715da4e146149c7b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.culture-inner > div.culture-title.aos-init > h2#our-culture-at-hashout",
+    "x": 20,
+    "y": 3050,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "our culture at hashout"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.culture-inner > div.culture-lead.aos-init > p",
+    "x": 20,
+    "y": 3194,
+    "w": 320,
+    "h": 112,
+    "text": "We believe that when people are empowered, trusted, and given space to grow, exc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 49,
+    "y": 3383,
+    "w": 36,
+    "h": 37,
+    "text": "transparency & communication",
+    "file": "media_1ccd47ac74f7d89b1f66611bb878d1e60a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.culture-card > div.culture-card-title > p",
+    "x": 49,
+    "y": 3436,
+    "w": 262,
+    "h": 56,
+    "text": "Transparency & Communication"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 49,
+    "y": 3586,
+    "w": 36,
+    "h": 37,
+    "text": "growth through collaboration",
+    "file": "media_1f9946a5f9fa445a678692576f573c2aad"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.culture-card > div.culture-card-title > p",
+    "x": 49,
+    "y": 3639,
+    "w": 262,
+    "h": 56,
+    "text": "Growth through Collaboration"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 49,
+    "y": 3789,
+    "w": 36,
+    "h": 37,
+    "text": "support and belonging",
+    "file": "media_13e97214f271c649af45c8f5e934d25300"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.culture-card > div.culture-card-title > p",
+    "x": 49,
+    "y": 3842,
+    "w": 262,
+    "h": 28,
+    "text": "Support and Belonging"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jobs.block > div.jobs-title.aos-init > h2#join-our-team",
+    "x": 20,
+    "y": 4019,
+    "w": 320,
+    "h": 48,
+    "level": 2,
+    "text": "join our team"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jobs.block > div.jobs-lead.aos-init > p",
+    "x": 20,
+    "y": 4091,
+    "w": 320,
+    "h": 48,
+    "text": "Discover exciting career opportunities and become part of our innovative team."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 4213,
+    "w": 236,
+    "h": 72,
+    "text": "QA Lead, AEM Guides ( Bangalore)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 4293,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 4325,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/91767"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 4457,
+    "w": 236,
+    "h": 72,
+    "text": "Business Analyst-(Mumbai/Bangalore)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 4537,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 4569,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/88848"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 4700,
+    "w": 236,
+    "h": 72,
+    "text": "PMO Head - Bengaluru"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 4780,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 4812,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/86097"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 4943,
+    "w": 236,
+    "h": 72,
+    "text": "Senior RTCDP Developer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 5023,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 5055,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/74576"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 5186,
+    "w": 236,
+    "h": 36,
+    "text": "Data Architect"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 5230,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 5262,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/74572"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 5393,
+    "w": 236,
+    "h": 36,
+    "text": "RTCDP Developer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 5437,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 5469,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/74567"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 5601,
+    "w": 236,
+    "h": 36,
+    "text": "Front-End Developer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 5645,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Remote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 5677,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/65303"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 5808,
+    "w": 236,
+    "h": 72,
+    "text": "DevOps Engineer- Mumbai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 5888,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Remote"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 5920,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/65302"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 6051,
+    "w": 236,
+    "h": 36,
+    "text": "Sr Java Developer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 6095,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 6127,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/64757"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 6258,
+    "w": 236,
+    "h": 72,
+    "text": "Java Fullstack Architect"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 6338,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Bangalore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 6370,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/61704"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 6501,
+    "w": 236,
+    "h": 72,
+    "text": "Full Stack Lead - (Bangalore / Mumbai)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 6581,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 6613,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/57341"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 6745,
+    "w": 236,
+    "h": 36,
+    "text": "QA Engineer-Mumbai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 6789,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 6821,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/52616"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 6952,
+    "w": 236,
+    "h": 108,
+    "text": "Technical Project Manager( Mumbai/Bangalore)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 7068,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Head Office"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 7100,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/35647"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 7231,
+    "w": 236,
+    "h": 72,
+    "text": "Architect AEM ( Mumbai)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 7311,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Bangalore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 7343,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/18745"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-title > p",
+    "x": 62,
+    "y": 7474,
+    "w": 236,
+    "h": 72,
+    "text": "Lead / Sr. AEM Developer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card > div.job-card-loc > p",
+    "x": 62,
+    "y": 7554,
+    "w": 236,
+    "h": 24,
+    "text": "Location: Bangalore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.job-card-apply > p > a.btn-primary",
+    "x": 174,
+    "y": 7586,
+    "w": 124,
+    "h": 43,
+    "text": "apply now",
+    "href": "/careers/default/jobdetails/18743"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-intro > div.faq-title.aos-init > h2#everything-you-need-toknow-before-you-apply",
+    "x": 20,
+    "y": 7823,
+    "w": 320,
+    "h": 192,
+    "level": 2,
+    "text": "everything you need to know before you apply"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-title.aos-init > h2#everything-you-need-toknow-before-you-apply > span.rich-default",
+    "x": 20,
+    "y": 7827,
+    "w": 300,
+    "h": 88,
+    "text": "Everything You Need to"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-title.aos-init > h2#everything-you-need-toknow-before-you-apply > span.rich-default",
+    "x": 20,
+    "y": 7923,
+    "w": 246,
+    "h": 88,
+    "text": "Know Before You Apply"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > div.faq-question-text > p",
+    "x": 45,
+    "y": 8088,
+    "w": 270,
+    "h": 84,
+    "text": "What services does Hashout provide for enterprises?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8113,
+    "w": 43,
+    "h": 35,
+    "text": "open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8113,
+    "w": 43,
+    "h": 35,
+    "label": "open",
+    "value": "open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > button.faq-toggle > img",
+    "x": 280,
+    "y": 8113,
+    "w": 35,
+    "h": 35,
+    "text": "open",
+    "file": "plus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > div.faq-question-text > p",
+    "x": 45,
+    "y": 8238,
+    "w": 270,
+    "h": 56,
+    "text": "Which industries does Hashout specialize in?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8249,
+    "w": 43,
+    "h": 35,
+    "text": "open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8249,
+    "w": 43,
+    "h": 35,
+    "label": "open",
+    "value": "open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > button.faq-toggle > img",
+    "x": 280,
+    "y": 8249,
+    "w": 35,
+    "h": 35,
+    "text": "open",
+    "file": "plus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > div.faq-question-text > p",
+    "x": 45,
+    "y": 8360,
+    "w": 270,
+    "h": 84,
+    "text": "How does Hashout help enterprises accelerate digital transformation?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8385,
+    "w": 43,
+    "h": 35,
+    "text": "open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8385,
+    "w": 43,
+    "h": 35,
+    "label": "open",
+    "value": "open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > button.faq-toggle > img",
+    "x": 280,
+    "y": 8385,
+    "w": 35,
+    "h": 35,
+    "text": "open",
+    "file": "plus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > div.faq-question-text > p",
+    "x": 45,
+    "y": 8510,
+    "w": 270,
+    "h": 84,
+    "text": "Can Hashout support large-scale marketing and personalization initiatives?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8535,
+    "w": 43,
+    "h": 35,
+    "text": "open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8535,
+    "w": 43,
+    "h": 35,
+    "label": "open",
+    "value": "open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > button.faq-toggle > img",
+    "x": 280,
+    "y": 8535,
+    "w": 35,
+    "h": 35,
+    "text": "open",
+    "file": "plus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > div.faq-question-text > p",
+    "x": 45,
+    "y": 8660,
+    "w": 270,
+    "h": 56,
+    "text": "What career opportunities are available at Hashout?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8671,
+    "w": 43,
+    "h": 35,
+    "text": "open"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item > div.faq-question > button.faq-toggle",
+    "x": 272,
+    "y": 8671,
+    "w": 43,
+    "h": 35,
+    "label": "open",
+    "value": "open",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-question > button.faq-toggle > img",
+    "x": 280,
+    "y": 8671,
+    "w": 35,
+    "h": 35,
+    "text": "open",
+    "file": "plus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-intro > div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always",
+    "x": 24,
+    "y": 8845,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 8844,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > strong",
+    "x": 24,
+    "y": 8873,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 8902,
+    "w": 251,
+    "h": 30,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#company",
+    "x": 24,
+    "y": 9004,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9054,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9084,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9114,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9144,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#what-we-do",
+    "x": 24,
+    "y": 9245,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9295,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9325,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9355,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9385,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9415,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9445,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#industries",
+    "x": 24,
+    "y": 9546,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9597,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9627,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9657,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9687,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9717,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9747,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#adobe-expertise",
+    "x": 24,
+    "y": 9848,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9898,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9928,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9958,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 9988,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 10018,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 10048,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 10199,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 10229,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 10259,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 10289,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 10319,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 10412,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 24,
+    "y": 10412,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "media_1e4ff117c0faedd945972d1b0650698a42"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 10456,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "media_141e77be76a20baca072fe7402f48d707f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 192,
+    "y": 10412,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "media_146f20e618ce88836fbf7ad78bb11e73b5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 270,
+    "y": 10412,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "media_122c621000b4076cbdf1b6fb6303ae25fc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 77,
+    "y": 10514,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 151,
+    "y": 10514,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 232,
+    "y": 10514,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 124,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 124,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_1f97050d8c9f3e2e5a2ac2618d13b25c55"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 190,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 190,
+    "y": 10556,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_15d9fdee7c931bc0178c1781c81624723f"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 36,
+    "textNodes": 131,
+    "controls": 80,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.team-track.aos-init",
+     "path": "div.team-breakout > div.team-track.aos-init > div.team-slot > a.team-card",
+     "text": "schedule a call shankar krishnanco-founder and ceoschedule a",
+     "cutMin": 16,
+     "cutMax": 16
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.team-track.aos-init",
+     "path": "a.team-card > div.team-card-info > div.team-card-mobile-cta > span.team-card-schedule",
+     "text": "schedule a call",
+     "cutMin": 3,
+     "cutMax": 3
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 16,
+     "path": "div.team-breakout > div.team-track.aos-init > div.team-slot > a.team-card",
+     "text": "schedule a call shankar krishnanco-founder and ceoschedule a",
+     "clipper": "div.team-track.aos-init",
+     "rect": {
+      "l": 20,
+      "t": 2416,
+      "r": 370,
+      "b": 2954,
+      "w": 350,
+      "h": 538
+     },
+     "clip": {
+      "l": 20,
+      "t": 2416,
+      "r": 354,
+      "b": 2954,
+      "w": 334,
+      "h": 538
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 3,
+     "path": "a.team-card > div.team-card-info > div.team-card-mobile-cta > span.team-card-schedule",
+     "text": "schedule a call",
+     "clipper": "div.team-track.aos-init",
+     "rect": {
+      "l": 33,
+      "t": 2889,
+      "r": 357,
+      "b": 2941,
+      "w": 324,
+      "h": 52
+     },
+     "clip": {
+      "l": 20,
+      "t": 2416,
+      "r": 354,
+      "b": 2954,
+      "w": 334,
+      "h": 538
+     }
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "why become an adobe architect?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 16,
+    "linkHidden": 0,
+    "button": 10,
+    "buttonHidden": 0,
+    "text": 48,
+    "textHidden": 0,
+    "image": 17,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"we’re hiring dreamers, doers, and builders\" (y 932) has no origin heading",
+   "text": "we’re hiring dreamers, doers, and builders"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"strategically located\" (y 1473) has no origin heading",
+   "text": "strategically located"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"us\" (y 1824) has no origin heading",
+   "text": "us"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"india\" (y 1936) has no origin heading",
+   "text": "india"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"australia\" (y 2108) has no origin heading",
+   "text": "australia"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"our culture at hashout\" (y 3050) has no origin heading",
+   "text": "our culture at hashout"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"join our team\" (y 4019) has no origin heading",
+   "text": "join our team"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"everything you need to know before you apply\" (y 7823) has no origin heading",
+   "text": "everything you need to know before you apply"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"play\" served in band \"why become an adobe architect?\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "play"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"shankar krishnan co-founder and ceo schedule a call\" served in band \"why become an adobe architect?\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "shankar krishnan co-founder and ceo schedule a call"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"linkedin\" served in band \"why become an adobe architect?\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "linkedin"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"schedule a call\" served in band \"why become an adobe architect?\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "schedule a call"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×15 \"apply now\" served in band \"why become an adobe architect?\", no origin link or button",
+   "band": 1,
+   "n": 15,
+   "text": "apply now"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×5 \"open\" served in band \"why become an adobe architect?\", no origin link or button",
+   "band": 1,
+   "n": 5,
+   "text": "open"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"why become an adobe architect?\": 1 origin → 48 served visible",
+   "band": 1,
+   "origin": 1,
+   "eds": 48,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"why become an adobe architect?\": 2 origin → 17 served visible",
+   "band": 1,
+   "origin": 2,
+   "eds": 17,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 8,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 24,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 16,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 20,
+    "y": 272,
+    "w": 295,
+    "h": 50
+   },
+   {
+    "x": 20,
+    "y": 320,
+    "w": 313,
+    "h": 50
+   },
+   {
+    "x": 20,
+    "y": 394,
+    "w": 277,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 428,
+    "w": 288,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 461,
+    "w": 223,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 495,
+    "w": 298,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 529,
+    "w": 304,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 562,
+    "w": 261,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 8844,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 8873,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 295,
+    "y": 8873,
+    "w": 7,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 8902,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9012,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9054,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9084,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9114,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9144,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9253,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9295,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9325,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9355,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9385,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9415,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9445,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9554,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9597,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9627,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9657,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9687,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9717,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9747,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9856,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9898,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9928,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9958,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9988,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10018,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10048,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10199,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10229,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10259,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10289,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10319,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 10514,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 10514,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 10514,
+    "w": 51,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 20,
+    "y": 272,
+    "w": 295,
+    "h": 50
+   },
+   {
+    "x": 20,
+    "y": 320,
+    "w": 313,
+    "h": 50
+   },
+   {
+    "x": 20,
+    "y": 394,
+    "w": 277,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 428,
+    "w": 288,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 461,
+    "w": 223,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 495,
+    "w": 298,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 529,
+    "w": 304,
+    "h": 30
+   },
+   {
+    "x": 20,
+    "y": 562,
+    "w": 254,
+    "h": 30
+   },
+   {
+    "x": 87,
+    "y": 931,
+    "w": 186,
+    "h": 40
+   },
+   {
+    "x": 23,
+    "y": 969,
+    "w": 314,
+    "h": 40
+   },
+   {
+    "x": 122,
+    "y": 1008,
+    "w": 116,
+    "h": 40
+   },
+   {
+    "x": 30,
+    "y": 1477,
+    "w": 300,
+    "h": 40
+   },
+   {
+    "x": 44,
+    "y": 1824,
+    "w": 26,
+    "h": 25
+   },
+   {
+    "x": 160,
+    "y": 1824,
+    "w": 133,
+    "h": 20
+   },
+   {
+    "x": 160,
+    "y": 1844,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 1936,
+    "w": 44,
+    "h": 25
+   },
+   {
+    "x": 160,
+    "y": 1936,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 160,
+    "y": 1956,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 160,
+    "y": 1976,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 160,
+    "y": 1996,
+    "w": 150,
+    "h": 20
+   },
+   {
+    "x": 160,
+    "y": 2016,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2108,
+    "w": 77,
+    "h": 25
+   },
+   {
+    "x": 160,
+    "y": 2108,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 160,
+    "y": 2128,
+    "w": 96,
+    "h": 20
+   },
+   {
+    "x": 160,
+    "y": 2148,
+    "w": 148,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 2287,
+    "w": 49,
+    "h": 41
+   },
+   {
+    "x": 20,
+    "y": 2327,
+    "w": 154,
+    "h": 41
+   },
+   {
+    "x": 41,
+    "y": 2786,
+    "w": 163,
+    "h": 25
+   },
+   {
+    "x": 41,
+    "y": 2821,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 57,
+    "y": 2905,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 79,
+    "y": 3054,
+    "w": 201,
+    "h": 40
+   },
+   {
+    "x": 121,
+    "y": 3102,
+    "w": 117,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 3198,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3226,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3254,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3282,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 3435,
+    "w": 162,
+    "h": 30
+   },
+   {
+    "x": 49,
+    "y": 3463,
+    "w": 168,
+    "h": 30
+   },
+   {
+    "x": 49,
+    "y": 3638,
+    "w": 167,
+    "h": 30
+   },
+   {
+    "x": 49,
+    "y": 3666,
+    "w": 142,
+    "h": 30
+   },
+   {
+    "x": 49,
+    "y": 3841,
+    "w": 244,
+    "h": 30
+   },
+   {
+    "x": 75,
+    "y": 4023,
+    "w": 211,
+    "h": 40
+   },
+   {
+    "x": 33,
+    "y": 4093,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 53,
+    "y": 4117,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 4216,
+    "w": 157,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 4252,
+    "w": 212,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 4295,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 4337,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 4460,
+    "w": 188,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 4496,
+    "w": 220,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 4539,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 4581,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 4703,
+    "w": 135,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 4739,
+    "w": 111,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 4782,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 4824,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 4946,
+    "w": 154,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 4982,
+    "w": 110,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 5025,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 5067,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 5189,
+    "w": 154,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 5232,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 5274,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 5396,
+    "w": 195,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 5439,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 5481,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 5604,
+    "w": 225,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 5647,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 5689,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 5811,
+    "w": 198,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 5847,
+    "w": 88,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 5890,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 5932,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 6054,
+    "w": 196,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 6097,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 6139,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 6261,
+    "w": 150,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 6297,
+    "w": 97,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 6340,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 6382,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 6504,
+    "w": 179,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 6540,
+    "w": 234,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 6583,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 6625,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 6748,
+    "w": 234,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 6791,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 6833,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 6955,
+    "w": 185,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 6991,
+    "w": 103,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 7027,
+    "w": 213,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 7070,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 7112,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 7234,
+    "w": 168,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 7270,
+    "w": 95,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 7313,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 7355,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 62,
+    "y": 7477,
+    "w": 159,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 7513,
+    "w": 110,
+    "h": 30
+   },
+   {
+    "x": 62,
+    "y": 7556,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 194,
+    "y": 7598,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 20,
+    "y": 7827,
+    "w": 300,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 7875,
+    "w": 29,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 7923,
+    "w": 246,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 7971,
+    "w": 83,
+    "h": 40
+   },
+   {
+    "x": 45,
+    "y": 8091,
+    "w": 158,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8119,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8147,
+    "w": 99,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8241,
+    "w": 179,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8269,
+    "w": 179,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8363,
+    "w": 193,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8391,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8419,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8513,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8541,
+    "w": 163,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8569,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8663,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 8691,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 8844,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 8873,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 8902,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9012,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9054,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9084,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9114,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9144,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9253,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9295,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9325,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9355,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9385,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9415,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9445,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9554,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9597,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9627,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9657,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9687,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9717,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9747,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9856,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9898,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9928,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9958,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 9988,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10018,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10048,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10199,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10229,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10259,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10289,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 10319,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 10514,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 10514,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 10514,
+    "w": 51,
+    "h": 17
+   }
+  ]
+ }
+}

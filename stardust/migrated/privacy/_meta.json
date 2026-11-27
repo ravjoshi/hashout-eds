@@ -1,0 +1,95 @@
+{
+  "slug": "privacy",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "terms",
+  "modules": [
+    "legal-page"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "legal-page-wrap"
+  ],
+  "canonShas": {
+    "header": "8186eba8c9be",
+    "footer": "3ca125d4b79d",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "content-shape-verbatim",
+      "tagsAdded": [
+        "br"
+      ],
+      "tagsAbsent": [
+        "li",
+        "ul"
+      ],
+      "ledeBeforeFirstH2": true,
+      "externalLinks": 0,
+      "note": "captured legal-page content carried verbatim (tags, order, hrefs/target/rel); every added inline tag is covered by archetype legal-page rules (strong, a, br); no variant class needed"
+    },
+    {
+      "kind": "sibling-variance",
+      "width": 1440,
+      "probes": [
+        "title",
+        "subtitle",
+        "h2",
+        "p",
+        "updated",
+        "container"
+      ],
+      "result": "COUNT/height deltas only (content length); fonts, colours, padding identical to terms",
+      "log": "stardust/.work/render-static/probes/sibling-variance-1440.json.log"
+    }
+  ],
+  "metadata": {
+    "title": "Privacy Policy | Hashout Technologies",
+    "description": "Learn about how Hashout Technologies collects, uses, and protects your personal information in our comprehensive Privacy Policy.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy | Hashout Technologies",
+    "description": "Learn about how Hashout Technologies collects, uses, and protects your personal information in our comprehensive Privacy Policy.",
+    "url": "https://hashouttech.com/privacy/"
+  },
+  "migratedAt": "2026-11-26T17:07:24Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "84f1327bd2d9",
+  "sourceProposedSha": "e521aadd8bb9",
+  "fidelityTier": "sibling",
+  "archetypeSource": "terms",
+  "archetypeSha": "a76bb9d7e297",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "count-check.py capture main vs migrated main: equal role counts (h1=1 h2=4 p=12 br=3 a=1 words 311), identical word sequence, heading tags+texts, text blocks, link targets/target attr; deviations: 0",
+    "content-fidelity": "static encoder (stardust/rollout/encoders/static.py, reproduces content/terms.html byte-identical) from the A' render, block legal-page variant lede; block-roundtrip --ew 0 structural, EW all editable; published .plain.html 200, 1 h1, 0 about:error, 0 /img/; gate-all preview 1440 + 360: pixel 0% Δh 0, clipped 0, content MISSING 0 / HIDDEN 0 PASS"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 23,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "privacy/index.html",
+  "outputPathDefault": null,
+  "sidecar": "privacy/_meta.json",
+  "driverVersion": "1"
+}

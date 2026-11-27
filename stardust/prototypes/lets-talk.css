@@ -1,0 +1,159 @@
+/* lets-talk.css — form archetype (contact page) modules.
+   Values lifted from the live stylesheets (ContactUs + ContactForm 8fc4dfede350af70, OurLeadership 1c08c06d1af34b53,
+   MapLocation eb2c8a813b4d5c38, ContactSection b0313a1d1a1b596d, TestimonialSection 376e3607c39c97d6) and the source spec.
+   Imports canon.css (tokens, fonts, header, footer, buttons, glow-card, cta-cards, AOS layer).
+   Contact block, form controls and testimonials are copied from campaign-lavacon-2026.css (same live modules). */
+
+:root {
+  --color-white: #fff; --color-black: #000; --color-input-bg: #f9f9f9; --color-gray-color: #e3e3e3;
+  --color-void-opaque: #1616161a; --color-progress-bar: #292929; --color-grey-light: #5f5f5f;
+  --color-radio-gray: #d4d4d8; --color-background-light-blue: #a0c5ff33; --color-text-color: #777;
+}
+
+/* ---------- AOS value this template adds (canon covers 100-500 / 400 / 600) ---------- */
+[data-aos][data-aos][data-aos-delay="700"].aos-animate { transition-delay: .7s; }
+[data-aos="fade-in"] { transform: none; }
+
+/* ---------- contact block (ContactUs + ContactForm) ---------- */
+.contact-us { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; height: auto; margin-top: -81px; padding: 4rem 0; overflow: visible; background: url(assets/media/banner-bg-mobile.webp) 100% 100% no-repeat; background-size: contain; background-color: var(--color-white); }
+.contact-us > .ho-container { width: 100%; }
+@media (min-width: 768px) { .contact-us { background: url(assets/media/banner-bg.webp) 100% 100% no-repeat; background-color: var(--color-light-blue); background-size: contain; height: clamp(100vh, 100%, 100vh); } }
+.contact-us__card { padding: 1rem; background: #fff; border: 1px solid var(--color-gray-color); border-radius: 28px; font-family: var(--font-satoshi-variable); }
+.contact-us__grid { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); column-gap: 130px; }
+.contact-us__left { display: flex; flex-direction: column; justify-content: space-between; }
+.contact-us__left > * + * { margin-top: 2rem; }
+.contact-us__title { margin-bottom: .625rem; font-size: 3.375rem; font-weight: 300; line-height: 64px; }
+.contact-us__reach { font-size: 40px; background: linear-gradient(261.11deg, #e2edff -33.93%, #92b9f6 .19%, #9f54e3 33.68%, #f0481d 66.23%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
+.contact-us__title-rest { font-size: 40px; color: rgb(17 24 39); }
+.contact-us__lead { font-size: 1rem; font-weight: 400; line-height: 1.625; color: var(--color-secondary); }
+.contact-us__addr { display: none; align-items: flex-start; margin-bottom: 3rem; font-size: 1rem; color: var(--color-secondary); }
+.contact-us__addr > * + *, .contact-us__mail > * + * { margin-left: .75rem; }
+.contact-us__addr-text > * + * { margin-top: 1rem; }
+.contact-us__addr p, .contact-us__mail p { color: rgb(75 85 99); }
+.contact-us__mail { display: flex; align-items: center; }
+.contact-us__right > * + * { margin-top: 1.5rem; }
+.contact-form { font-size: 1rem; }
+.contact-form > * + *, .contact-form__checks > * + * { margin-top: 1rem; }
+.contact-form__check { display: flex; align-items: flex-start; cursor: pointer; }
+.contact-form__check > * + * { margin-left: .75rem; }
+.contact-form__check span { font-size: .875rem; line-height: 1.25rem; color: rgb(75 85 99); }
+.camp-submit--contact { border-radius: 16px; }
+@media (min-width: 768px) {
+  .contact-us__card { padding: 3rem; }
+  .contact-us__lead { font-size: 24px; }
+  .contact-us__addr { display: flex; }
+}
+@media (min-width: 1024px) { .contact-us__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.contact-us__addr .contact-us__region { color: rgb(17 24 39); }
+
+/* form controls (ContactForm) — copied from campaign-lavacon-2026.css */
+.camp-hidden { display: none; }
+.camp-field { display: flex; flex-direction: column; }
+.camp-input { width: 100%; padding: .75rem 1rem; border: 0; border-radius: .5rem; background: var(--color-input-bg); font: inherit; font-size: 1rem; line-height: 1.5rem; color: #000; outline: none; }
+.camp-input::placeholder { color: #9ca3af; opacity: 1; }
+.camp-input:focus { box-shadow: 0 0 0 2px var(--color-secondary); }
+.camp-input--area { display: block; resize: none; }
+.camp-check { flex-shrink: 0; width: 1rem; height: 1rem; margin: .25rem 0 0; border-radius: .375rem; accent-color: var(--color-secondary); }
+.camp-submit { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 100%; padding: .75rem 1.5rem; border-radius: 1rem; background: #111827; color: #fff; font-family: var(--font-sometype-mono); font-size: 1rem; font-weight: 500; line-height: 1.5rem; transition: background-color .15s; }
+.camp-submit:hover { background: #1f2937; }
+.camp-check { font-family: inherit; font-size: 100%; line-height: inherit; }
+
+/* ---------- testimonials (TestimonialSection) — mobile shows one card with a progress rail ---------- */
+.testimonials__title { margin-bottom: 3rem; font-size: 1.875rem; font-weight: 500; line-height: 2.25rem; text-align: center; color: var(--dark-void); }
+.testimonials__grid { position: relative; display: flex; gap: 1rem; overflow: hidden; }
+.testimonial-card { display: flex; flex-direction: column; gap: 2.25rem; min-width: 100%; height: 100%; padding: 1.5rem; background-color: var(--color-white); border: 1px solid var(--color-line); border-radius: 1rem; transition: all .3s ease-in-out; }
+.testimonial-card.is-active { position: relative; z-index: 1; opacity: 1; }
+.testimonial-card.is-inactive { position: absolute; top: 0; left: 0; right: 0; opacity: 0; }
+.testimonial-card__logo { width: auto; max-height: 2.375rem; }
+.testimonial-card__content { flex: 1; min-height: auto; }
+.testimonial-card__text, .testimonial-card__name { font-size: 1rem; font-weight: 400; line-height: 150%; letter-spacing: 0; color: var(--color-grey-light); }
+.testimonial-card__author { display: flex; align-items: center; gap: 1rem; }
+.testimonial-card__avatar-wrap { flex-shrink: 0; }
+.testimonial-card__avatar { width: 3rem; height: 3rem; border-radius: 50%; object-fit: cover; }
+.testimonials__progress { display: flex; justify-content: center; align-items: center; gap: .25rem; margin-top: 2rem; }
+.testimonials__ind { position: relative; height: .5rem; overflow: hidden; border-radius: .125rem; background-color: var(--color-void-opaque); cursor: pointer; transition: all .3s; }
+.testimonials__ind.is-active { width: 3rem; }
+.testimonials__ind.is-inactive { width: 1.5rem; opacity: .3; }
+.testimonials__bar { position: absolute; top: 0; left: 0; z-index: 2; width: 0; height: 100%; border-radius: inherit; background-color: var(--color-progress-bar); transition: width .1s linear; }
+@media (min-width: 768px) {
+  .testimonials__title { margin-bottom: 4.5rem; font-size: 2.25rem; line-height: 2.5rem; }
+  .testimonials__grid { display: grid; grid-template-columns: repeat(2, 1fr); overflow: visible; position: static; }
+  .testimonial-card { min-width: auto; }
+  .testimonial-card.is-active, .testimonial-card.is-inactive { position: static; opacity: 1; z-index: auto; }
+  .testimonials__progress { display: none; }
+}
+@media (min-width: 1024px) {
+  .testimonials__title { font-size: 3rem; line-height: 1; }
+  .testimonials__grid { grid-template-columns: repeat(3, 1fr); }
+  .testimonial-card { padding: 2rem; }
+}
+
+/* ---------- team carousel (OurLeadership) ---------- */
+.team { max-width: 73.125rem; margin: 0 auto; padding: 0 1.25rem; }
+.team__head { display: flex; align-items: center; justify-content: space-between; max-width: 80rem; margin: 0 auto 3rem; }
+.team__heading { margin-bottom: 0; font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 2rem; font-weight: 500; line-height: 1.25; }
+.team__breakout { position: relative; left: 50%; right: 50%; width: 98.2vw; margin-left: -50vw; margin-right: -50vw; padding-left: calc(50vw - 50%); overflow: hidden; }
+.team__track { display: flex; gap: .75rem; padding-left: 0; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; scroll-behavior: smooth; }
+.team__track::-webkit-scrollbar { display: none; width: 0; height: 0; background: rgba(0, 0, 0, 0); }
+.team__slot { position: relative; flex-shrink: 0; }
+.team-card { position: relative; display: block; flex-direction: column; width: 21.875rem; height: auto; padding: .75rem; border: .25px solid var(--color-border); border-radius: 1.5rem; background-color: var(--hash-white); }
+.team-card__hover { position: absolute; z-index: 10; top: 4rem; right: -6rem; display: none; opacity: 0; transition: opacity .3s cubic-bezier(.4, 0, .2, 1); }
+.team-card:hover .team-card__hover { opacity: 1; }
+.team-card__media { display: flex; align-items: flex-end; width: auto; height: 20rem; overflow: hidden; background-color: var(--color-background-light-blue); background-image: url(assets/media/deafult-bg.1ef9a60c.png); background-size: cover; background-position: 50%; background-repeat: no-repeat; transition: background-image .9s ease; }
+.team-card__media:hover { background-image: url(assets/media/background.png); }
+.team-card__media img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .3s ease; }
+.team-card__media:hover img { transform: scale(1.05); }
+.team-card__name-wrap, .team-card__role-row { padding: 0 .5rem; }
+.team-card__name { padding-top: 2.25rem; font-size: 1.25rem; font-weight: 600; line-height: 1.75rem; }
+.team-card__role-row { display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; }
+.team-card__role { flex: 1; min-width: .625rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1rem; font-weight: 500; line-height: 1.5rem; color: var(--color-text-color); }
+.team-card__li { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 36px; height: 36px; }
+.team-card__mobile-cta { display: block; padding-top: 1.5rem; }
+.team-card__schedule { display: flex; align-items: center; justify-content: space-between; gap: .625rem; width: 100%; height: 3.25rem; padding: 0 1.5rem; border-radius: 1rem; background-color: var(--dark-void); color: var(--hash-white); font-size: 1rem; line-height: 1.5rem; }
+.team-card__schedule--pill { justify-content: flex-start; border-radius: 9999px; }
+@media (min-width: 768px) {
+  .team { padding: 0; }
+  .team__heading { font-size: 2.5rem; }
+  .team__breakout { width: 99vw; }
+  .team-card { width: 100%; max-width: 25rem; }
+  .team-card__hover { display: block; }
+  .team-card__media { height: 26.25rem; }
+  .team-card__name { font-size: 1.5rem; line-height: 2rem; }
+  .team-card__role { font-size: 1.25rem; line-height: 1.75rem; }
+  .team-card__mobile-cta { display: none; }
+  .team-card__schedule { width: auto; height: 3.375rem; border-radius: 12.5rem; }
+}
+@media (min-width: 1024px) { .team__heading { font-size: 3.375rem; } .team__breakout { width: 99.3vw; } }
+
+/* ---------- world map (MapLocation) ---------- */
+.map-loc { display: flex; flex-direction: column; align-items: center; }
+.map-loc > * + * { margin-top: 1rem; }
+.map-loc__title { margin-bottom: 2rem; font-family: var(--font-satoshi-variable); font-size: 32px; font-weight: 500; line-height: 1.5; color: rgb(31 41 55); }
+.map-loc__media { display: flex; justify-content: center; width: 100%; margin-left: auto; margin-right: auto; }
+.map-loc__media picture, .map-loc__media img { display: block; width: 100%; height: auto; }
+@media (min-width: 768px) { .map-loc__title { font-size: 54px; } }
+
+/* ---------- regional sales cards (ContactSection) ---------- */
+.contact-cards { margin-bottom: 3rem; color: var(--dark-void); }
+.contact-cards__grid { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 1.5rem; }
+.contact-card { display: flex; flex-direction: column; justify-content: space-between; padding: 1.5rem; border-radius: .75rem; background-color: var(--color-light-blue); transition: transform .2s ease, box-shadow .2s ease; }
+.contact-card__top { display: flex; flex: 1; flex-direction: row; justify-content: space-between; gap: 1.5rem; }
+.contact-card__title { font-size: 1.25rem; font-weight: 500; line-height: 1.25; background: var(--glow-gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: rgba(0, 0, 0, 0); }
+.contact-card__address { max-width: 9.75rem; font-size: 1rem; font-weight: 400; line-height: 1.25; }
+.contact-card__details { display: flex; flex-direction: column; gap: .75rem; padding-top: 3rem; }
+.contact-card__line { font-size: 1rem; font-weight: 400; line-height: 1.25; }
+.contact-card__email { text-decoration: underline; text-underline-offset: .375rem; cursor: pointer; transition: color .15s cubic-bezier(.4, 0, .2, 1); }
+@media (min-width: 768px) {
+  .contact-cards { margin-bottom: 6rem; }
+  .contact-cards__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-card { min-height: 10.25rem; }
+  .contact-card__title { font-size: 2rem; }
+  .contact-card__address, .contact-card__line { font-size: 1.25rem; font-weight: 500; line-height: 1.75rem; }
+  .contact-card__details { padding-top: 3.75rem; }
+}
+@media (min-width: 1024px) {
+  .contact-cards__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.875rem; }
+  .contact-card { padding: 2.125rem; }
+  .contact-card__top { flex-direction: column; justify-content: flex-start; }
+  .contact-card__address { max-width: 100%; }
+}

@@ -1,0 +1,153 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/optimize",
+    "writtenAt": "2026-11-26T22:33:58.737Z",
+    "stardustVersion": "0.0.0"
+  },
+  "current": {
+    "runId": "run-5",
+    "at": "2026-11-26T22:33:58.737Z",
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "fixed": {
+      "P1": 0,
+      "P2": 60,
+      "P3": 0
+    }
+  },
+  "history": [
+    {
+      "runId": "run-1",
+      "at": "2026-11-26T22:30:33.316Z",
+      "overall": 65,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 100,
+        "content-conversion": null,
+        "ai-search": 0,
+        "cross-page": 96
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 60,
+        "P3": 1
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "run-2",
+      "at": "2026-11-26T22:33:43.065Z",
+      "overall": 99,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 100,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 96
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 1
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 60,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "run-3",
+      "at": "2026-11-26T22:33:46.724Z",
+      "overall": 99,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 100,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 96
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 1
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 60,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "run-4",
+      "at": "2026-11-26T22:33:49.981Z",
+      "overall": 99,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 100,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 96
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 1
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 60,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "run-5",
+      "at": "2026-11-26T22:33:58.737Z",
+      "overall": 100,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 100,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 100
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 60,
+        "P3": 0
+      }
+    }
+  ]
+}

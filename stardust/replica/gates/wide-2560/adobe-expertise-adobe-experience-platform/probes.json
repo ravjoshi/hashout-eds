@@ -1,0 +1,23 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:14:53.568Z",
+ "units": {
+  "verdict": {
+   "units": 12,
+   "within": 43,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 5,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "[class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   "[class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   "[class*=FeatureGrid_featureGrid__card]=.feature-card — no visible unit on the origin side (4 / 4 DOM matches)",
+   "[class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (6 / 6 DOM matches)",
+   "[class*=InsightCards_insightCards__column]=.insights__col, .insights .insights-c — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

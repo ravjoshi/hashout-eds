@@ -1,0 +1,195 @@
+{
+  "slug": "adobe-expertise-adobe-experience-platform",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "adobe-expertise-aem-sites",
+  "modules": [
+    "pg-hero",
+    "logo-marquee",
+    "bonus",
+    "solutions",
+    "services",
+    "systems",
+    "impact",
+    "stats",
+    "insights",
+    "feature-grid",
+    "expert",
+    "docs"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "pg-hero",
+    "ho-spacing",
+    "ho-container",
+    "ho-container",
+    "program-foreign",
+    "ho-container",
+    "program-foreign",
+    "ho-spacing",
+    "ho-spacing",
+    "ho-container",
+    "ho-container",
+    "ho-container",
+    "ho-spacing",
+    "ho-container"
+  ],
+  "canonShas": {
+    "header": "8186eba8c9be",
+    "footer": "3ca125d4b79d",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Adobe Experience Platform Implementation | Hashout",
+    "description": "Hashout implements Adobe Experience Platform (AEP), building governed data foundations for Real-Time CDP, Journey Optimizer and Customer Journey Analytics.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Adobe Experience Platform Implementation | Hashout",
+    "description": "Hashout implements Adobe Experience Platform (AEP), building governed data foundations for Real-Time CDP, Journey Optimizer and Customer Journey Analytics.",
+    "url": "https://hashouttech.com/adobe-expertise/adobe-experience-platform/"
+  },
+  "migratedAt": "2026-11-26T15:52:04Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "fcd89888663d",
+  "sourceProposedSha": "5151ebd60429",
+  "fidelityTier": "sibling",
+  "archetypeSource": "adobe-expertise-aem-sites",
+  "archetypeSha": "1d5751bb2389",
+  "variants": [
+    "expert--body-title feature-grid--list",
+    "impact.cases"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "count-check.py capture main vs migrated main: equal role counts (h1=6 h2=17 h3=12 p=31 li=5 img=36 a=10 button=5 input=1 words 970), identical word sequence, heading texts, link targets and image alt set; deviations: 2 structural (foreign sections carried verbatim)",
+    "content-fidelity": "gate-all published-origin content probe on main--39f437f2--aemcoder.aem.page: MISSING 0 HIDDEN 0 clipped 0 at 1440 and 360; encoder strings verbatim from the capture (count-check.py equal counts); block-roundtrip --ew 0 structural, 0 dead/duplicated"
+  },
+  "contentDeviations": [
+    {
+      "kind": "structural",
+      "source": "ServicesSection section (The Foundation Behind Real-Time CDP, AJO, and CJA; Real-Time CDP; Adobe Journey Optimizer)",
+      "target": "section.program-foreign[data-source-component=ServicesSection] -> services",
+      "reason": "section without archetype counterpart (component absent from the archetype); captured markup carried verbatim (strings, order, hrefs, alts), not re-authored; target: existing `services` block (index/bfsi/lavacon ServicesSection)"
+    },
+    {
+      "kind": "structural",
+      "source": "CarouselSlider section (We Cut Page Load Times by 94% for Motilal Oswal; <200ms; 95+)",
+      "target": "section.program-foreign[data-source-component=CarouselSlider] -> impact",
+      "reason": "section without archetype counterpart (CarouselSlider of fixedWidthCard case-study slides; the archetype impact carousel holds RecommendationCard quotes); captured markup carried verbatim (strings, order, hrefs, alts), not re-authored; target: same CarouselSlider component as the archetype impact carousel but with fixedWidthCard case-study slides (bg image, stat, author, CTA) instead of RecommendationCard quotes: needs an `impact` variant (impact--cases) or a new block at the cluster step"
+    }
+  ],
+  "assetsBundled": 41,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/what-we-do/run-and-operate/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/e-commerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/personalisation-at-scale/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/tech-docs/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/b2b-b2c/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/health/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/retail-and-ecommerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/high-tech/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/manufacturing-industries/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/higher-ed/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/e-commerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/tech-docs/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/run-and-operate/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/personalisation-at-scale/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/b2b-b2c/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/higher-ed/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/high-tech/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/health/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/retail-and-ecommerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/manufacturing-industries/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/cookies/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "adobe-expertise/adobe-experience-platform/index.html",
+  "outputPathDefault": null,
+  "sidecar": "adobe-expertise/adobe-experience-platform/_meta.json",
+  "driverVersion": "1"
+}

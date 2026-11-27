@@ -1,0 +1,80 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T12:41:58.888Z",
+  "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+  "width": 360,
+  "vh": 900,
+  "height": 16616,
+  "settle": true,
+  "chunks": 19,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 16616,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    16616,
+    16616
+  ],
+  "noiseFloor": 0.03,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 932,
+      "h": 116,
+      "pct": 14.6
+    }
+  ],
+  "variableShare": 0.7,
+  "maskArg": "932:116",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T12:42:46.438Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

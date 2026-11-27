@@ -1,0 +1,182 @@
+/* careers.css — unique archetype (careers page) modules.
+   Values lifted from the live stylesheets (HeroBanner V2 7392e4e867f73ce3, Gallery 90588ccf642142a7, MapLocation eb2c8a813b4d5c38,
+   ContactSection b0313a1d1a1b596d, OurLeadership 1c08c06d1af34b53, WorkWithUs b8636fd284cc5a3d, JobCard b3d633f83428ab9f)
+   and the source spec. Imports canon.css (tokens, fonts, header, footer, buttons, FAQ accordion, AOS layer).
+   Hero copied from what-we-do-web-experience.css (sol-hero); map, contact cards and team carousel copied from lets-talk.css. */
+
+:root {
+  --container-width: 73.125rem; --color-white: #fff; --color-black: #000; --color-border-grey: #d7d7d7;
+  --color-border-light-grey: #f3f3f3; --color-background-light-blue: #a0c5ff33; --color-text-color: #777;
+}
+
+/* ---------- AOS values this template adds (canon covers 100-500 / 400 / 600) ---------- */
+[data-aos][data-aos][data-aos-duration="200"] { transition-duration: .2s; }
+[data-aos][data-aos][data-aos-delay="150"].aos-animate { transition-delay: .15s; }
+[data-aos][data-aos][data-aos-delay="600"].aos-animate { transition-delay: .6s; }
+[data-aos][data-aos][data-aos-delay="700"].aos-animate { transition-delay: .7s; }
+[data-aos][data-aos][data-aos-delay="800"].aos-animate { transition-delay: .8s; }
+[data-aos][data-aos][data-aos-delay="900"].aos-animate { transition-delay: .9s; }
+[data-aos][data-aos][data-aos-delay="1000"].aos-animate { transition-delay: 1s; }
+[data-aos][data-aos][data-aos-delay="1100"].aos-animate { transition-delay: 1.1s; }
+[data-aos][data-aos][data-aos-delay="1200"].aos-animate { transition-delay: 1.2s; }
+[data-aos][data-aos][data-aos-delay="1300"].aos-animate { transition-delay: 1.3s; }
+[data-aos][data-aos][data-aos-delay="1400"].aos-animate { transition-delay: 1.4s; }
+[data-aos="fade-in"] { transform: none; }
+
+.car-block { display: block; }
+
+/* ---------- hero (HeroBanner V2) ---------- */
+.car-hero { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; height: clamp(50rem, 100vh, 71.25rem); margin-top: -81px; overflow: hidden; background: url(assets/media/banner-bg-mobile.webp) bottom right no-repeat var(--color-white); background-size: cover; }
+.car-hero__glow { display: none; }
+.car-hero__text { position: relative; z-index: 2; width: 100%; }
+.car-hero__title { font-size: 2.5rem; font-weight: 500; line-height: 120%; color: var(--dark-void); }
+.car-hero__desc { padding-top: 1.5rem; font-size: 1.5rem; font-weight: 400; line-height: 140%; color: var(--dark-void); }
+@media (min-width: 768px) {
+  .car-hero { background: url(assets/media/banner-bg.webp) bottom right no-repeat var(--color-light-blue); background-size: contain; }
+  .car-hero__title { font-size: 5rem; text-align: center; }
+  .car-hero__desc { font-size: 1.375rem; line-height: 150%; text-align: center; }
+}
+
+/* ---------- video gallery (Gallery) ---------- */
+.car-gallery { margin: 0 auto; }
+.car-gallery__header { width: 100%; margin-bottom: 2rem; text-align: left; }
+.car-gallery__heading { width: 100%; margin-bottom: 1rem; }
+.car-gallery__heading h2 { margin-bottom: 0; font-family: var(--font-satoshi-variable); font-size: 2rem; font-weight: 500; line-height: 1.2; text-align: center; color: var(--color-black); }
+.car-gallery__body { position: relative; }
+.car-gallery__card { position: relative; overflow: hidden; padding: 1.25rem; border: 1px solid var(--card-border); border-radius: 28px; cursor: pointer; }
+.car-gallery__img { width: 100%; height: 16rem; object-fit: cover; border-radius: 1rem; }
+.car-gallery__shade { position: absolute; inset: 0; }
+.car-gallery__play-wrap { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+.car-gallery__play { position: relative; display: flex; align-items: center; justify-content: center; width: 100px; height: 100px; padding: 10px; border-radius: 100%; background: rgba(0, 0, 0, .25); transition: all .3s cubic-bezier(.4, 0, .2, 1); }
+.car-gallery__play:hover { transform: scale(1.05); }
+.car-gallery__play-icon { display: flex; align-items: center; justify-content: center; }
+@media (min-width: 768px) {
+  .car-gallery__header { margin-bottom: 4rem; text-align: center; }
+  .car-gallery__heading { margin-bottom: 1.5rem; }
+  .car-gallery__heading h2 { font-size: 3.375rem; text-align: inherit; }
+  .car-gallery__img { height: 37.375rem; }
+}
+
+/* ---------- world map (MapLocation) — copied from lets-talk.css ---------- */
+.map-loc { display: flex; flex-direction: column; align-items: center; }
+.map-loc > * + * { margin-top: 1rem; }
+.map-loc__title { margin-bottom: 2rem; font-family: var(--font-satoshi-variable); font-size: 32px; font-weight: 500; line-height: 1.5; color: rgb(31 41 55); }
+.map-loc__media { display: flex; justify-content: center; width: 100%; margin-left: auto; margin-right: auto; }
+.map-loc__media picture, .map-loc__media img { display: block; width: 100%; height: auto; }
+@media (min-width: 768px) { .map-loc__title { font-size: 54px; } }
+
+/* ---------- office cards (ContactSection, address only) — copied from lets-talk.css ---------- */
+.contact-cards { margin-bottom: 3rem; color: var(--dark-void); }
+.contact-cards__grid { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 1.5rem; }
+.contact-card { display: flex; flex-direction: column; justify-content: space-between; padding: 1.5rem; border-radius: .75rem; background-color: var(--color-light-blue); transition: transform .2s ease, box-shadow .2s ease; }
+.contact-card__top { display: flex; flex: 1; flex-direction: row; justify-content: space-between; gap: 1.5rem; }
+.contact-card__title { font-size: 1.25rem; font-weight: 500; line-height: 1.25; background: var(--glow-gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: rgba(0, 0, 0, 0); }
+.contact-card__address { max-width: 9.75rem; font-size: 1rem; font-weight: 400; line-height: 1.25; }
+@media (min-width: 768px) {
+  .contact-cards { margin-bottom: 6rem; }
+  .contact-cards__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-card { min-height: 10.25rem; }
+  .contact-card__title { font-size: 2rem; }
+  .contact-card__address { font-size: 1.25rem; font-weight: 500; line-height: 1.75rem; }
+}
+@media (min-width: 1024px) {
+  .contact-cards__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.875rem; }
+  .contact-card { padding: 2.125rem; }
+  .contact-card__top { flex-direction: column; justify-content: flex-start; }
+  .contact-card__address { max-width: 100%; }
+}
+
+/* ---------- team carousel (OurLeadership) — copied from lets-talk.css, + prev/next buttons ---------- */
+.team { max-width: 73.125rem; margin: 0 auto; padding: 0 1.25rem; }
+.team__head { display: flex; align-items: center; justify-content: space-between; max-width: 80rem; margin: 0 auto 3rem; }
+.team__heading { margin-bottom: 0; font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 2rem; font-weight: 500; line-height: 1.25; }
+.team__breakout { position: relative; left: 50%; right: 50%; width: 98.2vw; margin-left: -50vw; margin-right: -50vw; padding-left: calc(50vw - 50%); overflow: hidden; }
+.team__track { display: flex; gap: .75rem; padding-left: 0; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; scroll-behavior: smooth; }
+.team__track::-webkit-scrollbar { display: none; width: 0; height: 0; background: rgba(0, 0, 0, 0); }
+.team__slot { position: relative; flex-shrink: 0; }
+.team-card { position: relative; display: block; flex-direction: column; width: 21.875rem; height: auto; padding: .75rem; border: .25px solid var(--color-border); border-radius: 1.5rem; background-color: var(--hash-white); }
+.team-card__hover { position: absolute; z-index: 10; top: 4rem; right: -6rem; display: none; opacity: 0; transition: opacity .3s cubic-bezier(.4, 0, .2, 1); }
+.team-card:hover .team-card__hover { opacity: 1; }
+.team-card__media { display: flex; align-items: flex-end; width: auto; height: 20rem; overflow: hidden; background-color: var(--color-background-light-blue); background-image: url(assets/media/deafult-bg.1ef9a60c.png); background-size: cover; background-position: 50%; background-repeat: no-repeat; transition: background-image .9s ease; }
+.team-card__media:hover { background-image: url(assets/media/background.png); }
+.team-card__media img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .3s ease; }
+.team-card__media:hover img { transform: scale(1.05); }
+.team-card__name-wrap, .team-card__role-row { padding: 0 .5rem; }
+.team-card__name { padding-top: 2.25rem; font-size: 1.25rem; font-weight: 600; line-height: 1.75rem; }
+.team-card__role-row { display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; }
+.team-card__role { flex: 1; min-width: .625rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1rem; font-weight: 500; line-height: 1.5rem; color: var(--color-text-color); }
+.team-card__li { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 36px; height: 36px; }
+.team-card__mobile-cta { display: block; padding-top: 1.5rem; }
+.team-card__schedule { display: flex; align-items: center; justify-content: space-between; gap: .625rem; width: 100%; height: 3.25rem; padding: 0 1.5rem; border-radius: 1rem; background-color: var(--dark-void); color: var(--hash-white); font-size: 1rem; line-height: 1.5rem; }
+.team-card__schedule--pill { justify-content: flex-start; border-radius: 9999px; }
+@media (min-width: 768px) {
+  .team { padding: 0; }
+  .team__heading { font-size: 2.5rem; }
+  .team__breakout { width: 99vw; }
+  .team-card { width: 100%; max-width: 25rem; }
+  .team-card__hover { display: block; }
+  .team-card__media { height: 26.25rem; }
+  .team-card__name { font-size: 1.5rem; line-height: 2rem; }
+  .team-card__role { font-size: 1.25rem; line-height: 1.75rem; }
+  .team-card__mobile-cta { display: none; }
+  .team-card__schedule { width: auto; height: 3.375rem; border-radius: 12.5rem; }
+}
+@media (min-width: 1024px) { .team__heading { font-size: 3.375rem; } .team__breakout { width: 99.3vw; } }
+.team__nav { display: flex; align-items: center; gap: 1rem; }
+.team__nav-btn { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-color: var(--color-border-grey); color: var(--dark-void); transition: all .2s cubic-bezier(.4, 0, .2, 1); }
+.team__nav-btn.is-disabled { opacity: .5; cursor: not-allowed; }
+
+/* ---------- culture (WorkWithUs) ---------- */
+.culture { position: relative; color: var(--dark-void); letter-spacing: -.02em; }
+.culture__bg { position: absolute; top: 0; left: 0; z-index: 0; width: 100%; height: 110%; object-fit: inherit; pointer-events: none; }
+.culture__inner { position: relative; z-index: 10; }
+.culture__title { margin-bottom: 3rem; font-size: 2rem; font-weight: 500; line-height: 1.5; text-align: center; }
+.culture__lead { max-width: 56rem; margin: 0 auto 3rem; font-size: 1rem; line-height: 1.75rem; }
+.culture__grid { display: grid; gap: .75rem; grid-template-columns: repeat(1, minmax(0, 1fr)); align-items: stretch; }
+.culture__cell { display: flex; }
+.culture-card { display: flex; flex-direction: column; flex: 1; height: 100%; margin: 0 auto; padding: 1.75rem; word-break: break-word; background-color: var(--color-white); border: 1px solid var(--color-border-grey); border-radius: 1.5rem; box-shadow: var(--shadow); }
+.culture-card__icon { flex-shrink: 0; margin-bottom: 1rem; }
+.culture-card__title { flex-shrink: 0; margin-bottom: 1.5rem; font-size: 1.5rem; font-weight: 500; line-height: 1.75rem; }
+.culture-card__text { flex: 1; font-size: 1rem; font-weight: 400; line-height: 1.5rem; }
+@media (min-width: 768px) {
+  .culture { padding: 5rem 0; }
+  .culture__lead { text-align: center; }
+  .culture__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .culture-card__title { font-size: 2rem; line-height: 2.5rem; }
+  .culture-card__text { line-height: 2rem; }
+}
+@media (min-width: 1024px) {
+  .culture { max-width: var(--container-width); padding: 0; }
+  .culture__title { margin-bottom: 4rem; font-size: 3.375rem; }
+  .culture__lead { margin-bottom: 4rem; font-size: 1.5rem; line-height: 2rem; }
+  .culture__grid { grid-template-columns: repeat(auto-fit, minmax(279px, 1fr)); gap: 1.125rem; }
+}
+
+/* ---------- open positions (JobCard; Keka feed, D-04 — captured state authored) ---------- */
+.jobs { margin-bottom: 3rem; font-family: var(--font-satoshi-variable); color: var(--color-secondary); }
+.jobs__title { margin-bottom: 1.5rem; font-size: 2rem; font-weight: 500; line-height: 1.5; text-align: center; }
+.jobs__lead { font-size: 1rem; line-height: 1.5; text-align: center; }
+.jobs__grid { display: grid; grid-template-columns: 1fr; gap: 2.25rem 1.875rem; margin-top: 2rem; padding: 1rem; }
+.jobs__cell { display: flex; flex-direction: column; height: 100%; }
+.job-card { position: relative; display: flex; flex-direction: column; height: 100%; padding: 1.5rem; background: var(--color-white); border: 2px solid var(--color-border-light-grey); border-radius: 1.5rem; }
+.job-card__title { margin-bottom: .5rem; font-size: 1.5rem; font-weight: 500; line-height: 1.5; color: var(--color-secondary); }
+.job-card__loc { margin-bottom: .5rem; font-size: 1rem; line-height: 1.5; color: var(--color-secondary); }
+.job-card__apply { display: flex; justify-content: flex-end; margin-top: auto; }
+.jobs .job-card__btn { width: 7.75rem; padding: 12px 20px; }
+@media (min-width: 768px) {
+  .jobs__title { font-size: 3.375rem; }
+  .jobs__lead { font-size: 1.5rem; }
+  .jobs__grid { grid-template-columns: 1fr 1fr; margin-top: 4.5rem; padding: 0; }
+  .job-card { padding: 3rem; }
+  .job-card__title { margin-bottom: 1rem; font-size: 2rem; }
+  .job-card__loc { margin-bottom: 1rem; font-size: 1.5rem; }
+}
+
+/* ---------- gallery video modal (live Gallery: opened by a click on the video card) ---------- */
+.car-video-modal { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 1rem; background-color: rgb(0 0 0 / .75); }
+.car-video-modal__box { position: relative; width: 100%; max-width: 56rem; max-height: 90vh; overflow: hidden; padding: 1rem; border-radius: .5rem; background-color: #000; }
+.car-video-modal__close { position: absolute; top: 1rem; right: 1rem; z-index: 10; padding: .5rem; border-radius: 9999px; background-color: rgb(0 0 0 / .5); color: #fff; transition: all .15s cubic-bezier(.4, 0, .2, 1); }
+.car-video-modal__close:hover { background-color: rgb(0 0 0 / .75); }
+.car-video-modal__close svg { width: 1.5rem; height: 1.5rem; }
+.car-video-modal__scroll { max-height: 70vh; overflow: auto; }
+.car-video-modal__video { width: 100%; height: 100%; border-radius: .5rem; }

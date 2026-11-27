@@ -1,0 +1,159 @@
+/* contact-cards — ContactSection (stardust/prototypes/lets-talk.css, careers.css, about.css) */
+.contact-cards {
+  max-width: var(--max-width);
+  margin: 0 auto 3rem;
+  padding: 0 var(--gutter);
+  color: var(--dark-void);
+}
+
+.contact-cards .contact-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.contact-cards .contact-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background-color: var(--color-light-blue);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* live: the card rule overrides the AOS transition-property, so opacity snaps */
+.contact-cards .contact-card[data-aos] {
+  transition-property: transform, box-shadow;
+}
+
+.contact-cards .contact-card-top {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* grid: the authored heading stretches to the row height like the live h3 flex item */
+.contact-cards .contact-card-title {
+  display: grid;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.contact-cards .contact-card-title :is(h2, h3, h4, p) {
+  margin: 0;
+  background: var(--glow-gradient);
+  background-clip: text;
+  font: inherit;
+  -webkit-text-fill-color: rgb(0 0 0 / 0%);
+}
+
+.contact-cards .contact-card-address {
+  max-width: 9.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.contact-cards .contact-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 3rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.contact-cards .contact-card-details a {
+  text-decoration: underline;
+  text-underline-offset: 0.375rem;
+  cursor: pointer;
+  transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* sales variant (lets-talk): the live email link is its own flex row, full card width */
+.contact-cards.sales .contact-card-details p > a:only-child {
+  display: block;
+}
+
+/* highlight variant (about, ContactSection v2) */
+.contact-cards.highlight .contact-card-top {
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.contact-cards.highlight .contact-card-title :is(h2, h3, h4, p) {
+  background: none;
+  color: #688cc4;
+  -webkit-text-fill-color: currentcolor;
+}
+
+.contact-cards.highlight .contact-card-address {
+  max-width: 100%;
+}
+
+/* sales variant (lets-talk): the address width cap sits on the <p> as live, so the address
+   shrinks with the title in the row below 1024 px */
+.contact-cards.sales .contact-card-address {
+  max-width: none;
+}
+
+.contact-cards.sales .contact-card-address p {
+  max-width: 9.75rem;
+}
+
+@media (width >= 768px) {
+  .contact-cards {
+    margin-bottom: 6rem;
+  }
+
+  .contact-cards .contact-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-cards .contact-card {
+    min-height: 10.25rem;
+  }
+
+  .contact-cards .contact-card-title {
+    font-size: 2rem;
+  }
+
+  .contact-cards :is(.contact-card-address, .contact-card-details) {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.75rem;
+  }
+
+  .contact-cards .contact-card-details {
+    padding-top: 3.75rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .contact-cards .contact-cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.875rem;
+  }
+
+  .contact-cards .contact-card {
+    padding: 2.125rem;
+  }
+
+  .contact-cards .contact-card-top {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .contact-cards .contact-card-address {
+    max-width: 100%;
+  }
+
+  .contact-cards.sales .contact-card-address p {
+    max-width: 100%;
+  }
+}

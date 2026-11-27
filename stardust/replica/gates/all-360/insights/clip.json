@@ -1,0 +1,57 @@
+{
+ "url": "https://main--39f437f2--aemcoder.aem.live/insights",
+ "at": "2026-11-26T20:06:37.181Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 1,
+  "textNodes": 77,
+  "controls": 48,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.listing-filters-section",
+   "path": "div.listing-filters > div.listing-filters-section > ul.listing-filter-list > li.listing-filter",
+   "text": "business",
+   "cutMin": 7,
+   "cutMax": 7
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.listing-filters-section",
+   "path": "div.listing-filters > div.listing-filters-section > ul.listing-filter-list > li.listing-filter",
+   "text": "ai",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 1,
+   "textNodes": 80,
+   "controls": 49,
+   "total": 0
+  }
+ }
+}

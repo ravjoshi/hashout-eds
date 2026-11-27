@@ -1,0 +1,26 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://hashouttech.com/about/",
+  "reference": {
+    "dir": "stardust/replica/gates/about-1440",
+    "capturedAt": "2026-11-26T13:46:18.284Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.18,
+    "variableRows": 236,
+    "maskArg": "1152:236"
+  },
+  "note": "reused stardust/replica/gates/about-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal",
+    "sometype mono fallback|700|normal"
+  ],
+  "at": "2026-11-26T18:09:35.464Z"
+}

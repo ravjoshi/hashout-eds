@@ -1,0 +1,241 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-26T17:59:03.446Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://hashouttech.com",
+    "eds": "https://main--39f437f2--aemcoder.aem.page",
+    "edsHostOverride": "https://main--39f437f2--aemcoder.aem.page",
+    "only": [
+      "campaign-webinar-pratheep-arun-raj",
+      "campaign-stc-india-summit-2026"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 2,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "campaign-stc-india-summit-2026",
+      "path": "/campaign/stc-india-summit-2026/",
+      "template": "campaign",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.31,
+      "textPct": 0,
+      "heightDelta": 0,
+      "originH": 10605,
+      "edsH": 10605,
+      "alignedPct": 0.31,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 16,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 20,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "waives": [
+          "units"
+        ],
+        "reason": "units instrument cannot measure the origin: the live campaign pages keep the LeadershipPlatform cards at AOS opacity 0 until scrolled, and gate-all's unit-geometry measures the origin without scrolling -> 'no visible unit on the origin side'. Not a delivery delta: unit-geometry under the AOS-reveal preload (stardust/.work/cluster-campaign/units-refresh.sh 360, log probes/units-refresh-360.log) PASSES every family (webinar 7 units / stc 10 units, off 0, hidden 0, missing 0). Pixel <= 0.58 %, dh 0, clip 0, content MISSING 0 / HIDDEN 0 at this width. Owner: cluster-campaign."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/campaign-stc-india-summit-2026",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "campaign-webinar-pratheep-arun-raj",
+      "path": "/campaign/webinar-pratheep-arun-raj/",
+      "template": "campaign",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.58,
+      "textPct": 0,
+      "heightDelta": 0,
+      "originH": 4696,
+      "edsH": 4696,
+      "alignedPct": 0.58,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 14,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 13,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "waives": [
+          "units"
+        ],
+        "reason": "units instrument cannot measure the origin: the live campaign pages keep the LeadershipPlatform cards at AOS opacity 0 until scrolled, and gate-all's unit-geometry measures the origin without scrolling -> 'no visible unit on the origin side'. Not a delivery delta: unit-geometry under the AOS-reveal preload (stardust/.work/cluster-campaign/units-refresh.sh 360, log probes/units-refresh-360.log) PASSES every family (webinar 7 units / stc 10 units, off 0, hidden 0, missing 0). Pixel <= 0.58 %, dh 0, clip 0, content MISSING 0 / HIDDEN 0 at this width. Owner: cluster-campaign."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/campaign-webinar-pratheep-arun-raj",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

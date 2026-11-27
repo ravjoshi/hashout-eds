@@ -1,0 +1,37 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://hashouttech.com/careers/",
+  "width": 1440,
+  "vh": 900,
+  "height": 9867,
+  "chunks": 11,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "at": "2026-11-26T13:55:19.475Z"
+}

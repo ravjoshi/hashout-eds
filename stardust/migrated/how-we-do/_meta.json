@@ -1,0 +1,80 @@
+{
+  "slug": "how-we-do",
+  "type": "unique",
+  "renderBranch": "A'",
+  "template": "careers",
+  "modules": [
+    "car-hero",
+    "methodology",
+    "impact",
+    "work"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "dynamic-page-content"
+  ],
+  "canonShas": {
+    "header": "8186eba8c9be",
+    "footer": "3ca125d4b79d",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "archetype-choice",
+      "archetype": "careers",
+      "why": "HeroBanner opens the page as on careers (about opens with VideoBanner); careers is the unique archetype whose shell (canon chrome, car-hero) the page shares; sections the careers archetype lacks reuse delivered blocks of other gated archetypes"
+    },
+    {
+      "kind": "reused-blocks",
+      "impact": "industries-bfsi / what-we-do-web-experience (CarouselSlider quotes)",
+      "work": "what-we-do-web-experience (WorkWithUs engagement grid, no lead)"
+    }
+  ],
+  "metadata": {
+    "title": "How We Deliver Digital Success | Hashout Adobe Experts",
+    "description": "See how Hashout helps enterprises craft data-driven, personalized experiences across channels. Launch and scale Adobe ecosystems with measurable outcomes.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "How We Deliver Digital Success | Hashout Adobe Experts",
+    "description": "See how Hashout helps enterprises craft data-driven, personalized experiences across channels. Launch and scale Adobe ecosystems with measurable outcomes.",
+    "url": "https://hashouttech.com/how-we-do/"
+  },
+  "migratedAt": "2026-11-26T17:41:02Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "de5c4f404379",
+  "sourceProposedSha": "75374ab0a2a8",
+  "fidelityTier": "sibling",
+  "archetypeSource": "careers",
+  "archetypeSha": "2c74f8c88ec6",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "count-check.py capture main vs migrated main: equal role counts (h1=2 h2=6 h3=5 h4=10 p=23 img=24 a=4 button=2 words 591), identical word sequence, heading texts, link targets and image alt set; deviations: 1 structural (foreign sections carried verbatim)",
+    "content-fidelity": "content/how-we-do.html encoded by stardust/rollout/encoders/unique.py from the A' render (strings verbatim, entities via sanitise.js); block-roundtrip --ew whole page 0 structural (sectioned copy stardust/prototypes/.how-we-do-sectioned.html); delivered .plain.html 200, one h1, 0 about:error; gate-all content MISSING 0 / HIDDEN 0 at 1440 and 360",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /how-we-do)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "structural",
+      "source": "MethodologySection section (Launch Adobe Ecosystems with Clarity and Speed; Day-One Alignment; Make Every Investment Measurable)",
+      "target": "section.unique-foreign[data-source-component=MethodologySection] -> methodology",
+      "reason": "section without archetype counterpart (component absent from the archetype and every delivered block); captured markup carried verbatim (strings, order, hrefs, alts), not re-authored; target: no delivered block: alternating image + text rows (h2 title, image, h3 kicker, h4 + p pairs) — NEW block at the cluster step"
+    }
+  ],
+  "assetsBundled": 57,
+  "missingAssets": [],
+  "brokenInternalLinks": [],
+  "outputPath": "how-we-do/index.html",
+  "outputPathDefault": null,
+  "sidecar": "how-we-do/_meta.json",
+  "driverVersion": "1"
+}

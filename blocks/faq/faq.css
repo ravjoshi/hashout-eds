@@ -1,0 +1,189 @@
+/* faq — accordion (stardust/prototypes/canon.css § accordion) */
+.faq {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.faq .faq-intro {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.faq .faq-kicker {
+  margin-bottom: 0.5rem;
+  color: rgb(107 114 128);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.faq .faq-title {
+  position: relative;
+  z-index: 10;
+  margin-bottom: 3rem;
+  color: var(--color-secondary);
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+.faq .faq-title :is(h1, h2, h3) {
+  font: inherit;
+}
+
+.faq .faq-title del {
+  color: var(--color-secondary);
+  font-weight: 700;
+  text-decoration: line-through;
+}
+
+.faq .faq-title strong {
+  display: inline-block;
+  width: 100%;
+  background: var(--glow-gradient);
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+  -webkit-text-fill-color: transparent;
+}
+
+.faq .faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq .faq-row {
+  padding-bottom: 1rem;
+}
+
+.faq .faq-item {
+  padding: 1.5rem;
+  border: 1px solid var(--color-line);
+  border-radius: 36px;
+}
+
+.faq .faq-item.is-open {
+  border-color: var(--color-line-active);
+  background-color: #f9fbff;
+}
+
+.faq .faq-question {
+  position: relative;
+  display: flex;
+  min-height: 35px;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq .faq-question-text {
+  display: table;
+  flex: 1;
+  width: 100%;
+  color: var(--dark-void);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.75rem;
+}
+
+/* the live question button spans text + icon: the text box keeps the icon lane as padding */
+.faq .faq-question-text p {
+  display: table-cell;
+  height: 35px;
+  padding-right: calc(35px + 0.5rem);
+  vertical-align: middle;
+}
+
+.faq .faq-toggle {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  display: flex;
+  transform: translateY(-50%);
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.faq .faq-toggle img {
+  width: 35px;
+  height: 35px;
+  margin-left: 0.5rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.faq .faq-panel {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.faq .faq-item.is-open .faq-panel {
+  max-height: 24rem;
+  opacity: 1;
+}
+
+.faq .faq-answer {
+  margin-top: 0.75rem;
+  padding-left: 0.25rem;
+  color: var(--dark-void);
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+@media (width >= 768px) {
+  .faq {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .faq .faq-intro {
+    text-align: center;
+  }
+
+  .faq .faq-title {
+    margin-bottom: 5rem;
+    font-size: 3.375rem;
+    text-align: center;
+  }
+
+  .faq .faq-item {
+    padding: 3rem;
+  }
+
+  .faq .faq-question {
+    min-height: 4rem;
+  }
+
+  .faq .faq-question-text p {
+    height: 4rem;
+    padding-right: calc(4rem + 0.5rem);
+  }
+
+  .faq .faq-toggle img {
+    width: 4rem;
+    height: 4rem;
+  }
+}
+
+@media (width > 768px) {
+  .faq .faq-title strong {
+    display: inline;
+    width: auto;
+  }
+}
+
+@media (width >= 1024px) {
+  .faq .faq-item {
+    border-radius: 80px;
+  }
+}
+
+/* no-kicker variant (careers): the live intro keeps an empty kicker paragraph, whose
+   0.5rem bottom margin still sits above the title. Additive. */
+.faq.no-kicker .faq-intro {
+  padding-top: 0.5rem;
+}

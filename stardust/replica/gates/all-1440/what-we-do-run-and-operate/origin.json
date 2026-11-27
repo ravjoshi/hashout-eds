@@ -1,0 +1,25 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://hashouttech.com/what-we-do/run-and-operate/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/what-we-do-run-and-operate",
+    "capturedAt": "2026-11-26T16:34:06.541Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.06,
+    "variableRows": 248,
+    "maskArg": "1272:176,1512:36,3592:36"
+  },
+  "note": "reused stardust/replica/gates/all-1440/what-we-do-run-and-operate/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "at": "2026-11-26T18:35:12.851Z"
+}

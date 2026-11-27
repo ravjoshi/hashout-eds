@@ -1,0 +1,80 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T13:11:11.800Z",
+  "url": "https://hashouttech.com/industries/bfsi/",
+  "width": 360,
+  "vh": 900,
+  "height": 14272,
+  "settle": true,
+  "chunks": 16,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 4,
+    "intervals": 4,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 14272,
+    "pct": 0.25,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    14272,
+    14272
+  ],
+  "noiseFloor": 0.29,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1612,
+      "h": 136,
+      "pct": 55.6
+    }
+  ],
+  "variableShare": 0.95,
+  "maskArg": "1612:136",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T13:11:55.826Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,708 @@
+/* impact — testimonial carousel (stardust/prototypes/adobe-expertise-aem-sites.css § impact) */
+.impact {
+  width: 100%;
+  padding: 2.5rem 0;
+  overflow: hidden;
+  background-image: url("impact-glass-bg.svg"), url("impact-bg.png");
+  background-position: 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.impact .impact-title {
+  text-align: center;
+}
+
+.impact .impact-title :is(h1, h2, h3) {
+  color: #fff;
+  font-family: var(--font-satoshi-variable);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 120%;
+}
+
+.impact .impact-slider {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  min-height: 25rem;
+  padding: 1.25rem;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: transparent;
+  transition: min-height 0.4s ease;
+}
+
+.impact .impact-track {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.impact .impact-item {
+  position: relative;
+  left: 0;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 2.25rem;
+  box-shadow: 0 4px 1.25rem rgb(0 0 0 / 10%);
+  transform: none;
+  transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.impact .impact-item.is-center {
+  z-index: 2;
+  display: block;
+  opacity: 1;
+  transform: none;
+}
+
+.impact .impact-item.is-left,
+.impact .impact-item.is-right,
+.impact .impact-item.is-hidden {
+  display: none;
+}
+
+.impact .impact-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  display: none;
+  border: none;
+  border-radius: 100%;
+  background: #fff;
+  font-size: 1.125rem;
+  font-weight: 700;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.impact .impact-arrow img {
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: contain;
+}
+
+.impact .impact-arrow:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+.impact .impact-arrow:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.impact .impact-arrow-left {
+  left: 1.25rem;
+}
+
+.impact .impact-arrow-right {
+  right: 1.25rem;
+}
+
+.impact .impact-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 2rem;
+}
+
+.impact .impact-dot {
+  width: 1.5rem;
+  height: 0.5rem;
+  border-radius: 0.125rem;
+  background: #fff;
+  opacity: 0.5;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.impact .impact-dot.is-active {
+  width: 3rem;
+  opacity: 1;
+}
+
+.impact .rec-card {
+  display: flex;
+  gap: 2.25rem;
+  width: fit-content;
+  padding: 1.5rem;
+  border-radius: 36px;
+  background: var(--hash-white);
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 10%);
+}
+
+.impact .rec-card-media {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  border-radius: 28px;
+  background: rgb(240 72 29 / 12%);
+}
+
+.impact .rec-card-image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.impact .rec-card-image picture {
+  display: contents;
+}
+
+.impact .rec-card-image img {
+  width: auto;
+  height: 100%;
+  object-fit: cover;
+}
+
+.impact .rec-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+.impact .rec-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.impact .rec-card-logo {
+  position: relative;
+  width: 165px;
+  height: 36px;
+}
+
+.impact .rec-card-logo picture {
+  display: contents;
+}
+
+.impact .rec-card-logo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left top;
+}
+
+.impact .rec-card-quote {
+  width: 100%;
+  color: var(--dark-void);
+  font-family: var(--font-satoshi-variable);
+  font-weight: 400;
+  line-height: normal;
+  text-align: left;
+}
+
+.impact .rec-card-user {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.impact .rec-card-avatar {
+  position: relative;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  overflow: hidden;
+  border-radius: 9999px;
+}
+
+.impact .rec-card-avatar picture {
+  display: contents;
+}
+
+.impact .rec-card-avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.impact .rec-card-name {
+  margin-left: 0.75rem;
+  color: #161616;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+  text-align: left;
+}
+
+.impact .rec-card-role {
+  color: rgb(75 85 99);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.impact .rec-card-cta {
+  width: 100%;
+}
+
+@media (width >= 481px) {
+  .impact .impact-title :is(h1, h2, h3) {
+    font-size: 3.375rem;
+  }
+}
+
+/* live cascade: the >= 1024 side-card transform (3rem, scale .9) is declared after the
+   >= 1280 one and wins at every desktop width */
+@media (width >= 769px) {
+  .impact .impact-slider {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .impact .impact-item {
+    position: absolute;
+    left: auto;
+    width: min(100%, 70.25rem);
+    max-width: 70.25rem;
+  }
+
+  .impact .impact-item.is-center {
+    position: relative;
+    z-index: 3;
+    transform: translateX(0) scale(1);
+  }
+
+  .impact .impact-item.is-left,
+  .impact .impact-item.is-right,
+  .impact .impact-item.is-hidden {
+    display: block;
+  }
+
+  .impact .impact-item.is-left {
+    z-index: 2;
+    opacity: 0.7;
+    transform: translateX(calc(-100% - 1.5rem)) scale(0.9);
+  }
+
+  .impact .impact-item.is-right {
+    z-index: 2;
+    opacity: 0.7;
+    transform: translateX(calc(100% + 1.5rem)) scale(0.9);
+  }
+
+  .impact .impact-item.is-hidden {
+    z-index: 1;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .impact .rec-card-media {
+    display: flex;
+  }
+
+  .impact .rec-card-media,
+  .impact .rec-card-content {
+    width: 50%;
+  }
+}
+
+@media (width >= 1024px) {
+  .impact .impact-slider {
+    padding: 3.125rem;
+  }
+
+  .impact .impact-item.is-left {
+    transform: translateX(calc(-100% - 3rem)) scale(0.9);
+  }
+
+  .impact .impact-item.is-right {
+    transform: translateX(calc(100% + 3rem)) scale(0.9);
+  }
+
+  .impact .impact-arrow {
+    display: block;
+  }
+}
+
+@media (width >= 1280px) {
+  .impact .impact-slider {
+    --center-slide-width: 70.25rem;
+  }
+
+  .impact .impact-arrow-left {
+    left: calc(50% - var(--center-slide-width) / 2 - 1.25rem);
+  }
+
+  .impact .impact-arrow-right {
+    right: auto;
+    left: calc(50% + var(--center-slide-width) / 2 + 1.25rem - 3rem);
+  }
+}
+
+/* impact.cases — case-study carousel (live CarouselSlider fixedWidthCard, program siblings;
+   stardust/.work/cluster-program/spec/ajo-*.txt). Variant-scoped, additive. */
+.impact.cases {
+  padding: 3rem 1rem;
+  background: none;
+}
+
+.impact.cases .impact-cases-slider {
+  position: relative;
+  border-radius: 0.75rem;
+}
+
+/* inactive slides sit out of flow (live: absolute, opacity 0): the active one sizes the stage */
+.impact.cases .impact-cases-slide {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  border-radius: 2.5rem;
+  box-shadow: 0 4px 20px 0 rgb(0 0 0 / 10%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.impact.cases .impact-cases-slide.is-active {
+  position: relative;
+  z-index: 10;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.impact.cases .impact-cases-frame {
+  position: relative;
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 2rem;
+  background: var(--dark-void);
+}
+
+.impact.cases .impact-case-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.impact.cases .impact-case-bg :is(picture, img) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.5;
+}
+
+.impact.cases .impact-case-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background-image: linear-gradient(90deg, rgb(0 0 0 / 70%), rgb(0 0 0 / 20%));
+}
+
+.impact.cases .impact-cases-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2.5rem;
+  width: 100%;
+  padding: 1.25rem;
+}
+
+.impact.cases .impact-case-main {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  text-align: left;
+}
+
+.impact.cases .impact-case-intro {
+  margin-bottom: 1.875rem;
+}
+
+.impact.cases .impact-case-main :is(h1, h2, h3) {
+  margin: 0 0 1.5rem;
+  color: #fff;
+  font-family: var(--font-satoshi-variable);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.impact.cases .impact-case-main p {
+  margin: 0;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.impact.cases .impact-case-stats {
+  display: flex;
+  gap: 1.875rem;
+  margin-top: auto;
+  padding-top: 2.5rem;
+}
+
+.impact.cases .impact-case-stat {
+  flex: 1 1 0;
+}
+
+.impact.cases .impact-case-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.impact.cases .impact-case-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1rem;
+  border-radius: 2rem;
+  background: #fbfbfb;
+}
+
+.impact.cases .impact-case-arrow {
+  position: absolute;
+  top: 50%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgb(0 0 0 / 5%);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 4px 20px 0 rgb(0 0 0 / 15%);
+  cursor: pointer;
+}
+
+.impact.cases .impact-case-prev {
+  left: 0;
+  transform: translate(-50%, -50%);
+}
+
+.impact.cases .impact-case-next {
+  right: 0;
+  transform: translate(50%, -50%);
+}
+
+.impact.cases .impact-case-photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.75rem;
+}
+
+.impact.cases .impact-case-photo :is(picture, img) {
+  display: none;
+}
+
+.impact.cases .impact-case-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  color: #171717;
+}
+
+.impact.cases .impact-case-logo :is(picture, img) {
+  display: block;
+  width: 7.5rem;
+  height: auto;
+  margin-bottom: 0.5rem;
+  object-fit: contain;
+  object-position: left;
+}
+
+.impact.cases .impact-case-quote p {
+  margin: 0;
+  color: var(--color-secondary-75);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.impact.cases .impact-case-user {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.impact.cases .impact-case-avatar {
+  position: relative;
+  flex-shrink: 0;
+  overflow: hidden;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+}
+
+.impact.cases .impact-case-avatar :is(picture, img) {
+  display: block;
+  width: 2.5rem;
+  height: auto;
+  border-radius: 9999px;
+}
+
+.impact.cases .impact-case-who p {
+  margin: 0;
+}
+
+.impact.cases .impact-case-who .impact-case-name {
+  color: #171717;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.impact.cases .impact-case-who .impact-case-role {
+  color: #777;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.impact.cases .impact-case-cta-wrap {
+  margin: 0;
+}
+
+.impact.cases .impact-case-cta-wrap strong {
+  font-weight: inherit;
+}
+
+.impact.cases .impact-case-cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.125rem 2.5rem;
+  border-radius: 0.75rem;
+  background: var(--dark-void);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.impact.cases .impact-case-cta svg {
+  margin-left: 0.5rem;
+}
+
+.impact.cases .impact-case-dots {
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.impact.cases .impact-case-dot {
+  width: 1.5rem;
+  height: 0.5rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0.25rem;
+  background: #fff;
+  opacity: 0.4;
+  cursor: pointer;
+}
+
+.impact.cases .impact-case-dot.is-active {
+  width: 3rem;
+  opacity: 1;
+}
+
+@media (width >= 768px) {
+  .impact.cases {
+    padding: 6rem 1.125rem;
+  }
+
+  .impact.cases .impact-cases-content {
+    flex-direction: row;
+    gap: 3.75rem;
+    padding: 3.75rem;
+  }
+
+  .impact.cases .impact-case-main {
+    flex: 0 0 calc(40% - 1.5rem);
+  }
+
+  .impact.cases .impact-case-right {
+    flex: 1 1 0;
+  }
+
+  .impact.cases .impact-case-intro {
+    margin-bottom: 2.5rem;
+  }
+
+  .impact.cases .impact-case-main :is(h1, h2, h3) {
+    font-size: 3rem;
+  }
+
+  .impact.cases .impact-case-main p {
+    font-size: 1.125rem;
+  }
+
+  .impact.cases .impact-case-stats {
+    gap: 3.75rem;
+  }
+
+  .impact.cases .impact-case-stat {
+    flex: 0 1 auto;
+    min-width: 10rem;
+  }
+
+  .impact.cases .impact-case-card {
+    flex-direction: row;
+    height: 40rem;
+  }
+
+  .impact.cases .impact-case-arrow {
+    display: flex;
+  }
+
+  .impact.cases .impact-case-photo {
+    flex: 0 0 18.75rem;
+  }
+
+  .impact.cases .impact-case-photo :is(picture, img) {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .impact.cases .impact-case-body {
+    flex: 1 1 0;
+    padding: 2.5rem;
+  }
+
+  .impact.cases .impact-case-quote p {
+    font-size: 1.125rem;
+  }
+
+  .impact.cases .impact-case-cta-wrap {
+    margin-top: auto;
+  }
+}

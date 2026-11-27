@@ -1,0 +1,178 @@
+/* solutions — cards with logo (stardust/prototypes/adobe-expertise-aem-sites.css § solutions) */
+.solutions {
+  max-width: 96.25rem;
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.solutions .solutions-inner {
+  position: relative;
+  padding: 3rem 0;
+  overflow: hidden;
+  border: 1px solid var(--color-card-border);
+  border-radius: 2rem;
+}
+
+.solutions .solutions-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url("solutions-bg.png") 50% / cover no-repeat;
+  pointer-events: none;
+}
+
+.solutions .solutions-content {
+  position: relative;
+  z-index: 10;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.solutions .solutions-title {
+  padding-bottom: 3rem;
+  font-size: 2rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.solutions .solutions-title :is(h1, h2, h3) {
+  font-weight: 500;
+}
+
+.solutions .solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.solutions .solution-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 3rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.solutions .solution-card-icon {
+  margin-bottom: 1.5rem;
+}
+
+.solutions .solution-card-icon picture {
+  display: contents;
+}
+
+.solutions .solution-card-icon img {
+  width: 36px;
+  height: auto;
+  object-fit: contain;
+}
+
+.solutions .solution-card-title {
+  margin-bottom: 1.5rem;
+  color: var(--dark-void);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.solutions .solution-card-text {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  font-size: 1rem;
+  line-height: 1.375;
+}
+
+.solutions .solution-card-text p {
+  flex-grow: 1;
+}
+
+.solutions .solutions-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 5rem;
+}
+
+@media (width >= 768px) {
+  .solutions {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .solutions .solutions-title {
+    padding-bottom: 4.5rem;
+    font-size: 3rem;
+  }
+
+  .solutions .solutions-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1024px) {
+  .solutions .solutions-grid {
+    gap: 1rem;
+  }
+
+  .solutions .solution-card-title {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+
+  .solutions .solution-card-text {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+/* plain variant — live default SolutionsSection (cards without logo; what-we-do pages) */
+.solutions.plain [data-aos][data-aos][data-aos-delay="150"].aos-animate {
+  transition-delay: 0.15s;
+}
+
+.solutions.plain .solutions-title {
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+
+.solutions.plain .solutions-title strong {
+  font-weight: inherit;
+}
+
+.solutions.plain .solution-card-title strong {
+  display: inline;
+  background: var(--glow-gradient);
+  background-clip: text;
+  font-weight: 700;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (width >= 768px) {
+  .solutions.plain .solutions-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .solutions.plain .solutions-title {
+    font-size: 3.375rem;
+  }
+
+  .solutions.plain .solutions-grid {
+    gap: 2rem;
+  }
+}
+
+/* gradient lead-in in a card title (live SolutionsSection gradientText, aem-real-time-cdp /
+   edge-delivery-services). Additive: renders only on authored <strong>. */
+.solutions .solution-card .solution-card-title strong {
+  display: inline;
+  background: var(--glow-gradient);
+  background-clip: text;
+  font-weight: 700;
+  -webkit-text-fill-color: transparent;
+}

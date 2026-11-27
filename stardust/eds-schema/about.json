@@ -1,0 +1,348 @@
+{
+ "source": "http://localhost:8471/.about-sectioned.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "vb-hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Your browser does not support the video tag."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Engineering Digital Outcomes at Scale"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "We partner with enterprise marketing and technology leaders to help them get more value—faster—from their Adobe ecosystem."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "logo-marquee",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Clients that Trust Us"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Again and Again"
+    }
+   ],
+   "imgCount": 20,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.logo-marquee__card",
+     "count": 20,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ab-matrix",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "200+"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Successful Implementations"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "100%"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Client Retention"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "60+"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Adobe Certified Experts"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "50+"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Clients"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 0,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ab-matrix__item",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "for any Enterprise"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "A Strategic Performance Architect"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "PARTNER SINCE"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "2017"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Hashout is a performance-first engineering firm built for enterprises operating on Adobe Experience Cloud."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "We specialize in modernizing digital platforms, accelerating personalization, and enabling content velocity—so your teams can move from marketing intent to customer impact faster."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "PARTNER SINCE"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "2017"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "PARTNER SINCE"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "2017"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "DIV.arch__col",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 4
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "leaders",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Leadership with Platform Depth"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Shankar Krishnan"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Co-founder and CEO"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Shivanand Yeurkar"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Co-founder & CTO/CDO"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Chella Kumar"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "VP, Growth & Digital Strategy"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Millie Mathew"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "VP, Enterprise Sales (NA)"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Srilakshmi V T"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Head of HR"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Janine Traktenbherg"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Director, Enterprise Sales (NA)"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Pratheep Arun Raj B"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Practice Lead – Adobe Data & Journeys"
+    }
+   ],
+   "imgCount": 7,
+   "editableTexts": 15,
+   "repeats": [
+    {
+     "unitSelector": "A.leader-card",
+     "count": 7,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "map-loc",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Clients Across"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "contact-cards",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "16-hr Coverage, 5 Time Zones"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "With Global Clients"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "60+ Adobe Certified Experts"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "With Best Practices"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Local Fluency of Standards"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Across the Globe"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "DIV.contact-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

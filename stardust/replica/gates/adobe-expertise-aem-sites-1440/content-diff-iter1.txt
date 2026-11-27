@@ -1,0 +1,27 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 971 ms
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 89 text nodes — 29 headings, 9 eyebrows, 9 CTAs, 42 body; 43 img
+  build: 89 text nodes — 29 headings, 9 eyebrows, 9 CTAs, 42 body; 43 img
+  editable texts (outermost h*/p/ul/ol): source 51 / build 51
+  attributes (placeholder/aria-label/title): source 5 / build 3; icons: source 25 / build 25
+root "header"
+  source: 10 text nodes — 0 headings, 1 eyebrows, 5 CTAs, 4 body; 0 img
+  build: 10 text nodes — 0 headings, 1 eyebrows, 5 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 5 / build 5
+root "footer"
+  source: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 8 img
+  build: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 10 / build 10
+  attributes (placeholder/aria-label/title): source 33 / build 33; icons: source 2 / build 2
+
+Findings: 4 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 2 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Previous" has no build <button> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Next" has no build <button> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 ICON MOVED [main]: source image carousel-left.svg (56×56) at "previous" is at "button#1" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source image carousel-right.svg (56×56) at "next" is at "button#2" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

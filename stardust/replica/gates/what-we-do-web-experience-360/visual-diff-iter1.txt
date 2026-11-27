@@ -1,0 +1,864 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/what-we-do-web-experience-360/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 6959,
+  "textLen": 2294,
+  "images": [
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bg.4df1ad7d.png",
+    "natural": "1556x825",
+    "rendered": "318x1331",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Chella_Kumar_1_fb21a755d4.png",
+    "natural": "391x365",
+    "rendered": "286x220",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e46d2f4bbc6b65717cf0dcf6a81361156b2668c2_0101082123.gif",
+    "natural": "150x113",
+    "rendered": "80x60",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_3_b3e31a7f1f.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "165x36",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_34ec5a7650.jpg",
+    "natural": "153x170",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_1_c26fd83519.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_038c7eab1e.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MO_Vipul_Nirwani_297744bcbb.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_a134a99b7c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_557ee288c4.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-left.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-right.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "support_area_background.png",
+    "natural": "1005x1005",
+    "rendered": "320x1382",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "Tree_Structure_f9737ebce2.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Users_Four_10081d6de8.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Users_e8e8c7cb05.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gear_77657b12db.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "132x19",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "132x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "A Web Experience Designed for Mo",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "40px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What you are up against",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our Expert Speaks",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Our Impact",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How you work with us",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "START YOUR JOURNEY",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Schedule a Call",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "AEM GUIDES CAPABILITIES",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "HeroBanner_bannerTextContainer__6ZTif",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "max-w-60",
+    "width": 252,
+    "left": 20
+   },
+   {
+    "sel": "max-w-60",
+    "width": 252,
+    "left": 88
+   },
+   {
+    "sel": "max-w-60",
+    "width": 252,
+    "left": 20
+   },
+   {
+    "sel": "max-w-60",
+    "width": 252,
+    "left": 88
+   },
+   {
+    "sel": "max-w-60",
+    "width": 252,
+    "left": 20
+   },
+   {
+    "sel": "w-full",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "w-full",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "w-full",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "flex-col",
+    "width": 286,
+    "left": 37
+   },
+   {
+    "sel": "CarouselSlider_carouselTitle__1UJ0d",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "flex",
+    "width": 272,
+    "left": 44
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 6959,
+  "textLen": 2294,
+  "images": [
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "quote_e5e1df5c8e.svg",
+    "natural": "34x30",
+    "rendered": "16x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bg.4df1ad7d.png",
+    "natural": "1556x825",
+    "rendered": "318x1331",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Chella_Kumar_1_fb21a755d4.png",
+    "natural": "391x365",
+    "rendered": "286x220",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e46d2f4bbc6b65717cf0dcf6a81361156b2668c2_0101082123.gif",
+    "natural": "150x113",
+    "rendered": "80x60",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_3_b3e31a7f1f.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "165x36",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_34ec5a7650.jpg",
+    "natural": "153x170",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_1_c26fd83519.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_038c7eab1e.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MO_Vipul_Nirwani_297744bcbb.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_a134a99b7c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_557ee288c4.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-left.svg",
+    "natural": "56x57",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-right.svg",
+    "natural": "56x57",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "support_area_background.png",
+    "natural": "1005x1005",
+    "rendered": "320x1382",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "Tree_Structure_f9737ebce2.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Users_Four_10081d6de8.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Users_e8e8c7cb05.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gear_77657b12db.svg",
+    "natural": "36x37",
+    "rendered": "36x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "132x19",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "132x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "A Web Experience Designed for Mo",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "40px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What you are up against",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our Expert Speaks",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Our Impact",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How you work with us",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "START YOUR JOURNEY",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Schedule a Call",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "AEM GUIDES CAPABILITIES",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "sol-hero__text",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "quote-card",
+    "width": 252,
+    "left": 20
+   },
+   {
+    "sel": "quote-card",
+    "width": 252,
+    "left": 88
+   },
+   {
+    "sel": "quote-card",
+    "width": 252,
+    "left": 20
+   },
+   {
+    "sel": "quote-card",
+    "width": 252,
+    "left": 88
+   },
+   {
+    "sel": "quote-card",
+    "width": 252,
+    "left": 20
+   },
+   {
+    "sel": "solution-card",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "solution-card",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "solution-card",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "expert-card__person",
+    "width": 286,
+    "left": 37
+   },
+   {
+    "sel": "impact__title",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "rec-card__main",
+    "width": 272,
+    "left": 44
+   }
+  ]
+ }
+}

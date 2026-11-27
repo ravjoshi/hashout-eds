@@ -1,0 +1,348 @@
+{
+  "live": "stardust/replica/motion/campaign-lavacon-2026.json",
+  "build": "stardust/replica/motion/campaign-lavacon-2026-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 23,
+  "counts": {
+    "behaviors": 47,
+    "parity": 12,
+    "missing": 21,
+    "extra": 2,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 7
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "button[aria-label=Next]",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget button[aria-label=Next]: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "button[aria-label=Previous]",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget button[aria-label=Previous]: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "button[aria-label=\"Preferred time slot\"]",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget button[aria-label=\"Preferred time slot\"]: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "a.cardHoverGlowWrap → .service-card",
+      "state": "missing",
+      "note": "no hover diff on build; live changes h2.opacity, h2.transform; 400ms",
+      "line": "motion hover a.cardHoverGlowWrap → .service-card: MISSING on build (no hover diff on build; live changes h2.opacity, h2.transform; 400ms)"
+    },
+    {
+      "cls": "hover",
+      "name": "a[class*=LeadershipPlatform_card] → .leader-card",
+      "state": "parity",
+      "note": "self.opacity, self.transform; 400ms; paired by order",
+      "line": "motion hover a[class*=LeadershipPlatform_card] → .leader-card: parity (self.opacity, self.transform; 400ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "a[class*=Button_primaryCTAButton] → .rec-card a.btn-primary",
+      "state": "parity",
+      "note": "self.transform; 300ms; paired by order",
+      "line": "motion hover a[class*=Button_primaryCTAButton] → .rec-card a.btn-primary: parity (self.transform; 300ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=TestimonialSection_testimonialCard] → .testimonial-card",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=TestimonialSection_testimonialCard] → .testimonial-card: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "button[class*=CampaignForm_submit] → .camp-submit--slot",
+      "state": "advisory",
+      "note": "no hover diff on live; build changes self.background — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented",
+      "line": "motion hover button[class*=CampaignForm_submit] → .camp-submit--slot: extra on build — advisory (no hover diff on live; build changes self.background — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented)"
+    },
+    {
+      "cls": "entrance",
+      "name": "Button_glowLoopV1__8bW6O",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance Button_glowLoopV1__8bW6O: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "Button_glowLoopV2__lyjFO",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance Button_glowLoopV2__lyjFO: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "Button_glowLoopV3__I7imU",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance Button_glowLoopV3__I7imU: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV1",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV1: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV2",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV2: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV3",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV3: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "glow-loop-1",
+      "state": "extra",
+      "note": "fired on 4 element(s) on build, never on live",
+      "line": "motion entrance glow-loop-1: EXTRA on build (fired on 4 element(s) on build, never on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "glow-loop-2",
+      "state": "extra",
+      "note": "fired on 2 element(s) on build, never on live",
+      "line": "motion entrance glow-loop-2: EXTRA on build (fired on 2 element(s) on build, never on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 300ms",
+      "line": "motion transition background-color: parity (4 event(s) on live, 4 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 300ms",
+      "line": "motion transition border-bottom-color: parity (4 event(s) on live, 4 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 150ms",
+      "line": "motion transition border-left-color: parity (1 event(s) on live, 1 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 150ms",
+      "line": "motion transition border-right-color: parity (1 event(s) on live, 1 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 150ms",
+      "line": "motion transition border-top-color: parity (1 event(s) on live, 1 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "166 event(s) on live, 166 on build, 600ms",
+      "line": "motion transition opacity: parity (166 event(s) on live, 166 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "167 event(s) on live, 167 on build, 600ms",
+      "line": "motion transition transform: parity (167 event(s) on live, 167 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "width",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 300ms",
+      "line": "motion transition width: parity (4 event(s) on live, 4 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "z-index",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 500ms",
+      "line": "motion transition z-index: parity (4 event(s) on live, 4 on build, 500ms)"
+    },
+    {
+      "cls": "class",
+      "name": "CampaignForm_open__CBALC",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class CampaignForm_open__CBALC: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "Campaigneader_scrolled__LK0rM",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class Campaigneader_scrolled__LK0rM: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "CarouselSlider_center__9fZ6m",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class CarouselSlider_center__9fZ6m: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "CarouselSlider_left__Pp5Fm",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class CarouselSlider_left__Pp5Fm: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "CarouselSlider_right__VMN_Y",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class CarouselSlider_right__VMN_Y: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "TestimonialSection_active__Wl35C",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class TestimonialSection_active__Wl35C: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "TestimonialSection_inactive___BhlN",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class TestimonialSection_inactive___BhlN: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "aos-animate",
+      "state": "parity",
+      "note": "added 79× on live, 79× on build",
+      "line": "motion class aos-animate: parity (added 79× on live, 79× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lenis",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class lenis: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lenis-scrolling",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class lenis-scrolling: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "opacity-100",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class opacity-100: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "opacity-50",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class opacity-50: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "rotate-180",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class rotate-180: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "w-12",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class w-12: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "w-6",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class w-6: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 10× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 10× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-center",
+      "state": "advisory",
+      "note": "added 4× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-center: extra on build — advisory (added 4× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-inactive",
+      "state": "advisory",
+      "note": "added 16× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-inactive: extra on build — advisory (added 16× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-left",
+      "state": "advisory",
+      "note": "added 4× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-left: extra on build — advisory (added 4× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-right",
+      "state": "advisory",
+      "note": "added 4× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-right: extra on build — advisory (added 4× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-scrolled",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-scrolled: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

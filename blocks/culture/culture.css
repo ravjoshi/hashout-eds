@@ -1,0 +1,175 @@
+/* culture — WorkWithUs (stardust/prototypes/careers.css § culture) */
+.culture {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.culture .culture-box {
+  position: relative;
+  color: var(--dark-void);
+  letter-spacing: -0.02em;
+}
+
+.culture [data-aos][data-aos][data-aos-duration="200"] {
+  transition-duration: 0.2s;
+}
+
+.culture [data-aos][data-aos][data-aos-delay="150"].aos-animate {
+  transition-delay: 0.15s;
+}
+
+.culture [data-aos="fade-in"] {
+  transform: none;
+}
+
+.culture .culture-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 110%;
+  pointer-events: none;
+}
+
+.culture .culture-bg :is(p, picture) {
+  display: contents;
+}
+
+.culture .culture-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: inherit;
+}
+
+.culture .culture-inner {
+  position: relative;
+  z-index: 10;
+}
+
+.culture .culture-title {
+  margin-bottom: 3rem;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.culture .culture-title :is(h1, h2, h3) {
+  margin: 0;
+  font: inherit;
+}
+
+.culture .culture-lead {
+  max-width: 56rem;
+  margin: 0 auto 3rem;
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+
+.culture .culture-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.culture .culture-cell {
+  display: flex;
+}
+
+.culture .culture-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  height: 100%;
+  margin: 0 auto;
+  padding: 1.75rem;
+  border: 1px solid #d7d7d7;
+  border-radius: 1.5rem;
+  background-color: #fff;
+  box-shadow: var(--shadow);
+  overflow-wrap: anywhere;
+}
+
+.culture .culture-card-icon {
+  flex-shrink: 0;
+  margin-bottom: 1rem;
+}
+
+.culture .culture-card-icon :is(p, picture) {
+  display: contents;
+}
+
+.culture .culture-card-icon img {
+  display: block;
+  width: 36px;
+  height: 37px;
+}
+
+.culture .culture-card-title {
+  flex-shrink: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.75rem;
+}
+
+.culture .culture-card-text {
+  flex: 1;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5rem;
+}
+
+@media (width >= 768px) {
+  .culture {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .culture .culture-box {
+    padding: 5rem 0;
+  }
+
+  .culture .culture-lead {
+    text-align: center;
+  }
+
+  .culture .culture-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .culture .culture-card-title {
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+
+  .culture .culture-card-text {
+    line-height: 2rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .culture .culture-box {
+    max-width: 73.125rem;
+    padding: 0;
+  }
+
+  .culture .culture-title {
+    margin-bottom: 4rem;
+    font-size: 3.375rem;
+  }
+
+  .culture .culture-lead {
+    margin-bottom: 4rem;
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .culture .culture-grid {
+    grid-template-columns: repeat(auto-fit, minmax(279px, 1fr));
+    gap: 1.125rem;
+  }
+}

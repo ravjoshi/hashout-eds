@@ -1,0 +1,191 @@
+/* bonus — feature band (stardust/prototypes/adobe-expertise-aem-sites.css § bonus feature band) */
+.bonus {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.bonus .bonus-inner {
+  border-radius: 0.75rem;
+}
+
+.bonus .bonus-kicker {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.bonus .bonus-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: linear-gradient(90deg, rgb(244 249 255 / 0%) 0, var(--color-light-blue) 100%);
+}
+
+.bonus .bonus-head {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.bonus .bonus-title {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.bonus .bonus-title strong,
+.bonus .bonus-title em {
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+.bonus .bonus-subtitle {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.bonus .bonus-row {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.bonus .bonus-text {
+  margin-bottom: 0;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.bonus .bonus-cta {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 20rem;
+  transform: translateX(-50%);
+}
+
+.bonus .bonus-media {
+  position: relative;
+  right: -27px;
+  bottom: -1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bonus .bonus-media::before {
+  content: "";
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  z-index: 0;
+  width: 200%;
+  height: 200%;
+  background: url("radial-gradient.svg") 50% / contain no-repeat;
+  opacity: 0.8;
+  pointer-events: none;
+  transform: translate(-60%, -60%);
+}
+
+.bonus .bonus-media picture {
+  display: contents;
+}
+
+.bonus .bonus-media img {
+  position: relative;
+  z-index: 1;
+  height: 400px;
+}
+
+@media (width >= 640px) {
+  .bonus .bonus-media {
+    right: -10rem;
+  }
+}
+
+@media (width >= 768px) {
+  .bonus {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .bonus .bonus-kicker {
+    font-size: 3.375rem;
+  }
+
+  .bonus .bonus-head {
+    margin-bottom: 2rem;
+  }
+
+  .bonus .bonus-title {
+    font-size: 3.375rem;
+  }
+
+  .bonus .bonus-subtitle {
+    font-size: 2rem;
+  }
+
+  .bonus .bonus-text {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .bonus .bonus-media img {
+    height: 100%;
+  }
+}
+
+@media (width >= 1024px) {
+  .bonus .bonus-panel {
+    padding: 4rem;
+    border-radius: 5rem;
+  }
+
+  .bonus .bonus-head {
+    margin-bottom: 3rem;
+  }
+
+  .bonus .bonus-subtitle {
+    margin-bottom: 0;
+  }
+
+  .bonus .bonus-row {
+    flex-direction: row;
+  }
+
+  .bonus .bonus-content {
+    width: 45%;
+  }
+
+  .bonus .bonus-text {
+    margin-bottom: 8rem;
+  }
+
+  .bonus .bonus-cta {
+    position: static;
+    left: 0;
+    width: 100%;
+    transform: translateX(0);
+  }
+
+  .bonus .bonus-media {
+    right: -4rem;
+    bottom: -4rem;
+    width: 50%;
+  }
+}

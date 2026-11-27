@@ -1,0 +1,88 @@
+/* stats — data with highlights (stardust/prototypes/canon.css § stats) */
+.stats {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.stats .stats-header {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.stats .stats-title {
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.stats .stats-title :is(h1, h2, h3) {
+  font: inherit;
+}
+
+.stats .stats-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.stats .stats-card {
+  display: flex;
+  flex: 0 1 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 1.5rem 2rem;
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.stats .stats-value {
+  margin-bottom: 0.5rem;
+  background: var(--poly-gradient);
+  background-clip: text;
+  color: transparent;
+  font-size: 2.25rem;
+  font-weight: 600;
+  line-height: 1.1;
+  -webkit-text-fill-color: transparent;
+}
+
+.stats .stats-label {
+  color: var(--color-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.25rem;
+}
+
+@media (width >= 768px) {
+  .stats {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .stats .stats-header {
+    margin-bottom: 4.5rem;
+  }
+
+  .stats .stats-title {
+    font-size: 3rem;
+    line-height: 1;
+  }
+
+  .stats .stats-card {
+    flex: 0 0 30%;
+    padding: 2rem 2.5rem;
+  }
+
+  .stats .stats-value {
+    font-size: 3.375rem;
+    line-height: 120%;
+  }
+
+  .stats .stats-label {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}

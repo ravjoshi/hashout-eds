@@ -1,0 +1,25 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://hashouttech.com/adobe-expertise/real-time-cdp/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/adobe-expertise-real-time-cdp",
+    "capturedAt": "2026-11-26T16:54:17.462Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.19,
+    "variableRows": 268,
+    "maskArg": "912:136,8032:76,8232:56"
+  },
+  "note": "reused stardust/replica/gates/all-360/adobe-expertise-real-time-cdp/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "at": "2026-11-26T17:00:20.454Z"
+}

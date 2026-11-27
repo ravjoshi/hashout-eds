@@ -1,0 +1,16 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://hashouttech.com/adobe-expertise/aem-sites/ (live side from cache stardust/replica/gates/adobe-expertise-aem-sites-1440/chrome-live.json, probed 2026-11-26T12:27:09.928Z — delete the file to re-probe)
+  build: http://localhost:8791/adobe-expertise-aem-sites-proposed.html
+
+■ header: ✓ parity — 8 paired of 8/8 texts, 5/5 icons
+  region live:  header.Header_header__MwWvM.flex — outermost <header>, box 0,0 1440×65; selector #__next > header
+  region build: header#site-header.site-header — outermost <header>, box 0,0 1440×65; selector #site-header
+  🟢 REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)  — accepted: index archetype, 2026-11-26: header turns white on scroll (live Header_scrolled when scrollY > 0; build .is-scrolled, same threshold). Verified identical on both sides with a scroll 0->3000->0 probe (transparent at rest, white when scrolled). chrome-parity reads the live header before Next.js hydration attaches the listener and the build after its listener ran, so the scrolled state differs only by instrument timing.
+
+■ footer: ✓ parity — 37 paired of 37/37 texts, 6/6 icons
+  region live:  footer.rounded-t-[24px].md:rounded-t-[80px] — outermost <footer>, box 0,11138 1440×884; selector #__next > footer
+  region build: footer.site-footer — outermost <footer>, box 0,11138 1440×884; selector body > footer
+
+✓ chrome parity within tolerance, 1 accepted — run crop-compare (pass bar item 5) to confirm in pixels.

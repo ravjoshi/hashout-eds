@@ -1,0 +1,76 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T21:34:42.249Z",
+  "tol": 4,
+  "n": 15,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/careers/",
+  "at": "2026-11-26T21:34:14.982Z",
+  "docH": 9867
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/careers",
+  "at": "2026-11-26T21:34:42.186Z",
+  "docH": 9867
+ },
+ "results": [
+  {
+   "sel": "[class*='Accordion_accordionItem']=.faq__item, .faq .faq-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [],
+   "error": "no visible unit on the origin side (5 / 5 DOM matches)"
+  },
+  {
+   "sel": "a[class*=OurLeadership_card]=.team-card",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [],
+   "error": "no visible unit on the origin side (7 / 7 DOM matches)"
+  },
+  {
+   "sel": "[class*=ContactSection_contactCard__]=.contact-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [],
+   "error": "no visible unit on the origin side (3 / 3 DOM matches)"
+  },
+  {
+   "sel": "[class*=JobCard_card__]=.job-card",
+   "family": null,
+   "required": true,
+   "originMatches": 15,
+   "edsMatches": 15,
+   "units": [],
+   "error": "no visible unit on the origin side (15 / 15 DOM matches)"
+  },
+  {
+   "sel": "[class*=WorkWithUs_engagementCard]=.culture-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [],
+   "error": "no visible unit on the origin side (3 / 3 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 5,
+  "requiredOff": 0
+ }
+}

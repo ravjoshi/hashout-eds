@@ -1,0 +1,80 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T16:48:38.024Z",
+  "url": "https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/",
+  "width": 360,
+  "vh": 900,
+  "height": 24867,
+  "settle": true,
+  "chunks": 28,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 24867,
+    "pct": 0.02,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    24867,
+    24867
+  ],
+  "noiseFloor": 0.11,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 912,
+      "h": 136,
+      "pct": 39.1
+    }
+  ],
+  "variableShare": 0.55,
+  "maskArg": "912:136",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T16:50:34.925Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

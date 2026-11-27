@@ -1,0 +1,243 @@
+/* feature-grid — FeatureGrid (stardust/prototypes/adobe-expertise-aem-sites.css § feature grid) */
+.feature-grid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.feature-grid .feature-grid-box {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.feature-grid .feature-grid-blob {
+  position: absolute;
+  top: 31.75rem;
+  right: 0;
+  left: 0;
+  z-index: -1;
+  width: 12.5rem;
+  height: 20rem;
+  background: var(--poly-gradient);
+  filter: blur(150px);
+  pointer-events: none;
+  transform: rotate(0deg);
+  animation: feature-grid-rotate 18s linear infinite;
+}
+
+@keyframes feature-grid-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(1turn);
+  }
+}
+
+.feature-grid .feature-grid-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.feature-grid .feature-grid-intro {
+  width: 100%;
+  margin-bottom: 4rem;
+  text-align: left;
+}
+
+.feature-grid .feature-grid-heading {
+  max-width: 800px;
+  margin: 0 auto 1.5rem;
+}
+
+.feature-grid .feature-grid-heading :is(h1, h2, h3) {
+  margin-bottom: 0;
+  color: #000;
+  font-family: var(--font-satoshi-variable);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.feature-grid .feature-grid-body {
+  max-width: 736px;
+  margin: 0 auto;
+}
+
+.feature-grid .feature-grid-body p {
+  margin-bottom: 1.5rem;
+  color: var(--color-secondary-75);
+  font-size: 1rem;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.feature-grid .feature-grid-body p:last-child {
+  margin-bottom: 0;
+}
+
+.feature-grid .feature-grid-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+  width: 100%;
+}
+
+.feature-grid .feature-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  padding: 2.1rem;
+  border: 1px solid #f3f3f3;
+  border-radius: 1.5rem;
+  background: hsl(0deg 0% 100% / 70%);
+  box-shadow: 0 4px 20px 0 rgb(173 173 173 / 20%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.feature-grid .feature-card:hover {
+  box-shadow: 0 10px 30px rgb(0 0 0 / 5%);
+  transform: translateY(-5px);
+}
+
+.feature-grid .feature-card-icon {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature-grid .feature-card-icon picture {
+  display: contents;
+}
+
+.feature-grid .feature-card-title {
+  margin: 0;
+  color: #000;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+@media (width >= 768px) {
+  .feature-grid .feature-grid-blob {
+    top: 11.75rem;
+    right: 22.5625rem;
+    left: auto;
+    width: 25.3125rem;
+  }
+
+  .feature-grid {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .feature-grid .feature-grid-intro {
+    text-align: center;
+  }
+
+  .feature-grid .feature-grid-heading {
+    margin-bottom: 3rem;
+  }
+
+  .feature-grid .feature-grid-heading :is(h1, h2, h3) {
+    font-size: 3rem;
+  }
+
+  .feature-grid .feature-grid-body p {
+    font-size: 1.125rem;
+  }
+
+  .feature-grid .feature-grid-row {
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: stretch;
+  }
+
+  .feature-grid .feature-card {
+    flex: 0 1 calc(50% - 0.5625rem);
+  }
+
+  .feature-grid .feature-card-title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .feature-grid .feature-card {
+    flex: 0 0 calc(25% - 13.5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-grid .feature-grid-blob {
+    animation: none;
+  }
+}
+
+/* feature-grid variants (program siblings; live FeatureGrid row--3 / list / cards without
+   icons — stardust/.work/cluster-program/spec/guides-*.txt). Variant-scoped, additive. */
+.feature-grid.list .feature-grid-body ul {
+  width: fit-content;
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+  color: var(--color-secondary-75);
+  list-style: disc;
+  text-align: left;
+}
+
+.feature-grid.list .feature-grid-body li {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.feature-grid.list .feature-grid-body li:last-child {
+  margin-bottom: 0;
+}
+
+.feature-grid.no-icon .feature-card {
+  justify-content: flex-start;
+}
+
+@media (width >= 768px) {
+  .feature-grid.list .feature-grid-body ul {
+    margin: 0 auto;
+  }
+
+  .feature-grid.list .feature-grid-body li {
+    font-size: 1.125rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .feature-grid.rows-3 .feature-card,
+  .feature-grid.rows-4-3 .feature-card:nth-child(n + 5),
+  .feature-grid.rows-4-3-4 .feature-card:nth-child(n + 5):nth-child(-n + 7) {
+    flex: 0 0 calc(33.33% - 0.75rem);
+  }
+}
+
+/* compact variant (campaign closing prompt, live FeatureGrid heading + body only —
+   stardust/prototypes/campaign-lavacon-2026.css § closing prompt). Variant-scoped, additive. */
+.feature-grid.compact .feature-grid-heading :is(h1, h2, h3) {
+  font-size: 1.75rem;
+}
+
+@media (width >= 768px) {
+  .feature-grid.compact .feature-grid-heading :is(h1, h2, h3) {
+    font-size: 2.25rem;
+  }
+}

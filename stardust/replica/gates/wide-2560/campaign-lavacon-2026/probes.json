@@ -1,0 +1,20 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:31:14.530Z",
+ "units": {
+  "verdict": {
+   "units": 7,
+   "within": 11,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 2,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (6 / 6 DOM matches)",
+   "a[class*=LeadershipPlatform_card]=.leader-card — no visible unit on the origin side (5 / 5 DOM matches)"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T16:46:52.982Z",
+  "url": "https://hashouttech.com/industries/high-tech/",
+  "width": 360,
+  "vh": 900,
+  "height": 14483,
+  "settle": true,
+  "chunks": 17,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 14483,
+    "pct": 0.34,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    14483,
+    14483
+  ],
+  "noiseFloor": 0.51,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 692,
+      "h": 176,
+      "pct": 16.4
+    },
+    {
+      "y": 1592,
+      "h": 136,
+      "pct": 58.2
+    },
+    {
+      "y": 2872,
+      "h": 36,
+      "pct": 28.8
+    },
+    {
+      "y": 9332,
+      "h": 76,
+      "pct": 3.4
+    }
+  ],
+  "variableShare": 2.93,
+  "maskArg": "692:176,1592:136,2872:36,9332:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T16:48:06.622Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

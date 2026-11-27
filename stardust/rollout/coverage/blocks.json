@@ -1,0 +1,1023 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-11-26T14:11:14.905Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-26T17:36:13.033Z",
+  "blocks": [
+    {
+      "id": "ab-matrix",
+      "label": "ab-matrix",
+      "kind": "module",
+      "signature": "module:ab-matrix",
+      "source": null,
+      "usedByTemplates": [
+        "about"
+      ],
+      "usedByPages": [
+        "about"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "ab-matrix",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.306Z"
+      }
+    },
+    {
+      "id": "alert-strip",
+      "label": "alert-strip",
+      "kind": "module",
+      "signature": "module:alert-strip",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "alert-strip",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:56.330Z"
+      }
+    },
+    {
+      "id": "arch",
+      "label": "arch",
+      "kind": "module",
+      "signature": "module:arch",
+      "source": null,
+      "usedByTemplates": [
+        "about"
+      ],
+      "usedByPages": [
+        "about"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "arch",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.372Z"
+      }
+    },
+    {
+      "id": "blog-article",
+      "label": "blog-article",
+      "kind": "module",
+      "signature": "module:blog-article",
+      "source": null,
+      "usedByTemplates": [
+        "blog-why-your-tech-stack-needs-to-speak-two-language"
+      ],
+      "usedByPages": [
+        "blog-why-your-tech-stack-needs-to-speak-two-language"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-article",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T14:55:17.203Z"
+      }
+    },
+    {
+      "id": "blog-hero",
+      "label": "blog-hero",
+      "kind": "module",
+      "signature": "module:blog-hero",
+      "source": null,
+      "usedByTemplates": [
+        "blog-why-your-tech-stack-needs-to-speak-two-language"
+      ],
+      "usedByPages": [
+        "blog-why-your-tech-stack-needs-to-speak-two-language"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T14:55:17.101Z"
+      }
+    },
+    {
+      "id": "blog-rail",
+      "label": "blog-rail",
+      "kind": "module",
+      "signature": "module:blog-rail",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "industries-bfsi"
+      ],
+      "usedByPages": [
+        "index",
+        "industries-bfsi"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-rail",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:56.194Z"
+      }
+    },
+    {
+      "id": "bonus",
+      "label": "bonus",
+      "kind": "module",
+      "signature": "module:bonus",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "bonus",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.277Z"
+      }
+    },
+    {
+      "id": "camp-hero",
+      "label": "camp-hero",
+      "kind": "module",
+      "signature": "module:camp-hero",
+      "source": null,
+      "usedByTemplates": [
+        "campaign-lavacon-2026"
+      ],
+      "usedByPages": [
+        "campaign-lavacon-2026"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "camp-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:28:36.388Z"
+      }
+    },
+    {
+      "id": "capabilities",
+      "label": "capabilities",
+      "kind": "module",
+      "signature": "module:capabilities",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "capabilities",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:55.625Z"
+      }
+    },
+    {
+      "id": "car-gallery",
+      "label": "car-gallery",
+      "kind": "module",
+      "signature": "module:car-gallery",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "car-gallery",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.722Z"
+      }
+    },
+    {
+      "id": "car-hero",
+      "label": "car-hero",
+      "kind": "module",
+      "signature": "module:car-hero",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "car-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.646Z"
+      }
+    },
+    {
+      "id": "cases",
+      "label": "cases",
+      "kind": "module",
+      "signature": "module:cases",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "cases",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:55.757Z"
+      }
+    },
+    {
+      "id": "contact-cards",
+      "label": "contact-cards",
+      "kind": "module",
+      "signature": "module:contact-cards",
+      "source": null,
+      "usedByTemplates": [
+        "about",
+        "careers",
+        "lets-talk"
+      ],
+      "usedByPages": [
+        "about",
+        "careers",
+        "lets-talk"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "contact-cards",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.582Z"
+      }
+    },
+    {
+      "id": "contact-us",
+      "label": "contact-us",
+      "kind": "module",
+      "signature": "module:contact-us",
+      "source": null,
+      "usedByTemplates": [
+        "campaign-lavacon-2026",
+        "lets-talk"
+      ],
+      "usedByPages": [
+        "campaign-lavacon-2026",
+        "lets-talk"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "contact-us",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:28:36.527Z"
+      }
+    },
+    {
+      "id": "cta-card",
+      "label": "cta-card",
+      "kind": "module",
+      "signature": "module:cta-card",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "industries-bfsi",
+        "lets-talk"
+      ],
+      "usedByPages": [
+        "index",
+        "industries-bfsi",
+        "lets-talk"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "cta-card",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:56.256Z"
+      }
+    },
+    {
+      "id": "culture",
+      "label": "culture",
+      "kind": "module",
+      "signature": "module:culture",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "culture",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.845Z"
+      }
+    },
+    {
+      "id": "docs",
+      "label": "docs",
+      "kind": "module",
+      "signature": "module:docs",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "docs",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.768Z"
+      }
+    },
+    {
+      "id": "expert",
+      "label": "expert",
+      "kind": "module",
+      "signature": "module:expert",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites",
+        "industries-bfsi",
+        "what-we-do-web-experience"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites",
+        "industries-bfsi",
+        "what-we-do-web-experience"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "expert",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.707Z"
+      }
+    },
+    {
+      "id": "faq",
+      "label": "faq",
+      "kind": "module",
+      "signature": "module:faq",
+      "source": null,
+      "usedByTemplates": [
+        "careers",
+        "index"
+      ],
+      "usedByPages": [
+        "careers",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "faq",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:13.033Z"
+      }
+    },
+    {
+      "id": "feature-grid",
+      "label": "feature-grid",
+      "kind": "module",
+      "signature": "module:feature-grid",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites",
+        "campaign-lavacon-2026"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites",
+        "campaign-lavacon-2026"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "feature-grid",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.412Z"
+      }
+    },
+    {
+      "id": "hero",
+      "label": "hero",
+      "kind": "module",
+      "signature": "module:hero",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:55.467Z"
+      }
+    },
+    {
+      "id": "impact",
+      "label": "impact",
+      "kind": "module",
+      "signature": "module:impact",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites",
+        "campaign-lavacon-2026",
+        "industries-bfsi",
+        "what-we-do-web-experience"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites",
+        "campaign-lavacon-2026",
+        "industries-bfsi",
+        "what-we-do-web-experience"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "impact",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.558Z"
+      }
+    },
+    {
+      "id": "ind-about",
+      "label": "ind-about",
+      "kind": "module",
+      "signature": "module:ind-about",
+      "source": null,
+      "usedByTemplates": [
+        "industries-bfsi"
+      ],
+      "usedByPages": [
+        "industries-bfsi"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "ind-about",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:04:00.239Z"
+      }
+    },
+    {
+      "id": "ind-hero",
+      "label": "ind-hero",
+      "kind": "module",
+      "signature": "module:ind-hero",
+      "source": null,
+      "usedByTemplates": [
+        "industries-bfsi"
+      ],
+      "usedByPages": [
+        "industries-bfsi"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "ind-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:04:00.172Z"
+      }
+    },
+    {
+      "id": "industries",
+      "label": "industries",
+      "kind": "module",
+      "signature": "module:industries",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "industries",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:55.825Z"
+      }
+    },
+    {
+      "id": "insights",
+      "label": "insights",
+      "kind": "module",
+      "signature": "module:insights",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "insights",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.635Z"
+      }
+    },
+    {
+      "id": "jobs",
+      "label": "jobs",
+      "kind": "module",
+      "signature": "module:jobs",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "jobs",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.904Z"
+      }
+    },
+    {
+      "id": "leaders",
+      "label": "leaders",
+      "kind": "module",
+      "signature": "module:leaders",
+      "source": null,
+      "usedByTemplates": [
+        "about",
+        "campaign-lavacon-2026"
+      ],
+      "usedByPages": [
+        "about",
+        "campaign-lavacon-2026"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "leaders",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.443Z"
+      }
+    },
+    {
+      "id": "legal-page",
+      "label": "legal-page",
+      "kind": "module",
+      "signature": "module:legal-page",
+      "source": null,
+      "usedByTemplates": [
+        "terms"
+      ],
+      "usedByPages": [
+        "terms"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "legal-page",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T14:32:32.607Z"
+      }
+    },
+    {
+      "id": "listing-banner",
+      "label": "listing-banner",
+      "kind": "module",
+      "signature": "module:listing-banner",
+      "source": null,
+      "usedByTemplates": [
+        "insights"
+      ],
+      "usedByPages": [
+        "insights"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "listing-banner",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:16:54.048Z"
+      }
+    },
+    {
+      "id": "listing-tabs",
+      "label": "listing-tabs",
+      "kind": "module",
+      "signature": "module:listing-tabs",
+      "source": null,
+      "usedByTemplates": [
+        "insights"
+      ],
+      "usedByPages": [
+        "insights"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "listing-tabs",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:16:53.905Z"
+      }
+    },
+    {
+      "id": "logo-marquee",
+      "label": "logo-marquee",
+      "kind": "module",
+      "signature": "module:logo-marquee",
+      "source": null,
+      "usedByTemplates": [
+        "about",
+        "adobe-expertise-aem-sites",
+        "index"
+      ],
+      "usedByPages": [
+        "about",
+        "adobe-expertise-aem-sites",
+        "index"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "logo-marquee",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.964Z"
+      }
+    },
+    {
+      "id": "map-loc",
+      "label": "map-loc",
+      "kind": "module",
+      "signature": "module:map-loc",
+      "source": null,
+      "usedByTemplates": [
+        "about",
+        "careers",
+        "lets-talk"
+      ],
+      "usedByPages": [
+        "about",
+        "careers",
+        "lets-talk"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "map-loc",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.514Z"
+      }
+    },
+    {
+      "id": "pg-hero",
+      "label": "pg-hero",
+      "kind": "module",
+      "signature": "module:pg-hero",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pg-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.199Z"
+      }
+    },
+    {
+      "id": "quotes",
+      "label": "quotes",
+      "kind": "module",
+      "signature": "module:quotes",
+      "source": null,
+      "usedByTemplates": [
+        "what-we-do-web-experience"
+      ],
+      "usedByPages": [
+        "what-we-do-web-experience"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "quotes",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:02:23.907Z"
+      }
+    },
+    {
+      "id": "services",
+      "label": "services",
+      "kind": "module",
+      "signature": "module:services",
+      "source": null,
+      "usedByTemplates": [
+        "campaign-lavacon-2026",
+        "index",
+        "industries-bfsi"
+      ],
+      "usedByPages": [
+        "campaign-lavacon-2026",
+        "index",
+        "industries-bfsi"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "services",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:55.974Z"
+      }
+    },
+    {
+      "id": "showcase",
+      "label": "showcase",
+      "kind": "module",
+      "signature": "module:showcase",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "showcase",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:55.691Z"
+      }
+    },
+    {
+      "id": "sol-hero",
+      "label": "sol-hero",
+      "kind": "module",
+      "signature": "module:sol-hero",
+      "source": null,
+      "usedByTemplates": [
+        "what-we-do-web-experience"
+      ],
+      "usedByPages": [
+        "what-we-do-web-experience"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "sol-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:02:23.820Z"
+      }
+    },
+    {
+      "id": "solutions",
+      "label": "solutions",
+      "kind": "module",
+      "signature": "module:solutions",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites",
+        "what-we-do-web-experience"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites",
+        "what-we-do-web-experience"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "solutions",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.347Z"
+      }
+    },
+    {
+      "id": "stack",
+      "label": "stack",
+      "kind": "module",
+      "signature": "module:stack",
+      "source": null,
+      "usedByTemplates": [
+        "industries-bfsi"
+      ],
+      "usedByPages": [
+        "industries-bfsi"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "stack",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:04:00.309Z"
+      }
+    },
+    {
+      "id": "stats",
+      "label": "stats",
+      "kind": "module",
+      "signature": "module:stats",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites",
+        "index"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "stats",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:55.901Z"
+      }
+    },
+    {
+      "id": "systems",
+      "label": "systems",
+      "kind": "module",
+      "signature": "module:systems",
+      "source": null,
+      "usedByTemplates": [
+        "adobe-expertise-aem-sites",
+        "industries-bfsi"
+      ],
+      "usedByPages": [
+        "adobe-expertise-aem-sites",
+        "industries-bfsi"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "systems",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:42:41.481Z"
+      }
+    },
+    {
+      "id": "team",
+      "label": "team",
+      "kind": "module",
+      "signature": "module:team",
+      "source": null,
+      "usedByTemplates": [
+        "careers",
+        "lets-talk"
+      ],
+      "usedByPages": [
+        "careers",
+        "lets-talk"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "team",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.790Z"
+      }
+    },
+    {
+      "id": "testimonials",
+      "label": "testimonials",
+      "kind": "module",
+      "signature": "module:testimonials",
+      "source": null,
+      "usedByTemplates": [
+        "campaign-lavacon-2026",
+        "lets-talk"
+      ],
+      "usedByPages": [
+        "campaign-lavacon-2026",
+        "lets-talk"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "testimonials",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:57:25.338Z"
+      }
+    },
+    {
+      "id": "text-block",
+      "label": "text-block",
+      "kind": "module",
+      "signature": "module:text-block",
+      "source": null,
+      "usedByTemplates": [
+        "campaign-lavacon-2026"
+      ],
+      "usedByPages": [
+        "campaign-lavacon-2026"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "text-block",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:28:36.456Z"
+      }
+    },
+    {
+      "id": "text-cta",
+      "label": "text-cta",
+      "kind": "module",
+      "signature": "module:text-cta",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "text-cta",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T15:15:56.043Z"
+      }
+    },
+    {
+      "id": "vb-hero",
+      "label": "vb-hero",
+      "kind": "module",
+      "signature": "module:vb-hero",
+      "source": null,
+      "usedByTemplates": [
+        "about"
+      ],
+      "usedByPages": [
+        "about"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "vb-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T17:36:12.246Z"
+      }
+    },
+    {
+      "id": "work",
+      "label": "work",
+      "kind": "module",
+      "signature": "module:work",
+      "source": null,
+      "usedByTemplates": [
+        "what-we-do-web-experience"
+      ],
+      "usedByPages": [
+        "what-we-do-web-experience"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "work",
+        "blockPath": null,
+        "convertedAt": "2026-11-26T16:02:23.978Z"
+      }
+    }
+  ]
+}

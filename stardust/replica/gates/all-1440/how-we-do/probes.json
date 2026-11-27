@@ -1,0 +1,95 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T19:12:37.378Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 11,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 4,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 4,
+   "findings": 16,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 8,
+   "textNodes": 99,
+   "controls": 51,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.impact-slider",
+    "path": "div.rec-card-content > div.rec-card-main > div.rec-card-quote > p",
+    "text": "\"hashout has been an invaluable partner, providing the techn",
+    "cutMin": 436,
+    "cutMax": 436
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.impact-slider",
+    "path": "div.rec-card-content > div.rec-card-cta > p.button-wrapper > a.button.primary",
+    "text": "let's talk",
+    "cutMin": 436,
+    "cutMax": 436
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 8,
+   "textNodes": 60,
+   "controls": 47,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 2,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "[class*=WorkWithUs_engagementCard]=.work-card — no visible unit on the origin side (4 / 4 DOM matches)",
+   "[class*=MethodologySection_methodologySection__]=.methodology-row — no visible unit on the origin side (5 / 5 DOM matches)"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://hashouttech.com/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-11-26T11:49:43.883Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: 9 delta(s) — 8 paired of 8/9 texts, 5/5 icons
+  region live:  header.Header_header__MwWvM.flex — outermost <header>, box 0,0 1440×65; selector #__next > header
+  region build: header#site-header.site-header — outermost <header>, box 0,0 1440×65; selector #site-header
+  🟢 REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)  — accepted: index archetype, 2026-11-26: header turns white on scroll (live Header_scrolled when scrollY > 0; build .is-scrolled, same threshold). Verified identical on both sides with a scroll 0->3000->0 probe (transparent at rest, white when scrolled). chrome-parity reads the live header before Next.js hydration attaches the listener and the build after its listener ran, so the scrolled state differs only by instrument timing.
+  PAIR         "What We Do"  Δx -44px (296→252)
+  PAIR         "Adobe Expertise"  Δx -43px (442→399)
+  PAIR         "AI Engineering"  Δx -43px (612→569)
+  PAIR         "Industries"  Δx -43px (747→704)
+  PAIR         "Company"  Δx -43px (870→827)
+  PAIR         "Insights"  Δx -44px (995→951)
+  PAIR         "Careers"  Δx -44px (1080→1036)
+  PAIR         "TALK TO AN EXPERT"  Δx -87px (1242→1155)
+  EXTRA        "MENU"  build <button> "MENU" has no live source
+
+■ footer: ✓ parity — 37 paired of 37/37 texts, 6/6 icons
+  region live:  footer.rounded-t-[24px].md:rounded-t-[80px] — outermost <footer>, box 0,10333 1440×884; selector #__next > footer
+  region build: footer.site-footer — outermost <footer>, box 0,10333 1440×884; selector body > footer
+
+✗ 9 delta(s), 1 accepted — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,0 +1,93 @@
+/* insights.css — listing archetype (/insights/).
+   Modules: TabsWithFilters + DocumentCards (case-study cards, D-05 static snapshot),
+   CardListingBanner + blog rail (D-06, captured cards as authored rows).
+   Lifted from /_next/static/css/64c69ab92bcd2a3c.css, 744d75ce40b11a0a.css, 77eb8a76347c7723.css
+   and the Tailwind utilities on the live markup. Blog cards and buttons come from canon.css. */
+
+/* ---------- tabs + filters (TabsWithFilters) ---------- */
+.listing-block { display: flex; flex-direction: column; }
+.listing-tabs { display: flex; flex-direction: column; gap: 1rem; padding-top: 3rem; margin-bottom: 2.25rem; }
+.listing-tabs__tabs { width: auto; }
+.listing-tabs__scroll { overflow-x: auto; scroll-behavior: smooth; -ms-overflow-style: none; scrollbar-width: none; }
+.listing-tabs__scroll::-webkit-scrollbar, .listing-filters__section::-webkit-scrollbar { display: none; }
+.listing-tabs__row { display: flex; gap: .5rem; justify-content: flex-start; }
+.listing-tab { position: relative; padding: .75rem 1.5rem; font-size: .875rem; font-weight: 500; line-height: 1.25; white-space: nowrap; color: rgb(107 114 128); transition: color .2s cubic-bezier(.4, 0, .2, 1); }
+.listing-tab:hover { color: #000; }
+.listing-tab.is-active { color: #000; }
+.listing-tab.is-active::after { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background-color: #000; border-radius: 2px; }
+.listing-filters { width: fit-content; }
+.listing-filters__section { margin-top: 1rem; padding: .5rem; border-radius: 20px; background: var(--color-base-default-100, #f4f4f5); overflow-x: auto; scroll-behavior: smooth; -ms-overflow-style: none; scrollbar-width: none; }
+.listing-filters__row { display: flex; gap: .5rem; min-width: max-content; }
+.listing-filter { white-space: nowrap; border-radius: .75rem; padding: .75rem 1.5rem; font-size: 1rem; font-weight: 400; line-height: 1.25; color: rgb(75 85 99); transition: all .2s cubic-bezier(.4, 0, .2, 1); }
+.listing-filter:hover { background-color: rgb(229 231 235); }
+.listing-filter.is-active { background-color: #fff; color: #000; }
+.listing-filter.is-active:hover { background-color: #fff; }
+@media (max-width: 425px) { .listing-filters { width: auto; } }
+@media (min-width: 768px) {
+  .listing-tabs { flex-direction: row; align-items: center; justify-content: space-between; gap: 1.5rem; margin: 3rem 0; padding: 1.75rem 0; }
+  .listing-tabs__tabs { max-width: 55%; }
+  .listing-tabs__row { gap: 1rem; }
+  .listing-tab { padding: .75rem 2.25rem; font-size: 2rem; }
+  .listing-filters { max-width: 35%; }
+  .listing-filters__section { margin-top: 0; }
+  .listing-filter { padding: .5rem 1.5rem; }
+}
+
+/* ---------- case-study cards (DocumentCards) ---------- */
+.doc-list { padding: 2.25rem 0; }
+.doc-list__grid { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); column-gap: 1.75rem; row-gap: 3rem; }
+.doc-card { width: 100%; max-width: 35.71875rem; border: .0625rem solid var(--card-border); border-radius: 1.75rem; overflow: hidden; display: flex; flex-direction: column; }
+.doc-card__content { padding: 2.25rem 2.125rem 2.125rem 2rem; display: flex; flex-direction: column; gap: 1rem; flex: 1; }
+.doc-card__meta { display: flex; flex-direction: column; gap: 1rem; padding-bottom: 1.5rem; font-size: .75rem; color: var(--color-text-color, #777); }
+.doc-card__tags { display: flex; gap: .5rem; flex-wrap: wrap; }
+.doc-card__tag { padding: .5rem 1rem; border-radius: 1.25rem; background-color: var(--color-chip-background); font-size: 1rem; line-height: 1.5rem; font-weight: 500; }
+.doc-card__date { width: fit-content; height: fit-content; padding: .5rem 1rem; border-radius: 9999px; background-color: var(--color-chip-background); color: var(--color-light-text, #7f8697); font-family: var(--font-sometype-mono); font-size: .875rem; line-height: 1.25rem; font-weight: 500; text-transform: uppercase; white-space: nowrap; }
+.doc-card__title { font-size: 2rem; font-weight: 500; line-height: 1.3; padding-bottom: .625rem; }
+.doc-card__desc { font-size: 1rem; line-height: 1.5rem; font-weight: 400; padding-bottom: 1.25rem; }
+.doc-card .btn-primary { margin-top: auto; overflow: hidden; }
+.doc-list__more { display: flex; justify-content: center; padding-top: 3rem; }
+@media (min-width: 768px) {
+  .doc-list { padding: 6rem 0; }
+  .doc-list__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .doc-card__title { font-size: 1.75rem; }
+  .doc-card .btn-primary { max-width: 100%; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (min-width: 1024px) {
+  .doc-card__meta { flex-direction: row; justify-content: space-between; }
+}
+
+/* ---------- listing banner + recommended articles (CardListingBanner) ---------- */
+.listing-banner { width: 100%; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100%; overflow: hidden; margin-top: -5.0625rem; padding: 5rem 0; background: var(--color-light-blue); backdrop-filter: blur(4.735rem); }
+.listing-banner > .ho-container { width: 100%; }
+.listing-banner__glow { position: absolute; top: 30rem; right: -22rem; width: 70rem; height: 10rem; z-index: 0; transform: rotate(-165deg); filter: blur(4.375rem); opacity: .75; }
+.listing-banner__glow span { position: absolute; inset: 0; opacity: 0; transition: opacity .5s ease; }
+.listing-banner__glow span:nth-child(1) { background: linear-gradient(238deg, #f0481d 8.69%, #9f54e3 38.22%, #92b9f6 68.6%, #e2edff 99.55%); animation: listing-glow-1 3s ease-in-out infinite; }
+.listing-banner__glow span:nth-child(2) { background: linear-gradient(238deg, #e2edff .06%, #92b9f6 31.02%, #9f54e3 61.4%, #f0481d 90.93%); animation: listing-glow-2 3s ease-in-out infinite; }
+.listing-banner__glow span:nth-child(3) { background: linear-gradient(58deg, #e2edff .45%, #92b9f6 31.4%, #9f54e3 61.78%, #f0481d 91.31%); animation: listing-glow-3 3s ease-in-out infinite; }
+@keyframes listing-glow-1 { 0%, to { opacity: 1; } 33% { opacity: 0; } 66% { opacity: 1; } }
+@keyframes listing-glow-2 { 0%, to { opacity: 1; } 33% { opacity: 1; } 66% { opacity: 0; } }
+@keyframes listing-glow-3 { 0%, to { opacity: 1; } 33% { opacity: 0; } 66% { opacity: 1; } }
+.listing-banner__content { position: relative; z-index: 2; width: 100%; padding-top: 4rem; text-align: center; color: #fff; }
+.listing-banner__title { max-width: 52.875rem; margin: 0 auto; font-size: 2.5rem; font-weight: 500; line-height: 1.25; text-align: left; color: var(--dark-void); }
+.listing-banner__label { position: relative; width: 100%; margin-top: 3rem; text-align: left; font-family: var(--font-sometype-mono); font-size: 1rem; line-height: 1.5rem; font-weight: 400; }
+.listing-banner__grid { position: relative; display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.listing-banner__grid .blog-card__excerpt:empty { margin-bottom: 1rem; }
+@media (min-width: 768px) {
+  .listing-banner__glow { top: 30rem; bottom: 30%; right: -5rem; width: 130rem; height: 18rem; transform: rotate(-15deg); filter: blur(8.125rem); }
+  .listing-banner__title { font-size: 4.375rem; text-align: center; }
+  .listing-banner__label { margin-top: 72px; padding: 0 1.5rem; font-size: 1.5rem; line-height: 2rem; }
+  .listing-banner__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) { .listing-banner__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .listing-banner__glow span { animation: none; opacity: 1; } }
+
+/* search bar — authored but hidden on live (class "hidden"); kept hidden, styles from SearchBar module */
+.listing-search[hidden] { display: none; }
+.listing-search__row { display: flex; justify-content: center; margin-top: 1.5rem; }
+.listing-search__box { position: relative; width: 100%; max-width: 28rem; }
+.listing-search__field { position: relative; max-width: 50rem; padding: 2px; border-radius: 9999px; background: var(--poly-gradient); }
+.listing-search__stars { position: absolute; top: 1rem; left: 1.25rem; }
+.listing-search__field input { width: 100%; border: 0; border-radius: 9999px; background: #fff; padding: .75rem 3rem; font: inherit; font-size: 1rem; color: #000; outline: none; }
+.listing-search__go { position: absolute; right: .5rem; top: 50%; transform: translateY(-50%); border-radius: 9999px; background: #000; padding: .5rem; }
+.listing-search__go:hover { background: rgb(31 41 55); }
+@media (min-width: 768px) { .listing-search__row { margin-top: 3rem; } }

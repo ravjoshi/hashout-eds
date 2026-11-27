@@ -1,0 +1,975 @@
+{
+ "source": "http://localhost:3011/stardust/.work/archetype-landing/proto-sectioned.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-block",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "We understand enterprise complexity."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Then we deliver, AI-first."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Hashout helps enterprises modernize content, data, and customer journeys across the Adobe Experience Cloud, with specialist teams built for the work behind the transformation."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Talk to an Expert",
+     "href": "/lets-talk"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Explore AI Services",
+     "href": "/ai-engineering"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Hashout is now a Gold Partner in the Adobe Digital Experience Partner Program."
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "A.btn-primary",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ho-spacing",
+   "items": [],
+   "imgCount": 20,
+   "editableTexts": 0,
+   "repeats": [
+    {
+     "unitSelector": "DIV.logo-marquee__card",
+     "count": 20,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "capabilities",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Deep specialists. One connected practice."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Deep specialists. One connected practice."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Each capability is staffed and delivered by specialists, but engineered to work as one enterprise system."
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Content Experience"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Enterprise platforms built for speed, governance, and AI readiness."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "AEM Sites",
+     "href": "/adobe-expertise/aem-sites/"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "AEM Edge Delivery Services",
+     "href": "/adobe-expertise/aem-edge-delivery-services/"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "AEM Assets",
+     "href": "/adobe-expertise/aem-assets/"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Technical Documentation"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Product knowledge that is structured, searchable, and ready to scale."
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "AEM Guides",
+     "href": "/adobe-expertise/aem-guides/"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Data & Customer Journeys"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Customer data that is unified, connected, and ready to act on in real time."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "ADOBE EXPERIENCE PLATFORM",
+     "href": "/adobe-expertise/adobe-experience-platform/"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "REAL-TIME CDP",
+     "href": "/adobe-expertise/real-time-cdp/"
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "ADOBE ANALYTICS",
+     "href": "/adobe-expertise/adobe-analytics/"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "CUSTOMER JOURNEY ANALYTICS",
+     "href": "/adobe-expertise/cja/"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "ADOBE JOURNEY OPTIMIZER",
+     "href": "/adobe-expertise/adobe-journey-optimizer/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.capabilities__col",
+     "count": 2,
+     "unit": {
+      "headings": 2,
+      "ctas": 4,
+      "imgs": 0,
+      "textRuns": 8
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.capability-card",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 3,
+      "imgs": 0,
+      "textRuns": 5
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "showcase",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "HOW WE BUILD AI-First Engineering, By Design."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "AI embedded at every stage of the development lifecycle, grounded in each client's own standards, not generic output. Architecture, review, and accountability still sit with our engineers, including where we implement Adobe's own AI Agents in production."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "AI-Trained Engineering Team"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Every engineer at Hashout works with GitHub Copilot, agentic coding, MCP integrations, and prompt and context engineering, embedded into the day-to-day development lifecycle, not a side tool."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Design-to-Code with Figma MCP"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Figma MCP integration uses specific node IDs and design context to translate approved designs into pixel-accurate UI components, cutting interpretation and review cycles."
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Context-Aware AI Development"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "AI agents are grounded in each client's own developer guides, coding standards, and architecture patterns, so generated code follows existing conventions instead of generic patterns."
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "AI in Testing and Documentation"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "AI-assisted generation of unit tests, test scenarios, and technical documentation is built into delivery, complemented by automated quality and coverage validation, to improve consistency and reduce manual engineering effort."
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "AI-Trained Engineering Team"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Every engineer at Hashout works with GitHub Copilot, agentic coding, MCP integrations, and prompt and context engineering, embedded into the day-to-day development lifecycle, not a side tool."
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "Context-Aware AI Development"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "AI agents are grounded in each client's own developer guides, coding standards, and architecture patterns, so generated code follows existing conventions instead of generic patterns."
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "Design-to-Code with Figma MCP"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Figma MCP integration uses specific node IDs and design context to translate approved designs into pixel-accurate UI components, cutting interpretation and review cycles."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "AI in Testing and Documentation"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "AI-assisted generation of unit tests, test scenarios, and technical documentation is built into delivery, complemented by automated quality and coverage validation, to improve consistency and reduce manual engineering effort."
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 18,
+   "repeats": [
+    {
+     "unitSelector": "DIV.showcase__slide",
+     "count": 4,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.showcase__col",
+     "count": 2,
+     "unit": {
+      "headings": 2,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 4
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.showcase-card",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.showcase-card",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ho-container",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Real work. Real timelines. Visible outcomes."
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "Cloud Software Group"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "6-Week"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Enterprise Go-Live"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Four Cloud Software Group sites delivered on Adobe Edge Delivery Services in six weeks."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Explore More",
+     "href": "/lets-talk "
+    },
+    {
+     "role": "eyebrow",
+     "order": 6,
+     "text": "Swinburne University"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Open Day"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Reimagined for students"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "The Open Day student experience, orchestrated with Adobe Experience Platform and Adobe Journey Optimizer."
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Explore More",
+     "href": "/lets-talk"
+    },
+    {
+     "role": "eyebrow",
+     "order": 11,
+     "text": "Straumann"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "7 vs 3"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Engagement signals tracked vs. standard analytics"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "A custom event framework tracks video engagement, scrolling, and form completion, feeding a lead-scoring matrix in Microsoft Azure and Power BI."
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "Explore More",
+     "href": "/lets-talk"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.case-card",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 5
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ho-container",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "No Two Industries Get the Same Playbook."
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "High Tech",
+     "href": "/industries/high-tech"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Manufacturing",
+     "href": "/industries/manufacturing-sector/"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Healthcare & Life Sciences",
+     "href": "/industries/health/"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Higher Education",
+     "href": "/industries/higher-ed/"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Banking & Financial Services (BFSI)",
+     "href": "/industries/bfsi/"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Retail & E-Commerce",
+     "href": "/industries/retail-and-ecommerce/"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "A.icon-card",
+     "count": 6,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ho-spacing",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Built with enterprises across the globe"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "75+"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Adobe Certified Experts"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "200+"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Successful Implementations"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "100%"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Client Retention"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.stats__card",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ho-container",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Delivered with precision across sectors"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "94% faster page loads. 95+ Lighthouse scores. Zero downtime. 6-week enterprise go-live."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Web Experience"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "User-first, scalable websites with Adobe Experience Manager"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Commerce Experience"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Frictionless buying journeys powered by Adobe Commerce"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "B2B & B2C Campaigns"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Lead-gen, nurture, and engagement flows that convert"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Run and Operate"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "DevOps and managed services with zero guesswork"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Technical Documentation"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Precision-authored guides to power product adoption"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Personalization at Scale"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Execute high-velocity marketing, personalized at scale."
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 14,
+   "repeats": [
+    {
+     "unitSelector": "DIV.aos-init",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ho-container",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Your Adobe ecosystem has questions. Let's turn them into an action plan."
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Talk to an Expert",
+     "href": "/lets-talk"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Explore Adobe Expertise",
+     "href": "/adobe-expertise/aem-sites"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "ho-container",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "You’ve got questions."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We’ve got"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "answers—and"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "action plans."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "What services does Hashout provide for enterprises?"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "We help enterprises modernize their Adobe Experience Cloud ecosystems to deliver faster, smarter, and more personalized digital experiences. Our services span website development, content systems, campaign orchestration, personalization, e-commerce solutions, technical documentation, and managed operations."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Which industries does Hashout specialize in?"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "We work with organizations across a wide range of industries including Healthcare, BFSI, Higher Education, High-Tech, Manufacturing, and Retail & E-Commerce. Our teams understand the unique regulatory, operational, and user experience challenges in each sector, allowing us to deliver tailored digital solutions at scale."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "How does Hashout help enterprises accelerate digital transformation?"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "We partner closely with marketing and technology teams to simplify complex Adobe ecosystems, break down data silos, and build unified, personalized digital journeys. By streamlining operations and aligning business goals with execution, we help enterprises move from strategy to measurable outcomes faster."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Can Hashout support large-scale marketing and personalization initiatives?"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Yes. We work with enterprise teams to run high-frequency B2B and B2C campaigns, implement real-time personalization, and deliver seamless omnichannel journeys. Our approach is built to handle the scale, complexity, and compliance needs of large organizations."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "What career opportunities are available at Hashout?"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "We’re always looking for passionate engineers, strategists, and problem-solvers who want to work on cutting-edge Adobe platforms. Our teams operate in an environment that values trust, flexibility, and collaboration, with opportunities to grow across technology, strategy, design, and leadership roles."
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq__row",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "blog-rail",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Blogs"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "VIEW ALL BLOGS",
+     "href": "/insights/"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Demystifying AEM: Why Enterprises Need Structured Content, Not Just a CMS"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Most enterprise content challenges are not CMS problems. They are structure, scale, and governance problems. As organizations mature digitally, managing unstructured content alone becomes insufficient. This is where structured content, and specifically AEM Guides, becomes critical."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Business"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Technology"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "In the fast-evolving enterprise documentation landscape, Salesforce’s acquisition of Zoomin has raised important questions about the future of specialized documentation platforms. Zoomin’s technology, now part of Salesforce’s data ecosystem, focuses on unstructured data management to boost AI-driven customer experiences."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Technology"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "The \"Dual Audience\" Dilemma: Why Your Tech Stack Needs to Speak Two Languages"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Modern web architecture faces a paradox. To delight human customers, we build rich, dynamic Single Page Applications (SPAs) heavy with JavaScript. However, these same architectures often render content \"invisible\" to the AI agents that now drive discovery. For CTOs and CIOs, the challenge is not to rebuild the stack, but to implement an \"Edge-Based\" translation layer that serves both audiences effectively."
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "AI"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Technology"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "AEM Sites 2025: AI-Powered SEO, UX & Personalization"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "In today's digital landscape, the stakes for delivering exceptional and personalized customer experiences have never been higher. At the recent Adobe Summit 2025, Gagan Mand and Cedric Huesler from the Adobe AEM team revealed a pivotal insight: the traditional marketing funnel is no longer relevant! Generative AI (GenAI) has compressed decision-making timelines to mere seconds since 2023, with customers now expecting pre-curated, hyper-personalized experiences tailored to their intent."
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Business"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "7 Benefits of Adobe Experience Manager for the Healthcare Industry"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "We live in a digital age where every business needs a powerful content management solution to stand out from the competition and become a market leader. The healthcare industry is not an exception. Hospitals that provide an exceptional patient experience create a strong brand identity and win over patients."
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Technology"
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "Demystifying Adobe's Edge Delivery Services"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "In our fast-paced digital world, where attention spans are shorter than ever, delivering content quickly and efficiently is paramount. Whether you're running a high-traffic website, delivering content to a global audience, or enhancing user experiences, the demand for efficient content delivery has never been higher. That’s where Adobe's Edge Delivery Services come into play—a solution that not only enhances performance but also tailors the user experience to meet your unique needs."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Technology"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 13,
+   "repeats": [
+    {
+     "unitSelector": "DIV.aos-init",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 4
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "ho-container",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Let’s shape what’s next"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Let's"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Talk"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Drive lasting digital impact"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Explore"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Careers"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.aos-init",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "alert-strip",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Meet us at STC Summit"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Book Now",
+     "href": "/campaign/stc-india-summit-2026/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  }
+ ]
+}

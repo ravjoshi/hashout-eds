@@ -1,0 +1,1406 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-26T16:57:01.900Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://hashouttech.com",
+    "eds": "https://main--39f437f2--aemcoder.aem.page",
+    "edsHostOverride": "https://main--39f437f2--aemcoder.aem.page",
+    "only": [
+      "ai-engineering",
+      "adobe-expertise-aem-guides",
+      "aem-expertise-aem-real-time-cdp",
+      "adobe-expertise-adobe-experience-platform",
+      "adobe-expertise-cja",
+      "adobe-expertise-adobe-target",
+      "adobe-expertise-real-time-cdp",
+      "adobe-expertise-aem-edge-delivery-services",
+      "adobe-expertise-aem-assets",
+      "adobe-expertise-aem-forms",
+      "adobe-expertise-adobe-journey-optimizer",
+      "adobe-expertise-adobe-analytics"
+    ]
+  },
+  "totals": {
+    "pages": 12,
+    "pass": 0,
+    "pixelOnlyPass": 12,
+    "overridePass": 0,
+    "fail": 12,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 12,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 12,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "adobe-expertise-adobe-analytics",
+      "path": "/adobe-expertise/adobe-analytics/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.67,
+      "textPct": 1.56,
+      "heightDelta": 0,
+      "originH": 17650,
+      "edsH": 17650,
+      "alignedPct": 0.67,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 40,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 228,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.24%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-adobe-analytics",
+      "noiseFloor": 0.24,
+      "variableRows": 228,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-adobe-experience-platform",
+      "path": "/adobe-expertise/adobe-experience-platform/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.13,
+      "textPct": 14.22,
+      "heightDelta": -40,
+      "originH": 18383,
+      "edsH": 18423,
+      "alignedPct": 1.75,
+      "alignedUsed": true,
+      "totalShift": 40,
+      "steps": [
+        {
+          "y": 8047,
+          "shift": 40,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 184,
+      "offsetTolerance": 919,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 36,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 116,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.02%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-adobe-experience-platform",
+      "noiseFloor": 0.02,
+      "variableRows": 116,
+      "hint": null,
+      "hotBands": [
+        "11000-11500:19.1%",
+        "11500-12000:23.9%",
+        "12500-13000:17%",
+        "13500-14000:15.4%",
+        "16000-16500:20%",
+        "18000-18383:38.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-adobe-journey-optimizer",
+      "path": "/adobe-expertise/adobe-journey-optimizer/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.83,
+      "textPct": 14.34,
+      "heightDelta": -157,
+      "originH": 15737,
+      "edsH": 15894,
+      "alignedPct": 3.51,
+      "alignedUsed": true,
+      "totalShift": 159,
+      "steps": [
+        {
+          "y": 6426,
+          "shift": 156,
+          "cumulative": 156
+        },
+        {
+          "y": 8305,
+          "shift": 1,
+          "cumulative": 157
+        },
+        {
+          "y": 9717,
+          "shift": -1,
+          "cumulative": 156
+        },
+        {
+          "y": 10003,
+          "shift": 1,
+          "cumulative": 157
+        }
+      ],
+      "offsetBound": 157,
+      "offsetTolerance": 786,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 7 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (5 / 5 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback",
+        "offsets within the roster tolerance: 159px total, largest step 156px (strict bound 157px, tolerance 786px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 33,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 7,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 228,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.23%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-adobe-journey-optimizer",
+      "noiseFloor": 0.23,
+      "variableRows": 228,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:18.1%",
+        "6000-6500:24.2%",
+        "6500-7000:18.1%",
+        "11000-11500:32%",
+        "11500-12000:54.2%",
+        "12500-13000:29.8%",
+        "13000-13500:24.7%",
+        "15500-15737:87.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-adobe-target",
+      "path": "/adobe-expertise/adobe-target/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.03,
+      "textPct": 1.6,
+      "heightDelta": 0,
+      "originH": 16801,
+      "edsH": 16801,
+      "alignedPct": 1.03,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 35,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 288,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.35%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-adobe-target",
+      "noiseFloor": 0.35,
+      "variableRows": 288,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-aem-assets",
+      "path": "/adobe-expertise/aem-assets/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.14,
+      "textPct": 13.87,
+      "heightDelta": -19,
+      "originH": 17632,
+      "edsH": 17651,
+      "alignedPct": 0.94,
+      "alignedUsed": true,
+      "totalShift": 25,
+      "steps": [
+        {
+          "y": 8896,
+          "shift": 19,
+          "cumulative": 19
+        },
+        {
+          "y": 9693,
+          "shift": 1,
+          "cumulative": 20
+        },
+        {
+          "y": 9864,
+          "shift": -1,
+          "cumulative": 19
+        },
+        {
+          "y": 16047,
+          "shift": 1,
+          "cumulative": 20
+        },
+        {
+          "y": 16287,
+          "shift": -1,
+          "cumulative": 19
+        },
+        {
+          "y": 16891,
+          "shift": 1,
+          "cumulative": 20
+        },
+        {
+          "y": 17191,
+          "shift": -1,
+          "cumulative": 19
+        }
+      ],
+      "offsetBound": 176,
+      "offsetTolerance": 881,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 39,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 192,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.2%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-aem-assets",
+      "noiseFloor": 0.2,
+      "variableRows": 192,
+      "hint": null,
+      "hotBands": [
+        "11000-11500:15.6%",
+        "11500-12000:15.2%",
+        "17000-17500:15.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-aem-edge-delivery-services",
+      "path": "/adobe-expertise/aem-edge-delivery-services/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.17,
+      "textPct": 12.94,
+      "heightDelta": -40,
+      "originH": 24867,
+      "edsH": 24907,
+      "alignedPct": 1.12,
+      "alignedUsed": true,
+      "totalShift": 40,
+      "steps": [
+        {
+          "y": 7171,
+          "shift": 40,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 249,
+      "offsetTolerance": 1243,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 44,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 136,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.11%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-aem-edge-delivery-services",
+      "noiseFloor": 0.11,
+      "variableRows": 136,
+      "hint": null,
+      "hotBands": [
+        "6000-6500:20.5%",
+        "7500-8000:35.9%",
+        "8000-8500:21.9%",
+        "10500-11000:19.5%",
+        "11000-11500:28.1%",
+        "17500-18000:15.5%",
+        "20000-20500:15.4%",
+        "22500-23000:21.5%",
+        "24500-24867:40%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-aem-forms",
+      "path": "/adobe-expertise/aem-forms/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.91,
+      "textPct": 1.86,
+      "heightDelta": 0,
+      "originH": 16876,
+      "edsH": 16876,
+      "alignedPct": 0.9,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 15833,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 16136,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 169,
+      "offsetTolerance": 843,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 36,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 192,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.21%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-aem-forms",
+      "noiseFloor": 0.21,
+      "variableRows": 192,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-aem-guides",
+      "path": "/adobe-expertise/aem-guides/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.68,
+      "textPct": 11.61,
+      "heightDelta": 2,
+      "originH": 14333,
+      "edsH": 14331,
+      "alignedPct": 0.96,
+      "alignedUsed": true,
+      "totalShift": 24,
+      "steps": [
+        {
+          "y": 2435,
+          "shift": -9,
+          "cumulative": -9
+        },
+        {
+          "y": 3080,
+          "shift": 8,
+          "cumulative": -1
+        },
+        {
+          "y": 3155,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 6822,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 7775,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 11645,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 11866,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 12031,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 12272,
+          "shift": 1,
+          "cumulative": -2
+        }
+      ],
+      "offsetBound": 143,
+      "offsetTolerance": 716,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (0 / 0 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 24,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 136,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.11%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-aem-guides",
+      "noiseFloor": 0.11,
+      "variableRows": 136,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-cja",
+      "path": "/adobe-expertise/cja/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.63,
+      "textPct": 1.53,
+      "heightDelta": 0,
+      "originH": 17955,
+      "edsH": 17955,
+      "alignedPct": 0.63,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 41,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 136,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.1%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-cja",
+      "noiseFloor": 0.1,
+      "variableRows": 136,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "adobe-expertise-real-time-cdp",
+      "path": "/adobe-expertise/real-time-cdp/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.19,
+      "textPct": 14.32,
+      "heightDelta": -40,
+      "originH": 15973,
+      "edsH": 16013,
+      "alignedPct": 2.47,
+      "alignedUsed": true,
+      "totalShift": 118,
+      "steps": [
+        {
+          "y": 5252,
+          "shift": 40,
+          "cumulative": 40
+        },
+        {
+          "y": 8029,
+          "shift": -39,
+          "cumulative": 1
+        },
+        {
+          "y": 8288,
+          "shift": 39,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 160,
+      "offsetTolerance": 798,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 26,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 43,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 5,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 268,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.19%)",
+      "reference": "stardust/replica/gates/all-360/adobe-expertise-real-time-cdp",
+      "noiseFloor": 0.19,
+      "variableRows": 268,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:19.4%",
+        "9500-10000:28.2%",
+        "10000-10500:17.1%",
+        "12000-12500:15.8%",
+        "13500-14000:16.3%",
+        "15500-15973:31.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "aem-expertise-aem-real-time-cdp",
+      "path": "/aem-expertise/aem-real-time-cdp/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.06,
+      "textPct": 13.91,
+      "heightDelta": -40,
+      "originH": 13641,
+      "edsH": 13681,
+      "alignedPct": 2.43,
+      "alignedUsed": true,
+      "totalShift": 40,
+      "steps": [
+        {
+          "y": 5117,
+          "shift": 40,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 136,
+      "offsetTolerance": 682,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 7 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 27,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 7,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 136,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.2%)",
+      "reference": "stardust/replica/gates/all-360/aem-expertise-aem-real-time-cdp",
+      "noiseFloor": 0.2,
+      "variableRows": 136,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:17.4%",
+        "10000-10500:16.1%",
+        "11000-11500:17.8%",
+        "13000-13500:24%",
+        "13500-13641:24.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "ai-engineering",
+      "path": "/ai-engineering/",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.26,
+      "textPct": 12.46,
+      "heightDelta": -32,
+      "originH": 11069,
+      "edsH": 11101,
+      "alignedPct": 1.52,
+      "alignedUsed": true,
+      "totalShift": 36,
+      "steps": [
+        {
+          "y": 3332,
+          "shift": 22,
+          "cumulative": 22
+        },
+        {
+          "y": 5467,
+          "shift": 1,
+          "cumulative": 23
+        },
+        {
+          "y": 7287,
+          "shift": 9,
+          "cumulative": 32
+        },
+        {
+          "y": 7609,
+          "shift": 1,
+          "cumulative": 33
+        },
+        {
+          "y": 7777,
+          "shift": -1,
+          "cumulative": 32
+        },
+        {
+          "y": 10027,
+          "shift": 1,
+          "cumulative": 33
+        },
+        {
+          "y": 10327,
+          "shift": -1,
+          "cumulative": 32
+        }
+      ],
+      "offsetBound": 111,
+      "offsetTolerance": 553,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 7 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (0 / 0 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 25,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 7,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 136,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.09%)",
+      "reference": "stardust/replica/gates/all-360/ai-engineering",
+      "noiseFloor": 0.09,
+      "variableRows": 136,
+      "hint": null,
+      "hotBands": [
+        "6500-7000:15.5%",
+        "8000-8500:20%",
+        "8500-9000:30.8%",
+        "9000-9500:18.8%",
+        "10500-11000:23%",
+        "11000-11069:29.9%"
+      ],
+      "error": null
+    }
+  ]
+}

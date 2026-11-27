@@ -1,0 +1,30 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/industries-bfsi-360/diff-iter2.png",
+    "json": "stardust/replica/gates/industries-bfsi-360/pixel-iter2.json",
+    "pct": 0.02,
+    "alignedPct": 0.02,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 136,
+    "noiseFloor": 0.29,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-26T13:11:11.800Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "1612:136"
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-11-26T13:19:58.399Z"
+}

@@ -1,0 +1,77 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T20:40:14.238Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 29,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 7,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 4,
+   "findings": 39,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 123,
+   "controls": 49,
+   "total": 0
+  },
+  "groups": [],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 76,
+   "controls": 43,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 12,
+   "within": 43,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 5,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "[class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   "[class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   "[class*=FeatureGrid_featureGrid__card]=.feature-card — no visible unit on the origin side (11 / 11 DOM matches)",
+   "[class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (6 / 6 DOM matches)",
+   "[class*=InsightCards_insightCards__column]=.insights__col, .insights .insights-c — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "adobe-expertise-aem-guides",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "adobe-expertise-aem-sites",
+  "modules": [
+    "pg-hero",
+    "logo-marquee",
+    "feature-cards",
+    "feature-grid",
+    "insights",
+    "bonus",
+    "expert",
+    "docs"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "pg-hero",
+    "ho-spacing",
+    "program-foreign",
+    "ho-container",
+    "ho-spacing",
+    "ho-container",
+    "ho-container",
+    "ho-spacing",
+    "ho-container"
+  ],
+  "canonShas": {
+    "header": "8186eba8c9be",
+    "footer": "3ca125d4b79d",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "heading-level-verbatim",
+      "feature-grid": "intro heading is h1+h1",
+      "insights": "column heading is h1"
+    }
+  ],
+  "metadata": {
+    "title": "AEM Guides | Hashout",
+    "description": "Hashout implements AEM Guides for scalable DITA-based technical documentation, structured content, multichannel publishing and governed content operations.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "AEM Guides | Hashout",
+    "description": "Hashout implements AEM Guides for scalable DITA-based technical documentation, structured content, multichannel publishing and governed content operations.",
+    "url": "https://hashouttech.com/adobe-expertise/aem-guides/"
+  },
+  "migratedAt": "2026-11-26T15:52:04Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "a6f9f2ed0c6c",
+  "sourceProposedSha": "2630ee7b517d",
+  "fidelityTier": "sibling",
+  "archetypeSource": "adobe-expertise-aem-sites",
+  "archetypeSha": "1d5751bb2389",
+  "variants": [
+    "feature-grid--list feature-grid__row--3 insights--stacked"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "count-check.py capture main vs migrated main: equal role counts (h1=7 h2=8 h3=9 h4=2 p=21 li=5 img=34 a=5 button=5 input=1 words 724), identical word sequence, heading texts, link targets and image alt set; deviations: 1 structural (foreign sections carried verbatim)",
+    "content-fidelity": "gate-all published-origin content probe on main--39f437f2--aemcoder.aem.page: MISSING 0 HIDDEN 0 clipped 0 at 1440 and 360; encoder strings verbatim from the capture (count-check.py equal counts); block-roundtrip --ew 0 structural, 0 dead/duplicated"
+  },
+  "contentDeviations": [
+    {
+      "kind": "structural",
+      "source": "FeatureCards section (Adobe Platform Mastery)",
+      "target": "section.program-foreign[data-source-component=FeatureCards] -> feature-cards",
+      "reason": "section without archetype counterpart (component absent from the archetype); captured markup carried verbatim (strings, order, hrefs, alts), not re-authored; target: no gated block: NEW block (FeatureCards, large + small card titles, left/right cards) needed at the cluster step"
+    }
+  ],
+  "assetsBundled": 42,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/what-we-do/run-and-operate/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/e-commerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/personalisation-at-scale/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/tech-docs/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/b2b-b2c/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/health/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/retail-and-ecommerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/high-tech/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/manufacturing-industries/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/higher-ed/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/e-commerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/tech-docs/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/run-and-operate/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/personalisation-at-scale/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-we-do/b2b-b2c/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/higher-ed/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/high-tech/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/health/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/retail-and-ecommerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/manufacturing-industries/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/cookies/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "adobe-expertise/aem-guides/index.html",
+  "outputPathDefault": null,
+  "sidecar": "adobe-expertise/aem-guides/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,222 @@
+{
+  "live": "stardust/replica/motion/insights.json",
+  "build": "stardust/replica/motion/insights-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 17,
+  "counts": {
+    "behaviors": 29,
+    "parity": 5,
+    "missing": 15,
+    "extra": 2,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 2
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "[class*=TabsWithFilters_filterSection] button:nth-child(3) → .listing-filter:nth-child(3)",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [class*=TabsWithFilters_filterSection] button:nth-child(3) → .listing-filter:nth-child(3): dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=DocumentCards_card] → .doc-card",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=DocumentCards_card] → .doc-card: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=DocumentCards_card] [class*=Button_primaryCTAButton] → .doc-card .btn-primary",
+      "state": "parity",
+      "note": "self.transform; 300ms; paired by order",
+      "line": "motion hover [class*=DocumentCards_card] [class*=Button_primaryCTAButton] → .doc-card .btn-primary: parity (self.transform; 300ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=Button_multiColorCtaButton] → .btn-multicolor",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=Button_multiColorCtaButton] → .btn-multicolor: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "a.cardHoverGlowWrap → .listing-banner a.blog-card",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover a.cardHoverGlowWrap → .listing-banner a.blog-card: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=TabsWithFilters] button.text-gray-500 → .listing-tab:not(.is-active)",
+      "state": "advisory",
+      "note": "live probe not found; build changes self.color — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented",
+      "line": "motion hover [class*=TabsWithFilters] button.text-gray-500 → .listing-tab:not(.is-active): extra on build — advisory (live probe not found; build changes self.color — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=TabsWithFilters_filterSection] button.text-gray-600 → .listing-filter:not(.is-active)",
+      "state": "parity",
+      "note": "self.background; 200ms; paired by order",
+      "line": "motion hover [class*=TabsWithFilters_filterSection] button.text-gray-600 → .listing-filter:not(.is-active): parity (self.background; 200ms; paired by order)"
+    },
+    {
+      "cls": "entrance",
+      "name": "Button_glowLoopV1__8bW6O",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance Button_glowLoopV1__8bW6O: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "Button_glowLoopV2__lyjFO",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance Button_glowLoopV2__lyjFO: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "Button_glowLoopV3__I7imU",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance Button_glowLoopV3__I7imU: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV1",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV1: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV2",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV2: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV3",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV3: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "glow-loop-1",
+      "state": "extra",
+      "note": "fired on 4 element(s) on build, never on live",
+      "line": "motion entrance glow-loop-1: EXTRA on build (fired on 4 element(s) on build, never on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "glow-loop-2",
+      "state": "extra",
+      "note": "fired on 2 element(s) on build, never on live",
+      "line": "motion entrance glow-loop-2: EXTRA on build (fired on 2 element(s) on build, never on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "7 event(s) on live, 5 on build, 300ms",
+      "line": "motion transition background-color: parity (7 event(s) on live, 5 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 200ms",
+      "line": "motion transition color: parity (2 event(s) on live, 2 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 300ms",
+      "line": "motion transition transform: parity (2 event(s) on live, 2 on build, 300ms)"
+    },
+    {
+      "cls": "class",
+      "name": "Header_scrolled__gq__C",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class Header_scrolled__gq__C: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bg-white",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class bg-white: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hover:bg-gray-200",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hover:bg-gray-200: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lenis",
+      "state": "missing",
+      "note": "trigger class added 14× on live, never on build",
+      "line": "motion class lenis: MISSING on build (trigger class added 14× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lenis-scrolling",
+      "state": "missing",
+      "note": "trigger class added 14× on live, never on build",
+      "line": "motion class lenis-scrolling: MISSING on build (trigger class added 14× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "py-10",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class py-10: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "text-black",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class text-black: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "text-center",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class text-center: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "text-gray-600",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class text-gray-600: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-scrolled",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-scrolled: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

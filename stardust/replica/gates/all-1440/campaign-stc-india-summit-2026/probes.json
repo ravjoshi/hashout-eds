@@ -1,0 +1,73 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T19:11:53.331Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 4,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 10,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 2,
+   "findings": 16,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 88,
+   "controls": 14,
+   "total": 0
+  },
+  "groups": [],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 31,
+   "controls": 10,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 7,
+   "within": 11,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 1,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "a[class*=LeadershipPlatform_card]=.leader-card — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

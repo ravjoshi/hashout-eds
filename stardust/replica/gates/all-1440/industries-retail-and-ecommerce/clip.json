@@ -1,0 +1,67 @@
+{
+ "url": "https://main--39f437f2--aemcoder.aem.live/industries/retail-and-ecommerce",
+ "at": "2026-11-26T19:16:11.021Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 3,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 8,
+  "textNodes": 273,
+  "controls": 63,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "p",
+   "path": "div.blog-card-inner > div.blog-card-body > div.blog-card-excerpt > p",
+   "text": "in our fast-paced digital world, where attention spans are s",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.impact-slider",
+   "path": "div.rec-card-content > div.rec-card-main > div.rec-card-quote > p",
+   "text": "“we never felt like hashout was a vendor; we felt like they ",
+   "cutMin": 436,
+   "cutMax": 436
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.impact-slider",
+   "path": "div.rec-card-content > div.rec-card-cta > p.button-wrapper > a.button.primary",
+   "text": "let's talk",
+   "cutMin": 436,
+   "cutMax": 436
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 8,
+   "textNodes": 236,
+   "controls": 48,
+   "total": 0
+  }
+ }
+}

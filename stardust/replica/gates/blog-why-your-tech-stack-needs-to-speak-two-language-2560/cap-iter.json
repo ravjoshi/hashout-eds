@@ -1,0 +1,463 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-26T12:33:23.885Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+      "http://localhost:8791/blog-why-your-tech-stack-needs-to-speak-two-language-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "http://localhost:8791/blog-why-your-tech-stack-needs-to-speak-two-language-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > div > main",
+      "isBody": false,
+      "leaves": 41,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1152,
+        "via": "max-width",
+        "selector": "div.block-wrapper.w-full > div > div.BlogDetails_hero-banner___jWR1 > div",
+        "tier": 6,
+        "share": 0.12,
+        "section": 0,
+        "w1": 1152,
+        "maxWidth": "1152px"
+      },
+      {
+        "kind": "module",
+        "px": 1059,
+        "via": "fixed",
+        "selector": "div.BlogDetails_hero-banner___jWR1 > div > h1 > span",
+        "tier": 8,
+        "share": 0.02,
+        "section": 0,
+        "w1": 1059,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "max-width",
+        "selector": "div.block-wrapper.w-full > div > div > article",
+        "tier": 6,
+        "share": 0.88,
+        "section": 1,
+        "w1": 1170,
+        "maxWidth": "1170px"
+      },
+      {
+        "kind": "module",
+        "px": 382,
+        "via": "fixed",
+        "selector": "article > section > h3 > span",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 382,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 955,
+        "via": "fixed",
+        "selector": "article > section > p > strong",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 955,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 908,
+        "via": "fixed",
+        "selector": "article > section > blockquote > p",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 908,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 805,
+        "via": "fixed",
+        "selector": "article > section > h2 > span",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 805,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 952,
+        "via": "fixed",
+        "selector": "article > section > ul > li",
+        "tier": 9,
+        "share": 0.05,
+        "section": 1,
+        "w1": 952,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 952,
+        "via": "fixed",
+        "selector": "article > section > ul > li",
+        "tier": 9,
+        "share": 0.05,
+        "section": 1,
+        "w1": 952,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 954,
+        "via": "fixed",
+        "selector": "article > section > h2 > span",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 954,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 856,
+        "via": "fixed",
+        "selector": "article > section > p > strong",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 856,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 367,
+        "via": "fixed",
+        "selector": "article > section > p > a",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 367,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 796,
+        "via": "fixed",
+        "selector": "article > section > h2 > span",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 796,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 908,
+        "via": "fixed",
+        "selector": "article > section > blockquote > p",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 908,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 896,
+        "via": "fixed",
+        "selector": "article > section > h2 > span",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 896,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 377,
+        "via": "fixed",
+        "selector": "article > section > p > a",
+        "tier": 9,
+        "share": 0.02,
+        "section": 1,
+        "w1": 377,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.dynamic-page-content > div.block-wrapper.w-full > div > div.BlogDetails_hero-banner___jWR1",
+        "px": 1152,
+        "capSelector": "div.block-wrapper.w-full > div > div.BlogDetails_hero-banner___jWR1 > div"
+      },
+      {
+        "index": 1,
+        "selector": "div.dynamic-page-content > div.block-wrapper.w-full > div > div",
+        "px": 1170,
+        "capSelector": "div.block-wrapper.w-full > div > div > article"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1170,
+    "contentFrom": "module",
+    "maxCap": 1170,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 80
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 41,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1152,
+        "via": "max-width",
+        "selector": "body > main > div.blog-hero > div.blog-hero__content",
+        "tier": 2,
+        "share": 0.12,
+        "section": 0,
+        "w1": 1152,
+        "maxWidth": "1152px"
+      },
+      {
+        "kind": "module",
+        "px": 1059,
+        "via": "fixed",
+        "selector": "div.blog-hero > div.blog-hero__content > h1 > span",
+        "tier": 4,
+        "share": 0.02,
+        "section": 0,
+        "w1": 1059,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "max-width",
+        "selector": "body > main > article.blog-article",
+        "tier": 1,
+        "share": 0.88,
+        "section": 1,
+        "w1": 1170,
+        "maxWidth": "1170px"
+      },
+      {
+        "kind": "module",
+        "px": 382,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > h3 > span",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 382,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 955,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > p > strong",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 955,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 908,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > blockquote > p",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 908,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 805,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > h2 > span",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 805,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 952,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > ul > li",
+        "tier": 4,
+        "share": 0.05,
+        "section": 1,
+        "w1": 952,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 952,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > ul > li",
+        "tier": 4,
+        "share": 0.05,
+        "section": 1,
+        "w1": 952,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 954,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > h2 > span",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 954,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 856,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > p > strong",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 856,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 367,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > p > a",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 367,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 796,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > h2 > span",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 796,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 908,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > blockquote > p",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 908,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 896,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > h2 > span",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 896,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 377,
+        "via": "fixed",
+        "selector": "article.blog-article > section.blog-article__body > p > a",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 377,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > div.blog-hero",
+        "px": 1152,
+        "capSelector": "body > main > div.blog-hero > div.blog-hero__content"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > article.blog-article",
+        "px": 1170,
+        "capSelector": "body > main > article.blog-article"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1170,
+    "contentFrom": "module",
+    "maxCap": 1170,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 74
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1170px = build 1170px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "1152px = 1152px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "1170px = 1170px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/blog-why-your-tech-stack-needs-to-speak-two-language-2560/cap-iter.json"
+}

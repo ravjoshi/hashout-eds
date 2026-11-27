@@ -1,0 +1,22 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 81 text nodes — 9 headings, 0 eyebrows, 3 CTAs, 69 body; 26 img
+  build: 81 text nodes — 9 headings, 0 eyebrows, 3 CTAs, 69 body; 26 img
+  editable texts (outermost h*/p/ul/ol): source 59 / build 59
+  attributes (placeholder/aria-label/title): source 20 / build 20; icons: source 17 / build 17
+root "header"
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 2 img
+  build: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 0 / build 0
+root "footer"
+  source: 15 text nodes — 0 headings, 4 eyebrows, 3 CTAs, 8 body; 8 img
+  build: 15 text nodes — 0 headings, 4 eyebrows, 3 CTAs, 8 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 5
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 2 / build 2
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

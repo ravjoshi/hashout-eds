@@ -1,0 +1,17 @@
+{
+  "accepted": [
+    {
+      "probe": "chrome-parity",
+      "kind": "REGION STYLE",
+      "root": "header",
+      "reason": "index archetype, 2026-11-26: header turns white on scroll (live Header_scrolled when scrollY > 0; build .is-scrolled, same threshold). Verified identical on both sides with a scroll 0->3000->0 probe (transparent at rest, white when scrolled). chrome-parity reads the live header before Next.js hydration attaches the listener and the build after its listener ran, so the scrolled state differs only by instrument timing."
+    },
+    {
+      "probe": "chrome-parity",
+      "kind": "PAIR",
+      "root": "footer",
+      "text": "today, tomorrow, always",
+      "reason": "index archetype @360, 2026-11-26: footer title span box only \u2014 live reports the leading space hanging at the end of line 2 as part of the span (box 278x59 from y 14742), the build starts the span box on line 3 (251x30). The h1 (312x86, 3 lines), its strong and first span measure identically on both sides (measure.mjs --against); glyph positions are unchanged."
+    }
+  ]
+}

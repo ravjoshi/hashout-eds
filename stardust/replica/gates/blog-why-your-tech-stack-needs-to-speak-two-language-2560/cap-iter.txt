@@ -1,0 +1,12 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/
+  modules  2 sections: capped 1170 ×2 · full-bleed ×0
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body > div > main
+build  http://localhost:8791/blog-why-your-tech-stack-needs-to-speak-two-language-proposed.html
+  modules  2 sections: capped 1170 ×2 · full-bleed ×0
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body > main
+rows
+  ✓ content cap: live 1170px = build 1170px (±20, shared module cap)
+  ✓ module 1/2: 1152px = 1152px
+  ✓ module 2/2: 1170px = 1170px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/blog-why-your-tech-stack-needs-to-speak-two-language-2560/cap-iter.json)

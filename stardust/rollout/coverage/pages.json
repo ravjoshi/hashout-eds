@@ -1,0 +1,2653 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-26T14:58:44.267Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-26T22:33:31.900Z",
+  "pages": [
+    {
+      "slug": "about",
+      "path": "/about",
+      "title": "About Hashout | Adobe Digital Experience Partner",
+      "templateId": "about",
+      "source": {
+        "migratedHtml": "stardust/migrated/about/index.html",
+        "metaJson": "stardust/migrated/about/_meta.json",
+        "sourceHash": "sha256:e3f081fd684c622da4d14c4e2b02c04582cad780bb51995209cd4d8a15dec849",
+        "sourceUrl": "https://hashouttech.com/about/"
+      },
+      "blocks": [
+        "vb-hero",
+        "logo-marquee",
+        "ab-matrix",
+        "arch",
+        "leaders",
+        "map-loc",
+        "contact-cards"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/about",
+        "deployedAt": "2026-11-26T17:36:12.112Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.52,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-adobe-analytics",
+      "path": "/adobe-expertise/adobe-analytics/",
+      "title": "Adobe Analytics Implementation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a099550948d853653215ab2df50ffca7d58bc9bae42ffae98ca0a2aeeb4bbf95",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-analytics.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/adobe-analytics/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics",
+        "deployedAt": "2026-11-26T16:22:28.378Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.67,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 40,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-adobe-experience-platform",
+      "path": "/adobe-expertise/adobe-experience-platform/",
+      "title": "Adobe Experience Platform Implementation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:41756a4c51cab6deb95964391d3160bce4ea80a79090e99e5949b8a56e7815b3",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-experience-platform.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/adobe-experience-platform/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform",
+        "deployedAt": "2026-11-26T16:22:26.871Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.39,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 35,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-adobe-journey-optimizer",
+      "path": "/adobe-expertise/adobe-journey-optimizer/",
+      "title": "Adobe Journey Optimizer Implementation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:33e1f7eeb18d385077d070d414ff1628f47f81eac3fcc8029c64d5df1fdcfeb5",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-journey-optimizer.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/adobe-journey-optimizer/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer",
+        "deployedAt": "2026-11-26T16:22:28.207Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.89,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 7 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (5 / 5 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-adobe-target",
+      "path": "/adobe-expertise/adobe-target/",
+      "title": "Adobe Target Personalization & Experimentation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3ffc56d2ab0f700b7e312fec238025b89abbb8f0cf05c0d1f9d5dd6972bfe70e",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-target.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/adobe-target/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target",
+        "deployedAt": "2026-11-26T16:22:27.315Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.03,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 35,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-aem-assets",
+      "path": "/adobe-expertise/aem-assets/",
+      "title": "Enterprise AEM Assets Implementation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a16c2bb5e2a88a3894f47381773c0b735825bc43caa3577e4c42ab5ad256cf06",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-aem-assets.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/aem-assets/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets",
+        "deployedAt": "2026-11-26T16:22:27.813Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.14,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 39,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-aem-edge-delivery-services",
+      "path": "/adobe-expertise/aem-edge-delivery-services/",
+      "title": "AEM Edge Delivery Services (EDS) Implementation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:673d619b337f5ecd13ed57dd6817b0a07376aea671becf8b45c51480ce0f0d72",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-aem-edge-delivery-services.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services",
+        "deployedAt": "2026-11-26T16:22:27.686Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.84,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 40,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-aem-forms",
+      "path": "/adobe-expertise/aem-forms/",
+      "title": "Enterprise AEM Forms Implementation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d11eead6305fca4f22120293839de8421e90e15b51adf0522c0124ba1523f985",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-aem-forms.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/aem-forms/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms",
+        "deployedAt": "2026-11-26T16:22:28.006Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.91,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 36,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-aem-guides",
+      "path": "/adobe-expertise/aem-guides/",
+      "title": "AEM Guides | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:576547101663a634445e7b837559949ba99d745581bb799b5331b334163d2e64",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-aem-guides.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/aem-guides/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides",
+        "deployedAt": "2026-11-26T16:22:25.750Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.68,
+          "heightDelta": 2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 23,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (0 / 0 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-aem-sites",
+      "path": "/adobe-expertise/aem-sites",
+      "title": "Enterprise AEM Sites Implementation | Hashout",
+      "templateId": "adobe-expertise-aem-sites",
+      "source": {
+        "migratedHtml": "stardust/migrated/adobe-expertise/aem-sites/index.html",
+        "metaJson": "stardust/migrated/adobe-expertise/aem-sites/_meta.json",
+        "sourceHash": "sha256:86cb1a5b832f26804180d89c1344c6e888402845f3b025285b6c233347ca8226",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/aem-sites/"
+      },
+      "blocks": [
+        "pg-hero",
+        "logo-marquee",
+        "bonus",
+        "solutions",
+        "feature-grid",
+        "systems",
+        "impact",
+        "stats",
+        "insights",
+        "expert",
+        "docs"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites",
+        "deployedAt": "2026-11-26T15:42:41.132Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.7,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 34,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-cja",
+      "path": "/adobe-expertise/cja/",
+      "title": "Customer Journey Analytics Implementation | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9d7ece15afe714e84b029eae1d025d2c0e026ab40e794b28a1e668124798ca1d",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-cja.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/cja/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja",
+        "deployedAt": "2026-11-26T16:22:27.143Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.63,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 41,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "adobe-expertise-real-time-cdp",
+      "path": "/adobe-expertise/real-time-cdp/",
+      "title": "Adobe Real-Time CDP Implementation Partner | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:88ec13d72761bcd36c0e780d026e415736e317c160b415820322fe2ab21798a2",
+        "currentStatePath": "stardust/current/pages/adobe-expertise-real-time-cdp.json",
+        "sourceUrl": "https://hashouttech.com/adobe-expertise/real-time-cdp/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp",
+        "deployedAt": "2026-11-26T16:22:27.441Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.77,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 25,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 5 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "aem-expertise-aem-real-time-cdp",
+      "path": "/aem-expertise/aem-real-time-cdp/",
+      "title": "Adobe Real-Time CDP Implementation Partner | Hashout",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:92105884d2cc2803f2975a09d894f126a19cea1f0625dda712ebc42355714ef7",
+        "currentStatePath": "stardust/current/pages/aem-expertise-aem-real-time-cdp.json",
+        "sourceUrl": "https://hashouttech.com/aem-expertise/aem-real-time-cdp/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp",
+        "deployedAt": "2026-11-26T16:22:26.327Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.94,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 26,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 7 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (3 / 3 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "ai-engineering",
+      "path": "/ai-engineering/",
+      "title": "AI-First Engineering, By Design | Hashout Technologies",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ed01c8dc1553a93a1095072ee8a3a19cd002c6b419bfcc12a74ade5a4d799258",
+        "currentStatePath": "stardust/current/pages/ai-engineering.json",
+        "sourceUrl": "https://hashouttech.com/ai-engineering/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/ai-engineering",
+        "deployedAt": "2026-11-26T16:22:25.522Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.26,
+          "heightDelta": -32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 25,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 7 selector error(s): [class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card — no visible unit on the origin side (0 / 0 DOM matches); [class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+      "path": "/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry",
+      "title": "7 Benefits of Adobe Experience Manager for the Healthcare Industry",
+      "templateId": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/index.html",
+        "metaJson": "stardust/migrated/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/_meta.json",
+        "sourceHash": "sha256:a4fde2ccc86037e92ff70f6ea17810463ad257b665e5a46357e21f54808cdbfc",
+        "sourceUrl": "https://hashouttech.com/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "deployedAt": "2026-11-26T15:05:39.339Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.03,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+      "path": "/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison",
+      "title": "Adobe Experience Manager 6.5 vs WordPress - Feature Comparison",
+      "templateId": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/index.html",
+        "metaJson": "stardust/migrated/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/_meta.json",
+        "sourceHash": "sha256:da4669d170c8c43f6afef226a2525c8d87ad672fc77c84b097e36a9742855d3c",
+        "sourceUrl": "https://hashouttech.com/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "deployedAt": "2026-11-26T15:05:39.076Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-aem-as-a-cloud-service-overview",
+      "path": "/blog/AEM-As-a-Cloud-Service-Overview",
+      "title": "Adobe Experience Manager As a Cloud Service - Features and Benefits",
+      "templateId": "blog-aem-as-a-cloud-service-overview",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/AEM-As-a-Cloud-Service-Overview/index.html",
+        "metaJson": "stardust/migrated/blog/AEM-As-a-Cloud-Service-Overview/_meta.json",
+        "sourceHash": "sha256:7d1ed1c6bc2875c7ba7fa6e230e20d213f433b610dd940f12e30c5d7c62a6d48",
+        "sourceUrl": "https://hashouttech.com/blog/AEM-As-a-Cloud-Service-Overview/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/aem-as-a-cloud-service-overview",
+        "deployedAt": "2026-11-26T15:05:39.136Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+      "path": "/blog/AEM-sites-2025-AI-powered-seo-ux-personalization",
+      "title": "AEM Sites 2025: AI-Powered SEO, UX &amp; Personalization",
+      "templateId": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/index.html",
+        "metaJson": "stardust/migrated/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/_meta.json",
+        "sourceHash": "sha256:a482857d992556276b43be4e594855b7081d095f2238c1e26cd1759e6445fc46",
+        "sourceUrl": "https://hashouttech.com/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/aem-sites-2025-ai-powered-seo-ux-personalization",
+        "deployedAt": "2026-11-26T15:05:39.015Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.06,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-aep-licensing-guardrails-smart-architecture",
+      "path": "/blog/aep-licensing-guardrails-smart-architecture",
+      "title": "AEP Licensing Guardrails and Smart Architecture | Hashout",
+      "templateId": "blog-aep-licensing-guardrails-smart-architecture",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/aep-licensing-guardrails-smart-architecture/index.html",
+        "metaJson": "stardust/migrated/blog/aep-licensing-guardrails-smart-architecture/_meta.json",
+        "sourceHash": "sha256:1c10f3ec6a6255bb60c02d7d73bc28b24553795c3365fa3628360698962fc15f",
+        "sourceUrl": "https://hashouttech.com/blog/aep-licensing-guardrails-smart-architecture/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/aep-licensing-guardrails-smart-architecture",
+        "deployedAt": "2026-11-26T15:05:40.213Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-before-you-migrate-aem-guides",
+      "path": "/blog/before-you-migrate-aem-guides",
+      "title": "AEM Guides Migration: Before You Migrate | Hashout",
+      "templateId": "blog-before-you-migrate-aem-guides",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/before-you-migrate-aem-guides/index.html",
+        "metaJson": "stardust/migrated/blog/before-you-migrate-aem-guides/_meta.json",
+        "sourceHash": "sha256:2b91db74bd10cac056fb85a2be3b84e72d2256950497f0fe61ba04c01029334c",
+        "sourceUrl": "https://hashouttech.com/blog/before-you-migrate-aem-guides/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/before-you-migrate-aem-guides",
+        "deployedAt": "2026-11-26T15:05:39.956Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-beyond-the-chatbot",
+      "path": "/blog/beyond-the-chatbot",
+      "title": "Beyond the Chatbot: Preparing Your Infrastructure for the \"Agentic Economy\"",
+      "templateId": "blog-beyond-the-chatbot",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/beyond-the-chatbot/index.html",
+        "metaJson": "stardust/migrated/blog/beyond-the-chatbot/_meta.json",
+        "sourceHash": "sha256:e28f121a50a78427d100ac953627aea8955da43c7e7fd613364d5e16b2550a02",
+        "sourceUrl": "https://hashouttech.com/blog/beyond-the-chatbot/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/beyond-the-chatbot",
+        "deployedAt": "2026-11-26T15:05:39.682Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+      "path": "/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM",
+      "title": "Cloud enterprise CMS - Benefits of moving to AEM",
+      "templateId": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/index.html",
+        "metaJson": "stardust/migrated/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/_meta.json",
+        "sourceHash": "sha256:23990f4262d1bad9b4e867e84edfb47b416714895e0c768008bbb4b2e68188d2",
+        "sourceUrl": "https://hashouttech.com/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "deployedAt": "2026-11-26T15:05:39.197Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+      "path": "/blog/cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+      "title": "Cloud vs On-Premise AEM Guides: A Decision Framework for Enterprises",
+      "templateId": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/index.html",
+        "metaJson": "stardust/migrated/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/_meta.json",
+        "sourceHash": "sha256:9388b6847f0aac634bfcad7d245b75e1b79364eaa059fee71fb0d89c87fb2bce",
+        "sourceUrl": "https://hashouttech.com/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "deployedAt": "2026-11-26T15:05:39.827Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-demystifying-adobe-apos-s-edge-delivery-services",
+      "path": "/blog/demystifying-adobe-apos-s-edge-delivery-services",
+      "title": "Hashout Technologies | AI-First Adobe Solution Partner",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d071f09cefb1a3b47d32dfeff239325ec60d972d9fbae1ae1cedf289ec372b96",
+        "currentStatePath": "stardust/current/pages/blog-demystifying-adobe-apos-s-edge-delivery-services.json",
+        "sourceUrl": "https://hashouttech.com/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services",
+        "deployedAt": "2026-11-26T15:19:37.547Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.23,
+          "heightDelta": 10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 64,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+      "path": "/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS",
+      "title": "Demystifying AEM: Why Enterprises Need Structured Content, Not Just a CMS",
+      "templateId": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/index.html",
+        "metaJson": "stardust/migrated/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/_meta.json",
+        "sourceHash": "sha256:83f59f16b39a9554e28b86c8cc35f5fa01dfede973794d8654b35f11bc8cff77",
+        "sourceUrl": "https://hashouttech.com/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "deployedAt": "2026-11-26T15:05:39.751Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-dita-content-ai-assistants-llm-discovery",
+      "path": "/blog/dita-content-ai-assistants-llm-discovery",
+      "title": "DITA Content for AI Assistants and LLM Discovery | Hashout",
+      "templateId": "blog-dita-content-ai-assistants-llm-discovery",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/dita-content-ai-assistants-llm-discovery/index.html",
+        "metaJson": "stardust/migrated/blog/dita-content-ai-assistants-llm-discovery/_meta.json",
+        "sourceHash": "sha256:89236720d3dac901b5f1e5349a48e392c4d958137f292e871d44f9c0980f520c",
+        "sourceUrl": "https://hashouttech.com/blog/dita-content-ai-assistants-llm-discovery/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/dita-content-ai-assistants-llm-discovery",
+        "deployedAt": "2026-11-26T15:05:40.087Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-hashout-named-adobe-gold-partner",
+      "path": "/blog/hashout-named-adobe-gold-partner",
+      "title": "Hashout named an Adobe Gold Partner in the Adobe Digital Experience Partner Program",
+      "templateId": "blog-hashout-named-adobe-gold-partner",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/hashout-named-adobe-gold-partner/index.html",
+        "metaJson": "stardust/migrated/blog/hashout-named-adobe-gold-partner/_meta.json",
+        "sourceHash": "sha256:289cd18203dedc50c72ad898b2c06e86029001903d32bdca6215f4a2cded9f02",
+        "sourceUrl": "https://hashouttech.com/blog/hashout-named-adobe-gold-partner/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/hashout-named-adobe-gold-partner",
+        "deployedAt": "2026-11-26T15:05:40.021Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+      "path": "/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation",
+      "title": "How Mature Enterprises Operationalize AEM Guides for Scaled Documentation",
+      "templateId": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/index.html",
+        "metaJson": "stardust/migrated/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/_meta.json",
+        "sourceHash": "sha256:7871899b6a1e5ad3f16e02c7ca2138b58a4839548f1e5d5f20e96bf59cf11c74",
+        "sourceUrl": "https://hashouttech.com/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "deployedAt": "2026-11-26T15:05:39.889Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-jamstack-for-authorable-content-centric-sites",
+      "path": "/blog/JAMStack-for-Authorable-content-Centric-Sites",
+      "title": "JAMStack for Authorable content - Centric Sites",
+      "templateId": "blog-jamstack-for-authorable-content-centric-sites",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/JAMStack-for-Authorable-content-Centric-Sites/index.html",
+        "metaJson": "stardust/migrated/blog/JAMStack-for-Authorable-content-Centric-Sites/_meta.json",
+        "sourceHash": "sha256:769cc4e89c774662e064fd49b19433794c45362bb4275a31d8f1d0400e15e5bf",
+        "sourceUrl": "https://hashouttech.com/blog/JAMStack-for-Authorable-content-Centric-Sites/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/jamstack-for-authorable-content-centric-sites",
+        "deployedAt": "2026-11-26T15:05:39.261Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-lessons-from-customer-zero",
+      "path": "/blog/lessons-from-customer-zero",
+      "title": "Lessons from \"Customer Zero\": How Adobe Solved Its Own AI Visibility Problem",
+      "templateId": "blog-lessons-from-customer-zero",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/lessons-from-customer-zero/index.html",
+        "metaJson": "stardust/migrated/blog/lessons-from-customer-zero/_meta.json",
+        "sourceHash": "sha256:e2c3c62b5942579e45cc43b94424572c24e495b3770b18171940962e8f795025",
+        "sourceUrl": "https://hashouttech.com/blog/lessons-from-customer-zero/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/lessons-from-customer-zero",
+        "deployedAt": "2026-11-26T15:05:39.461Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-personalization-in-aem-guides",
+      "path": "/blog/personalization-in-aem-guides",
+      "title": "Personalization in AEM Guides: Two Approaches | Hashout",
+      "templateId": "blog-personalization-in-aem-guides",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/personalization-in-aem-guides/index.html",
+        "metaJson": "stardust/migrated/blog/personalization-in-aem-guides/_meta.json",
+        "sourceHash": "sha256:d309c44ca1ceff60f3f0e9e0da03e6067d9203c61c5b36a2d15ee8c7b50f1bd6",
+        "sourceUrl": "https://hashouttech.com/blog/personalization-in-aem-guides/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/personalization-in-aem-guides",
+        "deployedAt": "2026-11-26T15:05:40.150Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-the-30-seconds-audit",
+      "path": "/blog/the-30-seconds-audit",
+      "title": "The 30-Second Audit: How to See What AI Bots See (And Why It Might Scare You)",
+      "templateId": "blog-the-30-seconds-audit",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/the-30-seconds-audit/index.html",
+        "metaJson": "stardust/migrated/blog/the-30-seconds-audit/_meta.json",
+        "sourceHash": "sha256:f51ea4e82e97b96dc5742c83c720de78395ee8dfabac7b27caaf287fc3f6267b",
+        "sourceUrl": "https://hashouttech.com/blog/the-30-seconds-audit/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/the-30-seconds-audit",
+        "deployedAt": "2026-11-26T15:05:39.528Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-the-ten-blue-links-are-dead",
+      "path": "/blog/the-ten-blue-links-are-dead",
+      "title": "The \"Ten Blue Links\" Are Dead. Is Your Brand Ready for the Era of Answers?",
+      "templateId": "blog-the-ten-blue-links-are-dead",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/the-ten-blue-links-are-dead/index.html",
+        "metaJson": "stardust/migrated/blog/the-ten-blue-links-are-dead/_meta.json",
+        "sourceHash": "sha256:efefd160be31317547e8626732286b43c91794218aaace6f129354f847083c71",
+        "sourceUrl": "https://hashouttech.com/blog/the-ten-blue-links-are-dead/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/the-ten-blue-links-are-dead",
+        "deployedAt": "2026-11-26T15:05:39.605Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-what-zoomin-customers-need-to-know",
+      "path": "/blog/what-zoomin-customers-need-to-know",
+      "title": "What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites",
+      "templateId": "blog-what-zoomin-customers-need-to-know",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/what-zoomin-customers-need-to-know/index.html",
+        "metaJson": "stardust/migrated/blog/what-zoomin-customers-need-to-know/_meta.json",
+        "sourceHash": "sha256:6ce257e388cc9278c47b6359f653dde2f80770dea0a726f0a2c862071044e77e",
+        "sourceUrl": "https://hashouttech.com/blog/what-zoomin-customers-need-to-know/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/what-zoomin-customers-need-to-know",
+        "deployedAt": "2026-11-26T15:05:39.403Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "path": "/blog/why-your-tech-stack-needs-to-speak-two-language",
+      "title": "The \"Dual Audience\" Dilemma: Why Your Tech Stack Needs to Speak Two Languages",
+      "templateId": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/why-your-tech-stack-needs-to-speak-two-language/index.html",
+        "metaJson": "stardust/migrated/blog/why-your-tech-stack-needs-to-speak-two-language/_meta.json",
+        "sourceHash": "sha256:60014e0a9bba03a986b59f346486b16d4f4ea3d264d121f9c1444a0e08e2c511",
+        "sourceUrl": "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/"
+      },
+      "blocks": [
+        "blog-hero",
+        "blog-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/blog/why-your-tech-stack-needs-to-speak-two-language",
+        "deployedAt": "2026-11-26T14:51:38.946Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-lavacon-2026",
+      "path": "/campaign/lavacon-2026",
+      "title": "Meet Hashout at LavaCon 2026 | AEM Guides at Scale",
+      "templateId": "campaign-lavacon-2026",
+      "source": {
+        "migratedHtml": "stardust/migrated/campaign/lavacon-2026/index.html",
+        "metaJson": "stardust/migrated/campaign/lavacon-2026/_meta.json",
+        "sourceHash": "sha256:887ac86b482f4a2a649df5e8f9ba1bc834d88b2f918bf6425b340ef168f1e55f",
+        "sourceUrl": "https://hashouttech.com/campaign/lavacon-2026/"
+      },
+      "blocks": [
+        "camp-hero",
+        "services",
+        "text-block",
+        "leaders",
+        "testimonials",
+        "impact",
+        "feature-grid",
+        "contact-us"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026",
+        "deployedAt": "2026-11-26T17:28:36.315Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.42,
+          "heightDelta": -24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-stc-india-summit-2026",
+      "path": "/campaign/stc-india-summit-2026/",
+      "title": "Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aa86e7127839ee54d8067eb38cf9d55f6a27919512cb9cd5c196daee82c21dcc",
+        "currentStatePath": "stardust/current/pages/campaign-stc-india-summit-2026.json",
+        "sourceUrl": "https://hashouttech.com/campaign/stc-india-summit-2026/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026",
+        "deployedAt": "2026-11-26T17:42:51.661Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.31,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-webinar-pratheep-arun-raj",
+      "path": "/campaign/webinar-pratheep-arun-raj/",
+      "title": "Upcoming Webinar with Pratheep Arun Raj | Hashout",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ec9136509079f93926dfaaefc211fb1e3b21753ea63a492673dbbe00002509ab",
+        "currentStatePath": "stardust/current/pages/campaign-webinar-pratheep-arun-raj.json",
+        "sourceUrl": "https://hashouttech.com/campaign/webinar-pratheep-arun-raj/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj",
+        "deployedAt": "2026-11-26T17:42:51.594Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.58,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "careers",
+      "path": "/careers",
+      "title": "Careers at Hashout | Join Adobe Architects &amp; Innovators",
+      "templateId": "careers",
+      "source": {
+        "migratedHtml": "stardust/migrated/careers/index.html",
+        "metaJson": "stardust/migrated/careers/_meta.json",
+        "sourceHash": "sha256:5c17f80dd5bb84e8a36906cbc9e1a91c11a439124c29d128cfe8b9913a5af9a1",
+        "sourceUrl": "https://hashouttech.com/careers/"
+      },
+      "blocks": [
+        "car-hero",
+        "car-gallery",
+        "map-loc",
+        "contact-cards",
+        "team",
+        "culture",
+        "jobs",
+        "faq"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/careers",
+        "deployedAt": "2026-11-26T17:36:12.177Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.79,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "cookies",
+      "path": "/cookies/",
+      "title": "Cookie Policy | Hashout Technologies",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4bd14e1e46ddc113642287cec346847ddc231e8915247aa4a9a367df08d1ea4b",
+        "currentStatePath": "stardust/current/pages/cookies.json",
+        "sourceUrl": "https://hashouttech.com/cookies/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/cookies",
+        "deployedAt": "2026-11-26T17:12:20.024Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "how-we-do",
+      "path": "/how-we-do/",
+      "title": "How We Deliver Digital Success | Hashout Adobe Experts",
+      "templateId": "unique",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:31185476640f757f670c61a6cc262b4223d494bb4d3fe32bb83fb475983923b3",
+        "currentStatePath": "stardust/current/pages/how-we-do.json",
+        "sourceUrl": "https://hashouttech.com/how-we-do/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/how-we-do",
+        "deployedAt": "2026-11-26T17:53:45.805Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.69,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 2 selector error(s): [class*=WorkWithUs_engagementCard]=.work-card — no visible unit on the origin side (4 / 4 DOM matches); [class*=MethodologySection_methodologySection__]=.methodology-row — no visible unit on the origin side (5 / 5 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Hashout Technologies | AI-First Adobe Solution Partner",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:f3ae9d7e43ef184c37b6b588eab24f643e174823230f90d8e5f832e219afc434",
+        "sourceUrl": "https://hashouttech.com/"
+      },
+      "blocks": [
+        "hero",
+        "logo-marquee",
+        "capabilities",
+        "showcase",
+        "cases",
+        "industries",
+        "stats",
+        "services",
+        "text-cta",
+        "faq",
+        "blog-rail",
+        "cta-card",
+        "alert-strip"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/",
+        "deployedAt": "2026-11-26T15:15:55.400Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.24,
+          "heightDelta": 10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 64,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "industries",
+      "path": "/industries/",
+      "title": "Adobe Experience Solutions Across Industries | Hashout",
+      "templateId": "unique",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:51d51fb9128bb7987867130768c9318da17b6ba4275430e68ff65f82e32ea837",
+        "currentStatePath": "stardust/current/pages/industries.json",
+        "sourceUrl": "https://hashouttech.com/industries/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/industries",
+        "deployedAt": "2026-11-26T17:53:45.869Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.16,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 34,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 3 selector error(s): a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (6 / 6 DOM matches); .bg-section-background-light a.cardHoverGlowWrap=.blog-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "industries-bfsi",
+      "path": "/industries/bfsi",
+      "title": "BFSI Digital Experience Solutions | Hashout",
+      "templateId": "industries-bfsi",
+      "source": {
+        "migratedHtml": "stardust/migrated/industries/bfsi/index.html",
+        "metaJson": "stardust/migrated/industries/bfsi/_meta.json",
+        "sourceHash": "sha256:431c792b6a2038f2367d1e303cbe45aefb58b2ced9c30f24fa30b1100d39869c",
+        "sourceUrl": "https://hashouttech.com/industries/bfsi/"
+      },
+      "blocks": [
+        "ind-hero",
+        "ind-about",
+        "systems",
+        "stack",
+        "services",
+        "expert",
+        "impact",
+        "blog-rail",
+        "cta-card"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/industries/bfsi",
+        "deployedAt": "2026-11-26T16:04:00.098Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.22,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "industries-health",
+      "path": "/industries/health/",
+      "title": "Healthcare Digital Experience Solutions | Hashout",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:68d87c26505e1580342bc3d1797a703a139662c7e82900e2fd7998df7746b748",
+        "currentStatePath": "stardust/current/pages/industries-health.json",
+        "sourceUrl": "https://hashouttech.com/industries/health/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/industries/health",
+        "deployedAt": "2026-11-26T16:34:19.201Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.57,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 32,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 3 selector error(s): [class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (4 / 4 DOM matches); a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "industries-high-tech",
+      "path": "/industries/high-tech/",
+      "title": "High-Tech Digital Experience Solutions | Hashout",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d92f4c6ee94adc6653db773b9f50c9edd14003a75f291478613e54d1cf7b990c",
+        "currentStatePath": "stardust/current/pages/industries-high-tech.json",
+        "sourceUrl": "https://hashouttech.com/industries/high-tech/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/industries/high-tech",
+        "deployedAt": "2026-11-26T16:34:18.870Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.26,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 3 selector error(s): [class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (4 / 4 DOM matches); a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "industries-higher-ed",
+      "path": "/industries/higher-ed/",
+      "title": "Higher Education Digital Experience Solutions | Hashout",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aa219c0500417de3efcb8dcd81589bdfe562a7c6a7137ff8ae3152ac95a51e5f",
+        "currentStatePath": "stardust/current/pages/industries-higher-ed.json",
+        "sourceUrl": "https://hashouttech.com/industries/higher-ed/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/industries/higher-ed",
+        "deployedAt": "2026-11-26T16:34:19.102Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.15,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 3 selector error(s): [class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (4 / 4 DOM matches); a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "industries-manufacturing-industries",
+      "path": "/industries/manufacturing-industries/",
+      "title": "Manufacturing Digital Experience Solutions | Hashout",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3debf526cddc2a011e1d34ff789a2f5cf26e4c8245ebddd410e9bd0bf81e9afe",
+        "currentStatePath": "stardust/current/pages/industries-manufacturing-industries.json",
+        "sourceUrl": "https://hashouttech.com/industries/manufacturing-industries/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries",
+        "deployedAt": "2026-11-26T16:34:19.294Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.25,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 3 selector error(s): [class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (4 / 4 DOM matches); a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "industries-retail-and-ecommerce",
+      "path": "/industries/retail-and-ecommerce/",
+      "title": "Retail & E-Commerce Digital Experience Solutions | Hashout",
+      "templateId": "industry",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cf7ea0573b8aa1eca532d5ad68784e58ed452318a7eade75cbc19ac6f3db0672",
+        "currentStatePath": "stardust/current/pages/industries-retail-and-ecommerce.json",
+        "sourceUrl": "https://hashouttech.com/industries/retail-and-ecommerce/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce",
+        "deployedAt": "2026-11-26T16:34:18.975Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.27,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 3 selector error(s): [class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (4 / 4 DOM matches); a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "insights",
+      "path": "/insights",
+      "title": "Adobe Digital Experience Partner for Enterprises | Hashout",
+      "templateId": "insights",
+      "source": {
+        "migratedHtml": "stardust/migrated/insights/index.html",
+        "metaJson": "stardust/migrated/insights/_meta.json",
+        "sourceHash": "sha256:d9da5a98f3e3c3daa742b587e7fbd847767ceda6f4ded6e021568d5fde1e88c0",
+        "sourceUrl": "https://hashouttech.com/insights/"
+      },
+      "blocks": [
+        "listing-tabs",
+        "listing-banner"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/insights",
+        "deployedAt": "2026-11-26T16:16:53.748Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.08,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "lets-talk",
+      "path": "/lets-talk",
+      "title": "Contact Hashout | Global Adobe Experts Across US, India &amp; AU",
+      "templateId": "lets-talk",
+      "source": {
+        "migratedHtml": "stardust/migrated/lets-talk/index.html",
+        "metaJson": "stardust/migrated/lets-talk/_meta.json",
+        "sourceHash": "sha256:e35d03b99532227581c3ac77baa291af4971a6dd45c15d96f6d46df8228e5890",
+        "sourceUrl": "https://hashouttech.com/lets-talk/"
+      },
+      "blocks": [
+        "contact-us",
+        "team",
+        "map-loc",
+        "contact-cards",
+        "testimonials",
+        "cta-card"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/lets-talk",
+        "deployedAt": "2026-11-26T17:50:46.498Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.77,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 18,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "privacy",
+      "path": "/privacy/",
+      "title": "Privacy Policy | Hashout Technologies",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b8a67fcf7b9f7ecff25eef0b7d3befd2efc24368a9e516f536c32652be60c8fc",
+        "currentStatePath": "stardust/current/pages/privacy.json",
+        "sourceUrl": "https://hashouttech.com/privacy/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/privacy",
+        "deployedAt": "2026-11-26T17:12:19.961Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "terms",
+      "path": "/terms",
+      "title": "Terms of Service | Hashout Technologies",
+      "templateId": "terms",
+      "source": {
+        "migratedHtml": "stardust/migrated/terms/index.html",
+        "metaJson": "stardust/migrated/terms/_meta.json",
+        "sourceHash": "sha256:e6b77529a96cd608f7bba6e1b7dc298fab7c6cbcf596e5f6149c8754e8dc621f",
+        "sourceUrl": "https://hashouttech.com/terms/"
+      },
+      "blocks": [
+        "legal-page"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/terms",
+        "deployedAt": "2026-11-26T14:32:32.540Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "what-we-do",
+      "path": "/what-we-do/",
+      "title": "Web Experience Solutions with Adobe AEM | Hashout",
+      "templateId": "solution",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:86b698c184e137133fbeee750bcd6229a8f2bd0cd317704741eb518073fdda1f",
+        "currentStatePath": "stardust/current/pages/what-we-do.json",
+        "sourceUrl": "https://hashouttech.com/what-we-do/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/what-we-do",
+        "deployedAt": "2026-11-26T16:16:36.503Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.1,
+          "heightDelta": 34,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "what-we-do-b2b-b2c",
+      "path": "/what-we-do/b2b-b2c/",
+      "title": "B2B & B2C Campaign Solutions for Enterprises | Hashout",
+      "templateId": "solution",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1d3c3d587d8c3ceb1519f7eeed36e599382dcc05442d713aaa667a00a2b129ab",
+        "currentStatePath": "stardust/current/pages/what-we-do-b2b-b2c.json",
+        "sourceUrl": "https://hashouttech.com/what-we-do/b2b-b2c/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c",
+        "deployedAt": "2026-11-26T16:16:36.806Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.42,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "what-we-do-e-commerce",
+      "path": "/what-we-do/e-commerce/",
+      "title": "Commerce Experience Solutions with Adobe | Hashout",
+      "templateId": "solution",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:37323dd26fa6c69fcbb29cd97c3cedbe6e0d9526ea2f951be2e6bc7adf6acf16",
+        "currentStatePath": "stardust/current/pages/what-we-do-e-commerce.json",
+        "sourceUrl": "https://hashouttech.com/what-we-do/e-commerce/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce",
+        "deployedAt": "2026-11-26T16:16:36.576Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.39,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "what-we-do-personalisation-at-scale",
+      "path": "/what-we-do/personalisation-at-scale/",
+      "title": "Personalization at Scale & Omnichannel Journeys | Hashout",
+      "templateId": "solution",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:42825def50318d879235e70ee35d8e2a7ec3b2fa979a8d71e665701e24aa9ead",
+        "currentStatePath": "stardust/current/pages/what-we-do-personalisation-at-scale.json",
+        "sourceUrl": "https://hashouttech.com/what-we-do/personalisation-at-scale/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale",
+        "deployedAt": "2026-11-26T16:16:36.651Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.43,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "what-we-do-run-and-operate",
+      "path": "/what-we-do/run-and-operate/",
+      "title": "Run and Operate | Adobe Managed Services | Hashout",
+      "templateId": "solution",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:865b755569b682fa69e563a50dc12907979cc95ac41aeb6666666d2e6e71dcae",
+        "currentStatePath": "stardust/current/pages/what-we-do-run-and-operate.json",
+        "sourceUrl": "https://hashouttech.com/what-we-do/run-and-operate/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate",
+        "deployedAt": "2026-11-26T16:16:36.887Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.22,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "what-we-do-tech-docs",
+      "path": "/what-we-do/tech-docs/",
+      "title": "Enterprise Technical Documentation Solutions | Hashout",
+      "templateId": "solution",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:09a344c648b9f3766433d86dfa9eb48c570bafd9e1ebd91443b86c6ddb47538f",
+        "currentStatePath": "stardust/current/pages/what-we-do-tech-docs.json",
+        "sourceUrl": "https://hashouttech.com/what-we-do/tech-docs/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs",
+        "deployedAt": "2026-11-26T16:16:36.723Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.47,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    },
+    {
+      "slug": "what-we-do-web-experience",
+      "path": "/what-we-do/web-experience",
+      "title": "Web Experience Solutions with Adobe AEM | Hashout",
+      "templateId": "what-we-do-web-experience",
+      "source": {
+        "migratedHtml": "stardust/migrated/what-we-do/web-experience/index.html",
+        "metaJson": "stardust/migrated/what-we-do/web-experience/_meta.json",
+        "sourceHash": "sha256:50bf9ecc1c4ccf0fb2032e9ed23c8b85942e5700c9aea99258bb2dc4d38f8439",
+        "sourceUrl": "https://hashouttech.com/what-we-do/web-experience/"
+      },
+      "blocks": [
+        "sol-hero",
+        "quotes",
+        "solutions",
+        "expert",
+        "impact",
+        "work"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience",
+        "deployedAt": "2026-11-26T16:02:23.731Z",
+        "verifiedAt": "2026-11-26T22:33:31.900Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.35,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-26T22:09:59.758Z"
+        }
+      }
+    }
+  ]
+}

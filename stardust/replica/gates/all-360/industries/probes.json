@@ -1,0 +1,86 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T20:45:20.554Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 21,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 11,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 2,
+   "findings": 34,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 3,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 85,
+   "controls": 47,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "p",
+    "path": "div.blog-card-inner > div.blog-card-body > div.blog-card-excerpt > p",
+    "text": "with the world moving to cloud services, a cloud-based enter",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 40,
+   "controls": 36,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 3,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (6 / 6 DOM matches)",
+   ".bg-section-background-light a.cardHoverGlowWrap=.blog-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   "[class*=StrategySolutions_solutionCard]=.strategy-card — no visible unit on the origin side (6 / 6 DOM matches)"
+  ]
+ }
+}

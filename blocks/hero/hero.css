@@ -1,37 +1,363 @@
+/* hero — banner with feature cards (stardust/prototypes/index.css § hero) */
 .hero-container .hero-wrapper {
-  max-width: unset;
+  max-width: none;
   padding: 0;
 }
 
-.hero {
+.hero .hero-inner {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: clamp(50rem, 100vh, 71.25rem);
+  margin-top: -5.0625rem;
+  padding: 6rem 0 3rem;
+  overflow: hidden;
+  background: #fff;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
-}
-
-.hero picture {
+.hero .hero-bg {
   position: absolute;
-  z-index: -1;
   inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
+  z-index: 0;
+  pointer-events: none;
 }
 
-.hero img {
-  object-fit: cover;
+.hero .hero-bg > div {
+  position: absolute;
+  inset: 0;
+}
+
+.hero .hero-bg picture {
+  display: block;
   width: 100%;
   height: 100%;
 }
 
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+.hero .hero-bg img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: right bottom;
+}
+
+.hero .hero-bg-mobile ~ .hero-bg-desktop {
+  display: none;
+}
+
+.hero .hero-grid {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.hero .hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+  width: 100%;
+  text-align: left;
+}
+
+.hero .hero-title {
+  color: var(--color-secondary);
+  font-size: 3rem;
+  font-weight: 500;
+  line-height: 115%;
+  letter-spacing: -0.01em;
+}
+
+.hero .hero-title :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.hero .hero-title strong {
+  background: var(--title-gradient);
+  background-clip: text;
+  color: transparent;
+  font-weight: inherit;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero .hero-desc {
+  max-width: 34rem;
+  color: var(--color-secondary);
+  font-size: 1.125rem;
+  line-height: 150%;
+  letter-spacing: -0.02em;
+}
+
+.hero .hero-ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+}
+
+.hero .hero-ctas p {
+  width: 100%;
+  margin: 0;
+}
+
+.hero .hero-ctas a:any-link {
+  width: 100%;
+  padding: 1rem 1.5rem;
+}
+
+.hero .hero-ctas a.btn-primary-outline {
+  border: 0.0625rem solid #000;
+  background: transparent;
+}
+
+.hero .hero-ctas a.btn-primary-outline .btn-primary-label {
+  color: var(--dark-void);
+}
+
+.hero .hero-ctas a.btn-primary-outline:hover {
+  border-color: var(--dark-void);
+  background: var(--color-light-blue);
+}
+
+.hero .hero-stage {
+  position: relative;
+  width: 100%;
+  max-width: 31.25rem;
+}
+
+.hero .hero-swipe {
+  overflow: hidden;
+  border-radius: 2.25rem;
+  box-shadow: 0 0.25rem 1.25rem var(--color-card-shadow);
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+}
+
+.hero .hero-card {
+  display: none;
+  flex-direction: column;
+  min-height: 23.1875rem;
+  overflow: hidden;
+  border: 1px solid var(--color-card-border);
+  border-radius: 2.25rem;
+  background: #fff;
+  transition: transform 0.18s ease-out;
+}
+
+.hero .hero-card.is-active {
+  display: flex;
+}
+
+.hero .hero-media {
+  position: relative;
+  width: 100%;
+  padding: 1.5rem;
+  aspect-ratio: 16 / 9;
+  background: #f0481d1f;
+}
+
+.hero .hero-media picture {
+  position: absolute;
+  inset: 0;
+}
+
+.hero .hero-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero .hero-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+}
+
+.hero .hero-logo {
+  display: flex;
+}
+
+.hero .hero-logo img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  min-height: 1.75rem;
+  max-height: 2rem;
+  object-fit: contain;
+  object-position: left;
+}
+
+.hero .hero-text {
+  color: var(--color-secondary);
+  font-size: 1rem;
+  line-height: 150%;
+  letter-spacing: -0.02em;
+}
+
+.hero .hero-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.hero .hero-dots button {
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--color-card-border);
+  transition: background-color 0.3s;
+}
+
+.hero .hero-dots button.is-active {
+  background: var(--color-secondary);
+}
+
+.hero .hero-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, #000 25%, transparent);
+  transform: translateY(1rem);
+  cursor: pointer;
+}
+
+.hero .hero-play img {
+  position: static;
+  width: 1.5rem;
+  height: 1.625rem;
+  transform: translateX(1px);
+}
+
+@media (width >= 768px) {
+  .hero .hero-inner {
+    background: var(--color-light-blue);
+  }
+
+  .hero .hero-bg-mobile {
+    display: none;
+  }
+
+  .hero .hero-bg-mobile ~ .hero-bg-desktop {
+    display: block;
+  }
+
+  .hero .hero-bg-desktop img {
+    object-fit: contain;
+  }
+
+  .hero .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero .hero-title {
+    font-size: 2.25rem;
+    line-height: 110%;
+  }
+
+  .hero .hero-desc {
+    font-size: 1rem;
+    line-height: 1.5;
+    opacity: 0.75;
+  }
+
+  .hero .hero-ctas {
+    flex-direction: row;
+    align-items: center;
+    width: fit-content;
+  }
+
+  .hero .hero-ctas p {
+    width: auto;
+  }
+
+  .hero .hero-ctas a:any-link {
+    width: auto;
+  }
+
+  .hero .hero-card {
+    min-height: 34.375rem;
+  }
+
+  .hero .hero-media {
+    aspect-ratio: 4 / 3;
+  }
+
+  .hero .hero-logo img {
+    min-height: 2.5rem;
+    max-height: 50px;
+  }
+
+  .hero .hero-text {
+    font-size: 1.5rem;
+    line-height: 1.5;
+  }
+
+  .hero .hero-play {
+    width: 5rem;
+    height: 5rem;
+    transform: translateY(2rem);
+  }
+
+  .hero .hero-play img {
+    width: 1.875rem;
+    height: 2.0625rem;
+  }
+}
+
+@media (width >= 1200px) {
+  .hero .hero-grid {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .hero .hero-content {
+    flex: 1;
+    align-items: flex-start;
+    max-width: 58.625rem;
+    text-align: left;
+  }
+
+  .hero .hero-title {
+    font-size: 5rem;
+  }
+
+  .hero .hero-desc {
+    font-size: 1.5rem;
+  }
+
+  .hero .hero-stage {
+    flex: 1;
+  }
+
+  .hero .hero-card {
+    min-height: 36rem;
   }
 }

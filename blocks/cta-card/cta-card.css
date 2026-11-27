@@ -1,0 +1,194 @@
+/* cta-card — CTA cards (stardust/prototypes/canon.css § CTA cards + card hover glow) */
+.cta-card {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.cta-card .cta-card-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.cta-card .glow-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.cta-card .glow-card-glow {
+  position: absolute;
+  bottom: -1.6875rem;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 3.4375rem;
+  filter: blur(25px);
+  pointer-events: none;
+}
+
+.cta-card .glow-card-glow span {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  filter: blur(25px);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.cta-card .glow-card-glow span:nth-child(1) {
+  background: linear-gradient(93deg, var(--color-fiery) 18.43%, var(--color-lavender) 43.9%,
+    var(--color-electric-eel) 103.68%);
+}
+
+.cta-card .glow-card-glow span:nth-child(2) {
+  background: linear-gradient(93deg, var(--color-lavender) 20.87%, var(--color-fiery) 60%,
+    var(--color-electric-eel) 100%);
+  transition-delay: 80ms;
+}
+
+.cta-card .glow-card-glow span:nth-child(3) {
+  background: linear-gradient(93deg, var(--color-cotton-ball) 19.44%, var(--color-lavender) 50%,
+    var(--color-fiery) 100%);
+  transition-delay: 0.16s;
+}
+
+.cta-card .glow-card:hover .glow-card-glow span,
+.cta-card .glow-card:focus-within .glow-card-glow span {
+  opacity: 1;
+}
+
+.cta-card .cta-card-item {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100%;
+  padding: 0;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.cta-card .cta-card-body {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.25rem;
+  height: 100%;
+  max-height: 162px;
+  overflow: hidden;
+}
+
+.cta-card .cta-card-img,
+.cta-card .cta-card-img picture {
+  display: contents;
+}
+
+.cta-card .cta-card-img img {
+  position: absolute;
+  right: -2.5rem;
+  width: auto;
+  height: 195px;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
+
+.cta-card .cta-card-text {
+  padding: 1.5rem;
+}
+
+.cta-card .cta-card-kicker {
+  margin-top: 1rem;
+  color: #161616;
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.cta-card .cta-card-title {
+  color: var(--color-secondary);
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.cta-card .cta-card-title :is(h2, h3, h4) {
+  font: inherit;
+}
+
+.cta-card .cta-card-title strong {
+  display: inline-block;
+  width: 100%;
+  background: var(--glow-gradient);
+  background-clip: text;
+  color: transparent;
+  font-weight: inherit;
+  -webkit-text-fill-color: transparent;
+}
+
+.cta-card .cta-card-icon {
+  margin-top: auto;
+}
+
+.cta-card .cta-card-icon > div {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 0.25rem;
+}
+
+@media (width >= 768px) {
+  .cta-card {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .cta-card .cta-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cta-card .cta-card-kicker {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+}
+
+@media (width > 768px) {
+  .cta-card .cta-card-title strong {
+    display: inline;
+    width: auto;
+  }
+}
+
+@media (width >= 1024px) {
+  .cta-card .cta-card-item {
+    padding: 1.5rem;
+  }
+
+  .cta-card .cta-card-body {
+    flex-direction: row;
+    justify-content: normal;
+    max-height: 220px;
+  }
+
+  .cta-card .cta-card-img img {
+    position: static;
+    width: 142px;
+    height: 142px;
+  }
+
+  .cta-card .cta-card-text {
+    padding: 0;
+  }
+
+  .cta-card .cta-card-kicker {
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+
+  .cta-card .cta-card-icon > div {
+    right: 1rem;
+    bottom: -0.25rem;
+  }
+}

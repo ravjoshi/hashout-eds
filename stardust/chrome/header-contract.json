@@ -1,0 +1,1239 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://hashouttech.com/",
+ "at": "2026-11-26T11:59:22.515Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "360": {
+   "root": "body>div>header",
+   "controls": [
+    {
+     "name": "Home",
+     "key": "home",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div>header>div:nth-of-type(1)>a",
+     "href": "https://hashouttech.com/",
+     "expanded": null,
+     "rect": [
+      20,
+      17,
+      120,
+      26
+     ],
+     "actions": {}
+    },
+    {
+     "name": "MENU",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>div>header>button",
+     "expanded": "false",
+     "rect": [
+      253,
+      10,
+      87,
+      45
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "AI Engineering",
+          "href": "https://hashouttech.com/ai-engineering/"
+         },
+         {
+          "text": "Insights",
+          "href": "https://hashouttech.com/insights/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://hashouttech.com/careers/"
+         },
+         {
+          "text": "TALK TO AN EXPERT",
+          "href": "https://hashouttech.com/lets-talk"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "What We Do",
+         "Adobe Expertise",
+         "Industries",
+         "Company"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         65,
+         360,
+         515
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.Header_header__MwWvM"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-bottom",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-left",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-top",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-right",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        }
+       ],
+       "shot": "360-001-MENU-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "AI Engineering",
+          "href": "https://hashouttech.com/ai-engineering/"
+         },
+         {
+          "text": "Insights",
+          "href": "https://hashouttech.com/insights/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://hashouttech.com/careers/"
+         },
+         {
+          "text": "TALK TO AN EXPERT",
+          "href": "https://hashouttech.com/lets-talk"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "What We Do",
+         "Adobe Expertise",
+         "Industries",
+         "Company"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         65,
+         360,
+         515
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "outline-color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "button.Header_mobileMenuButton__7Op9u"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "button.Header_mobileMenuButton__7Op9u"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.Header_header__MwWvM"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-bottom",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-left",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-top",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-right",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.Header_nav____I21"
+        }
+       ],
+       "shot": "360-002-MENU-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "What We Do",
+       "key": "what we do",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(1)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        89,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [
+           {
+            "text": "Web Experience",
+            "href": "https://hashouttech.com/what-we-do/web-experience/"
+           },
+           {
+            "text": "Run and Operate",
+            "href": "https://hashouttech.com/what-we-do/run-and-operate/"
+           },
+           {
+            "text": "Commerce Experience",
+            "href": "https://hashouttech.com/what-we-do/e-commerce/"
+           },
+           {
+            "text": "Personalisation at Scale",
+            "href": "https://hashouttech.com/what-we-do/personalisation-at-scale/"
+           },
+           {
+            "text": "Technical Documentation AEM Guides",
+            "href": "https://hashouttech.com/what-we-do/tech-docs/"
+           },
+           {
+            "text": "B2B & B2C Campaign Adobe Campaign",
+            "href": "https://hashouttech.com/what-we-do/b2b-b2c/"
+           }
+          ],
+          "headings": [
+           "Web Experience",
+           "Run and Operate",
+           "Commerce Experience",
+           "Personalisation at Scale",
+           "Technical Documentation",
+           "B2B & B2C Campaign"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           162,
+           288,
+           282
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          }
+         ],
+         "shot": "360-003-What-We-Do-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [
+           {
+            "text": "Web Experience",
+            "href": "https://hashouttech.com/what-we-do/web-experience/"
+           },
+           {
+            "text": "Run and Operate",
+            "href": "https://hashouttech.com/what-we-do/run-and-operate/"
+           },
+           {
+            "text": "Commerce Experience",
+            "href": "https://hashouttech.com/what-we-do/e-commerce/"
+           },
+           {
+            "text": "Personalisation at Scale",
+            "href": "https://hashouttech.com/what-we-do/personalisation-at-scale/"
+           },
+           {
+            "text": "Technical Documentation AEM Guides",
+            "href": "https://hashouttech.com/what-we-do/tech-docs/"
+           },
+           {
+            "text": "B2B & B2C Campaign Adobe Campaign",
+            "href": "https://hashouttech.com/what-we-do/b2b-b2c/"
+           }
+          ],
+          "headings": [
+           "Web Experience",
+           "Run and Operate",
+           "Commerce Experience",
+           "Personalisation at Scale",
+           "Technical Documentation",
+           "B2B & B2C Campaign"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           162,
+           288,
+           282
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          }
+         ],
+         "shot": "360-004-What-We-Do-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Adobe Expertise",
+       "key": "adobe expertise",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        149,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "AEM Sites Deep, hands-on expertise in enterprise AEM Sites delivery",
+            "href": "https://hashouttech.com/adobe-expertise/aem-sites/"
+           },
+           {
+            "text": "AEM Edge Delivery Services (EDS) Some of the world's fastest websites, built on Adobe EDS",
+            "href": "https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/"
+           },
+           {
+            "text": "AEM Assets Governed, scalable asset management for enterprise teams",
+            "href": "https://hashouttech.com/adobe-expertise/aem-assets/"
+           },
+           {
+            "text": "AEM Forms Enterprise forms, built for compliance and scale",
+            "href": "https://hashouttech.com/adobe-expertise/aem-forms/"
+           }
+          ],
+          "headings": [
+           "Adobe Expertise",
+           "AEM Sites",
+           "AEM Edge Delivery Services (EDS)",
+           "AEM Assets",
+           "AEM Forms",
+           "AEM Guides (CCMS)"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           41,
+           238,
+           319,
+           606
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          }
+         ],
+         "shot": "360-005-Adobe-Expertise-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "AEM Sites Deep, hands-on expertise in enterprise AEM Sites delivery",
+            "href": "https://hashouttech.com/adobe-expertise/aem-sites/"
+           },
+           {
+            "text": "AEM Edge Delivery Services (EDS) Some of the world's fastest websites, built on Adobe EDS",
+            "href": "https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/"
+           },
+           {
+            "text": "AEM Assets Governed, scalable asset management for enterprise teams",
+            "href": "https://hashouttech.com/adobe-expertise/aem-assets/"
+           },
+           {
+            "text": "AEM Forms Enterprise forms, built for compliance and scale",
+            "href": "https://hashouttech.com/adobe-expertise/aem-forms/"
+           }
+          ],
+          "headings": [
+           "Adobe Expertise",
+           "AEM Sites",
+           "AEM Edge Delivery Services (EDS)",
+           "AEM Assets",
+           "AEM Forms",
+           "AEM Guides (CCMS)"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           41,
+           238,
+           319,
+           606
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          }
+         ],
+         "shot": "360-006-Adobe-Expertise-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "AEM Sites Deep, hands-on expertise in enterprise AEM Sites delivery",
+         "key": "aem sites deep handson expertise in enterprise aem sites delivery",
+         "role": "link",
+         "kind": "link",
+         "sel": "#primary-navigation>ul>li:nth-of-type(2)>div>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(1)",
+         "href": "https://hashouttech.com/adobe-expertise/aem-sites/",
+         "expanded": null,
+         "rect": [
+          41,
+          464,
+          278,
+          79
+         ],
+         "actions": {}
+        },
+        {
+         "name": "AEM Edge Delivery Services (EDS) Some of the world's fastest websites, built on ",
+         "key": "aem edge delivery services eds some of the worlds fastest websites built on",
+         "role": "link",
+         "kind": "link",
+         "sel": "#primary-navigation>ul>li:nth-of-type(2)>div>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(2)",
+         "href": "https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/",
+         "expanded": null,
+         "rect": [
+          41,
+          534,
+          278,
+          79
+         ],
+         "actions": {}
+        },
+        {
+         "name": "AEM Assets Governed, scalable asset management for enterprise teams",
+         "key": "aem assets governed scalable asset management for enterprise teams",
+         "role": "link",
+         "kind": "link",
+         "sel": "#primary-navigation>ul>li:nth-of-type(2)>div>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(3)",
+         "href": "https://hashouttech.com/adobe-expertise/aem-assets/",
+         "expanded": null,
+         "rect": [
+          41,
+          605,
+          278,
+          79
+         ],
+         "actions": {}
+        },
+        {
+         "name": "AEM Forms Enterprise forms, built for compliance and scale",
+         "key": "aem forms enterprise forms built for compliance and scale",
+         "role": "link",
+         "kind": "link",
+         "sel": "#primary-navigation>ul>li:nth-of-type(2)>div>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(4)",
+         "href": "https://hashouttech.com/adobe-expertise/aem-forms/",
+         "expanded": null,
+         "rect": [
+          41,
+          676,
+          278,
+          63
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Industries",
+       "key": "industries",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(4)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        269,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Banking and Financial Services",
+            "href": "https://hashouttech.com/industries/bfsi/"
+           },
+           {
+            "text": "Healthcare and Life Sciences",
+            "href": "https://hashouttech.com/industries/health/"
+           },
+           {
+            "text": "Retail and e-Commerce",
+            "href": "https://hashouttech.com/industries/retail-and-ecommerce/"
+           },
+           {
+            "text": "High-Tech",
+            "href": "https://hashouttech.com/industries/high-tech/"
+           },
+           {
+            "text": "Manufacturing Sector",
+            "href": "https://hashouttech.com/industries/manufacturing-industries/"
+           },
+           {
+            "text": "Higher Education",
+            "href": "https://hashouttech.com/industries/higher-ed/"
+           }
+          ],
+          "headings": [
+           "Industries",
+           "Banking and Financial Services",
+           "Healthcare and Life Sciences",
+           "Retail and e-Commerce",
+           "High-Tech",
+           "Manufacturing Sector",
+           "Higher Education"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           342,
+           323,
+           412
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          }
+         ],
+         "shot": "360-007-Industries-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Banking and Financial Services",
+            "href": "https://hashouttech.com/industries/bfsi/"
+           },
+           {
+            "text": "Healthcare and Life Sciences",
+            "href": "https://hashouttech.com/industries/health/"
+           },
+           {
+            "text": "Retail and e-Commerce",
+            "href": "https://hashouttech.com/industries/retail-and-ecommerce/"
+           },
+           {
+            "text": "High-Tech",
+            "href": "https://hashouttech.com/industries/high-tech/"
+           },
+           {
+            "text": "Manufacturing Sector",
+            "href": "https://hashouttech.com/industries/manufacturing-industries/"
+           },
+           {
+            "text": "Higher Education",
+            "href": "https://hashouttech.com/industries/higher-ed/"
+           }
+          ],
+          "headings": [
+           "Industries",
+           "Banking and Financial Services",
+           "Healthcare and Life Sciences",
+           "Retail and e-Commerce",
+           "High-Tech",
+           "Manufacturing Sector",
+           "Higher Education"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           342,
+           323,
+           412
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          }
+         ],
+         "shot": "360-008-Industries-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Company",
+       "key": "company",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(5)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        329,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "About",
+            "href": "https://hashouttech.com/about/"
+           },
+           {
+            "text": "How We Do",
+            "href": "https://hashouttech.com/how-we-do/"
+           },
+           {
+            "text": "Lets talk",
+            "href": "https://hashouttech.com/lets-talk/"
+           }
+          ],
+          "headings": [
+           "About",
+           "How We Do",
+           "Lets talk"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           402,
+           286,
+           180
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          }
+         ],
+         "shot": "360-009-Company-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "About",
+            "href": "https://hashouttech.com/about/"
+           },
+           {
+            "text": "How We Do",
+            "href": "https://hashouttech.com/how-we-do/"
+           },
+           {
+            "text": "Lets talk",
+            "href": "https://hashouttech.com/lets-talk/"
+           }
+          ],
+          "headings": [
+           "About",
+           "How We Do",
+           "Lets talk"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           402,
+           286,
+           180
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.Header_navItem__IEyuM"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "svg.Header_dropdownArrow__S_IL4"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "target": "button.w-2"
+          }
+         ],
+         "shot": "360-010-Company-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": []
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 986,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 718,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 10,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 10,
+   "truncated": null,
+   "loads": 1,
+   "requests": 89,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>div>header",
+   "controls": [
+    {
+     "name": "Home",
+     "key": "home",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div>header>div:nth-of-type(1)>a",
+     "href": "https://hashouttech.com/",
+     "expanded": null,
+     "rect": [
+      20,
+      20,
+      180,
+      26
+     ],
+     "actions": {}
+    },
+    {
+     "name": "What We Do",
+     "key": "what we do",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      296,
+      21,
+      114,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Adobe Expertise",
+     "key": "adobe expertise",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      442,
+      21,
+      138,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "AI Engineering",
+     "key": "ai engineering",
+     "role": "link",
+     "kind": "link",
+     "sel": "#primary-navigation>ul>li:nth-of-type(3)>a",
+     "href": "https://hashouttech.com/ai-engineering/",
+     "expanded": null,
+     "rect": [
+      612,
+      21,
+      103,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Industries",
+     "key": "industries",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(4)>button",
+     "expanded": "false",
+     "rect": [
+      747,
+      21,
+      91,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Company",
+     "key": "company",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(5)>button",
+     "expanded": "false",
+     "rect": [
+      870,
+      21,
+      92,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Insights",
+     "key": "insights",
+     "role": "link",
+     "kind": "link",
+     "sel": "#primary-navigation>ul>li:nth-of-type(6)>a",
+     "href": "https://hashouttech.com/insights/",
+     "expanded": null,
+     "rect": [
+      995,
+      21,
+      53,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#primary-navigation>ul>li:nth-of-type(7)>a",
+     "href": "https://hashouttech.com/careers/",
+     "expanded": null,
+     "rect": [
+      1080,
+      21,
+      54,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "TALK TO AN EXPERT",
+     "key": "talk to an expert",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div>header>div:nth-of-type(2)>a",
+     "href": "https://hashouttech.com/lets-talk",
+     "expanded": null,
+     "rect": [
+      1222,
+      11,
+      198,
+      43
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 986,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 718,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 10,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 92,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

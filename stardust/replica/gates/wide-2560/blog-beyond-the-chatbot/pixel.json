@@ -1,0 +1,177 @@
+{
+  "a": "stardust/replica/gates/wide-2560/blog-beyond-the-chatbot/origin.png",
+  "b": "stardust/replica/gates/wide-2560/blog-beyond-the-chatbot/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4061,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 71,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/blog-beyond-the-chatbot/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4061,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 71,
+    "compared": {
+      "width": 2560,
+      "height": 4061,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4061,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--39f437f2--aemcoder.aem.live/blog/beyond-the-chatbot",
+    "key": {
+      "v": 3,
+      "build": "https://main--39f437f2--aemcoder.aem.live/blog/beyond-the-chatbot",
+      "source": "https://hashouttech.com/blog/beyond-the-chatbot/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "40d2bd0d842706e9",
+      "reference": "77aad8ed61ae5f2c",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "3d50ec0fffe0fb97",
+      "instruments": "eb81d8f0db728617",
+      "page content": "1e6ac40c8ad029a1",
+      "shared code": "8ee78a359a0dab52",
+      "block blog-article": "91cc78748edec478",
+      "block blog-hero": "186fab6ece69f5e1"
+    },
+    "probes": {},
+    "at": "2026-11-26T21:27:04.434Z"
+  }
+}

@@ -1,0 +1,701 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-26T17:00:10.898Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://hashouttech.com",
+    "eds": "https://main--39f437f2--aemcoder.aem.page",
+    "edsHostOverride": "https://main--39f437f2--aemcoder.aem.page",
+    "only": [
+      "what-we-do",
+      "what-we-do-e-commerce",
+      "what-we-do-personalisation-at-scale",
+      "what-we-do-tech-docs",
+      "what-we-do-b2b-b2c",
+      "what-we-do-run-and-operate"
+    ]
+  },
+  "totals": {
+    "pages": 6,
+    "pass": 6,
+    "pixelOnlyPass": 6,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 6,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 6
+  },
+  "rows": [
+    {
+      "slug": "what-we-do",
+      "path": "/what-we-do/",
+      "template": "solution",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.03,
+      "textPct": 4.8,
+      "heightDelta": 34,
+      "originH": 8458,
+      "edsH": 8424,
+      "alignedPct": 2.95,
+      "alignedUsed": true,
+      "totalShift": 34,
+      "steps": [
+        {
+          "y": 6242,
+          "shift": -34,
+          "cumulative": -34
+        }
+      ],
+      "offsetBound": 85,
+      "offsetTolerance": 422,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 25,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/what-we-do",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:37.5%",
+        "8000-8424:32.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "what-we-do-b2b-b2c",
+      "path": "/what-we-do/b2b-b2c/",
+      "template": "solution",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.42,
+      "textPct": 1.41,
+      "heightDelta": 0,
+      "originH": 8526,
+      "edsH": 8526,
+      "alignedPct": 2.38,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 6791,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 7183,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 7784,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 8087,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 85,
+      "offsetTolerance": 426,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 26,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/what-we-do-b2b-b2c",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:37.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "what-we-do-e-commerce",
+      "path": "/what-we-do/e-commerce/",
+      "template": "solution",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.37,
+      "textPct": 1.79,
+      "heightDelta": 0,
+      "originH": 8646,
+      "edsH": 8646,
+      "alignedPct": 2.33,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 6911,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 7303,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 7904,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 8207,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 86,
+      "offsetTolerance": 432,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 26,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/what-we-do-e-commerce",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:37.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "what-we-do-personalisation-at-scale",
+      "path": "/what-we-do/personalisation-at-scale/",
+      "template": "solution",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.43,
+      "textPct": 1.73,
+      "heightDelta": 0,
+      "originH": 8505,
+      "edsH": 8505,
+      "alignedPct": 2.39,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 6770,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 7162,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 7763,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 8066,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 85,
+      "offsetTolerance": 425,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 27,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 56,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/all-360/what-we-do-personalisation-at-scale",
+      "noiseFloor": 0.01,
+      "variableRows": 56,
+      "hint": null,
+      "hotBands": [
+        "500-1000:37.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "what-we-do-run-and-operate",
+      "path": "/what-we-do/run-and-operate/",
+      "template": "solution",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.22,
+      "textPct": 3.98,
+      "heightDelta": 0,
+      "originH": 8787,
+      "edsH": 8787,
+      "alignedPct": 2.18,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 7052,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 7444,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 8045,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 8348,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 88,
+      "offsetTolerance": 439,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/what-we-do-run-and-operate",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:36%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "what-we-do-tech-docs",
+      "path": "/what-we-do/tech-docs/",
+      "template": "solution",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.4,
+      "textPct": 1.16,
+      "heightDelta": 0,
+      "originH": 8625,
+      "edsH": 8625,
+      "alignedPct": 2.36,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 6890,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 7282,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 7883,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 8186,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 86,
+      "offsetTolerance": 431,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 25,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/what-we-do-tech-docs",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:38%"
+      ],
+      "error": null
+    }
+  ]
+}

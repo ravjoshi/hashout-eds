@@ -1,0 +1,184 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 360px, tol 4px — https://hashouttech.com/adobe-expertise/aem-sites/ vs http://localhost:8791/adobe-expertise-aem-sites-proposed.html
+unit 1 of stat-card (required) [class*='MatrixCard_dataWithHighlightsCard']=.stats__card: origin 20,7676 320×118 vs served 20,7676 320×118 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "100+" | 33,25 89×40 | 33,25 89×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "aem talent pool" | 33,73 103×20 | 33,73 103×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of stat-card (required) [class*='MatrixCard_dataWithHighlightsCard']=.stats__card: origin 20,7817 320×118 vs served 20,7817 320×118 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "30+" | 33,25 70×40 | 33,25 70×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "enterprise clients" | 33,73 111×20 | 33,73 111×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of stat-card (required) [class*='MatrixCard_dataWithHighlightsCard']=.stats__card: origin 20,7959 320×118 vs served 20,7959 320×118 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "200+" | 33,25 96×40 | 33,25 96×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "successful implementations" | 33,73 175×20 | 33,73 175×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of solution-card (required) [class*=SolutionsSection_content] .grid > div > div=.solution-card: origin 45,2264 270×450 vs served 45,2264 270×450 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "solution logo" | 48,48 36×36 | 48,48 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "adobe platform mastery" | 48,108 141×50 | 48,108 141×50 | 0 | 0 | 0 | 0 | ✓ |
+| text "with over a decade of hands-on exper" | 48,182 174×220 | 48,182 174×220 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of solution-card (required) [class*=SolutionsSection_content] .grid > div > div=.solution-card: origin 45,2726 270×385 vs served 45,2726 270×385 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "solution logo" | 48,48 36×37 | 48,48 36×37 | 0 | 0 | 0 | 0 | ✓ |
+| text "built for marketing and engineering" | 48,109 166×50 | 48,109 166×50 | 0 | 0 | 0 | 0 | ✓ |
+| text "create reusable components, template" | 48,183 174×154 | 48,183 174×154 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of solution-card (required) [class*=SolutionsSection_content] .grid > div > div=.solution-card: origin 45,3123 270×427 vs served 45,3123 270×427 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "solution logo" | 48,48 36×32 | 48,48 36×32 | 0 | 0 | 0 | 0 | ✓ |
+| text "experience architecture expertise" | 48,104 110×75 | 48,104 110×75 | 0 | 0 | 0 | 0 | ✓ |
+| text "we bring deep, in-house expertise ac" | 48,203 174×176 | 48,203 174×176 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of feature-card (required) [class*=FeatureGrid_featureGrid__card]=.feature-card: origin 20,4100 320×237 vs served 20,4100 320×237 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "fastforward" | 35,35 36×36 | 35,35 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "architectural and security reviews t" | 35,103 251×100 | 35,103 251×100 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of feature-card (required) [class*=FeatureGrid_featureGrid__card]=.feature-card: origin 20,4355 320×212 vs served 20,4355 320×212 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "recycle" | 35,35 36×36 | 35,35 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "automation and root-cause fixes to e" | 35,103 251×75 | 35,103 251×75 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of feature-card (required) [class*=FeatureGrid_featureGrid__card]=.feature-card: origin 20,4586 320×237 vs served 20,4586 320×237 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "openailogo" | 35,35 36×36 | 35,35 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "continuous improvement: root-cause f" | 35,103 251×100 | 35,103 251×100 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of feature-card (required) [class*=FeatureGrid_featureGrid__card]=.feature-card: origin 20,4841 320×237 vs served 20,4841 320×237 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "listmagnifyingglass" | 35,35 36×36 | 35,35 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "built-in bandwidth for enhancements " | 35,103 251×100 | 35,103 251×100 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of feature-card (required) [class*=FeatureGrid_featureGrid__card]=.feature-card: origin 20,9339 320×187 vs served 20,9339 320×187 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "fastforward" | 35,35 36×36 | 35,35 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "run smarter. spend less. reinvest in" | 35,103 251×50 | 35,103 251×50 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of feature-card (required) [class*=FeatureGrid_featureGrid__card]=.feature-card: origin 20,9544 320×237 vs served 20,9544 320×237 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "hourglasshigh" | 35,35 36×36 | 35,35 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "flexible support, from extended busi" | 35,103 251×100 | 35,103 251×100 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 20,5414 252×182 vs served 20,5414 252×182 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "faster publishing cycles" | 25,61 202×60 | 25,61 202×60 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 88,5612 252×212 vs served 88,5612 252×212 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "reusable components across markets a" | 25,61 202×90 | 25,61 202×90 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 20,5840 252×212 vs served 20,5840 252×212 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "ai-ready and llm-ready platform foun" | 25,61 202×90 | 25,61 202×90 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 88,6068 252×242 vs served 88,6068 252×242 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "measurable experience performance an" | 25,61 202×120 | 25,61 202×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 20,6326 252×182 vs served 20,6326 252×182 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "scalable governance and workflows" | 25,61 202×60 | 25,61 202×60 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 20,6524 252×212 vs served 20,6524 252×212 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "integrations across cx, martech, and" | 25,61 202×90 | 25,61 202×90 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of insight-col (required) [class*=InsightCards_insightCards__column]=.insights__col: origin 53,8205 254×110 vs served 53,8205 254×110 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "is your aem platform making change h" | 0,0 254×86 | 0,0 254×86 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of insight-col (required) [class*=InsightCards_insightCards__column]=.insights__col: origin 53,8340 254×197 vs served 53,8340 254×197 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "can your aem sites operating model s" | 0,0 254×173 | 0,0 254×173 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of insight-col (required) [class*=InsightCards_insightCards__column]=.insights__col: origin 53,8561 254×168 vs served 53,8561 254×168 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "do business, marketing and technolog" | 0,0 254×144 | 0,0 254×144 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of doc-card (required) [class*=DocumentCards_card]=.doc-card: origin 20,11562 320×634 vs served 20,11562 320×634 → Δx 0 Δy 0 Δw 0 Δh 0; 9 elements: 9 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.DocumentCards_tag__tjIJG#1" | 33,37 94×40 | 33,37 94×40 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.DocumentCards_tag__tjIJG#2" | 135,37 115×40 | 135,37 115×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "business" | 49,47 62×20 | 49,47 62×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 151,47 83×20 | 151,47 83×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "2025-08-05 . 10 min read" | 33,93 227×36 | 33,93 227×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how motilal oswal cut page load time" | 33,169 252×260 | 33,169 252×260 | 0 | 0 | 0 | 0 | ✓ |
+| text "how aem helped a global brand transf" | 33,445 252×68 | 33,445 252×68 | 0 | 0 | 0 | 0 | ✓ |
+| button "download document" | 33,529 252×70 | 33,529 252×70 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 230,555 19×18 | 230,555 19×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of doc-card (required) [class*=DocumentCards_card]=.doc-card: origin 20,12244 320×848 vs served 20,12244 320×848 → Δx 0 Δy 0 Δw 0 Δh 0; 9 elements: 9 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.DocumentCards_tag__tjIJG#1" | 33,37 94×40 | 33,37 94×40 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.DocumentCards_tag__tjIJG#2" | 135,37 115×40 | 135,37 115×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "business" | 49,47 62×20 | 49,47 62×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 151,47 83×20 | 151,47 83×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "2025-07-10 . 10 min read" | 33,93 227×36 | 33,93 227×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how swinburne university boosted the" | 33,169 252×426 | 33,169 252×426 | 0 | 0 | 0 | 0 | ✓ |
+| text "how hashout helped swinburne univers" | 33,611 252×116 | 33,611 252×116 | 0 | 0 | 0 | 0 | ✓ |
+| button "download document" | 33,743 252×70 | 33,743 252×70 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 230,769 19×18 | 230,769 19×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of doc-card (required) [class*=DocumentCards_card]=.doc-card: origin 20,13141 320×741 vs served 20,13141 320×741 → Δx 0 Δy 0 Δw 0 Δh 0; 9 elements: 9 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.DocumentCards_tag__tjIJG#1" | 33,37 94×40 | 33,37 94×40 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.DocumentCards_tag__tjIJG#2" | 135,37 115×40 | 135,37 115×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "business" | 49,47 62×20 | 49,47 62×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 151,47 83×20 | 151,47 83×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "2024-12-12" | 33,93 113×36 | 33,93 113×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how citrix created a simple, scalabl" | 33,169 252×343 | 33,169 252×343 | 0 | 0 | 0 | 0 | ✓ |
+| text ""how hashout helped citrix create a " | 33,528 252×92 | 33,528 252×92 | 0 | 0 | 0 | 0 | ✓ |
+| button "download document" | 33,636 252×70 | 33,636 252×70 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 230,662 19×18 | 230,662 19×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of doc-card (required) [class*=DocumentCards_card]=.doc-card: origin 20,13930 320×700 vs served 20,13930 320×700 → Δx 0 Δy 0 Δw 0 Δh 0; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.DocumentCards_tag__tjIJG#1" | 33,37 94×40 | 33,37 94×40 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.DocumentCards_tag__tjIJG#2" | 135,37 115×40 | 135,37 115×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "business" | 49,47 62×20 | 49,47 62×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 151,47 83×20 | 151,47 83×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "2023-05-10 . 10 min read" | 33,93 227×36 | 33,93 227×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how straumann's digital marketing te" | 33,169 252×301 | 33,169 252×301 | 0 | 0 | 0 | 0 | ✓ |
+| button "download document" | 33,594 252×70 | 33,594 252×70 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 230,620 19×18 | 230,620 19×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 53,11599 94×40 vs served 53,11599 94×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "business" | 16,10 62×20 | 16,10 62×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 155,11599 115×40 vs served 155,11599 115×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "technology" | 16,10 83×20 | 16,10 83×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 53,12281 94×40 vs served 53,12281 94×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "business" | 16,10 62×20 | 16,10 62×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 155,12281 115×40 vs served 155,12281 115×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "technology" | 16,10 83×20 | 16,10 83×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 53,13178 94×40 vs served 53,13178 94×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "business" | 16,10 62×20 | 16,10 62×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 155,13178 115×40 vs served 155,13178 115×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "technology" | 16,10 83×20 | 16,10 83×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 7 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 53,13967 94×40 vs served 53,13967 94×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "business" | 16,10 62×20 | 16,10 62×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 8 of doc-tag (required) [class*=DocumentCards_tag__]=.doc-card__tag: origin 155,13967 115×40 vs served 155,13967 115×40 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "technology" | 16,10 83×20 | 16,10 83×20 | 0 | 0 | 0 | 0 | ✓ |
+Units: 33 compared; elements within 79, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/adobe-expertise-aem-sites-360/units-iter2.json

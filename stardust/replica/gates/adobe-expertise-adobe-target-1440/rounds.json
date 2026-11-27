@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-26T16-24-11-456Z",
+          "at": "2026-11-26T16:37:28.436Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-26T18-09-35-330Z",
+          "at": "2026-11-26T18:41:13.371Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T19-05-18-359Z",
+          "at": "2026-11-26T19:16:17.683Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units: origin cards AOS-hidden until scrolled (instrument limit); AOS-reveal unit-geometry on .aem.live off 0 hidden 0 missing 0 — stardust/replica/gates/all-1440/adobe-expertise-adobe-target/units-aos-reveal.json; overrides.json entry",
+          "at": "2026-11-26T19:05:12.681Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

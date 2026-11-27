@@ -1,0 +1,92 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+unit-geometry @ 1440px, tol 4px — https://hashouttech.com/campaign/lavacon-2026/ vs http://localhost:8791/campaign-lavacon-2026-proposed.html
+unit 1 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 135,1531 386×264 vs served 135,1531 386×264 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "you're evaluating a new ccms" | 24,42 338×36 | 24,42 338×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "architecture, dita, migration strate" | 24,86 338×120 | 24,86 338×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 527,1531 386×264 vs served 527,1531 386×264 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "you're moving from another ccms" | 24,24 338×72 | 24,24 338×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "you have years of content and need t" | 24,104 338×120 | 24,104 338×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 919,1531 386×264 vs served 919,1531 386×264 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "your documentation spans business un" | 24,24 338×72 | 24,24 338×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "different teams have different proce" | 24,104 338×120 | 24,104 338×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 135,1801 386×250 vs served 135,1801 386×250 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "you're already on aem guides" | 24,35 338×36 | 24,35 338×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "the platform is live, but adoption, " | 24,79 338×120 | 24,79 338×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 527,1801 386×250 vs served 527,1801 386×250 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "publishing is still a bottleneck" | 24,35 338×36 | 24,35 338×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "multiple products, brands, formats, " | 24,79 338×120 | 24,79 338×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 135,2999 366×466 vs served 135,2999 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "janine traktenbherg" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "director, enterprise sales (na)" | 21,399 261×54 | 21,399 261×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 537,2999 366×466 vs served 537,2999 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "raj adepu" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "aem guides practice leader" | 21,399 250×54 | 21,399 250×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 135,3793 366×466 vs served 135,3793 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "shankar krishnan" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "co-founder and ceo" | 21,399 188×54 | 21,399 188×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 537,3793 366×466 vs served 537,3793 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "millie mathew" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "vp, enterprise sales (na)" | 21,399 216×54 | 21,399 216×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 939,3793 366×466 vs served 939,3793 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "chella kumar" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "vp, growth & digital strategy" | 21,399 254×54 | 21,399 254×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of campaign-info-card (required) [class*=CampaignContactForm_infoCard]=.camp-info-card: origin 160,983 365×84 vs served 160,983 365×84 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "documentation standardization: aem g" | 24,24 317×36 | 24,24 317×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of campaign-info-card (required) [class*=CampaignContactForm_infoCard]=.camp-info-card: origin 537,983 365×84 vs served 537,983 365×84 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "marketing experience: aem edge deliv" | 24,24 317×36 | 24,24 317×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of campaign-info-card (required) [class*=CampaignContactForm_infoCard]=.camp-info-card: origin 915,983 365×84 vs served 915,983 365×84 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "ai-first execution: ai-assisted, hum" | 24,24 317×36 | 24,24 317×36 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of campaign-footer-row (required) [class*=CampaignFooter_cardRow]=.camp-footer__row: origin 840,7821 444×53 vs served 840,7821 444×53 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "stc india summit 2026" | 229,13 215×28 | 229,13 215×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "event" | 0,17 50×19 | 0,17 50×19 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of campaign-footer-row (required) [class*=CampaignFooter_cardRow]=.camp-footer__row: origin 840,7874 444×53 vs served 840,7874 444×53 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "4 - 5 december 2026" | 246,13 198×28 | 246,13 198×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "date" | 0,17 39×19 | 0,17 39×19 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of campaign-footer-row (required) [class*=CampaignFooter_cardRow]=.camp-footer__row: origin 840,7927 444×53 vs served 840,7927 444×53 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "the chancery pavilion, bengaluru" | 139,13 305×28 | 139,13 305×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "venue" | 0,17 52×19 | 0,17 52×19 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of campaign-footer-row (required) [class*=CampaignFooter_cardRow]=.camp-footer__row: origin 840,7980 444×53 vs served 840,7980 444×53 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "platinum" | 365,13 79×28 | 365,13 79×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "sponsorship tier" | 0,17 148×19 | 0,17 148×19 | 0 | 0 | 0 | 0 | ✓ |
+Units: 17 compared; elements within 36, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/campaign-lavacon-2026-1440/units-iter1.json

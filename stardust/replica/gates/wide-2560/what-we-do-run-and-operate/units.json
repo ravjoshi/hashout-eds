@@ -1,0 +1,58 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T22:02:26.161Z",
+  "tol": 4,
+  "n": 5,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/what-we-do/run-and-operate/",
+  "at": "2026-11-26T22:02:04.648Z",
+  "docH": 6570
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/what-we-do/run-and-operate",
+  "at": "2026-11-26T22:02:26.081Z",
+  "docH": 6570
+ },
+ "results": [
+  {
+   "sel": "[class*=SolutionsSection_content] .grid > div > div=.solution-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [],
+   "error": "no visible unit on the origin side (3 / 3 DOM matches)"
+  },
+  {
+   "sel": "[class*=QuotesSection_quoteWrapper] > div=.quote-card",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [],
+   "error": "no visible unit on the origin side (5 / 5 DOM matches)"
+  },
+  {
+   "sel": "[class*=WorkWithUs_engagementCard]=.work-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [],
+   "error": "no visible unit on the origin side (4 / 4 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 3,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,69 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 1440px, tol 4px — https://hashouttech.com/industries/bfsi/ vs http://localhost:8791/industries-bfsi-proposed.html
+unit 1 of industry-system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 135,2117 569×404 vs served 135,2117 569×404 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "linkbreak.svg" | 48,48 36×36 | 48,48 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fragmented customer journeys" | 48,108 473×48 | 48,108 473×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "disparate systems for banking, insur" | 48,180 473×128 | 48,180 473×128 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of industry-system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 736,2117 569×404 vs served 736,2117 569×404 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "usercircleminus.svg" | 48,48 36×36 | 48,48 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "legacy tech limits personalization" | 48,108 473×96 | 48,108 473×96 | 0 | 0 | 0 | 0 | ✓ |
+| text "outdated platforms and siloed data c" | 48,228 473×128 | 48,228 473×128 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of industry-system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 135,2553 569×372 vs served 135,2553 569×372 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "trenddown.svg" | 48,48 36×36 | 48,48 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "compliance slows progress" | 48,108 473×48 | 48,108 473×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "evolving regulatory mandates, from k" | 48,180 473×96 | 48,180 473×96 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of industry-system-card (required) [class*=TraditionalSystems_traditionalSystemCard]=.system-card: origin 736,2553 569×372 vs served 736,2553 569×372 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "hourglasslow.png" | 48,48 36×36 | 48,48 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| heading "operational risks and manual process" | 48,108 473×96 | 48,108 473×96 | 0 | 0 | 0 | 0 | ✓ |
+| text "heavy reliance on manual workflows a" | 48,228 473×96 | 48,228 473×96 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of industry-service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 135,6890 386×250 vs served 135,6890 386×250 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "run and operate" | 24,35 338×36 | 24,35 338×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "devops and managed services with zer" | 24,79 338×120 | 24,79 338×120 | 0 | 0 | 0 | 0 | ✓ |
+| image "run and operate" | 310,174 48×48 | 310,174 48×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of industry-service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 527,6890 386×250 vs served 527,6890 386×250 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "technical documentation" | 24,35 338×36 | 24,35 338×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "precision-authored guides to power p" | 24,79 338×120 | 24,79 338×120 | 0 | 0 | 0 | 0 | ✓ |
+| image "technical documentation" | 310,174 48×48 | 310,174 48×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of industry-service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 919,6890 386×250 vs served 919,6890 386×250 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "marketing automation" | 24,35 338×36 | 24,35 338×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "execute high-velocity marketing, per" | 24,79 338×120 | 24,79 338×120 | 0 | 0 | 0 | 0 | ✓ |
+| image "marketing automation" | 310,174 48×48 | 310,174 48×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of industry-blog-card (required) .bg-section-background-light a.cardHoverGlowWrap=.blog-card: origin 135,9394 382×501 vs served 135,9394 382×501 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "demystifying adobe's edge delivery s" | 20,20 342×192 | 20,20 342×192 | 0 | 0 | 0 | 0 | ✓ |
+| heading "demystifying adobe's edge delivery s" | 32,240 318×72 | 32,240 318×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "in our fast-paced digital world, whe" | 32,320 318×60 | 32,320 318×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 32,432 113×37 | 32,432 113×37 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of industry-blog-card (required) .bg-section-background-light a.cardHoverGlowWrap=.blog-card: origin 529,9394 382×501 vs served 529,9394 382×501 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "aem sites 2025: ai-powered seo, ux &" | 20,20 342×192 | 20,20 342×192 | 0 | 0 | 0 | 0 | ✓ |
+| heading "aem sites 2025: ai-powered seo, ux &" | 32,240 318×72 | 32,240 318×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "in today's digital landscape, the st" | 32,320 318×60 | 32,320 318×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "business" | 32,432 97×37 | 32,432 97×37 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of industry-blog-card (required) .bg-section-background-light a.cardHoverGlowWrap=.blog-card: origin 923,9394 382×501 vs served 923,9394 382×501 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "adobe experience manager 6.5 vs word" | 20,20 342×192 | 20,20 342×192 | 0 | 0 | 0 | 0 | ✓ |
+| heading "adobe experience manager 6.5 vs word" | 32,240 318×108 | 32,240 318×108 | 0 | 0 | 0 | 0 | ✓ |
+| text "for many years wordpress has been th" | 32,356 318×60 | 32,356 318×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 32,432 113×37 | 32,432 113×37 | 0 | 0 | 0 | 0 | ✓ |
+Units: 10 compared; elements within 33, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/industries-bfsi-1440/units-iter2.json

@@ -1,0 +1,1118 @@
+{
+  "archetypes": {
+    "index": {
+      "slug": "index",
+      "pageType": "landing",
+      "live": "https://hashouttech.com/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/index.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/index.js"
+      ],
+      "rounds": {
+        "360": 3,
+        "1440": 3,
+        "headerContract": 1
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.23%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "2 advisory FLUSH-LEFT (justified: mobile feature carousel rests with card 2 centred, as live; card 1 is scrolled off-left)",
+          "overflow": "ok",
+          "unitGeometry": "PASS 18/18",
+          "chromeParity": "pass, 2 accepted",
+          "headerContract": "PASS",
+          "verdict": "PASS (iter3 confirmation, exit 0)"
+        },
+        "1440": {
+          "pixel": "0.10%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 18/18",
+          "chromeParity": "pass, 1 accepted",
+          "headerContract": "PASS",
+          "verdict": "PASS (iter3, exit 0)"
+        },
+        "capProbe": "PASS at 2560 (0 of 14 rows failed)",
+        "chromeCrops": "header + footer bands 0.00% at 1440 and 360"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides, every instrument: source-spec, gate.sh, chrome-parity, cap-probe)",
+        "main": "main",
+        "consent": "none (no banner seen; built-in dismissal)",
+        "dismiss": "default (no extra selectors)",
+        "timerHold": "default 2000 ms (hero carousel shows card 2 on both sides)"
+      },
+      "residuals": [
+        "source-spec compare keeps 7 (1440) / 4 (360) off nodes, all autoplay phase: hero card (timer) and client-logo marquee (CSS animation) captured at a different phase by the spec run; gate pixel rounds are unaffected (reference noise floor 0.00%).",
+        "chrome-parity accepted: header backgroundColor (probe reads live before hydration attaches the scroll listener); footer title last-span box at 360 (hanging space fragment). Both in stardust/replica/accepted.json.",
+        "Lenis smooth scrolling (lenis / lenis-scrolling classes on <html>) observed on live, not implemented in the prototype: scroll-jacking library, a delivery decision."
+      ],
+      "captureState": [
+        {
+          "region": "hero feature cards",
+          "freeze": "timer hold (gate default)",
+          "restoreAtDelivery": "rotates every 10 s (setTimeout chain, P=1e4), pauses while the pointer is over the stage; 5 cards; card 5 is a video thumbnail with play button"
+        },
+        {
+          "region": "client logo marquee",
+          "freeze": "stitch-shot animation freeze",
+          "restoreAtDelivery": "marquee translateX(-50% - 1rem), 38.667 s at >=768 (2320 px, 60 px/s), 24 s below; pause on hover"
+        },
+        {
+          "region": "[data-aos] entrances",
+          "freeze": "aos-reveal preload forces end state on both sides",
+          "restoreAtDelivery": "AOS: duration 400, ease-out, once false, offset 100; 50 tagged elements with live delays/durations"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "AOS fade-up/fade-in entrances (aos-animate 160x)",
+          "header Header_scrolled at scrollY>0 (bg 300ms)",
+          "hero card auto-advance 10 s + dots bg 300ms",
+          "accordion open (max-height 300ms, opacity; icon plus->close)",
+          "slider card hover (flex-grow/border/opacity 400ms)",
+          "capability tag hover (arrow opacity 200ms)",
+          "service + CTA card hover glow loops (3s)",
+          "primary button hover translateY(-2px) 300ms + glow loops",
+          "TextCta secondary hover bg 200ms",
+          "icon card hover (logo poly gradient, icon invert) — confirmed by direct probe",
+          "Lenis smooth scroll",
+          "mobile drawer + 4 submenus (chrome-explore contract)"
+        ],
+        "implemented": [
+          "AOS state machine (canon.js) + AOS CSS (canon.css)",
+          "header scroll morph",
+          "hero carousel 10 s chain (index.js)",
+          "accordion toggle",
+          "slider card hover",
+          "capability tag hover",
+          "glow loops",
+          "button hover",
+          "TextCta hover",
+          "icon card hover",
+          "mobile drawer + submenus from <template>"
+        ],
+        "dead": [
+          "blog card hover",
+          "TextCta primary hover (filter rule present, no measured diff)",
+          "header nav link hover",
+          "slider card 2 hover sample (no diff sampled; CSS lifted)"
+        ],
+        "compare": "motion-compare: 16 parity, 15 missing (class/keyframe renames: Header_scrolled->is-scrolled, Accordion open->is-open, bg-secondary->is-active, Button_glowLoop*/videoBannerGradient*->glow-loop-*; lenis not implemented; auto-advance verified by direct probe at 10 s), 2 extra (renamed keyframes)"
+      },
+      "canon": "created: tokens, @font-face (Satoshi Variable 400/500/700 woff2, Sometype Mono 400/500/700 ttf), base, header (+submenus, drawer), footer, buttons, glow-card, logo marquee, stats, services cards, blog rail, CTA cards, accordion, AOS layer",
+      "at": "2026-11-26T12:23:20.378Z"
+    },
+    "blog-why-your-tech-stack-needs-to-speak-two-language": {
+      "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "pageType": "article",
+      "live": "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+      "prototype": "stardust/prototypes/blog-why-your-tech-stack-needs-to-speak-two-language-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/blog-why-your-tech-stack-needs-to-speak-two-language.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "rounds": {
+        "360": 1,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 4/4 (unit-geometry.mjs: blog-tag, blog-blockquote)",
+          "chromeParity": "pass, 2 accepted",
+          "verdict": "PASS (iter1 --full, exit 0)"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 4/4 (unit-geometry.mjs: blog-tag, blog-blockquote)",
+          "chromeParity": "pass, 1 accepted",
+          "verdict": "PASS (iter1 --full exit 0; iter2 post-motion pixel round 0.00%)"
+        },
+        "capProbe": "PASS at 2560 (0 of 3 rows failed)",
+        "chromeCrops": "whole-page pixel 0.00% at 1440 and 360 (header + footer bands included)"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides: source-spec, gate.sh, cap-probe, unit-geometry; not motion-observe)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default 2000 ms"
+      },
+      "residuals": [
+        "content-diff accepted (auto): avatar image renamed image_7f86ec9c43.jpeg -> image_7f86ec9c43-dfdb8667.jpeg (same image, 1.4 MB original; size it at delivery).",
+        "Hero min-height is viewport-relative (60vh <768, 100vh >=768) as on live; article card min-height 100vh.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index)."
+      ],
+      "captureState": [],
+      "motion": {
+        "observed": [
+          "header Header_scrolled at scrollY>0 (bg 300ms)",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "header scroll morph (canon.js is-scrolled)"
+        ],
+        "dead": [
+          "article link hover",
+          "hero tag hover",
+          "author avatar hover",
+          "no [data-aos] entrances on this template (body attrs only)"
+        ],
+        "compare": "motion-compare: 1 parity (background-color 300ms x5), 3 missing (Header_scrolled->is-scrolled rename; lenis, lenis-scrolling not implemented), 0 extra, 1 advisory (is-scrolled)"
+      },
+      "canon": "reused unchanged (header, footer, tokens, fonts, base); no canon edits. Article tokens (--color-light-text, --color-text-color, --color-fiery-glow, --color-gray-100, --color-black) declared in the archetype CSS; proposed for canon :root.",
+      "at": "2026-11-26T12:36:50.414Z"
+    },
+    "adobe-expertise-aem-sites": {
+      "slug": "adobe-expertise-aem-sites",
+      "pageType": "program",
+      "live": "https://hashouttech.com/adobe-expertise/aem-sites/",
+      "prototype": "stardust/prototypes/adobe-expertise-aem-sites-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/adobe-expertise-aem-sites.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/adobe-expertise-aem-sites.js"
+      ],
+      "rounds": {
+        "360": 2,
+        "1440": 3
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.01%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 33 units (79 elements)",
+          "chromeParity": "pass, 2 accepted (index acceptances)",
+          "verdict": "PASS (iter2 confirmation --full, exit 0)",
+          "mask": "rows 932-1048 self-varying on the live reference (logo marquee phase)"
+        },
+        "1440": {
+          "pixel": "0.36%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "1 advisory FLUSH-LEFT (justified: left carousel slide sits off-canvas at negative x, as live)",
+          "overflow": "ok",
+          "unitGeometry": "PASS 33 units (79 elements)",
+          "chromeParity": "pass, 1 accepted (index acceptance)",
+          "verdict": "PASS (iter3 confirmation --full, exit 0)"
+        },
+        "capProbe": "PASS at 2560 (0 of 14 rows failed)",
+        "chromeCrops": "header + footer bands 0.00% at 1440 and 360",
+        "sourceSpecCompare": "0 section height deltas, total offset 0px at both widths; remaining off/missing/extra nodes are logo-marquee phase only"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides, every instrument)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default 2000 ms (live holds 4 timers incl. 5000 ms; no visible autoplay)"
+      },
+      "residuals": [
+        "1440 iter1/iter2 non-pass verdicts were 2 missing aria-labels on carousel arrows (fixed) and a mis-declared doc-tag unit origin selector (instrument declaration, fixed in units.json); prototype pixels unchanged across rounds (0.36%).",
+        "source-spec compare keeps logo-marquee phase nodes off/missing/extra (CSS animation phase at spec time); gate captures unaffected.",
+        "Left/right impact carousel slides: live lazy-loads the side-slide photos (offscreen); prototype mirrors loading=lazy so the off-canvas cards size the same.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index)."
+      ],
+      "captureState": [
+        {
+          "region": "client logo marquee (gradient-backed variant)",
+          "freeze": "stitch-shot animation freeze; 360 reference masks rows 932-1048",
+          "restoreAtDelivery": "translateX(-50% - 1rem) loop, 34.8 s at >=768 (9 logos, 2088 px), 19.8 s below; pause on hover"
+        },
+        {
+          "region": "impact testimonial carousel",
+          "freeze": "static (no autoplay observed)",
+          "restoreAtDelivery": "arrows + dots rotate is-center/is-right/is-left (transition all .5s cubic-bezier(.25,.46,.45,.94)); side slides translateX(+-(100% + 3rem)) scale(.9) at >=1024 (live cascade: the >=1024 rule overrides the >=1280 one)"
+        },
+        {
+          "region": "[data-aos] entrances",
+          "freeze": "aos-reveal preload forces end state on both sides",
+          "restoreAtDelivery": "AOS duration 400 default; 600 on marquee, bonus bands, solutions; 200 on the problem-solution wrapper"
+        },
+        {
+          "region": "ambient loops",
+          "freeze": "stitch-shot animation freeze",
+          "restoreAtDelivery": "FeatureGrid background blob rotate 18 s linear infinite; TraditionalSystems radial glow pulse .8 s alternate (lifted from the module CSS; load-time loops are not recorded by motion-observe, same class as the index marquee)"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "AOS fade-up/fade-in entrances (aos-animate 128x; durations 200/400/600)",
+          "header Header_scrolled at scrollY>0",
+          "feature card hover (box-shadow 400ms; AOS transform wins over the hover lift, on live too)",
+          "carousel arrow hover scale(1.1)",
+          "hero secondary CTA hover translateY(-2px) + bg rgba(255,255,255,.1) + glow loops",
+          "carousel arrows/dots click rotate center/right/left + active dot (click probe: stardust/replica/motion/adobe-expertise-aem-sites-click.json)",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "AOS (canon.js) + duration 200 rule (page CSS)",
+          "header scroll morph (canon)",
+          "feature card hover",
+          "carousel arrow hover",
+          "hero secondary hover + glow loops (canon)",
+          "carousel arrows/dots rotation (adobe-expertise-aem-sites.js)"
+        ],
+        "dead": [
+          "system card hover (no diff)",
+          "document card hover (no diff)"
+        ],
+        "compare": "motion-compare: 7 parity, 6 missing (renames: Button_glowLoopV1-3 -> glow-loop-1/2, Header_scrolled -> is-scrolled; lenis/lenis-scrolling not implemented), 2 extra (renamed keyframes), 0 out of tolerance; build click probe fired is-center/is-right/is-left/is-active"
+      },
+      "canon": "unchanged (imported canon.css/canon.js as-is). New modules in adobe-expertise-aem-sites.css: pg-hero (HeroBanner V4), pg-marquee gradient variant, bonus (BonusSection), solutions (SolutionsSection cardsWithLogo), feature-grid, systems (TraditionalSystems), impact + rec-card (CarouselSlider/RecommendationCard), insights (InsightCards twoCol), expert (ExpertConnect), docs/doc-card (DocumentCards). Proposed canon additions: [data-aos-duration=\"200\"] rule; button trailing-arrow svg pattern.",
+      "at": "2026-11-26T12:53:49.951Z"
+    },
+    "what-we-do-web-experience": {
+      "slug": "what-we-do-web-experience",
+      "pageType": "solution",
+      "live": "https://hashouttech.com/what-we-do/web-experience/",
+      "prototype": "stardust/prototypes/what-we-do-web-experience-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/what-we-do-web-experience.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/what-we-do-web-experience.js"
+      ],
+      "rounds": {
+        "360": 2,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.10%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 12/12 (unit-geometry.mjs: solution-card, quote-card, work-card)",
+          "chromeParity": "pass, 2 accepted",
+          "verdict": "PASS (iter1 --full exit 0; iter2 post-motion pixel round 0.10%)"
+        },
+        "1440": {
+          "pixel": "0.11%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "1 advisory (flush-left text: off-screen left carousel card, same on live)",
+          "overflow": "ok",
+          "unitGeometry": "PASS 12/12 (unit-geometry.mjs: solution-card, quote-card, work-card)",
+          "chromeParity": "pass, 1 accepted",
+          "verdict": "PASS (iter1 --full exit 0; iter2 post-motion pixel round 0.11%)"
+        },
+        "capProbe": "PASS at 2560 (0 of 7 rows failed)",
+        "chromeCrops": "crop-compare header 0.00% and footer 0.00% at 1440 and 360"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides: source-spec, gate.sh, cap-probe, unit-geometry; not motion-observe)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default 2000 ms (live holds 4 timers incl. 5000 ms; carousel does not autoplay per motion-observe)"
+      },
+      "residuals": [
+        "Hero height viewport-relative clamp(50rem,100vh,71.25rem) as on live.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index).",
+        "Impact carousel lifted from the program archetype CSS (CarouselSlider+RecommendationCard) plus is-hidden state for a 4th item; source img width/height attributes preserved (quote icon 16x14, expert logo 80x60 are attribute-sized)."
+      ],
+      "captureState": [],
+      "motion": {
+        "observed": [
+          "AOS fade-up/fade-in entrances (delays 0-450, durations 200/400/600)",
+          "header Header_scrolled at scrollY>0 (bg 300ms)",
+          "impact carousel Previous/Next class-state rotation (center/right/left/hidden, 500ms) + dot width/opacity 300ms; no autoplay",
+          "quotes glow pulse (CSS infinite keyframes; visible in both captures)",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "AOS (canon.js) + delays 150/450 and duration 200 in archetype CSS",
+          "header scroll morph (canon.js is-scrolled)",
+          "carousel rotation + dots (what-we-do-web-experience.js)",
+          "quotes glow pulse keyframes (archetype CSS)"
+        ],
+        "dead": [
+          "hover on quote cards, service cards, work cards, CTA buttons, recommendation cards (no measured diff)"
+        ],
+        "compare": "motion-compare: 6 parity (aos-animate 53x, opacity/transform/background-color/width/z-index transitions), 11 missing = class renames (CarouselSlider_*, w-12/w-6/opacity-*, Header_scrolled) + lenis not implemented, 0 extra, 6 advisory renames"
+      },
+      "canon": "reused unchanged (header, footer, tokens, fonts, buttons, AOS); no canon edits. Proposed for canon: AOS delay 150/450 + duration 200 rules, .ho-spacing--large, .ho-container--large, :root --container-width/--color-border-grey/--color-white/--color-fiery-glow; impact carousel module shared with adobe-expertise-aem-sites.",
+      "at": "2026-11-26T12:56:28.509Z"
+    },
+    "campaign-lavacon-2026": {
+      "slug": "campaign-lavacon-2026",
+      "pageType": "campaign",
+      "live": "https://hashouttech.com/campaign/lavacon-2026/",
+      "prototype": "stardust/prototypes/campaign-lavacon-2026-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/campaign-lavacon-2026.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/campaign-lavacon-2026.js"
+      ],
+      "rounds": {
+        "360": 2,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 17 (service-card, leader-card, campaign-info-card, campaign-footer-row)",
+          "chromeParity": "pass, 1 accepted, 1 advisory (region offset in probe only; pixel Δh 0)",
+          "verdict": "PASS (iter1 --full 1.36%: speaker photo broken — Strapi serves an SVG under .jpeg; iter2 --full confirmation 0.00%)"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "1 advisory (flush-left text: off-screen left carousel card, same on live)",
+          "overflow": "ok",
+          "unitGeometry": "PASS 17",
+          "chromeParity": "pass, 1 accepted",
+          "verdict": "PASS (iter1 --full 0.56%; iter2 --full confirmation 0.00%)"
+        },
+        "capProbe": "PASS at 2560 (0 of 10 rows failed)",
+        "chromeCrops": "crop-compare campaign header 0.00% and campaign footer 0.00% at 1440 and 360"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides: source-spec, gate.sh, cap-probe; not motion-observe)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default 2000 ms (live holds 3 timers: 2000/5000/86400000 ms; the 100 ms testimonial interval is not held; reference masks rows 7412-7448 @360 as self-varying)"
+      },
+      "residuals": [
+        "Campaign chrome (Campaigneader + CampaignFooter) differs from the site chrome: authored in the archetype CSS, not canon.",
+        "Speaker photo Image_1_04b7a4238e is an SVG served by Strapi under a .jpeg name; prototype stores it as Image_1_04b7a4238e.svg.",
+        "Testimonial auto-advance (4 s, 100 ms progress ticks) is phase-dependent between captures; at 360 the active card height varies (Beth 9 lines vs Jordan 10).",
+        "Forms are interim tier (D-01/D-02, A-2): markup + look + listbox selects, submit prevented, no backend.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index)."
+      ],
+      "captureState": [],
+      "motion": {
+        "observed": [
+          "AOS fade-up/fade-in entrances (delays 0-700, durations 400/600)",
+          "campaign header Campaigneader_scrolled at scrollY>0 (bg/border 300ms)",
+          "impact carousel Previous/Next class rotation (center/right/left) + dots",
+          "booking-form listbox select opens (CampaignForm_open, chevron rotate-180)",
+          "testimonial auto-advance every 4 s with progress bar (setInterval 100 ms, +2.5%)",
+          "service-card glow layers (videoBannerGradientV1-3) and CTA glow loop + translateY(-2px) hover",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "AOS (canon.js) + delays 50/700 in archetype CSS",
+          "campaign header is-scrolled (campaign-lavacon-2026.js)",
+          "carousel rotation + dots",
+          "listbox selects with authored options",
+          "testimonial autoplay 4 s + progress bar",
+          "glow-card / btn-primary hovers (canon)"
+        ],
+        "dead": [
+          "hover on testimonial cards and BOOK SLOT (no measured diff on live)",
+          "widget frame sampling: no track/scroll change (class-state carousel)"
+        ],
+        "compare": "motion-compare 1440: transitions parity (opacity/transform 166-167, background-color, border colors, width, z-index), aos-animate 79x parity, leader-card + CTA hover parity; missing = class renames (CarouselSlider_*, TestimonialSection_*, Campaigneader_scrolled, CampaignForm_open, w-12/opacity-*) + renamed keyframes (videoBannerGradient*/Button_glowLoop* vs canon glow-loop-*) + lenis; 360: auto-advance fired on build (is-active 4x) outside the idle window"
+      },
+      "canon": "reused unchanged (tokens, fonts, buttons, glow-card, service-card, impact module copied from what-we-do CSS, AOS); campaign header/footer in archetype CSS. Proposed for canon: AOS delays 50/700; campaign chrome (.camp-header/.camp-footer) as a canon variant shared by the 3 campaign pages; impact carousel module (now in 3 archetype CSS files); form controls (.camp-input/.camp-select/.camp-submit) for lets-talk.",
+      "at": "2026-11-26T13:19:25.507Z"
+    },
+    "industries-bfsi": {
+      "slug": "industries-bfsi",
+      "pageType": "industry",
+      "live": "https://hashouttech.com/industries/bfsi/",
+      "prototype": "stardust/prototypes/industries-bfsi-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/industries-bfsi.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/industries-bfsi.js"
+      ],
+      "rounds": {
+        "360": 1,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.02%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 10 units (33 elements)",
+          "chromeParity": "pass, 2 accepted (index acceptances)",
+          "verdict": "PASS (iter1 --full, exit 0; iter2 post-motion pixel round 0.02%)",
+          "mask": "rows 1612-1748 self-varying on the live reference (client logo marquee phase)"
+        },
+        "1440": {
+          "pixel": "0.14%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "1 advisory FLUSH-LEFT (justified: left carousel slide sits off-canvas at negative x, as live)",
+          "overflow": "ok",
+          "unitGeometry": "PASS 10 units (33 elements)",
+          "chromeParity": "pass, 1 accepted (index acceptance)",
+          "verdict": "PASS (iter2 confirmation --full, exit 0)",
+          "mask": "rows 1192/1432/1532/1652 (36 each) self-varying on the live reference (vertical logo marquee phase)"
+        },
+        "capProbe": "PASS at 2560 (0 of 10 rows failed)",
+        "chromeCrops": "header + footer bands 0.00% at 1440 and 360",
+        "sourceSpecCompare": "0 section height deltas, total offset 0px at both widths; remaining off nodes are logo-marquee phase only"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides, every instrument except motion-observe)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default"
+      },
+      "residuals": [
+        "1440 iter1 non-pass: 1 nothing-lost yellow (gallery viewport aria-label must follow orientation: \"Client logos scrolling vertical\" >=1024, \"horizontal\" below) - fixed in industries-bfsi.js; pixels unchanged (0.15% -> 0.14%).",
+        "Client gallery repeats the list 2x below 768 (live JS repeat factor p=2 when the track is shorter than its viewport), 1x above: 20 mobile-only aria-hidden clones (alt=\"\").",
+        "source-spec compare keeps gallery marquee phase nodes off (CSS animation phase at spec time); gate captures mask those rows.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index)."
+      ],
+      "captureState": [
+        {
+          "region": "hero background video",
+          "freeze": "stitch-shot video seek t=0 on both sides (prototype self-hosts the captured mp4)",
+          "restoreAtDelivery": "<video autoplay muted loop playsinline>, observed playing on live (currentTime advanced 0.18 -> 1.68 s); A-6 hotlink at delivery"
+        },
+        {
+          "region": "client logo gallery (ClientBannerImageGallery, vertical >=1024 / horizontal below)",
+          "freeze": "stitch-shot animation freeze; references mask the marquee rows",
+          "restoreAtDelivery": "translateY/X(-1 * distance) loop at 60 px/s: 2320 px / 38.67 s vertical, 4640 px / 77.33 s at 768-1023, 2640 px / 44 s below 768; pause on hover"
+        },
+        {
+          "region": "StackCards pinned stack",
+          "freeze": "none (scroll-driven, deterministic per scroll position on both sides)",
+          "restoreAtDelivery": "pin 3 x innerHeight (section >=768, right panel <768); card i>0 translates from innerHeight+100 to -((i-2)*36) over its 0.75 vh slice of the pin"
+        },
+        {
+          "region": "OurExpert quote character reveal",
+          "freeze": "none (scroll-scrubbed; at capture start the chars sit at opacity .2 on both sides)",
+          "restoreAtDelivery": "chars opacity .2 -> 1, stagger .02, duration .8, scroll top 80% -> bottom 30%, scrub 1.5 s (power3.out)"
+        },
+        {
+          "region": "[data-aos] entrances",
+          "freeze": "aos-reveal preload forces end state on both sides",
+          "restoreAtDelivery": "AOS duration 400 default; 200 on about wrapper, systems wrapper, expert heading; 600 on services wrapper and CTA wrapper"
+        },
+        {
+          "region": "ambient loops",
+          "freeze": "stitch-shot animation freeze",
+          "restoreAtDelivery": "hero gradient overlay videoBannerGradientV1-3 3 s ease-in-out loops; StackCards background blob rotate 18 s linear; TraditionalSystems radial glow pulse .8 s alternate"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "AOS fade-up/fade-in entrances (aos-animate 92x; durations 200/400/600)",
+          "header Header_scrolled at scrollY>0",
+          "hero video autoplay loop (playing)",
+          "hero gradient overlay loops (videoBannerGradientV1-3)",
+          "service-card / CTA-card hover glow loops (videoBannerGradient keyframes on cardHoverGlowLayer)",
+          "primary CTA hover translateY(-2px) + Button_glowLoopV1-3",
+          "carousel arrow hover scale(1.1)",
+          "client gallery marquee + pause on hover",
+          "carousel next arrow click rotates center/right/hidden/left + active dot w-12/opacity-100",
+          "StackCards GSAP pin + card y scrub (live chunk 9669; spec cards at +928 px at scroll 0)",
+          "OurExpert per-char opacity scrub (live chunk 6387; captured chars at opacity .2-.21)",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "AOS (canon.js) + duration 200 rule (page CSS)",
+          "header scroll morph (canon)",
+          "hero video autoplay muted loop",
+          "hero gradient loops (ind-hero-glow-1..3)",
+          "card + button hover glow loops (canon glow-loop-1/2)",
+          "carousel arrow hover",
+          "gallery marquee + hover pause",
+          "carousel arrows/dots rotation (industries-bfsi.js, as program)",
+          "StackCards pin + card offsets (industries-bfsi.js)",
+          "OurExpert char reveal with 1.5 s power3 scrub (industries-bfsi.js)"
+        ],
+        "dead": [
+          "system card hover (no diff)",
+          "blog card hover (no diff)",
+          "stack card hover (no diff)"
+        ],
+        "compare": "motion-compare: 11 parity, 17 missing (renames: videoBannerGradient -> glow-loop/ind-hero-glow, CarouselSlider_* -> is-*, opacity/w dot utilities -> is-active, Header_scrolled -> is-scrolled; lenis not implemented), 2 extra (renamed keyframes), 0 out of tolerance; video parity (playing both)"
+      },
+      "canon": "unchanged (imported canon.css/canon.js as-is). New modules in industries-bfsi.css: ind-hero (VideoBanner), ind-about + ind-gallery (IndustryAboutUs + ClientBannerImageGallery vertical/horizontal), stack/stack-card (StackCards), expert/expert-card (OurExpert); copied from program: systems/system-card, impact/rec-card, AOS 200 rule. Proposed canon additions: [data-aos-duration=200] rule, impact/rec-card carousel (now used by program + industry), sm breakpoint = 300px note for Tailwind sm: utilities.",
+      "at": "2026-11-26T13:20:42.011Z"
+    },
+    "terms": {
+      "slug": "terms",
+      "pageType": "static",
+      "live": "https://hashouttech.com/terms/",
+      "prototype": "stardust/prototypes/terms-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/terms.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "rounds": {
+        "360": 1,
+        "1440": 1
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "n/a (no repeated units on this page)",
+          "chromeParity": "pass, 2 accepted (index acceptances)",
+          "verdict": "PASS (iter1 --full, exit 0)",
+          "mask": "none (noise floor 0.00%, no self-varying region)"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0,
+            "advisory": "1 FONT FORK on hidden header MENU (Sometype Mono->sys both sides; same as earlier archetypes)"
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "n/a (no repeated units on this page)",
+          "chromeParity": "pass, 1 accepted (index acceptance)",
+          "verdict": "PASS (iter1 --full, exit 0)",
+          "mask": "none (noise floor 0.00%, no self-varying region)"
+        },
+        "capProbe": "PASS at 2560 (0 of 4 rows failed)",
+        "sourceSpecCompare": "0 section height deltas, total offset 0px, 0 nodes off/missing/extra at both widths"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides, every instrument except motion-observe)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default"
+      },
+      "residuals": [
+        "Post-motion pixel round not re-run: prototype unchanged after iter1 (no JS added; link hover is CSS only), gated numbers stand.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index).",
+        "Same template serves privacy and cookies (legal-page__content: h2/h3/p/ul/ol/strong/a rules lifted in full, h3/ol/strong unused on terms)."
+      ],
+      "captureState": [],
+      "motion": {
+        "observed": [
+          "header Header_scrolled background-color 0.3s transition on scroll",
+          "legal-page__content a hover color fiery -> lavender",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "header scroll morph (canon is-scrolled)",
+          "link hover color (terms.css)"
+        ],
+        "dead": [],
+        "compare": "motion-compare: 2 parity, 3 missing (Header_scrolled -> is-scrolled rename; lenis/lenis-scrolling not implemented), 0 extra, 1 advisory (is-scrolled rename), 0 out of tolerance"
+      },
+      "canon": "unchanged (imported canon.css/canon.js as-is; header/footer markup copied from article prototype). New module in terms.css: legal-page (header/title/subtitle/content/last-updated) on ho-container + ho-spacing. No canon change proposed beyond moving --color-light-text / --color-border-light tokens into canon.",
+      "at": "2026-11-26T13:29:32.987Z"
+    },
+    "lets-talk": {
+      "slug": "lets-talk",
+      "pageType": "form",
+      "live": "https://hashouttech.com/lets-talk/",
+      "prototype": "stardust/prototypes/lets-talk-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/lets-talk.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/lets-talk.js"
+      ],
+      "rounds": {
+        "360": 2,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.01%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 4 (team-card, contact-card)",
+          "chromeParity": "pass, 2 accepted, 1 advisory (region offset in probe only; pixel Δh 0)",
+          "verdict": "PASS (iter1 --full 0.01%; iter2 --full confirmation after motion 0.01%)"
+        },
+        "1440": {
+          "pixel": "0.03%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 6 (team-card, contact-card)",
+          "chromeParity": "pass, 1 accepted",
+          "verdict": "PASS (iter1 --full 0.03%, units FAIL from an over-broad origin selector [class*=ContactSection_contactCard] matching contactCardTop — fixed in units.json; iter2 --full confirmation 0.03%, units PASS)"
+        },
+        "capProbe": "PASS at 2560 (0 of 7 rows failed)",
+        "chromeCrops": "crop-compare site header 0.00% and site footer 0.00% at 1440 and 360"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides: source-spec, gate.sh, cap-probe; not motion-observe)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default (testimonial 100 ms interval not held; no self-varying rows on this page)"
+      },
+      "residuals": [
+        "India sales address carries a U+2028 line separator after \"Bommanahalli,\" in the source string; kept verbatim (it forces the 4-line wrap at 1440).",
+        "World map swaps to mobile_view_b3b011a80c.png below md on live (JS); prototype uses <picture> with (max-width: 767px).",
+        "Content-diff advisories only: MENU font fork (canon header, same as earlier archetypes); map_pin ICON MOVED (anchor text \"us :\" vs \"us:\", same element).",
+        "Form is interim tier (D-01, A-2): live markup + look, honeypot kept, submit prevented, no backend.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index)."
+      ],
+      "captureState": [],
+      "motion": {
+        "observed": [
+          "AOS fade-up/fade-in entrances (delays 0-350/700, durations 400/600)",
+          "team card hover: photo scale 1.05 (300 ms) + wrapper background-image swap (900 ms)",
+          "cta-card glow layers (videoBannerGradientV1-3) + title hover",
+          "SUBMIT hover background (150 ms)",
+          "testimonial auto-advance class rotation (6x active/inactive)",
+          "header Header_scrolled at scroll",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "AOS (canon.js) + delay 700 in archetype CSS",
+          "team-card hover scale + background swap + SCHEDULE A CALL pill (group-hover opacity, from source CSS)",
+          "cta-card glow + hover (canon)",
+          "submit hover",
+          "testimonial autoplay 4 s + progress bar (lets-talk.js)",
+          "header is-scrolled (canon)"
+        ],
+        "dead": [
+          "hover on contact-card email, testimonial cards (no measured diff on live)",
+          "contact-card transform under hover = AOS entrance in flight, not a hover"
+        ],
+        "compare": "motion-compare 1440: 9 parity (team-card img transform 300ms, imageWrapper bg 900ms, cta-card h2, submit bg, transitions bg-color/bg-image/opacity/transform, aos-animate 31x); missing = class renames (TestimonialSection_active/inactive -> is-active/is-inactive, Header_scrolled -> is-scrolled) + renamed keyframes (videoBannerGradient* vs canon glow-loop-*) + lenis"
+      },
+      "canon": "reused unchanged (tokens, fonts, site header/footer markup from index, cta-cards, glow-card, AOS). Contact block + form controls + testimonials copied from campaign-lavacon-2026.css. New in lets-talk.css: team carousel (.team/.team-card, OurLeadership), world map (.map-loc), regional sales cards (.contact-card, ContactSection). Proposed for canon: contact block + form controls (.contact-us/.contact-form/.camp-input/.camp-check/.camp-submit), testimonials module (now in 2 archetype CSS files), AOS delay 700.",
+      "at": "2026-11-26T13:36:12.038Z"
+    },
+    "insights": {
+      "slug": "insights",
+      "pageType": "listing",
+      "live": "https://hashouttech.com/insights/",
+      "prototype": "stardust/prototypes/insights-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/insights.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "rounds": {
+        "360": 2,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 19 units (52 elements)",
+          "chromeParity": "pass, 2 accepted (index acceptances)",
+          "verdict": "PASS (iter1 --full exit 0; iter2 post-motion confirmation --full exit 0)",
+          "mask": "none (noise floor 0.00%, no self-varying region)"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 19 units (52 elements)",
+          "chromeParity": "pass, 1 accepted (index acceptance)",
+          "verdict": "PASS (iter2 confirmation --full, exit 0)",
+          "mask": "none (noise floor 0.00%, no self-varying region)"
+        },
+        "capProbe": "PASS at 2560 (0 of 3 rows failed)",
+        "sourceSpecCompare": "0 section height deltas, total offset 0px, 0 nodes off at both widths (after listing-block flex-column fix for margin collapse)"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides, every instrument: source-spec, gate.sh, chrome-parity, cap-probe)",
+        "main": "main",
+        "consent": "none (no banner seen; built-in dismissal)",
+        "dismiss": "default (no extra selectors)",
+        "timerHold": "default 2000 ms (hero carousel shows card 2 on both sides)"
+      },
+      "residuals": [
+        "1440 iter1 non-pass: 2 red + 2 yellow for the live hidden SearchBar (class hidden: input placeholder/aria-label, Search button, stars.svg) - authored hidden in the prototype (listing-search[hidden]); pixels unchanged 0.00%.",
+        "Case Studies/Blogs tabs and All/Technology/Business/AI filters ship as the captured state (Case Studies + All active), inert: a filter click on live re-queries Strapi (active class moves, a text-center py-10 placeholder renders) - D-05 static-snapshot / A-4, not implemented.",
+        "DOWNLOAD DOCUMENT and VIEW MORE are type=button with no href on live (no download target captured) - kept as inert buttons.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index)."
+      ],
+      "captureState": [
+        {
+          "region": "CardListingBanner gradient overlay",
+          "freeze": "stitch-shot animation freeze",
+          "restoreAtDelivery": "video-banner-gradient v1-v3 opacity loops 3 s ease-in-out (listing-glow-1..3)"
+        },
+        {
+          "region": "case-study cards + filters",
+          "freeze": "none (Strapi documentCards settled DOM, captured state)",
+          "restoreAtDelivery": "authored rows (D-05); filter/tab behaviour pending A-4"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "header Header_scrolled at scrollY>0",
+          "DOWNLOAD DOCUMENT hover translateY(-2px) + Button_glowLoopV1-3",
+          "blog card hover glow (videoBannerGradientV1-3 on cardHoverGlowLayer)",
+          "filter button hover bg-gray-200 (200ms)",
+          "filter click: active class move + Strapi re-render placeholder",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "header scroll morph (canon)",
+          "btn-primary hover lift + glow loops (canon)",
+          "blog card glow (canon glow-card)",
+          "filter hover bg + tab hover colour (insights.css)",
+          "banner gradient loops (insights.css)"
+        ],
+        "dead": [
+          "doc card hover (no diff)",
+          "VIEW MORE hover (no diff)"
+        ],
+        "compare": "motion-compare: 5 parity, 15 missing (renames: Button_glowLoop/videoBannerGradient -> glow-loop-1/2, Header_scrolled -> is-scrolled; filter-click classes bg-white/text-black/py-10 not implemented (D-05); lenis not implemented), 2 extra (renamed keyframes), 0 out of tolerance"
+      },
+      "canon": "unchanged (imported canon.css/canon.js as-is; blog-card/glow-card/btn-primary/btn-multicolor reused). New modules in insights.css: listing-tabs/listing-filters (TabsWithFilters), doc-list/doc-card (DocumentCards, also used by program aem-sites with its own copy), listing-banner (CardListingBanner + hidden SearchBar). Proposed canon: doc-card module (shared program+listing), banner gradient loop keyframes (shared with industry hero).",
+      "at": "2026-11-26T13:44:23.071Z"
+    },
+    "about": {
+      "slug": "about",
+      "pageType": "unique",
+      "live": "https://hashouttech.com/about/",
+      "prototype": "stardust/prototypes/about-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/about.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "rounds": {
+        "360": 2,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 8 (leader-card, contact-card)",
+          "chromeParity": "pass, 2 accepted",
+          "verdict": "PASS (iter1 --full 0.12%; iter2 --full confirmation after fixes + motion 0.00%)"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 8 (leader-card, contact-card)",
+          "chromeParity": "pass, 1 accepted",
+          "verdict": "PASS (iter1 --full 0.17%: hero desc wrap from a U+2028 in the source string + gradient span on the Anon title; both fixed; iter2 --full confirmation 0.00%)"
+        },
+        "capProbe": "PASS at 2560 (0 of 8 rows failed)",
+        "chromeCrops": "crop-compare site header 0.00% and site footer 0.00% at 1440 and 360"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides: source-spec, gate.sh, cap-probe, measure; not motion-observe)",
+        "main": "main",
+        "consent": "none",
+        "dismiss": "default",
+        "timerHold": "default"
+      },
+      "residuals": [
+        "Hero description carries a U+2028 after \"leaders \" in the source string (page JSON normalises it away); kept verbatim, it forces the live wrap before \"—faster\".",
+        "Stats row (MatrixCard plain variant): inline repeat(4) on live, 2 columns below ~640 px from a rule not in the captured CSS (measured 560 → 2 cols, 640 → 4); authored as @media (max-width: 639px).",
+        "Marquee duration not measurable (animationDuration 0s under the capture); set from the adobe-expertise per-card rate (22 s / 38.667 s for 20 cards). Marquee rows masked as authored-volatile by the reference; source-spec compare exits 2 on marquee-phase nodes only (0 section deltas both widths).",
+        "World map swaps to mobile_view_b3b011a80c.png below md (as lets-talk); prototype uses <picture> (max-width: 767px).",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index)."
+      ],
+      "captureState": [],
+      "motion": {
+        "observed": [
+          "AOS fade-up/fade-in entrances (delays 0-300 by 50, durations 400/600)",
+          "hero background video autoplay loop + gradient glow layers",
+          "header Header_scrolled at scroll",
+          "contact-card entrance animates transform only (card transition-property overrides AOS; opacity snaps)",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "AOS (canon.js) + delays 50/150/250 in about.css",
+          "hero video + glow loops (copied from industries-bfsi)",
+          "header is-scrolled (canon)",
+          "contact-card transition-property transform, box-shadow",
+          "logo marquee (canon)"
+        ],
+        "dead": [
+          "hover on leader-card and contact-card: only AOS entrance in flight, no hover change on live"
+        ],
+        "compare": "motion-compare 1440: 7 parity (leader-card 400ms, contact-card transform 600ms, transitions bg-color/opacity/transform, aos-animate, video playing); missing = Header_scrolled -> is-scrolled rename + lenis/lenis-scrolling (not implemented)"
+      },
+      "canon": "reused unchanged (tokens, fonts, header/footer, logo marquee, AOS). about.css copies: VideoBanner hero (industries-bfsi .ind-hero -> .vb-hero), marquee gradient bg/overlay (adobe-expertise .pg-marquee), LeadershipPlatform grid (campaign .leaders/.leader-card), MapLocation + ContactSection (lets-talk). New: client-gallery heading + non-flat card variant (shadow, 4rem mobile logos), MatrixCard plain stats row (.ab-matrix), Anon image+statement card (.arch), ContactSection v2 variant (#688cc4 titles). Proposed for canon: --color-background-light-blue token, AOS delays 50/150/250, VideoBanner hero, leaders grid, map-loc, contact-cards (+v2), marquee gradient bg/overlay + non-flat card variant.",
+      "at": "2026-11-26T13:57:10.549Z"
+    },
+    "careers": {
+      "slug": "careers",
+      "pageType": "unique",
+      "live": "https://hashouttech.com/careers/",
+      "prototype": "stardust/prototypes/careers-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/careers.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/careers.js"
+      ],
+      "rounds": {
+        "360": 2,
+        "1440": 2
+      },
+      "gate": {
+        "360": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 27 units (71 elements)",
+          "chromeParity": "pass, 2 accepted (index acceptances)",
+          "verdict": "PASS (iter1 --full exit 0; iter2 post-motion confirmation --full exit 0)",
+          "mask": "none (noise floor 0.00%, no self-varying region)"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "deltaH": 0,
+          "clipped": 0,
+          "contentDiff": {
+            "red": 0,
+            "yellow": 0
+          },
+          "visualDiff": "0 flags",
+          "overflow": "ok",
+          "unitGeometry": "PASS 30 units (85 elements)",
+          "chromeParity": "pass, 1 accepted (index acceptance)",
+          "verdict": "PASS (iter2 confirmation --full, exit 0; iter1 exit 2 on 1 yellow: missing aria-label \"Play video\", fixed)",
+          "mask": "none (noise floor 0.00%, no self-varying region)"
+        },
+        "capProbe": "PASS at 2560 (0 of 9 rows failed)",
+        "sourceSpecCompare": "0 section height deltas, total offset 0px, 0 nodes off at both widths (after U+2028 line separators restored in the India/Australia office addresses)"
+      },
+      "captureFlags": {
+        "env": "NODE_OPTIONS=--import /workspace/39f437f2/stardust/.work/extract/aos-reveal-preload.mjs (both sides: source-spec, gate.sh, chrome-parity, cap-probe, unit-geometry; not motion-observe)",
+        "main": "main",
+        "consent": "none (no banner seen; built-in dismissal)",
+        "dismiss": "default (no extra selectors)",
+        "timerHold": "default 2000 ms"
+      },
+      "residuals": [
+        "Open positions (D-04 careers-jobs, Keka embedjobs API): the 15 captured jobs ship as authored rows (snapshot fallback); careers.js refreshes them from the public Keka feed (CORS *) only when the feed differs. Empty jobLocations renders 'Location: Remote' (matches live).",
+        "Gallery video (Strapi mp4 Hashout_Tech_x_Motilal_Oswals_Edit...mp4) is hotlinked from *.media.strapiapp.com (D-11/A-6 media hosting).",
+        "Live Next-leaders end state (Next disabled at track end) not observed (4 clicks never reach the end); build disables Next at the end, mirroring Previous.",
+        "Lenis smooth scrolling observed on live, not implemented (delivery decision, as index).",
+        "Footer U+2028 before 'today, tomorrow, always' is a plain space in canon (pre-existing; pixels identical)."
+      ],
+      "captureState": [
+        {
+          "region": "JobCard grid",
+          "freeze": "none (Keka feed settled DOM = captured 15 jobs)",
+          "restoreAtDelivery": "data-fed block per D-04 (fetch Keka, snapshot fallback)"
+        },
+        {
+          "region": "Our Leadership track",
+          "freeze": "none (scrollLeft 0, Previous disabled)",
+          "restoreAtDelivery": "prev/next scrollBy 350 px"
+        }
+      ],
+      "motion": {
+        "observed": [
+          "header Header_scrolled at scrollY>0",
+          "Next/Previous leaders: track scrollBy ±350 px (1440 and 360), navButtonDisabled class + disabled attr move off Previous after the first Next",
+          "Play video / card click: fixed overlay modal (bg-black/75, max-w-4xl box, Close modal button, <video controls autoplay> Strapi mp4)",
+          "AOS entrances (77 aos-animate)",
+          "Lenis smooth scroll"
+        ],
+        "implemented": [
+          "header scroll morph (canon)",
+          "leaders nav scrollBy 350 + disabled sync (careers.js)",
+          "gallery video modal with close (careers.js + careers.css)",
+          "AOS entrances incl. delays 600-1400 (canon + careers.css)",
+          "team-card image hover scale + bg swap (source CSS, lets-talk copy)",
+          "btn-primary hover lift + glow loops (canon)"
+        ],
+        "dead": [
+          "job card hover",
+          "culture card hover",
+          "contact card hover",
+          "play button hover (no diff)",
+          "nav button hover"
+        ],
+        "compare": "motion-compare: 4 parity, 4 missing (renames Header_scrolled -> is-scrolled, OurLeadership_navButtonDisabled -> is-disabled; lenis/lenis-scrolling not implemented), 2 extra (glow-loop-1/2 canon hover keyframes), 5 advisory, 0 out of tolerance"
+      },
+      "canon": "unchanged (imported canon.css/canon.js as-is; header, footer, btn-primary, faq accordion reused). New in careers.css: car-hero (HeroBanner V2, copy of wwd sol-hero), car-gallery + car-video-modal (Gallery), culture/culture-card (WorkWithUs variant: title + empty description, 3 cards auto-fit), jobs/job-card (JobCard); copied from lets-talk.css: map-loc, contact-cards (address-only), team carousel (+ team__nav prev/next). Proposed canon: map-loc, contact-cards, team carousel (now in lets-talk + careers + about), HeroBanner V2 (wwd + careers), AOS delay rules 600-1400.",
+      "at": "2026-11-26T14:08:29.259Z"
+    }
+  },
+  "siblings": {
+    "how-we-do": {
+      "archetype": "careers",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/how-we-do/index.html"
+    },
+    "industries": {
+      "archetype": "careers",
+      "variants": [
+        "blog-rail--no-more car-hero--no-desc car-hero--v3"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/industries/index.html"
+    }
+  }
+}

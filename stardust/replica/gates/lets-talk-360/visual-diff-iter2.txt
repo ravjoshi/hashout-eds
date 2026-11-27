@@ -1,0 +1,800 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/lets-talk-360/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4054,
+  "textLen": 2005,
+  "images": [
+   {
+    "src": "map_pin.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "email.svg",
+    "natural": "36x37",
+    "rendered": "30x31",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "IMG_20251005_WA_0005_1_919323959f.png",
+    "natural": "396x408",
+    "rendered": "324x320",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.png",
+    "natural": "36x36",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "20x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png",
+    "natural": "396x420",
+    "rendered": "324x320",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.png",
+    "natural": "36x36",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "20x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Millie_profile_pic_5d028aac0e.png",
+    "natural": "404x454",
+    "rendered": "324x320",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.png",
+    "natural": "36x36",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "20x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mobile_view_b3b011a80c.png",
+    "natural": "400x229",
+    "rendered": "320x183",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png",
+    "natural": "172x81",
+    "rendered": "81x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MO_Vipul_Nirwani_297744bcbb.png",
+    "natural": "297x257",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "123x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "76x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_557ee288c4.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cac146b25e03d91e20cc4624836fabacbcd542ae_1_416e94b542.png",
+    "natural": "4096x4096",
+    "rendered": "195x195",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bb9abca0caef7a3245852e5def232c16aee48908_f65fa83b4c.png",
+    "natural": "1024x1024",
+    "rendered": "195x195",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "132x19",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "132x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Reach Out to us",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Our Locations",
+    "color": "rgb(31, 41, 55)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "US Sales",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "20px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "India Sales",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "20px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Australia Sales",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "20px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Partners to Partners",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "30px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Let's Talk",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore Careers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "flex",
+    "width": 286,
+    "left": 37
+   },
+   {
+    "sel": "space-y-4",
+    "width": 286,
+    "left": 37
+   },
+   {
+    "sel": "undefined",
+    "width": 229,
+    "left": 20
+   },
+   {
+    "sel": "px-2",
+    "width": 324,
+    "left": 33
+   },
+   {
+    "sel": "px-2",
+    "width": 324,
+    "left": 33
+   },
+   {
+    "sel": "px-2",
+    "width": 324,
+    "left": 395
+   },
+   {
+    "sel": "px-2",
+    "width": 324,
+    "left": 395
+   },
+   {
+    "sel": "px-2",
+    "width": 324,
+    "left": 757
+   },
+   {
+    "sel": "px-2",
+    "width": 324,
+    "left": 757
+   },
+   {
+    "sel": "flex",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "ContactSection_contactCardTop__eq8TY",
+    "width": 272,
+    "left": 44
+   },
+   {
+    "sel": "ContactSection_contactDetails__GZ3BG",
+    "width": 272,
+    "left": 44
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4030,
+  "textLen": 2005,
+  "images": [
+   {
+    "src": "map_pin.svg",
+    "natural": "36x37",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "email.svg",
+    "natural": "36x37",
+    "rendered": "30x31",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "IMG_20251005_WA_0005_1_919323959f.png",
+    "natural": "396x408",
+    "rendered": "324x320",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.png",
+    "natural": "36x36",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "20x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png",
+    "natural": "396x420",
+    "rendered": "324x320",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.png",
+    "natural": "36x36",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "20x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Millie_profile_pic_5d028aac0e.png",
+    "natural": "404x454",
+    "rendered": "324x320",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.png",
+    "natural": "36x36",
+    "rendered": "36x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Phone.png",
+    "natural": "24x25",
+    "rendered": "20x21",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mobile_view_b3b011a80c.png",
+    "natural": "400x229",
+    "rendered": "320x183",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png",
+    "natural": "172x81",
+    "rendered": "81x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MO_Vipul_Nirwani_297744bcbb.png",
+    "natural": "297x257",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "123x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "76x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_557ee288c4.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cac146b25e03d91e20cc4624836fabacbcd542ae_1_416e94b542.png",
+    "natural": "4096x4096",
+    "rendered": "195x195",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bb9abca0caef7a3245852e5def232c16aee48908_f65fa83b4c.png",
+    "natural": "1024x1024",
+    "rendered": "195x195",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "132x19",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "132x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "66x66",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Reach Out to us",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Our Locations",
+    "color": "rgb(31, 41, 55)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "US Sales",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "20px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "India Sales",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "20px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Australia Sales",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "20px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Partners to Partners",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "30px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Let's Talk",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore Careers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "contact-us__mail",
+    "width": 286,
+    "left": 37
+   },
+   {
+    "sel": "contact-form",
+    "width": 286,
+    "left": 37
+   },
+   {
+    "sel": "team__heading",
+    "width": 229,
+    "left": 20
+   },
+   {
+    "sel": "team-card__name-wrap",
+    "width": 324,
+    "left": 33
+   },
+   {
+    "sel": "team-card__role-row",
+    "width": 324,
+    "left": 33
+   },
+   {
+    "sel": "team-card__name-wrap",
+    "width": 324,
+    "left": 395
+   },
+   {
+    "sel": "team-card__role-row",
+    "width": 324,
+    "left": 395
+   },
+   {
+    "sel": "team-card__name-wrap",
+    "width": 324,
+    "left": 757
+   },
+   {
+    "sel": "team-card__role-row",
+    "width": 324,
+    "left": 757
+   },
+   {
+    "sel": "map-loc",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "contact-card__top",
+    "width": 272,
+    "left": 44
+   },
+   {
+    "sel": "contact-card__details",
+    "width": 272,
+    "left": 44
+   }
+  ]
+ }
+}

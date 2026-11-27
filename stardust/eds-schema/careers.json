@@ -1,0 +1,667 @@
+{
+ "source": "http://localhost:8471/.careers-sectioned.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "car-hero",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Why become an Adobe Architect?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Digital disruption, evolving customer expectations, and the relentless pace of innovation are reshaping the expectations—and pressures—on enterprise leaders."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "car-gallery",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Dreamers, Doers, and Builders"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We’re Hiring"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "map-loc",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Strategically Located"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "contact-cards",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "US"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "16192 Coastal Hwy, Lewes, DE 19958,"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "India"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Indiqube Aura, Below IBIS hotel, 26/1, Hosur Road, Bommanahalli, Bengaluru, Karnataka 560068"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Australia"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Suite 475 585 Little Collins Street Melbourne Vic 3000"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "DIV.contact-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "team",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Our Leadership"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Shankar Krishnan"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Co-founder and CEO"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Shivanand Yeurkar"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Co-founder & CTO/CDO"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Chella Kumar"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "VP, Growth & Digital Strategy"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Millie Mathew"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "VP, Enterprise Sales (NA)"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Srilakshmi V T"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Head of HR"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Janine Traktenbherg"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Director, Enterprise Sales (NA)"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "SCHEDULE A CALL"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Pratheep Arun Raj B"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Practice Lead – Adobe Data & Journeys"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "SCHEDULE A CALL"
+    }
+   ],
+   "imgCount": 28,
+   "editableTexts": 15,
+   "repeats": [
+    {
+     "unitSelector": "BUTTON.team__nav-btn",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.team__slot",
+     "count": 7,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 4,
+      "textRuns": 4
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Our Culture at Hashout"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We believe that when people are empowered, trusted, and given space to grow, excellence and innovation follow naturally. Our approach combines:"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Transparency & Communication"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Growth through Collaboration"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Support and Belonging"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "DIV.culture__cell",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "jobs",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Join Our Team"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Discover exciting career opportunities and become part of our innovative team."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "QA Lead, AEM Guides ( Bangalore)"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/91767"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Business Analyst-(Mumbai/Bangalore)"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/88848"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "PMO Head - Bengaluru"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/86097"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Senior RTCDP Developer"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/74576"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Data Architect"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/74572"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "RTCDP Developer"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/74567"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Front-End Developer"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Location: Remote"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/65303"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "DevOps Engineer- Mumbai"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Location: Remote"
+    },
+    {
+     "role": "cta",
+     "order": 25,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/65302"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Sr Java Developer"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 28,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/64757"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Java Fullstack Architect"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Location: Bangalore"
+    },
+    {
+     "role": "cta",
+     "order": 31,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/61704"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Full Stack Lead - (Bangalore / Mumbai)"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/57341"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "QA Engineer-Mumbai"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 37,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/52616"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Technical Project Manager( Mumbai/Bangalore)"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "Location: Head Office"
+    },
+    {
+     "role": "cta",
+     "order": 40,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/35647"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Architect AEM ( Mumbai)"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Location: Bangalore"
+    },
+    {
+     "role": "cta",
+     "order": 43,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/18745"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Lead / Sr. AEM Developer"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "Location: Bangalore"
+    },
+    {
+     "role": "cta",
+     "order": 46,
+     "text": "APPLY NOW",
+     "href": "https://hashout.keka.com/careers/default/jobdetails/18743"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 32,
+   "repeats": [
+    {
+     "unitSelector": "DIV.jobs__cell",
+     "count": 15,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "faq",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Everything You Need to"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Know Before You Apply"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "What services does Hashout provide for enterprises?"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "We help enterprises modernize their Adobe Experience Cloud ecosystems to deliver faster, smarter, and more personalized digital experiences. Our services span website development, content systems, campaign orchestration, personalization, e-commerce solutions, technical documentation, and managed operations."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Which industries does Hashout specialize in?"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "We work with organizations across a wide range of industries including Healthcare, BFSI, Higher Education, High-Tech, Manufacturing, and Retail & E-Commerce. Our teams understand the unique regulatory, operational, and user experience challenges in each sector, allowing us to deliver tailored digital solutions at scale."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "How does Hashout help enterprises accelerate digital transformation?"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "We partner closely with marketing and technology teams to simplify complex Adobe ecosystems, break down data silos, and build unified, personalized digital journeys. By streamlining operations and aligning business goals with execution, we help enterprises move from strategy to measurable outcomes faster."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Can Hashout support large-scale marketing and personalization initiatives?"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Yes. We work with enterprise teams to run high-frequency B2B and B2C campaigns, implement real-time personalization, and deliver seamless omnichannel journeys. Our approach is built to handle the scale, complexity, and compliance needs of large organizations."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "What career opportunities are available at Hashout?"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "We’re always looking for passionate engineers, strategists, and problem-solvers who want to work on cutting-edge Adobe platforms. Our teams operate in an environment that values trust, flexibility, and collaboration, with opportunities to grow across technology, strategy, design, and leadership roles."
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq__row",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

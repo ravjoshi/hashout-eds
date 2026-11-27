@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-26T16-16-39-814Z",
+          "at": "2026-11-26T16:22:34.267Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-26T16-22-59-993Z",
+          "at": "2026-11-26T16:26:55.056Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T16-27-21-599Z",
+          "at": "2026-11-26T16:36:18.250Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T16-42-55-602Z",
+          "at": "2026-11-26T16:47:53.112Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T18-09-35-330Z",
+          "at": "2026-11-26T18:40:51.377Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "instrument defect: stale origin unit cache measured without AOS reveal; evidence stardust/replica/gates/what-we-do-tech-docs-1440/units-instrument-defect.json",
+          "at": "2026-11-26T16:42:51.566Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

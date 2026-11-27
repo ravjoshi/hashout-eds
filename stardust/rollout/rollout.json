@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-26T14:58:44.267Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://hashouttech.com/",
+    "da": {
+      "org": "aemcoder",
+      "site": "39f437f2",
+      "ref": "main"
+    },
+    "liveHost": "main--39f437f2--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 60,
+    "discovered": 60,
+    "capped": false,
+    "pageCap": 60
+  },
+  "lastRun": {
+    "at": "2026-11-26T22:33:31.900Z",
+    "pages": {
+      "total": 60,
+      "verified": 60,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 48,
+      "converted": 48,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "runtime": "vanilla-eds",
+  "source": "scripts/scripts.js + scripts/aem.js (aem-boilerplate 1.3.0, read 2026-11-26)",
+  "blockWrapperClass": "block",
+  "blockDom": "div.<name>.block[data-block-name] inside div.<name>-wrapper; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "autoBlocks": ["fragment (/fragments/ links)", "widget (/widgets/ links, stock)"],
+  "chrome": "header/footer blocks load /nav and /footer via loadFragment (dynamic import); nav/footer metadata overrides",
+  "fonts": "styles/fonts.css via loadFonts(); metric-matched -fallback faces in styles/styles.css",
+  "sharedScripts": ["scripts/aos.js — observeAos(root): the live AOS scroll entrances for [data-aos]"]
+}

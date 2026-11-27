@@ -1,0 +1,151 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-26T13:28:22.600Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://hashouttech.com/terms/",
+      "http://localhost:8791/terms-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://hashouttech.com/terms/",
+    "http://localhost:8791/terms-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > div > main",
+      "isBody": false,
+      "leaves": 44,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1210,
+        "via": "max-width",
+        "selector": "div > main > div.min-h-screen > div.ho-container.ho-spacing",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 1210,
+        "maxWidth": "1210px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "main > div.min-h-screen > div.ho-container.ho-spacing > div.legal-page__header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "main > div.min-h-screen > div.ho-container.ho-spacing > div.legal-page__content",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "main > div.min-h-screen > div.ho-container.ho-spacing > div.legal-page__last-updated",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1210,
+    "contentMaxWidth": 1210,
+    "contentFrom": "shell",
+    "maxCap": 1210,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 71
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 44,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1210,
+        "via": "max-width",
+        "selector": "body > main > div.legal-page-wrap > div.ho-container.legal-page",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 1210,
+        "maxWidth": "1210px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "main > div.legal-page-wrap > div.ho-container.legal-page > div.legal-page__header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "main > div.legal-page-wrap > div.ho-container.legal-page > div.legal-page__content",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "main > div.legal-page-wrap > div.ho-container.legal-page > div.legal-page__last-updated",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1210,
+    "contentMaxWidth": 1210,
+    "contentFrom": "shell",
+    "maxCap": 1210,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 70
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 1210px = build 1210px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/terms-2560/cap-iter.json"
+}

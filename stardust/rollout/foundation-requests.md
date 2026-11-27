@@ -1,0 +1,1 @@
+- archetype-campaign | campaign chrome (Campaigneader / CampaignFooter) not renderable by the frozen header/footer; shipped as in-page camp-header/camp-footer blocks with Nav/Footer metadata -> /campaign/no-site-chrome (404 fragment, empty chrome) | gate-all 1440 0.01% Δh 0, 360 0.85% Δh -24 | campaign (lavacon, stc-india-summit, webinar)

@@ -1,0 +1,6147 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-11-26T11:22:57.564Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://hashouttech.com/",
+   "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+   "https://hashouttech.com/adobe-expertise/aem-sites/",
+   "https://hashouttech.com/what-we-do/web-experience/",
+   "https://hashouttech.com/industries/bfsi/",
+   "https://hashouttech.com/campaign/lavacon-2026/",
+   "https://hashouttech.com/terms/",
+   "https://hashouttech.com/insights/",
+   "https://hashouttech.com/lets-talk/",
+   "https://hashouttech.com/careers/",
+   "https://hashouttech.com/ai-engineering/",
+   "https://hashouttech.com/campaign/webinar-pratheep-arun-raj/",
+   "https://hashouttech.com/campaign/stc-india-summit-2026/"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://hashouttech.com/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Hashout Technologies | AI-First Adobe Solution Partner",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "flex flex-col",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    },
+    {
+     "cls": "md:p-0 grid",
+     "cards": 6,
+     "sameSite": 6,
+     "hasDate": false
+    },
+    {
+     "cls": "grid grid-cols-1",
+     "cards": 6,
+     "sameSite": 6,
+     "hasDate": true
+    }
+   ],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 8546,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "hashouttech.com": 61,
+    "favorable-car-4949e1f525.media.strapiapp.com": 27,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 1,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/754.935854da011eb7ea.js",
+    "https://hashouttech.com/_next/static/chunks/8391.9b80c184c239f2a9.js",
+    "https://hashouttech.com/_next/static/chunks/5123.633a38b3f3ebdcf2.js",
+    "https://hashouttech.com/_next/static/chunks/5630.9895769394f24d60.js",
+    "https://hashouttech.com/_next/static/chunks/5256.d0d07f3d66420d28.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/9391.27d57f9b7124d454.js",
+    "https://hashouttech.com/_next/static/chunks/9322.c2af6b50450a0aa4.js",
+    "https://hashouttech.com/_next/static/chunks/6081.975d87ede1e59c62.js",
+    "https://hashouttech.com/_next/static/chunks/9934.a669681de72cb092.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/3982.270d631b2c6d11d3.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/8179.b97f35063f8c416e.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/1025.6d2fb627996464ec.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/why-your-tech-stack-needs-to-speak-two-language.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/why-your-tech-stack-needs-to-speak-two-language.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST analytics.google.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=25&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2F&dr=&dw=1440&dh=11217&ww=1440&wh=900&sw=1440&sh=900&uu=c5b7b638-30ff-adf8-9822-513697e5d21a&sn",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bi0h2v9170074052za208zd9170074052xf1&_p=1795692177987&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1347272954&_eu=AAAAAGAC&cid=11",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bi0h2v9170074052za200zd9170074052xf1&_p=1795692177987&_gaz=1&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1347272954&_eu=AAAAAGQC&cid",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 8546,
+   "mainEmptyAtLoad": false
+  },
+  "/blog/why-your-tech-stack-needs-to-speak-two-language/": {
+   "url": "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "The \"Dual Audience\" Dilemma: Why Your Tech Stack Needs to Speak Two Languages",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://experienceleague.adobe.com/en/docs/llm-optimizer/using/home"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 3988,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "hashouttech.com": 57,
+    "favorable-car-4949e1f525.media.strapiapp.com": 7,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 1,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/5940.2220a0c66edd2d85.js",
+    "https://hashouttech.com/_next/static/chunks/5012.627a53cedb630fb4.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST analytics.google.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=20&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fblog%2Fwhy-your-tech-stack-needs-to-speak-two-language%2F&dr=&dw=1440&dh=4887&ww=1440&wh=900&s",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692188542&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1235918107&_eu=AAAAAGAC&cid=3356",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692188542&_gaz=1&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1235918107&_eu=AAAAAGQC&cid=3",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 3988,
+   "mainEmptyAtLoad": false
+  },
+  "/adobe-expertise/aem-sites/": {
+   "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Enterprise AEM Sites Implementation | Hashout",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "CarouselSlider_carouselTrack__Zw5NY",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 5459,
+   "domAddedAfterLoad": 4,
+   "hosts": {
+    "hashouttech.com": 54,
+    "favorable-car-4949e1f525.media.strapiapp.com": 26,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 1,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1,
+    "favorable-car-4949e1f525.strapiapp.com": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net",
+    "favorable-car-4949e1f525.strapiapp.com"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/9391.27d57f9b7124d454.js",
+    "https://hashouttech.com/_next/static/chunks/7857.7c7804462fe8d035.js",
+    "https://hashouttech.com/_next/static/chunks/754.935854da011eb7ea.js",
+    "https://hashouttech.com/_next/static/chunks/6305.64039fe23a014b25.js",
+    "https://hashouttech.com/_next/static/chunks/7533.52035a1d8d605f15.js",
+    "https://hashouttech.com/_next/static/chunks/1229.a97a9a7490573c5c.js",
+    "https://hashouttech.com/_next/static/chunks/5272.e7b271621e1bc2e7.js",
+    "https://hashouttech.com/_next/static/chunks/3220.078f8e3efa502e6f.js",
+    "https://hashouttech.com/_next/static/chunks/5301.fad227e9d04141c5.js",
+    "https://hashouttech.com/_next/static/chunks/7541.f63ef16474565aa1.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST analytics.google.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview",
+    "POST favorable-car-4949e1f525.strapiapp.com/graphql"
+   ],
+   "postBodies": [
+    {
+     "url": "https://favorable-car-4949e1f525.strapiapp.com/graphql",
+     "body": "{\"query\":\"\\n        query GetDocuments($start: Int!, $limit: Int!) {\\n          documentCards(\\n            filters: {\\n              publishedAt: { notNull: true }\\n              \\n            }\\n            pagination: { start: $start, limit: $limit }\\n            sort: [\\\"publishedDate:desc\\\"]\\n          ) {\\n            documentId\\n            document { url name }\\n            tags { id label"
+    },
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=25&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fadobe-expertise%2Faem-sites%2F&dr=&dw=1440&dh=10740&ww=1440&wh=900&sw=1440&sh=900&uu=8e7b3680-",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bi0h2v9170074052za208zd9170074052xf1&_p=1795692199150&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1920028682&_eu=AAAAAGAC&cid=48",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bi0h2v9170074052za200zd9170074052xf1&_p=1795692199150&_gaz=1&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1920028682&_eu=AAAAAGQC&cid",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 4435,
+   "mainEmptyAtLoad": false
+  },
+  "/what-we-do/web-experience/": {
+   "url": "https://hashouttech.com/what-we-do/web-experience/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Web Experience Solutions with Adobe AEM | Hashout",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "CarouselSlider_carouselTrack__Zw5NY",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 3473,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "hashouttech.com": 72,
+    "favorable-car-4949e1f525.media.strapiapp.com": 24,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 2,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/7533.52035a1d8d605f15.js",
+    "https://hashouttech.com/_next/static/chunks/3220.078f8e3efa502e6f.js",
+    "https://hashouttech.com/_next/static/chunks/4857.db91a16864886fc8.js",
+    "https://hashouttech.com/_next/static/chunks/6387.90882e69cd8c9d08.js",
+    "https://hashouttech.com/_next/static/chunks/2711.e76010232a8e66a2.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692210037&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1801248259&_eu=AAAAAEAC&cid=1387",
+     "body": ""
+    },
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=26&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fwhat-we-do%2Fweb-experience%2F&dr=&dw=1440&dh=6258&ww=1440&wh=900&sw=1440&sh=900&uu=d2baf8e4-3",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692210037&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1801248259&_eu=AAAAAEQC&cid=1387",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 3473,
+   "mainEmptyAtLoad": false
+  },
+  "/industries/bfsi/": {
+   "url": "https://hashouttech.com/industries/bfsi/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "BFSI Digital Experience Solutions | Hashout",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "md:p-0 grid",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    },
+    {
+     "cls": "CarouselSlider_carouselTrack__Zw5NY",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    },
+    {
+     "cls": "grid grid-cols-1",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": true
+    }
+   ],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 5808,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "hashouttech.com": 51,
+    "favorable-car-4949e1f525.media.strapiapp.com": 35,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 1,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/6677.80a6ba04c1a01fdd.js",
+    "https://hashouttech.com/_next/static/chunks/7373.3f07187420306a1b.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/5630.9895769394f24d60.js",
+    "https://hashouttech.com/_next/static/chunks/6305.64039fe23a014b25.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/9934.a669681de72cb092.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/9669.2476347123a02b7e.js",
+    "https://hashouttech.com/_next/static/chunks/6387.90882e69cd8c9d08.js",
+    "https://hashouttech.com/_next/static/chunks/7533.52035a1d8d605f15.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/9322.c2af6b50450a0aa4.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST analytics.google.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bi0h2v9170074052za208zd9170074052xf1&_p=1795692220716&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=985626755&_eu=AAAAAGAC&cid=206",
+     "body": ""
+    },
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=21&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Findustries%2Fbfsi%2F&dr=&dw=1440&dh=10994&ww=1440&wh=900&sw=1440&sh=900&uu=f370d2eb-30ff-afc4-",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bi0h2v9170074052za200zd9170074052xf1&_p=1795692220716&_gaz=1&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=985626755&_eu=AAAAAGQC&cid=",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 5808,
+   "mainEmptyAtLoad": false
+  },
+  "/campaign/lavacon-2026/": {
+   "url": "https://hashouttech.com/campaign/lavacon-2026/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Meet Hashout at LavaCon 2026 | AEM Guides at Scale",
+   "forms": [
+    {
+     "name": "campaign-contact-form",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 5,
+     "signature": [
+      "text:bot-field",
+      "text:name",
+      "text:company",
+      "email:email",
+      "checkbox:agreeConsent"
+     ],
+     "hidden": [
+      "form-name"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "contact",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 7,
+     "signature": [
+      "text:bot-field",
+      "text:name",
+      "email:email",
+      "text:company",
+      "textarea:message",
+      "checkbox:agreeTerms",
+      "checkbox:stayUpdated"
+     ],
+     "hidden": [
+      "form-name"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Preferred time slot",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "What would you like to discuss",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.linkedin.com/in/janinetrakhtenberg/",
+     "https://www.linkedin.com/in/raj-adepu/",
+     "https://www.linkedin.com/in/shankar-krishnan-9780351",
+     "https://www.linkedin.com/in/millie-mathew-0080044/",
+     "https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "md:p-0 grid",
+     "cards": 6,
+     "sameSite": 6,
+     "hasDate": false
+    },
+    {
+     "cls": "CarouselSlider_carouselTrack__Zw5NY",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 5890,
+   "domAddedAfterLoad": 3,
+   "hosts": {
+    "hashouttech.com": 54,
+    "favorable-car-4949e1f525.media.strapiapp.com": 21,
+    "snap.licdn.com": 1,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "px.ads.linkedin.com": 5,
+    "www.google-analytics.com": 1,
+    "www.linkedin.com": 1,
+    "px4.ads.linkedin.com": 1,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "snap.licdn.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "px.ads.linkedin.com",
+    "www.google-analytics.com",
+    "www.linkedin.com",
+    "px4.ads.linkedin.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/5301.fad227e9d04141c5.js",
+    "https://hashouttech.com/_next/static/chunks/7533.52035a1d8d605f15.js",
+    "https://hashouttech.com/_next/static/chunks/7335.b379149cd4544d19.js",
+    "https://hashouttech.com/_next/static/chunks/6463.9aa1a9c1c19e4af9.js",
+    "https://hashouttech.com/_next/static/chunks/8992.ccf6949e65b44046.js",
+    "https://hashouttech.com/_next/static/chunks/9322.c2af6b50450a0aa4.js",
+    "https://hashouttech.com/_next/static/chunks/4955.efa694c66ab799aa.js",
+    "https://hashouttech.com/_next/static/chunks/695.ea5f62cfd4486739.js",
+    "https://hashouttech.com/_next/static/chunks/2735.7f227b99cf11ac4f.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/lavacon-2026.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/lavacon-2026.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST px.ads.linkedin.com/wa/",
+    "POST analytics.google.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692231740&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1595236437&_eu=AAAAAGAC&cid=1924",
+     "body": ""
+    },
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=24&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fcampaign%2Flavacon-2026%2F&dr=&dw=1440&dh=8013&ww=1440&wh=900&sw=1440&sh=900&uu=8dda53ad-30ff-",
+     "body": ""
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA11QQW7bMBD8irBnMSJpiZJ4M4rUEeAARW3kUhTFilraRChKMakUQZq/F7KDHnqcHczszLzD7IYI+ofgraoqKX7mEM3FzemJLtFNAbTgnPOK55DcSKBF3VaqlXIjlWpzGKYRXQANZ4znaUmJzPnOTCPksFz8ek9pjroo/uMLg+OM7hQKj69opsAkl6qAHH5TH12igzsF9N/pZaGYugE08NrYUpWK8aa1jDgn1g9YMzQb1QvalE1DkMOMJ9pPOFw1sle8RCmYshvJyqYWrB1Mw2RfciXKWnLbQA4uHi8YosdEA2iLPlIO3n3F22dYwc5hSDcwumhAv8Mc+0PCRKBZ+bG67F14pqEL23n+Z7PmObrkCTQ8EqXs4bZEhinb4yt+mUK2"
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692231740&_gaz=1&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1595236437&_eu=AAAAAGQC&cid=1",
+     "body": ""
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA42Tb2+bMBDGv0p0r2EBQ0jgXYrSLlvbVQurplUROuCSWDU2s03/qMt3n1y6rovWbi/P99zPjx/rHqDjjYHsKgzSZDJh4doDU2ve2UvShisJWRgEQTAJPLC8JcjCaTpJUsYiNmWhB41qkUvIYIdmp3prqd69q1ULHvRauHNrO5ONxwf9cY1th3wrxwJvsFbSZwFLxuDBLVWGW1rxrUTxmb73ZOyygQyiaUizhmb+JI4DnyUY+hilzMekiSIWVTGlIXjQ4ZZOFTaPM6xKghhZ6CebiPnxbBr6aVPPfFbFQRLGUxZsZuABN4VGaQRaaiDboDDkgeDHONwMrjjhKO1QtNzUkD1AZ6qVRUuQ+fHeUU65vKZmKedd94xxfgpuBUEGZ0R2"
+    }
+   ],
+   "textAtLoad": 5890,
+   "mainEmptyAtLoad": false
+  },
+  "/terms/": {
+   "url": "https://hashouttech.com/terms/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Terms of Service | Hashout Technologies",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 4719,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "hashouttech.com": 54,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 2,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1,
+    "favorable-car-4949e1f525.media.strapiapp.com": 6
+   },
+   "thirdPartyHosts": [
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net",
+    "favorable-car-4949e1f525.media.strapiapp.com"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=21&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fterms%2F&dr=&dw=1440&dh=4088&ww=1440&wh=900&sw=1440&sh=900&uu=ef153f2f-30ff-ab5f-eb9f-7100c090",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1h1v9170074052za208zd9170074052xf1&_p=1795692242384&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1718984559&_eu=AAAAAEAC&cid=11",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1h1v9170074052za200zd9170074052xf1&_p=1795692242384&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1718984559&_eu=AAAAAEQC&cid=11",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 4719,
+   "mainEmptyAtLoad": false
+  },
+  "/insights/": {
+   "url": "https://hashouttech.com/insights/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Adobe Digital Experience Partner for Enterprises | Hashout",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 1406,
+   "domAddedAfterLoad": 4,
+   "hosts": {
+    "hashouttech.com": 65,
+    "favorable-car-4949e1f525.media.strapiapp.com": 9,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 2,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1,
+    "favorable-car-4949e1f525.strapiapp.com": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net",
+    "favorable-car-4949e1f525.strapiapp.com"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/7857.7c7804462fe8d035.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/chunks/6989.13cb1834886c21ee.js",
+    "https://hashouttech.com/_next/static/chunks/3802.663b3fe6af0f25ae.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview",
+    "POST favorable-car-4949e1f525.strapiapp.com/graphql"
+   ],
+   "postBodies": [
+    {
+     "url": "https://favorable-car-4949e1f525.strapiapp.com/graphql",
+     "body": "{\"query\":\"\\n        query GetDocuments($start: Int!, $limit: Int!) {\\n          documentCards(\\n            filters: {\\n              publishedAt: { notNull: true }\\n              \\n            }\\n            pagination: { start: $start, limit: $limit }\\n            sort: [\\\"publishedDate:desc\\\"]\\n          ) {\\n            documentId\\n            document { url name }\\n            tags { id label"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692252613&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=861321101&_eu=AAAAAEAC&cid=38360",
+     "body": ""
+    },
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=29&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Finsights%2F&dr=&dw=1440&dh=2444&ww=1440&wh=900&sw=1440&sh=900&uu=17342354-30ff-a19a-8974-0f0b2",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692252613&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=861321101&_eu=AAAAAEQC&cid=38360",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 411,
+   "mainEmptyAtLoad": false
+  },
+  "/lets-talk/": {
+   "url": "https://hashouttech.com/lets-talk/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Contact Hashout | Global Adobe Experts Across US, India & AU",
+   "forms": [
+    {
+     "name": "contact",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 7,
+     "signature": [
+      "text:bot-field",
+      "text:name",
+      "email:email",
+      "text:company",
+      "textarea:message",
+      "checkbox:agreeTerms",
+      "checkbox:stayUpdated"
+     ],
+     "hidden": [
+      "form-name"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.linkedin.com/in/shankar-krishnan-9780351",
+     "https://www.linkedin.com/in/chella-kumar-p-m-8a045149/",
+     "https://www.linkedin.com/in/millie-mathew-0080044/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 2181,
+   "domAddedAfterLoad": 2,
+   "hosts": {
+    "hashouttech.com": 74,
+    "favorable-car-4949e1f525.media.strapiapp.com": 18,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 1,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/9934.a669681de72cb092.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/8992.ccf6949e65b44046.js",
+    "https://hashouttech.com/_next/static/chunks/4955.efa694c66ab799aa.js",
+    "https://hashouttech.com/_next/static/chunks/2735.7f227b99cf11ac4f.js",
+    "https://hashouttech.com/_next/static/chunks/1797.a1d0e84a8e5bd269.js",
+    "https://hashouttech.com/_next/static/chunks/7033.213f373451ccc326.js",
+    "https://hashouttech.com/_next/static/chunks/4317.480f393cc7d871fa.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST analytics.google.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692263799&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=926694869&_eu=AAAAAGAC&cid=19507",
+     "body": ""
+    },
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=33&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Flets-talk%2F&dr=&dw=1440&dh=5341&ww=1440&wh=900&sw=1440&sh=900&uu=b15ebc7a-30ff-a472-d784-820c",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692263799&_gaz=1&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=926694869&_eu=AAAAAGQC&cid=19",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 2181,
+   "mainEmptyAtLoad": false
+  },
+  "/careers/": {
+   "url": "https://hashouttech.com/careers/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Careers at Hashout | Join Adobe Architects & Innovators",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.linkedin.com/in/shankar-krishnan-9780351",
+     "https://www.linkedin.com/in/shivanandy/",
+     "https://www.linkedin.com/in/chella-kumar-p-m-8a045149/",
+     "https://www.linkedin.com/in/millie-mathew-0080044/",
+     "https://www.linkedin.com/in/srilakshmi-v-t-14816a25/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 3871,
+   "domAddedAfterLoad": 4,
+   "hosts": {
+    "hashouttech.com": 48,
+    "favorable-car-4949e1f525.media.strapiapp.com": 16,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 2,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1,
+    "hashout.keka.com": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net",
+    "hashout.keka.com"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/1812.0bc5be73e238682a.js",
+    "https://hashouttech.com/_next/static/chunks/7033.213f373451ccc326.js",
+    "https://hashouttech.com/_next/static/chunks/4857.db91a16864886fc8.js",
+    "https://hashouttech.com/_next/static/chunks/1025.6d2fb627996464ec.js",
+    "https://hashouttech.com/_next/static/chunks/1797.a1d0e84a8e5bd269.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/885.0ae98e68eb38c23e.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/4317.480f393cc7d871fa.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview",
+    "GET hashout.keka.com/careers/api/embedjobs/default/active/a9bb1e67-3506-4465-8d29-9542a0d1e631"
+   ],
+   "postBodies": [
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=27&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fcareers%2F&dr=&dw=1440&dh=7262&ww=1440&wh=900&sw=1440&sh=900&uu=c8476e40-30ff-a8f8-ea5f-3c1658",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692274145&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=2073522423&_eu=AAAAAEAC&cid=6427",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692274145&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=2073522423&_eu=AAAAAEQC&cid=6427",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 2960,
+   "mainEmptyAtLoad": false
+  },
+  "/ai-engineering/": {
+   "url": "https://hashouttech.com/ai-engineering/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "AI-First Engineering, By Design | Hashout Technologies",
+   "forms": [
+    {
+     "name": "mt-8",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": false,
+     "fields": 1,
+     "signature": [
+      "text:url"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "CarouselSlider_carouselTrack__Zw5NY",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 4878,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "hashouttech.com": 77,
+    "favorable-car-4949e1f525.media.strapiapp.com": 26,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "www.google-analytics.com": 1,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/754.935854da011eb7ea.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/3220.078f8e3efa502e6f.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/6305.64039fe23a014b25.js",
+    "https://hashouttech.com/_next/static/chunks/1229.a97a9a7490573c5c.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/7533.52035a1d8d605f15.js",
+    "https://hashouttech.com/_next/static/chunks/8391.9b80c184c239f2a9.js",
+    "https://hashouttech.com/_next/static/chunks/5956.9dc85adc878e6d0b.js",
+    "https://hashouttech.com/_next/static/chunks/5301.fad227e9d04141c5.js",
+    "https://hashouttech.com/_next/static/chunks/6081.975d87ede1e59c62.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST analytics.google.com/g/collect",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=22&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fai-engineering%2F&dr=&dw=1440&dh=9021&ww=1440&wh=900&sw=1440&sh=900&uu=9e6406ff-30ff-aab6-825e",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692284327&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1970623574&_eu=AAAAAGAC&cid=5144",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692284327&_gaz=1&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1970623574&_eu=AAAAAGQC&cid=5",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 4878,
+   "mainEmptyAtLoad": false
+  },
+  "/campaign/webinar-pratheep-arun-raj/": {
+   "url": "https://hashouttech.com/campaign/webinar-pratheep-arun-raj/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Upcoming Webinar with Pratheep Arun Raj | Hashout",
+   "forms": [
+    {
+     "name": "campaign-contact-form",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 5,
+     "signature": [
+      "text:bot-field",
+      "text:name",
+      "text:company",
+      "email:email",
+      "checkbox:agreeConsent"
+     ],
+     "hidden": [
+      "form-name"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Webinar session",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Webinar",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.linkedin.com/in/pratheeparunraj/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 1599,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "hashouttech.com": 35,
+    "favorable-car-4949e1f525.media.strapiapp.com": 7,
+    "snap.licdn.com": 1,
+    "t.contentsquare.net": 2,
+    "px.ads.linkedin.com": 5,
+    "www.googletagmanager.com": 1,
+    "www.linkedin.com": 1,
+    "www.google-analytics.com": 2,
+    "px4.ads.linkedin.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "snap.licdn.com",
+    "t.contentsquare.net",
+    "px.ads.linkedin.com",
+    "www.googletagmanager.com",
+    "www.linkedin.com",
+    "www.google-analytics.com",
+    "px4.ads.linkedin.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/695.ea5f62cfd4486739.js",
+    "https://hashouttech.com/_next/static/chunks/7335.b379149cd4544d19.js",
+    "https://hashouttech.com/_next/static/chunks/6463.9aa1a9c1c19e4af9.js",
+    "https://hashouttech.com/_next/static/chunks/8992.ccf6949e65b44046.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST px.ads.linkedin.com/wa/",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692294803&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=2051405103&_eu=AAAAAEAC&cid=1394",
+     "body": ""
+    },
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=24&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fcampaign%2Fwebinar-pratheep-arun-raj%2F&dr=&dw=1440&dh=5035&ww=1440&wh=900&sw=1440&sh=900&uu=9",
+     "body": ""
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA12QQW+cMBCF/wqas10M2Gzt2x7aFCmHKLtND1FUDWZYnIJxsNEqSvPfK3ajHnJ8M5o3731vEFwXwTwWQtdKlcUTg2gXF9IDLdHNHkwhhBBKMEhuIjDFTqtal6VWUtQMunlC58HAgHGY15TIDl/sPAGDdRm3eUohmjz/tM8tTgHdyednap3HhYcF00AUOC6r5ws+58DgTG10iQ7u5HG8p5eVYmo6MFC0tlYVaY5aS94i9lyTrDkK6kVL2mphgUHAE93O2F1uLKEkXWmOVSG5rAVyVF3JJbWV0JWupS6AgYvHBX0cMVEHpscxEoPRfcfrZ9jEjUOfrmJy0YJ5gxDbQ8JEYLh831xunf9DXeP3Ify32fIcXRoJDPwMdp6cP2W/rgSy"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692294803&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=2051405103&_eu=AAAAAEQC&cid=1394",
+     "body": ""
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA42TYU/bMBCG/0p1n501SZOy5FupYOuGGKKBTUNVdImvjcGxPdtZQaz/fQphjFWD7Uuk8733+NXr3D0YwR3kV1GYTdM0jlYMXG2F8ZdkndAK8igMwzANGXjREuTRQZZOszjuvwkDrlsUCnJo0DW6857q5k2tW2DQWdmfe29cPh7v9cc1tgbFRo23VAmFNjAWfUNkArSdCixej4HBlionPC3FRqE8p28dOb/gkAM/QJ6mURTgAcZBlB2EwTqeYBDxkFfTZMrfpjEwMLihE438YaYmTCibZAFOoiRIpiEGmPI4SKiahNkkmyZZBAyEKywqJ9ETh3yN0hEDKY5xuBn64p1A5YeiFa6G/B6Mq5YePUEeJLueciLUDfGFmhnzhOn9FMJL"
+    }
+   ],
+   "textAtLoad": 1599,
+   "mainEmptyAtLoad": false
+  },
+  "/campaign/stc-india-summit-2026/": {
+   "url": "https://hashouttech.com/campaign/stc-india-summit-2026/",
+   "status": 200,
+   "host": "hashouttech.com",
+   "title": "Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru",
+   "forms": [
+    {
+     "name": "campaign-contact-form",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 5,
+     "signature": [
+      "text:bot-field",
+      "text:name",
+      "text:company",
+      "email:email",
+      "checkbox:agreeConsent"
+     ],
+     "hidden": [
+      "form-name"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Which days would you like to attend?*",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "What would you like to explore?",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.linkedin.com/in/chella-kumar-p-m-8a045149/",
+     "https://www.linkedin.com/in/raj-adepu/",
+     "https://www.linkedin.com/in/janinetrakhtenberg/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "push"
+    ],
+    "__NEXT_DATA__": [
+     "props",
+     "page",
+     "query",
+     "buildId",
+     "isFallback",
+     "dynamicIds",
+     "gsp",
+     "scriptLoader"
+    ]
+   },
+   "framework": "next",
+   "globals": [
+    "google_tag_manager",
+    "gtag"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 7279,
+   "domAddedAfterLoad": 1,
+   "hosts": {
+    "hashouttech.com": 36,
+    "favorable-car-4949e1f525.media.strapiapp.com": 9,
+    "snap.licdn.com": 1,
+    "t.contentsquare.net": 2,
+    "www.googletagmanager.com": 1,
+    "px.ads.linkedin.com": 4,
+    "www.linkedin.com": 1,
+    "www.google-analytics.com": 2,
+    "px4.ads.linkedin.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "c.ba.contentsquare.net": 1
+   },
+   "thirdPartyHosts": [
+    "favorable-car-4949e1f525.media.strapiapp.com",
+    "snap.licdn.com",
+    "t.contentsquare.net",
+    "www.googletagmanager.com",
+    "px.ads.linkedin.com",
+    "www.linkedin.com",
+    "www.google-analytics.com",
+    "px4.ads.linkedin.com",
+    "stats.g.doubleclick.net",
+    "c.ba.contentsquare.net"
+   ],
+   "scripts": [
+    "https://hashouttech.com/_next/static/chunks/pages/_app-26f596dd7cc79726.js",
+    "https://hashouttech.com/_next/static/chunks/pages/%5B%5B...slug%5D%5D-f43a8393efc02728.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_buildManifest.js",
+    "https://hashouttech.com/_next/static/u5o9NCjEC1ZvwzEQBnsfG/_ssgManifest.js",
+    "https://hashouttech.com/_next/static/chunks/framework-0eb9657b8e2df9f9.js",
+    "https://hashouttech.com/_next/static/chunks/webpack-e250041cf9940956.js",
+    "https://hashouttech.com/_next/static/chunks/main-4161c597b54be621.js",
+    "https://hashouttech.com/_next/static/chunks/6463.9aa1a9c1c19e4af9.js",
+    "https://hashouttech.com/_next/static/chunks/7335.b379149cd4544d19.js",
+    "https://hashouttech.com/_next/static/chunks/8992.ccf6949e65b44046.js",
+    "https://hashouttech.com/_next/static/chunks/695.ea5f62cfd4486739.js",
+    "https://hashouttech.com/_next/static/chunks/7304.8d3f923ad660a33f.js",
+    "https://hashouttech.com/_next/static/chunks/6941.0bf57b3aa3ff66d5.js",
+    "https://hashouttech.com/_next/static/chunks/7232.9587bf17e11c9c0a.js",
+    "https://hashouttech.com/_next/static/chunks/1723.fbee57a88a6738c1.js",
+    "https://hashouttech.com/_next/static/chunks/281c3f4d.3a846f2d446af1b8.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://t.contentsquare.net/uxa/f2785a944d6ec.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-9RR86FR7FV",
+    "https://t.contentsquare.net/releases/15.285.0/es2019/1300104-07df5029.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/static/css/7392e4e867f73ce3.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+    },
+    {
+     "method": "GET",
+     "host": "hashouttech.com",
+     "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+     "query": [
+      "slug"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+    }
+   ],
+   "thirdPartyXhr": [
+    "POST www.google-analytics.com/g/collect",
+    "POST px.ads.linkedin.com/wa/",
+    "POST c.ba.contentsquare.net/pageview"
+   ],
+   "postBodies": [
+    {
+     "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=22&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fhashouttech.com%2Fcampaign%2Fstc-india-summit-2026%2F&dr=&dw=1440&dh=8151&ww=1440&wh=900&sw=1440&sh=900&uu=1ed36",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za208zd9170074052xf1&_p=1795692305386&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&ecid=1191180736&_eu=AAAAAEAC&cid=1552",
+     "body": ""
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9RR86FR7FV&gtm=45je6bh1v9170074052za200zd9170074052xf1&_p=1795692305386&gcs=G111&gcd=13r3r3l3l5l1&npa=0&dma=0&ecid=1191180736&_eu=AAAAAEQC&cid=1552",
+     "body": ""
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA12QS4/UMBCE/4rVZ5vYeTixb8NribRIiIn2ghBqxz0zFoknxI4QWva/o8wgDhyrW13V9T3DEnwC+0VJo5umVF85pHENS36iNYVrBKuklLKRHHKYCaxqTaNNWUmtOsPBX2cMESxcMF2uW840Xl6N1xk4bOu0z3Neki2K//bFiPOC4RyLlEcRog8o0jbPIYtSlroADj/JpZDpGM4Rp8/0Y6OUew8WEJV2NaI4+UqLsmtJnDpNQhqn267BztUIHBY80+MV/e2GzKl2WjphalWLujStMF57UZtKt9iRw8YBh5CGFWOaMJMHe8IpEYcpvMd7MuziIWDMdzGHNIJ9hiW5Y8ZMYEX9srs8hvidfB8Py/LPZv9nCHkisPCRKLMPdyQMMzsO"
+    }
+   ],
+   "textAtLoad": 7279,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-index-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ],
+   "reach": {
+    "pages": 60,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-next-data",
+   "class": "A",
+   "feature": "CMS / app settings object __NEXT_DATA__",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-ai-eng",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 57,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-career",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 57,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-insigh",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 57,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-what-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-what-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 13,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 16,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-privac",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ],
+   "reach": {
+    "pages": 4,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-cookie",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ],
+   "reach": {
+    "pages": 4,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-terms-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ],
+   "reach": {
+    "pages": 4,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-what-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 10,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-what-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 19,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-what-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 17,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-lets-t",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 19,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-indust",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 16,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-about-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 18,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-indust",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 18,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-indust",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 18,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-indust",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 9,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-how-we",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-what-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 18,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 13,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 16,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 13,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-indust",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-indust",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 13,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 9,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-adobe-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json?slug → 200"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/what-we-do/web-experience/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/ai-engineering/"
+   ],
+   "reach": {
+    "pages": 14,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-unknown-third-party-host-px-ads-linkedin-com",
+   "class": "A",
+   "feature": "unknown third-party host px.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px.ads.linkedin.com"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-blog-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json?slug → 200"
+   ],
+   "pages": [
+    "/",
+    "/insights/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-unknown-third-party-host-favorable-car-4949e1f525-strapiap",
+   "class": "A",
+   "feature": "unknown third-party host favorable-car-4949e1f525.strapiapp.com",
+   "hint": "inspect",
+   "evidence": [
+    "favorable-car-4949e1f525.strapiapp.com"
+   ],
+   "pages": [
+    "/adobe-expertise/aem-sites/",
+    "/insights/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json?slug → 200"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 2,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-blog-d",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS.json?slug → 200"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-blog-w",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/why-your-tech-stack-needs-to-speak-two-language.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/why-your-tech-stack-needs-to-speak-two-language.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/why-your-tech-stack-needs-to-speak-two-language.json?slug → 200"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/lavacon-2026.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/lavacon-2026.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/lavacon-2026.json?slug → 200"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-blog-a",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json?slug → 200"
+   ],
+   "pages": [
+    "/insights/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-first-party-api-get-next-data-u5o9ncjec1zvwzeqbnsfg-blog-7",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json",
+   "api": {
+    "method": "GET",
+    "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json?slug → 200"
+   ],
+   "pages": [
+    "/insights/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 60
+   }
+  },
+  {
+   "id": "a-unknown-third-party-host-hashout-keka-com",
+   "class": "A",
+   "feature": "unknown third-party host hashout.keka.com",
+   "hint": "inspect",
+   "evidence": [
+    "hashout.keka.com"
+   ],
+   "pages": [
+    "/careers/"
+   ]
+  },
+  {
+   "id": "cr-client-framework-next",
+   "class": "CR",
+   "feature": "client framework next",
+   "hint": "framework",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "f-form-campaign-contact-form-no-action-js-wired-5-fields",
+   "class": "F",
+   "feature": "form \"campaign-contact-form\" → no action (JS-wired) (5 fields)",
+   "signature": [
+    "text:bot-field",
+    "text:name",
+    "text:company",
+    "email:email",
+    "checkbox:agreeConsent"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:bot-field,text:name,text:company,email:email,checkbox:agreeConsent",
+    "form-name"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "f-form-contact-no-action-js-wired-7-fields",
+   "class": "F",
+   "feature": "form \"contact\" → no action (JS-wired) (7 fields)",
+   "signature": [
+    "text:bot-field",
+    "text:name",
+    "email:email",
+    "text:company",
+    "textarea:message",
+    "checkbox:agreeTerms",
+    "checkbox:stayUpdated"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:bot-field,text:name,email:email,text:company,textarea:message,checkbox:agreeTerms,checkbox:stayUpdated",
+    "form-name"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/",
+    "/lets-talk/"
+   ]
+  },
+  {
+   "id": "f-form-mt-8-no-action-js-wired-1-fields",
+   "class": "F",
+   "feature": "form \"mt-8\" → no action (JS-wired) (1 fields)",
+   "signature": [
+    "text:url"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:url"
+   ],
+   "pages": [
+    "/ai-engineering/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-in-in-in-in-in",
+   "class": "I18N",
+   "feature": "locale variants in,in,in,in,in",
+   "hint": "locale",
+   "evidence": [
+    "https://www.linkedin.com/in/janinetrakhtenberg/",
+    "https://www.linkedin.com/in/raj-adepu/",
+    "https://www.linkedin.com/in/shankar-krishnan-9780351",
+    "https://www.linkedin.com/in/shivanandy/",
+    "https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/",
+    "/careers/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-in-in-in",
+   "class": "I18N",
+   "feature": "locale variants in,in,in",
+   "hint": "locale",
+   "evidence": [
+    "https://www.linkedin.com/in/shankar-krishnan-9780351",
+    "https://www.linkedin.com/in/chella-kumar-p-m-8a045149/",
+    "https://www.linkedin.com/in/millie-mathew-0080044/",
+    "https://www.linkedin.com/in/raj-adepu/",
+    "https://www.linkedin.com/in/janinetrakhtenberg/"
+   ],
+   "pages": [
+    "/lets-talk/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-en",
+   "class": "I18N",
+   "feature": "locale variants en",
+   "hint": "locale",
+   "evidence": [
+    "https://experienceleague.adobe.com/en/docs/llm-optimizer/using/home"
+   ],
+   "pages": [
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-in",
+   "class": "I18N",
+   "feature": "locale variants in",
+   "hint": "locale",
+   "evidence": [
+    "https://www.linkedin.com/in/pratheeparunraj/"
+   ],
+   "pages": [
+    "/campaign/webinar-pratheep-arun-raj/"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-md-p-0-grid-6-cards",
+   "class": "L",
+   "feature": "listing candidate md:p-0 grid (6 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/campaign/lavacon-2026/"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-grid-grid-cols-1-6-cards",
+   "class": "L",
+   "feature": "listing candidate grid grid-cols-1 (6 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-grid-grid-cols-1-3-cards",
+   "class": "L",
+   "feature": "listing candidate grid grid-cols-1 (3 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/industries/bfsi/"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-target-outside-dom-at-capture",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup → target outside DOM at capture",
+   "hint": "modal",
+   "evidence": [
+    "Preferred time slot",
+    "What would you like to discuss",
+    "Webinar session",
+    "Webinar",
+    "Which days would you like to attend?*",
+    "What would you like to explore?"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ],
+   "reach": {
+    "pages": 6,
+    "of": 60
+   }
+  },
+  {
+   "id": "t-unknown-third-party-host-favorable-car-4949e1f525-media-st",
+   "class": "T",
+   "feature": "unknown third-party host favorable-car-4949e1f525.media.strapiapp.com",
+   "hint": "inspect",
+   "evidence": [
+    "favorable-car-4949e1f525.media.strapiapp.com"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "t-analytics-session-replay",
+   "class": "T",
+   "feature": "analytics: session replay",
+   "role": "analytics: session replay",
+   "hint": "tags",
+   "evidence": [
+    "t.contentsquare.net",
+    "c.ba.contentsquare.net"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "www.google-analytics.com",
+    "analytics.google.com"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "stats.g.doubleclick.net",
+    "snap.licdn.com"
+   ],
+   "pages": [
+    "/",
+    "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+    "/adobe-expertise/aem-sites/",
+    "/what-we-do/web-experience/",
+    "/industries/bfsi/",
+    "/campaign/lavacon-2026/",
+    "/terms/",
+    "/insights/",
+    "/lets-talk/",
+    "/careers/",
+    "/ai-engineering/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host www.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.linkedin.com"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-px4-ads-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host px4.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px4.ads.linkedin.com"
+   ],
+   "pages": [
+    "/campaign/lavacon-2026/",
+    "/campaign/webinar-pratheep-arun-raj/",
+    "/campaign/stc-india-summit-2026/"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 60,
+  "of": 60,
+  "endpoints": {
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json": 57,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json": 57,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json": 57,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json": 60,
+   "GET hashouttech.com/_next/static/css/7392e4e867f73ce3.css": 60,
+   "POST www.google-analytics.com/g/collect": 60,
+   "POST c.ba.contentsquare.net/pageview": 60,
+   "POST favorable-car-4949e1f525.strapiapp.com/graphql": 11,
+   "POST analytics.google.com/g/collect": 20,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json": 17,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json": 19,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json": 18,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json": 19,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json": 18,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json": 16,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json": 16,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json": 18,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json": 18,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json": 16,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json": 13,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json": 13,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json": 13,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json": 13,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json": 14,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json": 9,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json": 9,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json": 10,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json": 2,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json": 4,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json": 4,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json": 4,
+   "POST px.ads.linkedin.com/wa/": 3,
+   "GET hashout.keka.com/careers/api/embedjobs/default/active/{uuid}": 1,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-sites-2025-AI-powered-seo-ux-personalization.json": 1,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM.json": 1,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison.json": 1,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json": 1,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json": 1,
+   "GET hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 5,
+  "triggerPages": {
+   "aria-haspopup": 6
+  }
+ }
+}

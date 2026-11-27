@@ -1,0 +1,1793 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/index-1440/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 10449,
+  "textLen": 8609,
+  "images": [
+   {
+    "src": "cloud_software_group_5a7053de30.jpg",
+    "natural": "497x372",
+    "rendered": "498x374",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marvell_semiconductor_81c5bd818f.png",
+    "natural": "800x230",
+    "rendered": "160x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "2212x540",
+    "rendered": "160x39",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "160x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_4fad3ee40a.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "infoblox_logo_78fcc9a83e.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "informatica_salesforce_lockup_creative_9b0e0867ee.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marvell_semiconductor_81c5bd818f.png",
+    "natural": "800x230",
+    "rendered": "160x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "2212x540",
+    "rendered": "160x39",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "160x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_4fad3ee40a.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "infoblox_logo_78fcc9a83e.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "informatica_salesforce_lockup_creative_9b0e0867ee.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "feature-plates.webp",
+    "natural": "564x807",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "feature-plates.webp",
+    "natural": "564x807",
+    "rendered": "442x750",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "112x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "112x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_53fd1302c8.png",
+    "natural": "166x37",
+    "rendered": "166x37",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_53fd1302c8.png",
+    "natural": "166x37",
+    "rendered": "166x37",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Desktop_Tower_dd2abbf474.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Wrench_ec8c3433aa.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Stethoscope_902132b69f.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Graduation_Cap_e4ea992275.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Bank_8d7aed7389.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shopping_cart_outline_svgrepo_com_06b6c2030f.svg",
+    "natural": "800x800",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Demystifying_AEM_Why_Enterprises_Need_Structured_Content_Not_Just_a_CMS_55e0ada3e6.png",
+    "natural": "1024x1024",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Blog_eec0e6263e.png",
+    "natural": "1200x750",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_at9sepat9sepat9s_a92bade4f7.png",
+    "natural": "1024x1024",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seo_5408a62f98.jpeg",
+    "natural": "1279x720",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aem_healthcare_50c555fb37.png",
+    "natural": "1180x660",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "eds_230253f434.webp",
+    "natural": "1920x900",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cac146b25e03d91e20cc4624836fabacbcd542ae_1_416e94b542.png",
+    "natural": "4096x4096",
+    "rendered": "142x142",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bb9abca0caef7a3245852e5def232c16aee48908_f65fa83b4c.png",
+    "natural": "1024x1024",
+    "rendered": "142x142",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "We understand enterprise complex",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "80px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Deep specialists. One connected ",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Content Experience",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Technical Documentation",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Data & Customer Journeys",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "HOW WE BUILDAI-First Engineering",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI-Trained Engineering Team",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Design-to-Code with Figma MCP",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Context-Aware AI Development",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI in Testing and Documentation",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI-Trained Engineering Team",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Context-Aware AI Development",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Design-to-Code with Figma MCP",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI in Testing and Documentation",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Real work. Real timelines. Visib",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "No Two Industries Get the Same P",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Built with enterprises across th",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "48px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Delivered with precision across ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Web Experience",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Commerce Experience",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "B2B & B2C Campaigns",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Run and Operate",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Technical Documentation",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Personalization at Scale",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Adobe ecosystem has questio",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We’ve got answers—and  action pl",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Blogs",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Demystifying AEM: Why Enterprise",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What Zoomin Customers Need to Kn",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The \"Dual Audience\" Dilemma: Why",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AEM Sites 2025: AI-Powered SEO, ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "7 Benefits of Adobe Experience M",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Demystifying Adobe's Edge Delive",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Let's Talk",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore Careers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Talk to an Expert",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Explore AI Services",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "Deep specialists. One co",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "AEM Sites",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "AEM Edge Delivery Servic",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "AEM Assets",
+    "color": "rgb(22, 22, 22)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "p-5",
+    "width": 1280,
+    "left": 80
+   },
+   {
+    "sel": "grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "max-w-4xl",
+    "width": 896,
+    "left": 272
+   },
+   {
+    "sel": "hidden",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "flex",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "flex",
+    "width": 1090,
+    "left": 175
+   },
+   {
+    "sel": "grid",
+    "width": 1090,
+    "left": 175
+   },
+   {
+    "sel": "text-[32px]",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "ServicesSection_sectionHeading__I8fjv",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "md:p-0",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "relative",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "mb-8",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 10449,
+  "textLen": 8619,
+  "images": [
+   {
+    "src": "Hashout_Gold_Partner_Hero_1200x900_535499b038.png",
+    "natural": "1200x900",
+    "rendered": "498x374",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Adobe_Gold_Solution_Partner_Logo_8e54b88582.png",
+    "natural": "738x270",
+    "rendered": "137x50",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marvell_semiconductor_81c5bd818f.png",
+    "natural": "800x230",
+    "rendered": "160x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "2212x540",
+    "rendered": "160x39",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "160x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_4fad3ee40a.svg",
+    "natural": "277x150",
+    "rendered": "160x87",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "infoblox_logo_78fcc9a83e.svg",
+    "natural": "137x30",
+    "rendered": "137x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "informatica_salesforce_lockup_creative_9b0e0867ee.svg",
+    "natural": "201x52",
+    "rendered": "160x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marvell_semiconductor_81c5bd818f.png",
+    "natural": "800x230",
+    "rendered": "160x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "2212x540",
+    "rendered": "160x39",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "160x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_4fad3ee40a.svg",
+    "natural": "277x150",
+    "rendered": "160x87",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "infoblox_logo_78fcc9a83e.svg",
+    "natural": "137x30",
+    "rendered": "137x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "informatica_salesforce_lockup_creative_9b0e0867ee.svg",
+    "natural": "201x52",
+    "rendered": "160x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "feature-plates.webp",
+    "natural": "564x807",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "feature-plates.webp",
+    "natural": "564x807",
+    "rendered": "442x750",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Cloud_Software_Group_3bae77a28d.svg",
+    "natural": "144x46",
+    "rendered": "144x46",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "112x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "112x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_53fd1302c8.png",
+    "natural": "166x37",
+    "rendered": "166x37",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_53fd1302c8.png",
+    "natural": "166x37",
+    "rendered": "166x37",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Desktop_Tower_dd2abbf474.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Wrench_ec8c3433aa.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Stethoscope_902132b69f.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Graduation_Cap_e4ea992275.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Bank_8d7aed7389.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shopping_cart_outline_svgrepo_com_06b6c2030f.svg",
+    "natural": "800x800",
+    "rendered": "32x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "right_arrow_circle_f08324c63f.svg",
+    "natural": "48x48",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plus.svg",
+    "natural": "64x65",
+    "rendered": "64x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Demystifying_AEM_Why_Enterprises_Need_Structured_Content_Not.png",
+    "natural": "1024x1024",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Blog_eec0e6263e.png",
+    "natural": "1200x750",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_at9sepat9sepat9s_a92bade4f7.png",
+    "natural": "1024x1024",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seo_5408a62f98.jpeg",
+    "natural": "1279x720",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aem_healthcare_50c555fb37.png",
+    "natural": "1180x660",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "eds_230253f434.webp",
+    "natural": "1920x900",
+    "rendered": "342x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cac146b25e03d91e20cc4624836fabacbcd542ae_1_416e94b542.png",
+    "natural": "4096x4096",
+    "rendered": "142x142",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bb9abca0caef7a3245852e5def232c16aee48908_f65fa83b4c.png",
+    "natural": "1024x1024",
+    "rendered": "142x142",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "We understand enterprise complex",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "80px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Deep specialists. One connected ",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Content Experience",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Technical Documentation",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Data & Customer Journeys",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "HOW WE BUILDAI-First Engineering",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI-Trained Engineering Team",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Design-to-Code with Figma MCP",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Context-Aware AI Development",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI in Testing and Documentation",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI-Trained Engineering Team",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Context-Aware AI Development",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Design-to-Code with Figma MCP",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI in Testing and Documentation",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Real work. Real timelines. Visib",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "No Two Industries Get the Same P",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Built with enterprises across th",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "48px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Delivered with precision across ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Web Experience",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Commerce Experience",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "B2B & B2C Campaigns",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Run and Operate",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Technical Documentation",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Personalization at Scale",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Adobe ecosystem has questio",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We’ve got answers—and  action pl",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Blogs",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Demystifying AEM: Why Enterprise",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What Zoomin Customers Need to Kn",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The \"Dual Audience\" Dilemma: Why",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AEM Sites 2025: AI-Powered SEO, ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "7 Benefits of Adobe Experience M",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Demystifying Adobe's Edge Delive",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Let's Talk",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore Careers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Talk to an Expert",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Explore AI Services",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "Deep specialists. One co",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "AEM Sites",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "AEM Edge Delivery Servic",
+    "color": "rgb(22, 22, 22)"
+   },
+   {
+    "text": "AEM Assets",
+    "color": "rgb(22, 22, 22)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero__grid",
+    "width": 1280,
+    "left": 80
+   },
+   {
+    "sel": "capabilities__layout",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "showcase__head",
+    "width": 896,
+    "left": 272
+   },
+   {
+    "sel": "showcase__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "cases__stage",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "industries__head",
+    "width": 1090,
+    "left": 175
+   },
+   {
+    "sel": "industries__grid",
+    "width": 1090,
+    "left": 175
+   },
+   {
+    "sel": "stats__title",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "services__heading",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "services__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "text-cta",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "faq__intro",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ }
+}

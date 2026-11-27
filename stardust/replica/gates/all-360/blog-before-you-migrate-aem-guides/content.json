@@ -1,0 +1,6715 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-26T19:50:26.198Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/blog/before-you-migrate-aem-guides/",
+  "at": "2026-11-26T19:50:25.928Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9214,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.Header_header__MwWvM.flex > div.Header_logoContainer__dC_In.flex-shrink-0 > a.undefined.flex",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > div.flex.flex-wrap > div.BlogDetails_tag__8jYAX",
+    "x": 24,
+    "y": 156,
+    "w": 109,
+    "h": 34,
+    "text": "BUSINESS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > div.flex.flex-wrap > div.BlogDetails_tag__8jYAX",
+    "x": 141,
+    "y": 156,
+    "w": 135,
+    "h": 34,
+    "text": "TECHNOLOGY"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_hero-banner___jWR1 > div.BlogDetails_banner-content__kjWy2 > h1",
+    "x": 24,
+    "y": 222,
+    "w": 312,
+    "h": 154,
+    "level": 1,
+    "text": "before you migrate: what really happens when content moves into aem guides"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > h1 > span",
+    "x": 24,
+    "y": 221,
+    "w": 302,
+    "h": 155,
+    "text": "Before You Migrate: What Really Happens When Content Moves into AEM Guides"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-avatar__6HSEh > img",
+    "x": 24,
+    "y": 408,
+    "w": 48,
+    "h": 48,
+    "text": "aravind anand",
+    "file": "Aravind_Anand_c834cd1d40"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-details__l3uNh > div.BlogDetails_author-name__d06Zw",
+    "x": 88,
+    "y": 408,
+    "w": 196,
+    "h": 24,
+    "text": "Aravind Anand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-details__l3uNh > div.BlogDetails_author-meta__tkYe4",
+    "x": 88,
+    "y": 436,
+    "w": 196,
+    "h": 21,
+    "text": "November 2, 2026 • 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > div.BlogDetails_content-header__lgDkn > span.BlogDetails_read-time__ZPXGr",
+    "x": 49,
+    "y": 601,
+    "w": 88,
+    "h": 24,
+    "text": "6 MIN READ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 686,
+    "w": 270,
+    "h": 48,
+    "text": "“Can’t we just run our documents through a converter?”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 750,
+    "w": 270,
+    "h": 96,
+    "text": "It’s one of the first questions that comes up in almost every conversation about"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 862,
+    "w": 270,
+    "h": 96,
+    "text": "Adobe provides conversion tools for Word, FrameMaker, HTML, InDesign, and custom"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 974,
+    "w": 270,
+    "h": 192,
+    "text": "After working through enough migration projects, I’ve learned one thing: convers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1182,
+    "w": 270,
+    "h": 48,
+    "text": "Here’s what teams should know before they start."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 1278,
+    "w": 270,
+    "h": 86,
+    "level": 2,
+    "text": "a converter can only be as consistent as your source"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 1277,
+    "w": 264,
+    "h": 88,
+    "text": "A Converter Can Only Be as Consistent as Your Source"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1388,
+    "w": 270,
+    "h": 168,
+    "text": "Conversion tools are good at reading formatting and inferring meaning. A paragra"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1572,
+    "w": 270,
+    "h": 48,
+    "text": "That’s rarely how things work in the real world."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1636,
+    "w": 270,
+    "h": 168,
+    "text": "Instead, we find notes that are just bold text in a shaded box. Numbered steps t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1820,
+    "w": 270,
+    "h": 72,
+    "text": "The converter can’t see the history behind those choices. It makes its best gues"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1908,
+    "w": 270,
+    "h": 168,
+    "text": "That’s why our first step is always an honest assessment of the source. Before c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2092,
+    "w": 270,
+    "h": 72,
+    "text": "That sample often tells you more about the real migration timeline than any init"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 2212,
+    "w": 270,
+    "h": 115,
+    "level": 2,
+    "text": "your documents were written as documents. aem guides thinks in content."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 2211,
+    "w": 246,
+    "h": 116,
+    "text": "Your Documents Were Written as Documents. AEM Guides Thinks in Content."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2352,
+    "w": 270,
+    "h": 48,
+    "text": "This is the shift that surprises teams most."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2416,
+    "w": 270,
+    "h": 168,
+    "text": "In AEM Guides, content is organized into smaller, self-contained pieces. One top"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2600,
+    "w": 270,
+    "h": 48,
+    "text": "That’s the structured content approach known as DITA."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2664,
+    "w": 270,
+    "h": 192,
+    "text": "Legacy content, on the other hand, was almost always written as a continuous doc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2872,
+    "w": 270,
+    "h": 192,
+    "text": "With default conversion settings, a tool may split the document at headings and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3080,
+    "w": 270,
+    "h": 120,
+    "text": "Where should the document split? Is this a task, a concept, or a reference topic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3216,
+    "w": 270,
+    "h": 48,
+    "text": "Those are editorial decisions, not conversion settings."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3280,
+    "w": 270,
+    "h": 72,
+    "text": "Budget writers’ time for this work. More importantly, involve people who actuall"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 3400,
+    "w": 270,
+    "h": 86,
+    "level": 2,
+    "text": "copy-and-paste reuse comes out into the open"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 3399,
+    "w": 249,
+    "h": 88,
+    "text": "Copy-and-Paste Reuse Comes Out into the Open"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3510,
+    "w": 270,
+    "h": 48,
+    "text": "Most legacy content has plenty of reuse. It’s just not managed reuse."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3574,
+    "w": 270,
+    "h": 192,
+    "text": "The same safety warning appears in forty documents. Installation steps show up i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3782,
+    "w": 270,
+    "h": 48,
+    "text": "Migration forces you to ask those uncomfortable questions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3846,
+    "w": 270,
+    "h": 144,
+    "text": "It’s also where some of the biggest long-term benefits emerge. When a warning ex"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4006,
+    "w": 270,
+    "h": 120,
+    "text": "Our advice? Find and consolidate duplicates before conversion wherever possible."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 4174,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "the hidden logic is the hardest part to see"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 4173,
+    "w": 255,
+    "h": 59,
+    "text": "The Hidden Logic Is the Hardest Part to See"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4256,
+    "w": 270,
+    "h": 72,
+    "text": "Legacy systems carry a surprising amount of logic that never appears on the page"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4344,
+    "w": 270,
+    "h": 216,
+    "text": "FrameMaker may use conditional text to handle different product models. Home-gro"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4576,
+    "w": 270,
+    "h": 72,
+    "text": "All of that logic needs to become one consistent way of marking variants in AEM "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4664,
+    "w": 270,
+    "h": 48,
+    "text": "That means agreeing on a common vocabulary:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4728,
+    "w": 246,
+    "h": 24,
+    "text": "Which audiences?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4768,
+    "w": 246,
+    "h": 24,
+    "text": "Which products?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4808,
+    "w": 246,
+    "h": 24,
+    "text": "Which regions?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4848,
+    "w": 246,
+    "h": 48,
+    "text": "How should each value be spelled?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4944,
+    "w": 270,
+    "h": 120,
+    "text": "Get this right early, and it becomes the backbone of publishing different versio"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 5112,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "links break last—and hurt the most"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 5111,
+    "w": 242,
+    "h": 59,
+    "text": "Links Break Last—and Hurt the Most"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5193,
+    "w": 270,
+    "h": 72,
+    "text": "If there’s one part of migration that gets underestimated again and again, it’s "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5281,
+    "w": 270,
+    "h": 168,
+    "text": "In a legacy system, a link to “Section 4.2” or another document works because th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5465,
+    "w": 270,
+    "h": 120,
+    "text": "Keeping links intact requires a complete mapping of old targets to new locations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5601,
+    "w": 270,
+    "h": 96,
+    "text": "The order in which you load content matters, too. AEM Guides tracks references b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5713,
+    "w": 270,
+    "h": 72,
+    "text": "Can you repair links after everything is loaded? Yes. But it’s the kind of work "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5801,
+    "w": 270,
+    "h": 48,
+    "text": "Plan your link strategy before the first bulk import."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h3",
+    "x": 45,
+    "y": 5873,
+    "w": 270,
+    "h": 48,
+    "level": 3,
+    "text": "images deserve their own migration plan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h3 > span",
+    "x": 45,
+    "y": 5872,
+    "w": 243,
+    "h": 49,
+    "text": "Images Deserve Their Own Migration Plan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5945,
+    "w": 270,
+    "h": 72,
+    "text": "Images are easy to ignore—until the end of the project, when they suddenly becom"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6033,
+    "w": 270,
+    "h": 144,
+    "text": "Expect duplicates saved under different names, low-resolution screenshots export"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6193,
+    "w": 270,
+    "h": 144,
+    "text": "Moving image files is the easy part. Deciding which version is the master, wheth"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 6385,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "what we recommend"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 6384,
+    "w": 244,
+    "h": 30,
+    "text": "What We Recommend"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6438,
+    "w": 270,
+    "h": 72,
+    "text": "Start with a pilot built from a representative slice of your content, including "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6526,
+    "w": 270,
+    "h": 120,
+    "text": "Clean up and consolidate before converting, not after. Agree on your variant voc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6662,
+    "w": 270,
+    "h": 96,
+    "text": "A problem caught in fifty files might cost an afternoon. The same problem discov"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 6806,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "the opportunity behind the effort"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 6805,
+    "w": 260,
+    "h": 59,
+    "text": "The Opportunity Behind the Effort"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6888,
+    "w": 270,
+    "h": 24,
+    "text": "Here’s what makes all of this worth it."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6928,
+    "w": 270,
+    "h": 240,
+    "text": "A migration is one of the few times an organization looks at all its content at "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 7184,
+    "w": 270,
+    "h": 48,
+    "text": "The converter moves your content. The migration is your chance to fix it."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.rounded-t-[24px].md:rounded-t-[80px] > div.flex.flex-col > h1.text-2xl.md:text-[54px]",
+    "x": 24,
+    "y": 7417,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 7416,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > strong",
+    "x": 24,
+    "y": 7444,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 7444,
+    "w": 278,
+    "h": 59,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 7575,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7625,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7655,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7685,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7715,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 7816,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7867,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7897,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7927,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7957,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7987,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8017,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 8118,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8168,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8198,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8228,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8258,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8288,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8318,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 8419,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8469,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8499,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8529,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8559,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8589,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8619,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8771,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8801,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8831,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8861,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8891,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > a",
+    "x": 24,
+    "y": 8984,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 24,
+    "y": 8984,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "Hashout_Logo_SVG_fc3b3ba449"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > img",
+    "x": 24,
+    "y": 9027,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "adobe_logo_655_f86d7f840c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 192,
+    "y": 8984,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "iso_27001_ac461745c1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 270,
+    "y": 8984,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "soc2_43ca94b69a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 77,
+    "y": 9086,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 151,
+    "y": 9086,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 232,
+    "y": 9086,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 124,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 124,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "linked_In_57b6e8445c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 190,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 190,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "twitter_c1607611fc"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 104,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/blog/before-you-migrate-aem-guides",
+  "at": "2026-11-26T19:50:26.110Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9214,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-logo > p > a",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-hashout-logo > img",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "",
+    "file": "hashout-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-tags > div.blog-hero-tag > p",
+    "x": 48,
+    "y": 164,
+    "w": 61,
+    "h": 18,
+    "text": "BUSINESS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-tags > div.blog-hero-tag > p",
+    "x": 165,
+    "y": 164,
+    "w": 87,
+    "h": 18,
+    "text": "TECHNOLOGY"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-content > div.blog-hero-title > h1#before-you-migrate-what-really-happens-when-content-moves-into-aem-guides",
+    "x": 24,
+    "y": 222,
+    "w": 312,
+    "h": 154,
+    "level": 1,
+    "text": "before you migrate: what really happens when content moves into aem guides"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-avatar > picture > img",
+    "x": 24,
+    "y": 408,
+    "w": 48,
+    "h": 48,
+    "text": "aravind anand",
+    "file": "media_1424ae6b0fb51d7505af6901fe3da9e5f8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-author-details > div.blog-hero-author-name > p",
+    "x": 88,
+    "y": 408,
+    "w": 196,
+    "h": 24,
+    "text": "Aravind Anand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-author-details > div.blog-hero-author-meta > p",
+    "x": 88,
+    "y": 436,
+    "w": 196,
+    "h": 21,
+    "text": "November 2, 2026 • 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-header > div.blog-article-read-time > p",
+    "x": 49,
+    "y": 601,
+    "w": 88,
+    "h": 24,
+    "text": "6 MIN READ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 686,
+    "w": 270,
+    "h": 48,
+    "text": "“Can’t we just run our documents through a converter?”"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 750,
+    "w": 270,
+    "h": 96,
+    "text": "It’s one of the first questions that comes up in almost every conversation about"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 862,
+    "w": 270,
+    "h": 96,
+    "text": "Adobe provides conversion tools for Word, FrameMaker, HTML, InDesign, and custom"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 974,
+    "w": 270,
+    "h": 192,
+    "text": "After working through enough migration projects, I’ve learned one thing: convers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1182,
+    "w": 270,
+    "h": 48,
+    "text": "Here’s what teams should know before they start."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#a-converter-can-only-be-as-consistent-as-your-source",
+    "x": 45,
+    "y": 1278,
+    "w": 270,
+    "h": 86,
+    "level": 2,
+    "text": "a converter can only be as consistent as your source"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1388,
+    "w": 270,
+    "h": 168,
+    "text": "Conversion tools are good at reading formatting and inferring meaning. A paragra"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1572,
+    "w": 270,
+    "h": 48,
+    "text": "That’s rarely how things work in the real world."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1636,
+    "w": 270,
+    "h": 168,
+    "text": "Instead, we find notes that are just bold text in a shaded box. Numbered steps t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1820,
+    "w": 270,
+    "h": 72,
+    "text": "The converter can’t see the history behind those choices. It makes its best gues"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1908,
+    "w": 270,
+    "h": 168,
+    "text": "That’s why our first step is always an honest assessment of the source. Before c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2092,
+    "w": 270,
+    "h": 72,
+    "text": "That sample often tells you more about the real migration timeline than any init"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#your-documents-were-written-as-documents-aem-guides-thinks-in-content",
+    "x": 45,
+    "y": 2212,
+    "w": 270,
+    "h": 115,
+    "level": 2,
+    "text": "your documents were written as documents. aem guides thinks in content."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2352,
+    "w": 270,
+    "h": 48,
+    "text": "This is the shift that surprises teams most."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2416,
+    "w": 270,
+    "h": 168,
+    "text": "In AEM Guides, content is organized into smaller, self-contained pieces. One top"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2600,
+    "w": 270,
+    "h": 48,
+    "text": "That’s the structured content approach known as DITA."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2664,
+    "w": 270,
+    "h": 192,
+    "text": "Legacy content, on the other hand, was almost always written as a continuous doc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2872,
+    "w": 270,
+    "h": 192,
+    "text": "With default conversion settings, a tool may split the document at headings and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3080,
+    "w": 270,
+    "h": 120,
+    "text": "Where should the document split? Is this a task, a concept, or a reference topic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3216,
+    "w": 270,
+    "h": 48,
+    "text": "Those are editorial decisions, not conversion settings."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3280,
+    "w": 270,
+    "h": 72,
+    "text": "Budget writers’ time for this work. More importantly, involve people who actuall"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#copy-and-paste-reuse-comes-out-into-the-open",
+    "x": 45,
+    "y": 3400,
+    "w": 270,
+    "h": 86,
+    "level": 2,
+    "text": "copy-and-paste reuse comes out into the open"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3510,
+    "w": 270,
+    "h": 48,
+    "text": "Most legacy content has plenty of reuse. It’s just not managed reuse."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3574,
+    "w": 270,
+    "h": 192,
+    "text": "The same safety warning appears in forty documents. Installation steps show up i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3782,
+    "w": 270,
+    "h": 48,
+    "text": "Migration forces you to ask those uncomfortable questions."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3846,
+    "w": 270,
+    "h": 144,
+    "text": "It’s also where some of the biggest long-term benefits emerge. When a warning ex"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4006,
+    "w": 270,
+    "h": 120,
+    "text": "Our advice? Find and consolidate duplicates before conversion wherever possible."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#the-hidden-logic-is-the-hardest-part-to-see",
+    "x": 45,
+    "y": 4174,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "the hidden logic is the hardest part to see"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4256,
+    "w": 270,
+    "h": 72,
+    "text": "Legacy systems carry a surprising amount of logic that never appears on the page"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4344,
+    "w": 270,
+    "h": 216,
+    "text": "FrameMaker may use conditional text to handle different product models. Home-gro"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4576,
+    "w": 270,
+    "h": 72,
+    "text": "All of that logic needs to become one consistent way of marking variants in AEM "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4664,
+    "w": 270,
+    "h": 48,
+    "text": "That means agreeing on a common vocabulary:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4728,
+    "w": 246,
+    "h": 24,
+    "text": "Which audiences?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4768,
+    "w": 246,
+    "h": 24,
+    "text": "Which products?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4808,
+    "w": 246,
+    "h": 24,
+    "text": "Which regions?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 4848,
+    "w": 246,
+    "h": 48,
+    "text": "How should each value be spelled?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4944,
+    "w": 270,
+    "h": 120,
+    "text": "Get this right early, and it becomes the backbone of publishing different versio"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#links-break-lastand-hurt-the-most",
+    "x": 45,
+    "y": 5112,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "links break last—and hurt the most"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5193,
+    "w": 270,
+    "h": 72,
+    "text": "If there’s one part of migration that gets underestimated again and again, it’s "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5281,
+    "w": 270,
+    "h": 168,
+    "text": "In a legacy system, a link to “Section 4.2” or another document works because th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5465,
+    "w": 270,
+    "h": 120,
+    "text": "Keeping links intact requires a complete mapping of old targets to new locations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5601,
+    "w": 270,
+    "h": 96,
+    "text": "The order in which you load content matters, too. AEM Guides tracks references b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5713,
+    "w": 270,
+    "h": 72,
+    "text": "Can you repair links after everything is loaded? Yes. But it’s the kind of work "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5801,
+    "w": 270,
+    "h": 48,
+    "text": "Plan your link strategy before the first bulk import."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h3#images-deserve-their-own-migration-plan",
+    "x": 45,
+    "y": 5873,
+    "w": 270,
+    "h": 48,
+    "level": 3,
+    "text": "images deserve their own migration plan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5945,
+    "w": 270,
+    "h": 72,
+    "text": "Images are easy to ignore—until the end of the project, when they suddenly becom"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6033,
+    "w": 270,
+    "h": 144,
+    "text": "Expect duplicates saved under different names, low-resolution screenshots export"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6193,
+    "w": 270,
+    "h": 144,
+    "text": "Moving image files is the easy part. Deciding which version is the master, wheth"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#what-we-recommend",
+    "x": 45,
+    "y": 6385,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "what we recommend"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6438,
+    "w": 270,
+    "h": 72,
+    "text": "Start with a pilot built from a representative slice of your content, including "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6526,
+    "w": 270,
+    "h": 120,
+    "text": "Clean up and consolidate before converting, not after. Agree on your variant voc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6662,
+    "w": 270,
+    "h": 96,
+    "text": "A problem caught in fifty files might cost an afternoon. The same problem discov"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#the-opportunity-behind-the-effort",
+    "x": 45,
+    "y": 6806,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "the opportunity behind the effort"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6888,
+    "w": 270,
+    "h": 24,
+    "text": "Here’s what makes all of this worth it."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6928,
+    "w": 270,
+    "h": 240,
+    "text": "A migration is one of the few times an organization looks at all its content at "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 7184,
+    "w": 270,
+    "h": 48,
+    "text": "The converter moves your content. The migration is your chance to fix it."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-intro > div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always",
+    "x": 24,
+    "y": 7417,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 7416,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > strong",
+    "x": 24,
+    "y": 7444,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 7473,
+    "w": 251,
+    "h": 30,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#company",
+    "x": 24,
+    "y": 7575,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7625,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7655,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7685,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7715,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#what-we-do",
+    "x": 24,
+    "y": 7816,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7867,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7897,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7927,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7957,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7987,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8017,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#industries",
+    "x": 24,
+    "y": 8118,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8168,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8198,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8228,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8258,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8288,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8318,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#adobe-expertise",
+    "x": 24,
+    "y": 8419,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8469,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8499,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8529,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8559,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8589,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8619,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8771,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8801,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8831,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8861,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8891,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 8984,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 24,
+    "y": 8984,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "media_1e4ff117c0faedd945972d1b0650698a42"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 9027,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "media_141e77be76a20baca072fe7402f48d707f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 192,
+    "y": 8984,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "media_146f20e618ce88836fbf7ad78bb11e73b5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 270,
+    "y": 8984,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "media_122c621000b4076cbdf1b6fb6303ae25fc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 77,
+    "y": 9086,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 151,
+    "y": 9086,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 232,
+    "y": 9086,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 124,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 124,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_1f97050d8c9f3e2e5a2ac2618d13b25c55"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 190,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 190,
+    "y": 9128,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_15d9fdee7c931bc0178c1781c81624723f"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 100,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "before you migrate: what really happens when content moves into aem guides",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "a converter can only be as consistent as your source",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "your documents were written as documents. aem guides thinks in content.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "copy-and-paste reuse comes out into the open",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "the hidden logic is the hardest part to see",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "links break last—and hurt the most",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "images deserve their own migration plan",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "what we recommend",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "the opportunity behind the effort",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 48,
+    "y": 165,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 165,
+    "y": 165,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 221,
+    "w": 271,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 259,
+    "w": 296,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 298,
+    "w": 302,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 336,
+    "w": 230,
+    "h": 40
+   },
+   {
+    "x": 88,
+    "y": 410,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 438,
+    "w": 117,
+    "h": 17
+   },
+   {
+    "x": 205,
+    "y": 438,
+    "w": 13,
+    "h": 17
+   },
+   {
+    "x": 218,
+    "y": 438,
+    "w": 8,
+    "h": 17
+   },
+   {
+    "x": 226,
+    "y": 438,
+    "w": 58,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 603,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 59,
+    "y": 603,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 688,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 712,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 752,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 776,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 800,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 824,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 864,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 888,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 912,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 936,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 976,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1000,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1024,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1048,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1072,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1096,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1120,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1144,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1184,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1208,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1277,
+    "w": 238,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1306,
+    "w": 264,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1335,
+    "w": 75,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1390,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1414,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1438,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1462,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1486,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1510,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1534,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1574,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1598,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1638,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1662,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1686,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1710,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1734,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1758,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1782,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1822,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1846,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1870,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1910,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1934,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1958,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1982,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2006,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2030,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2054,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2094,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2118,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2142,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2211,
+    "w": 242,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2240,
+    "w": 246,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2269,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2298,
+    "w": 93,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2354,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2378,
+    "w": 38,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2418,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2442,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2466,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2490,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2514,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2538,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2562,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2602,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2626,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2666,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2690,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2714,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2738,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2762,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2786,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2810,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2834,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2874,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2898,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2922,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2946,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2970,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2994,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3018,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3042,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3082,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3106,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3130,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3154,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3178,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3218,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3242,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3282,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3306,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3330,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3399,
+    "w": 249,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 3427,
+    "w": 211,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 3456,
+    "w": 60,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 3512,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3536,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3576,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3600,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3624,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3648,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3672,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3696,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3720,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3744,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3784,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3808,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3848,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3872,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3896,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3920,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3944,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3968,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4008,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4032,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4056,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4080,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4104,
+    "w": 147,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4173,
+    "w": 255,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 4202,
+    "w": 210,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 4258,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4282,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4306,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4346,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4370,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4394,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4418,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4442,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4466,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4490,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4514,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4538,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4578,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4602,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4626,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4666,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4690,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4730,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4770,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4810,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4850,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4874,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4946,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4970,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4994,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5018,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5042,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5111,
+    "w": 242,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5139,
+    "w": 148,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5195,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5219,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5243,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5283,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5307,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5331,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5355,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5379,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5403,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5427,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5467,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5491,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5515,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5539,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5563,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5603,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5627,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5651,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5675,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5715,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5739,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5763,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5803,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5827,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5872,
+    "w": 243,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 5896,
+    "w": 130,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 5947,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5971,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5995,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6035,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6059,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6083,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6107,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6131,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6155,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6195,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6219,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6243,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6267,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6291,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6315,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6384,
+    "w": 244,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6440,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6464,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6488,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6528,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6552,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6576,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6600,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6624,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6664,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6688,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6712,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6736,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6805,
+    "w": 260,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6834,
+    "w": 101,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6890,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6930,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6954,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6978,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7002,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7026,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7050,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7074,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7098,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7122,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7146,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7186,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7210,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7416,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7444,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 295,
+    "y": 7444,
+    "w": 7,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7473,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7583,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7625,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7655,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7685,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7715,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7824,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7867,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7897,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7927,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7957,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7987,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8017,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8126,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8168,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8198,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8228,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8258,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8288,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8318,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8427,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8469,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8499,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8529,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8559,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8589,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8619,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8771,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8801,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8831,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8861,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8891,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 9086,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 9086,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 9086,
+    "w": 51,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 48,
+    "y": 165,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 165,
+    "y": 165,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 221,
+    "w": 271,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 259,
+    "w": 296,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 298,
+    "w": 302,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 336,
+    "w": 230,
+    "h": 40
+   },
+   {
+    "x": 88,
+    "y": 410,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 438,
+    "w": 196,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 603,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 688,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 712,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 752,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 776,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 800,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 824,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 864,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 888,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 912,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 936,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 976,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1000,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1024,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1048,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1072,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1096,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1120,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1144,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1184,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1208,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1277,
+    "w": 238,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1306,
+    "w": 264,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1335,
+    "w": 75,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1390,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1414,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1438,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1462,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1486,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1510,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1534,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1574,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1598,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1638,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1662,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1686,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1710,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1734,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1758,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1782,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1822,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1846,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1870,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1910,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1934,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1958,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1982,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2006,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2030,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2054,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2094,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2118,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2142,
+    "w": 132,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2211,
+    "w": 242,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2240,
+    "w": 246,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2269,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2298,
+    "w": 93,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2354,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2378,
+    "w": 38,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2418,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2442,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2466,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2490,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2514,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2538,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2562,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2602,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2626,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2666,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2690,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2714,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2738,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2762,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2786,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2810,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2834,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2874,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2898,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2922,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2946,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2970,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2994,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3018,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3042,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3082,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3106,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3130,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3154,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3178,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3218,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3242,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3282,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3306,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3330,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3399,
+    "w": 249,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 3427,
+    "w": 211,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 3456,
+    "w": 60,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 3512,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3536,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3576,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3600,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3624,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3648,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3672,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3696,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3720,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3744,
+    "w": 31,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3784,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3808,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3848,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3872,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3896,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3920,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3944,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3968,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4008,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4032,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4056,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4080,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4104,
+    "w": 147,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4173,
+    "w": 255,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 4202,
+    "w": 210,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 4258,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4282,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4306,
+    "w": 66,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4346,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4370,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4394,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4418,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4442,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4466,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4490,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4514,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4538,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4578,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4602,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4626,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4666,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4690,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4730,
+    "w": 129,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4770,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4810,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4850,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 4874,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4946,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4970,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4994,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5018,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5042,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5111,
+    "w": 242,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5139,
+    "w": 148,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5195,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5219,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5243,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5283,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5307,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5331,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5355,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5379,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5403,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5427,
+    "w": 90,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5467,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5491,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5515,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5539,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5563,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5603,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5627,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5651,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5675,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5715,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5739,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5763,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5803,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5827,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5872,
+    "w": 243,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 5896,
+    "w": 130,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 5947,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5971,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5995,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6035,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6059,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6083,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6107,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6131,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6155,
+    "w": 85,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6195,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6219,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6243,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6267,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6291,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6315,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6384,
+    "w": 244,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6440,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6464,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6488,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6528,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6552,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6576,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6600,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6624,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6664,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6688,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6712,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6736,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6805,
+    "w": 260,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6834,
+    "w": 101,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 6890,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6930,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6954,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6978,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7002,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7026,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7050,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7074,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7098,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7122,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7146,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7186,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7210,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7416,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7444,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7473,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7583,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7625,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7655,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7685,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7715,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7824,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7867,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7897,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7927,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7957,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7987,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8017,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8126,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8168,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8198,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8228,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8258,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8288,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8318,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8427,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8469,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8499,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8529,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8559,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8589,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8619,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8771,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8801,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8831,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8861,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8891,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 9086,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 9086,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 9086,
+    "w": 51,
+    "h": 17
+   }
+  ]
+ }
+}

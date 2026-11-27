@@ -1,0 +1,47 @@
+/* ab-matrix — MatrixCard plain stats row (stardust/prototypes/about.css § stats row) */
+.ab-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  padding: 3rem 0;
+  color: var(--color-secondary);
+  text-align: center;
+}
+
+.ab-matrix .ab-matrix-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.ab-matrix .ab-matrix-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.ab-matrix .ab-matrix-label {
+  font-size: 1rem;
+}
+
+.ab-matrix :is(.ab-matrix-value, .ab-matrix-label) :is(p, h2, h3) {
+  margin: 0;
+  font: inherit;
+}
+
+@media (width >= 640px) {
+  .ab-matrix {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 768px) {
+  .ab-matrix {
+    padding: 6rem 0;
+  }
+
+  .ab-matrix .ab-matrix-label {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}

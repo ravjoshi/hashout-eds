@@ -1,0 +1,3384 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T14:08:04.715Z",
+  "tol": 4,
+  "n": 15,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/careers/",
+  "at": "2026-11-26T14:02:14.005Z",
+  "docH": 10642
+ },
+ "eds": {
+  "url": "http://localhost:8791/careers-proposed.html",
+  "at": "2026-11-26T14:08:04.630Z",
+  "docH": 10642
+ },
+ "results": [
+  {
+   "sel": "[class*='Accordion_accordionItem']=.faq__item",
+   "family": "faq-item",
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:what services does hashout provide for e",
+       "role": "button",
+       "text": "what services does hashout provide for enterprises?",
+       "edsText": "what services does hashout provide for enterprises?",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 8063,
+       "w": 320,
+       "h": 134
+      },
+      "eds": {
+       "x": 20,
+       "y": 8063,
+       "w": 320,
+       "h": 134
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:which industries does hashout specialize",
+       "role": "button",
+       "text": "which industries does hashout specialize in?",
+       "edsText": "which industries does hashout specialize in?",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 56
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 56,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 36,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 36,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 8213,
+       "w": 320,
+       "h": 106
+      },
+      "eds": {
+       "x": 20,
+       "y": 8213,
+       "w": 320,
+       "h": 106
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:how does hashout help enterprises accele",
+       "role": "button",
+       "text": "how does hashout help enterprises accelerate digital transfo",
+       "edsText": "how does hashout help enterprises accelerate digital transfo",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 8335,
+       "w": 320,
+       "h": 134
+      },
+      "eds": {
+       "x": 20,
+       "y": 8335,
+       "w": 320,
+       "h": 134
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:can hashout support large-scale marketin",
+       "role": "button",
+       "text": "can hashout support large-scale marketing and personalizatio",
+       "edsText": "can hashout support large-scale marketing and personalizatio",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 8485,
+       "w": 320,
+       "h": 134
+      },
+      "eds": {
+       "x": 20,
+       "y": 8485,
+       "w": 320,
+       "h": 134
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:what career opportunities are available ",
+       "role": "button",
+       "text": "what career opportunities are available at hashout?",
+       "edsText": "what career opportunities are available at hashout?",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 56
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 56,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 36,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 36,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 8635,
+       "w": 320,
+       "h": 106
+      },
+      "eds": {
+       "x": 20,
+       "y": 8635,
+       "w": 320,
+       "h": 106
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "a[class*=OurLeadership_card]=.team-card",
+   "family": "team-card",
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.OurLeadership_teamCarousel__Ijlnt.flex > div.undefined.relative > a.OurLeadership_card__yV0ek.relative"
+     },
+     "eds": {
+      "path": "div.team__track.aos-init > div.team__slot > a.team-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.OurLeadership_imageWrapper__4nUXZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320,
+        "sel": "div.team-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shankar krishnan",
+       "role": "image",
+       "text": "shankar krishnan",
+       "edsText": "shankar krishnan",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.OurLeadership_linkedinIcon__APqb_.cursor-pointer#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36,
+        "sel": "button.team-card__li",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:linkedin",
+       "role": "image",
+       "text": "linkedin",
+       "edsText": "linkedin",
+       "byPosition": false,
+       "origin": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:co-founder and ceo",
+       "role": "text",
+       "text": "co-founder and ceo",
+       "edsText": "co-founder and ceo",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 403,
+        "w": 272,
+        "h": 24
+       },
+       "eds": {
+        "x": 21,
+        "y": 403,
+        "w": 272,
+        "h": 24,
+        "sel": "p.team-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "button:schedule a call",
+       "role": "button",
+       "text": "schedule a call",
+       "edsText": "schedule a call",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 473,
+        "w": 324,
+        "h": 52
+       },
+       "eds": {
+        "x": 13,
+        "y": 473,
+        "w": 324,
+        "h": 52,
+        "sel": "button.team-card__schedule",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:phone",
+       "role": "image",
+       "text": "phone",
+       "edsText": "phone",
+       "byPosition": false,
+       "origin": {
+        "x": 293,
+        "y": 489,
+        "w": 20,
+        "h": 21
+       },
+       "eds": {
+        "x": 293,
+        "y": 489,
+        "w": 20,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2416,
+       "w": 350,
+       "h": 538
+      },
+      "eds": {
+       "x": 20,
+       "y": 2416,
+       "w": 350,
+       "h": 538
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=ContactSection_contactCard__]=.contact-card",
+   "family": "contact-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:us",
+       "role": "heading",
+       "text": "us",
+       "edsText": "us",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 26,
+        "h": 40
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 26,
+        "h": 40,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:16192 coastal hwy, lewes, de 19958,",
+       "role": "text",
+       "text": "16192 coastal hwy, lewes, de 19958,",
+       "edsText": "16192 coastal hwy, lewes, de 19958,",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 40
+       },
+       "eds": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 40,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1800,
+       "w": 320,
+       "h": 88
+      },
+      "eds": {
+       "x": 20,
+       "y": 1800,
+       "w": 320,
+       "h": 88
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:india",
+       "role": "heading",
+       "text": "india",
+       "edsText": "india",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 44,
+        "h": 100
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 44,
+        "h": 100,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:indiqube aura, below ibis hotel, 26/1, h",
+       "role": "text",
+       "text": "indiqube aura, below ibis hotel, 26/1, hosur road, bommanaha",
+       "edsText": "indiqube aura, below ibis hotel, 26/1, hosur road, bommanaha",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 100
+       },
+       "eds": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 100,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1912,
+       "w": 320,
+       "h": 148
+      },
+      "eds": {
+       "x": 20,
+       "y": 1912,
+       "w": 320,
+       "h": 148
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:australia",
+       "role": "heading",
+       "text": "australia",
+       "edsText": "australia",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 77,
+        "h": 60
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 77,
+        "h": 60,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:suite 475 585 little collins street melb",
+       "role": "text",
+       "text": "suite 475 585 little collins street melbourne vic 3000",
+       "edsText": "suite 475 585 little collins street melbourne vic 3000",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 60
+       },
+       "eds": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 60,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2084,
+       "w": 320,
+       "h": 108
+      },
+      "eds": {
+       "x": 20,
+       "y": 2084,
+       "w": 320,
+       "h": 108
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=JobCard_card__]=.job-card",
+   "family": "job-card",
+   "required": true,
+   "originMatches": 15,
+   "edsMatches": 15,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:qa lead, aem guides ( bangalore)",
+       "role": "text",
+       "text": "qa lead, aem guides ( bangalore)",
+       "edsText": "qa lead, aem guides ( bangalore)",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 4187,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 4187,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:business analyst-(mumbai/bangalore)",
+       "role": "text",
+       "text": "business analyst-(mumbai/bangalore)",
+       "edsText": "business analyst-(mumbai/bangalore)",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 4431,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 4431,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:pmo head - bengaluru",
+       "role": "text",
+       "text": "pmo head - bengaluru",
+       "edsText": "pmo head - bengaluru",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 4674,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 4674,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:senior rtcdp developer",
+       "role": "text",
+       "text": "senior rtcdp developer",
+       "edsText": "senior rtcdp developer",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 4917,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 4917,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:data architect",
+       "role": "text",
+       "text": "data architect",
+       "edsText": "data architect",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 5160,
+       "w": 288,
+       "h": 171
+      },
+      "eds": {
+       "x": 36,
+       "y": 5160,
+       "w": 288,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:rtcdp developer",
+       "role": "text",
+       "text": "rtcdp developer",
+       "edsText": "rtcdp developer",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 5367,
+       "w": 288,
+       "h": 171
+      },
+      "eds": {
+       "x": 36,
+       "y": 5367,
+       "w": 288,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:front-end developer",
+       "role": "text",
+       "text": "front-end developer",
+       "edsText": "front-end developer",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: remote",
+       "role": "text",
+       "text": "location: remote",
+       "edsText": "location: remote",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 5575,
+       "w": 288,
+       "h": 171
+      },
+      "eds": {
+       "x": 36,
+       "y": 5575,
+       "w": 288,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:devops engineer- mumbai",
+       "role": "text",
+       "text": "devops engineer- mumbai",
+       "edsText": "devops engineer- mumbai",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: remote",
+       "role": "text",
+       "text": "location: remote",
+       "edsText": "location: remote",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 5782,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 5782,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:sr java developer",
+       "role": "text",
+       "text": "sr java developer",
+       "edsText": "sr java developer",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 6025,
+       "w": 288,
+       "h": 171
+      },
+      "eds": {
+       "x": 36,
+       "y": 6025,
+       "w": 288,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:java fullstack architect",
+       "role": "text",
+       "text": "java fullstack architect",
+       "edsText": "java fullstack architect",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: bangalore",
+       "role": "text",
+       "text": "location: bangalore",
+       "edsText": "location: bangalore",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 6232,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 6232,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 10,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:full stack lead - (bangalore / mumbai)",
+       "role": "text",
+       "text": "full stack lead - (bangalore / mumbai)",
+       "edsText": "full stack lead - (bangalore / mumbai)",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 6475,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 6475,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 11,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:qa engineer-mumbai",
+       "role": "text",
+       "text": "qa engineer-mumbai",
+       "edsText": "qa engineer-mumbai",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 36,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 70,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 102,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 6719,
+       "w": 288,
+       "h": 171
+      },
+      "eds": {
+       "x": 36,
+       "y": 6719,
+       "w": 288,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 12,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:technical project manager( mumbai/bangal",
+       "role": "text",
+       "text": "technical project manager( mumbai/bangalore)",
+       "edsText": "technical project manager( mumbai/bangalore)",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 108
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 108,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: head office",
+       "role": "text",
+       "text": "location: head office",
+       "edsText": "location: head office",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 142,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 142,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 174,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 174,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 6926,
+       "w": 288,
+       "h": 243
+      },
+      "eds": {
+       "x": 36,
+       "y": 6926,
+       "w": 288,
+       "h": 243
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 13,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:architect aem ( mumbai)",
+       "role": "text",
+       "text": "architect aem ( mumbai)",
+       "edsText": "architect aem ( mumbai)",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: bangalore",
+       "role": "text",
+       "text": "location: bangalore",
+       "edsText": "location: bangalore",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 7205,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 7205,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 14,
+     "origin": {
+      "path": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white"
+     },
+     "eds": {
+      "path": "div.jobs__grid > div.jobs__cell.aos-init > div.job-card"
+     },
+     "rows": [
+      {
+       "key": "text:lead / sr. aem developer",
+       "role": "text",
+       "text": "lead / sr. aem developer",
+       "edsText": "lead / sr. aem developer",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72
+       },
+       "eds": {
+        "x": 26,
+        "y": 26,
+        "w": 236,
+        "h": 72,
+        "sel": "p.job-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:location: bangalore",
+       "role": "text",
+       "text": "location: bangalore",
+       "edsText": "location: bangalore",
+       "byPosition": false,
+       "origin": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 26,
+        "y": 106,
+        "w": 236,
+        "h": 24,
+        "sel": "p.job-card__loc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:apply now",
+       "role": "link",
+       "text": "apply now",
+       "edsText": "apply now",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43
+       },
+       "eds": {
+        "x": 138,
+        "y": 138,
+        "w": 124,
+        "h": 43,
+        "sel": "a.btn-primary.job-card__btn",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 7448,
+       "w": 288,
+       "h": 207
+      },
+      "eds": {
+       "x": 36,
+       "y": 7448,
+       "w": 288,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=WorkWithUs_engagementCard]=.culture-card",
+   "family": "culture-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.culture__grid > div.culture__cell.aos-init > div.culture-card"
+     },
+     "rows": [
+      {
+       "key": "image:transparency & communication",
+       "role": "image",
+       "text": "transparency & communication",
+       "edsText": "transparency & communication",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img.culture-card__icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3354,
+       "w": 320,
+       "h": 191
+      },
+      "eds": {
+       "x": 20,
+       "y": 3354,
+       "w": 320,
+       "h": 191
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.culture__grid > div.culture__cell.aos-init > div.culture-card"
+     },
+     "rows": [
+      {
+       "key": "image:growth through collaboration",
+       "role": "image",
+       "text": "growth through collaboration",
+       "edsText": "growth through collaboration",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img.culture-card__icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3557,
+       "w": 320,
+       "h": 191
+      },
+      "eds": {
+       "x": 20,
+       "y": 3557,
+       "w": 320,
+       "h": 191
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.culture__grid > div.culture__cell.aos-init > div.culture-card"
+     },
+     "rows": [
+      {
+       "key": "image:support and belonging",
+       "role": "image",
+       "text": "support and belonging",
+       "edsText": "support and belonging",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img.culture-card__icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3760,
+       "w": 320,
+       "h": 163
+      },
+      "eds": {
+       "x": 20,
+       "y": 3760,
+       "w": 320,
+       "h": 163
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 27,
+  "within": 71,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

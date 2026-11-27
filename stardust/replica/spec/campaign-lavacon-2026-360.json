@@ -1,0 +1,578 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-26T12:58:11.146Z",
+  "url": "https://hashouttech.com/campaign/lavacon-2026/",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://hashouttech.com/campaign/lavacon-2026/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 10506,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Satoshi Variable\", \"Satoshi Fallback\", system-ui, -apple-system, sans-serif",
+    "n": 59
+   },
+   {
+    "stack": "\"Satoshi Variable\", \"Satoshi Fallback\", sans-serif",
+    "n": 11
+   },
+   {
+    "stack": "\"Sometype Mono\", \"Sometype Mono Fallback\", \"SF Mono\", Consolas, monospace",
+    "n": 3
+   },
+   {
+    "stack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "Satoshi Variable 400 normal",
+   "Satoshi Variable 500 normal",
+   "Satoshi Variable 700 normal",
+   "Sometype Mono 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 23,
+    "roles": {
+     "p": 5,
+     "field": 10,
+     "button": 2,
+     "link": 6
+    },
+    "sample": "See how we helped an enterprise documentation program spanning multiple busines…"
+   },
+   {
+    "key": "24/36 500 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h2": 6
+    },
+    "sample": "You're evaluating a new CCMS"
+   },
+   {
+    "key": "16/24 700 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "p": 1,
+     "link": 5
+    },
+    "sample": "Standardizing documentation across a private-equity-owned portfolio meant fixin…"
+   },
+   {
+    "key": "14/20 400 Satoshi Variable",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "div": 1,
+     "span": 2,
+     "link": 3
+    },
+    "sample": "Head of Digital Products, Motilal Oswal"
+   },
+   {
+    "key": "14/21 400 Satoshi Variable",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Director, Enterprise Sales (NA)"
+   },
+   {
+    "key": "14/16.8 500 Satoshi Variable uppercase",
+    "fontSize": 14,
+    "lineHeight": 16.8,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "dt": 4
+    },
+    "sample": "Event"
+   },
+   {
+    "key": "14/14 500 Satoshi Variable",
+    "fontSize": 14,
+    "lineHeight": 14,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "dd": 4
+    },
+    "sample": "STC India Summit 2026"
+   },
+   {
+    "key": "40/44 500 Satoshi Variable",
+    "fontSize": 40,
+    "lineHeight": 44,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "STC"
+   },
+   {
+    "key": "32/38.4 500 Satoshi Variable",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 1,
+     "p": 1,
+     "h1": 1
+    },
+    "sample": "Is this your problem? If any of these sound familiar, let's talk."
+   },
+   {
+    "key": "18/18 700 Satoshi Variable",
+    "fontSize": 18,
+    "lineHeight": 18,
+    "fontWeight": "700",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "strong": 3
+    },
+    "sample": "Documentation Standardization: AEM Guides, DocsHub accelerator"
+   },
+   {
+    "key": "16/25.6 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 25.6,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "AEM Guides is the platform. The difficult part is designing the content ecosyst…"
+   },
+   {
+    "key": "32/35.2 500 Satoshi Variable",
+    "fontSize": 32,
+    "lineHeight": 35.2,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h1": 2
+    },
+    "sample": "From Broken Scrapes to"
+   },
+   {
+    "key": "32/38.4 500 ui-sans-serif",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "500",
+    "fontFamily": "ui-sans-serif",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Featured Speakers"
+   },
+   {
+    "key": "16/24 500 Sometype Mono",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 2
+    },
+    "sample": "BOOK SLOT"
+   },
+   {
+    "key": "16/normal 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 1,
+     "div": 1
+    },
+    "sample": "“We never felt like Hashout was a vendor; we felt like they were an extension o…"
+   },
+   {
+    "key": "40/64 300 Satoshi Variable",
+    "fontSize": 40,
+    "lineHeight": 64,
+    "fontWeight": "300",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Reserve your conversation"
+   },
+   {
+    "key": "30/36 500 Satoshi Variable",
+    "fontSize": 30,
+    "lineHeight": 36,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Told by the people who worked with us"
+   },
+   {
+    "key": "28/33.6 500 Satoshi Variable",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Still deciding whether to bring us your hardest documentation problem?"
+   },
+   {
+    "key": "24/24 700 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "strong": 1
+    },
+    "sample": "Reserve your conversation"
+   },
+   {
+    "key": "24/32 500 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 32,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Where to find us"
+   },
+   {
+    "key": "22/26.4 500 Satoshi Variable",
+    "fontSize": 22,
+    "lineHeight": 26.4,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h4": 1
+    },
+    "sample": "Beyond the Success Story: Technical Lessons from Enterprise Content Transformat…"
+   },
+   {
+    "key": "16/16 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Tell us a little about your situation and we'll follow up with the right person."
+   },
+   {
+    "key": "16/16 500 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Get a documentation readiness read from our AEM Guides Practice Lead"
+   },
+   {
+    "key": "16/19.2 500 Sometype Mono uppercase",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Let's Talk"
+   },
+   {
+    "key": "16/26 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 26,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Tell us a little about your situation and we'll follow up with the right person."
+   },
+   {
+    "key": "13/13 400 Satoshi Variable",
+    "fontSize": 13,
+    "lineHeight": 13,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "A short review of your current documentation setup, authoring workflow, migrati…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(22, 22, 22)",
+    "n": 41
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 18
+   },
+   {
+    "color": "rgb(55, 65, 81)",
+    "n": 6
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 4
+   },
+   {
+    "color": "rgb(75, 85, 99)",
+    "n": 4
+   },
+   {
+    "color": "rgba(0, 0, 0, 0)",
+    "n": 3
+   },
+   {
+    "color": "rgba(22, 22, 22, 0.75)",
+    "n": 3
+   },
+   {
+    "color": "rgb(156, 163, 175)",
+    "n": 2
+   },
+   {
+    "color": "rgb(17, 24, 39)",
+    "n": 2
+   },
+   {
+    "color": "rgb(95, 95, 95)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 360,
+   "leftCommon": {
+    "x": 37,
+    "n": 21
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":65,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.Campaigneader_campaignHeader__9TucQ.w-full","firstText":""},
+  {"i":1,"region":"main","y":-16,"h":1767,"background":"rgb(255, 255, 255) + image(banner-bg-mobile.webp)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.w-full","firstText":"From Broken Scrapes to"},
+  {"i":2,"region":"main","y":1751,"h":1910,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Is this your problem? If any of these sound familiar, let's…"},
+  {"i":3,"region":"main","y":3661,"h":877,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Our LavaCon session"},
+  {"i":4,"region":"main","y":4538,"h":932,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Featured Speakers"},
+  {"i":5,"region":"main","y":5471,"h":1325,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"At the booth"},
+  {"i":6,"region":"main","y":6796,"h":680,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Told by the people who worked with us"},
+  {"i":7,"region":"main","y":7476,"h":704,"background":"image(impact_glass_bg.svg)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.w-full","firstText":"Our Impact"},
+  {"i":8,"region":"main","y":8180,"h":413,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Still deciding whether to bring us your hardest documentati…"},
+  {"i":9,"region":"main","y":8512,"h":1095,"background":"rgb(255, 255, 255) + image(banner-bg-mobile.webp)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.w-full","firstText":"Reserve your conversation"},
+  {"i":10,"region":"footer","y":9606,"h":900,"background":"rgb(244, 249, 255)","paddingTop":40,"paddingBottom":40,"selectorHint":"footer.CampaignFooter_campaignFooter__c38Vk.flex","firstText":"STC"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"hashout logo","x":20,"y":19,"w":180,"h":26,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[180,26],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Hashout_Logo_SVG_fc3b3ba449.svg","href":"/","scroll":"sticky 0"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":-16,"w":360,"h":1767,"bg":true,"fit":"contain","src":"https://hashouttech.com/banner-bg-mobile.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"From Broken Scrapes to","x":37,"y":145,"w":286,"h":70,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":35.2,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"AI-Ready Docs","x":37,"y":215,"w":286,"h":35,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":35.2,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"See how we helped an enterprise documentation program spanning multiple busines…","x":37,"y":267,"w":286,"h":120,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":-0.32,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Standardizing documentation across a private-equity-owned portfolio meant fixin…","x":49,"y":421,"w":262,"h":96,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"What if your next migration didn't start from broken source content?","x":49,"y":517,"w":262,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"strong","role":null,"text":"Reserve your conversation","x":37,"y":611,"w":286,"h":48,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tell us a little about your situation and we'll follow up with the right person.","x":37,"y":671,"w":286,"h":32,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Your Name*","x":37,"y":727,"w":286,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Company*","x":37,"y":783,"w":286,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Email Address*","x":37,"y":839,"w":286,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Preferred time slot","x":37,"y":895,"w":286,"h":50,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(156, 163, 175)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":290,"y":912,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"What would you like to discuss","x":37,"y":953,"w":286,"h":50,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(156, 163, 175)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":290,"y":970,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":37,"y":1047,"w":16,"h":16,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Get a documentation readiness read from our AEM Guides Practice Lead","x":73,"y":1043,"w":250,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"A short review of your current documentation setup, authoring workflow, migrati…","x":73,"y":1099,"w":250,"h":65,"fontFamily":"Satoshi Variable","fontSize":13,"lineHeight":13,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"BOOK SLOT","x":37,"y":1204,"w":286,"h":48,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"strong","role":null,"text":"Documentation Standardization: AEM Guides, DocsHub accelerator","x":69,"y":1354,"w":222,"h":72,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"strong","role":null,"text":"Marketing Experience: AEM Edge Delivery Services","x":69,"y":1486,"w":222,"h":54,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"strong","role":null,"text":"AI-First Execution: AI-assisted, human-verified delivery","x":69,"y":1600,"w":222,"h":54,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":18,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Is this your problem? If any of these sound familiar, let's talk.","x":20,"y":1799,"w":320,"h":115,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"AEM Guides is the platform. The difficult part is designing the content ecosyst…","x":20,"y":1930,"w":320,"h":51,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":25.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(22, 22, 22, 0.75)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"You're evaluating a new CCMS","x":44,"y":2037,"w":272,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Architecture, DITA, migration strategy, governance and the operating model befo…","x":44,"y":2117,"w":272,"h":120,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(55, 65, 81)","lines":3,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"You're moving from another CCMS","x":44,"y":2307,"w":272,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"You have years of content and need to know what can move, what should be transf…","x":44,"y":2387,"w":272,"h":120,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(55, 65, 81)","lines":4,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Your documentation spans business units","x":44,"y":2577,"w":272,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Different teams have different processes, but leadership needs common standards…","x":44,"y":2657,"w":272,"h":120,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(55, 65, 81)","lines":4,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"You're already on AEM Guides","x":44,"y":2847,"w":272,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"The platform is live, but adoption, workflows, publishing, integrations or cont…","x":44,"y":2927,"w":272,"h":120,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(55, 65, 81)","lines":3,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Publishing is still a bottleneck","x":44,"y":3117,"w":272,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Multiple products, brands, formats, languages and channels make content deliver…","x":44,"y":3197,"w":272,"h":120,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(55, 65, 81)","lines":3,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"You're preparing for AI","x":44,"y":3398,"w":272,"h":36,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/campaign/lavacon-2026/#"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"You want structured, governed content that can support enterprise search, RAG, …","x":44,"y":3442,"w":272,"h":120,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(55, 65, 81)","lines":4,"href":"/campaign/lavacon-2026/#"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Our LavaCon session","x":20,"y":3709,"w":320,"h":38,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Beyond the Success Story: Technical Lessons from Enterprise Content Transformat…","x":20,"y":3771,"w":320,"h":132,"fontFamily":"Satoshi Variable","fontSize":22,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Enterprise content transformation initiatives are often presented through busin…","x":20,"y":3927,"w":320,"h":563,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":25.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(22, 22, 22, 0.75)","lines":21},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Featured Speakers","x":20,"y":4586,"w":320,"h":38,"fontFamily":"ui-sans-serif","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(17, 24, 39)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Janine Traktenbherg","x":33,"y":4662,"w":294,"h":294,"fit":"cover","shape":{"pos":"50% 0%","r":"16px","by":[294,294]},"natural":[520,640],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Image_1_04b7a4238e.jpeg","href":"https://www.linkedin.com/in/janinetrakhtenberg/"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":"link","text":"Janine Traktenbherg","x":41,"y":4956,"w":278,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/janinetrakhtenberg/"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":"link","text":"Director, Enterprise Sales (NA)","x":41,"y":4996,"w":183,"h":21,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/janinetrakhtenberg/"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Raj Adepu","x":33,"y":5055,"w":294,"h":294,"fit":"cover","shape":{"pos":"50% 0%","r":"16px","by":[294,294]},"natural":[800,800],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/raj_adepu_84b638fe83.png","href":"https://www.linkedin.com/in/raj-adepu/"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":"link","text":"Raj Adepu","x":41,"y":5349,"w":278,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/raj-adepu/"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":"link","text":"AEM Guides Practice Leader","x":41,"y":5389,"w":175,"h":21,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/raj-adepu/"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"At the booth","x":20,"y":5519,"w":320,"h":38,"fontFamily":"ui-sans-serif","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(17, 24, 39)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"link","text":"Shankar Krishnan","x":33,"y":5594,"w":294,"h":294,"fit":"cover","shape":{"pos":"50% 0%","r":"16px","by":[294,294]},"natural":[396,408],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/IMG_20251005_WA_0005_1_919323959f.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"Shankar Krishnan","x":41,"y":5888,"w":278,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"Co-founder and CEO","x":41,"y":5928,"w":132,"h":21,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"link","text":"Millie Mathew","x":33,"y":5987,"w":294,"h":294,"fit":"cover","shape":{"pos":"50% 0%","r":"16px","by":[294,294]},"natural":[404,454],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Millie_profile_pic_5d028aac0e.png","href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"Millie Mathew","x":41,"y":6281,"w":278,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"VP, Enterprise Sales (NA)","x":41,"y":6321,"w":151,"h":21,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"link","text":"Chella Kumar","x":33,"y":6380,"w":294,"h":294,"fit":"cover","shape":{"pos":"50% 0%","r":"16px","by":[294,294]},"natural":[396,420],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png","href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"Chella Kumar","x":41,"y":6674,"w":278,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"VP, Growth & Digital Strategy","x":41,"y":6714,"w":178,"h":21,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Told by the people who worked with us","x":20,"y":6844,"w":320,"h":72,"fontFamily":"Satoshi Variable","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(22, 22, 22)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"Company Logo","x":45,"y":6989,"w":123,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[800,248],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/citrix_7e1a152c5b.png"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"\"Hashout is an integral part of our team and our success. They listen to our co…","x":45,"y":7063,"w":270,"h":216,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":9},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"Beth Pollock","x":45,"y":7315,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"50%"},"natural":[400,400],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/beth_be3572de09.jpeg"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Beth Pollock","x":109,"y":7327,"w":87,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":1},
+  {"section":7,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":7476,"w":360,"h":704,"bg":true,"fit":"cover, cover","src":"https://hashouttech.com/impact_glass_bg.svg"},
+  {"section":7,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Our Impact","x":0,"y":7516,"w":360,"h":38,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Company Logo","x":44,"y":7623,"w":165,"h":36,"fit":"contain","shape":{"pos":"0% 0%"},"natural":[172,81],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"“We never felt like Hashout was a vendor; we felt like they were an extension o…","x":44,"y":7695,"w":272,"h":176,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":8},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Vipul Nirwani","x":44,"y":7926,"w":56,"h":56,"fit":"contain","shape":{"pos":"50% 50%","r":"9999px","by":[56,56]},"natural":[297,257],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/MO_Vipul_Nirwani_297744bcbb.png"},
+  {"section":7,"region":"main","kind":"text","tag":"div","role":null,"text":"Vipul Nirwani","x":112,"y":7923,"w":204,"h":22,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"div","role":null,"text":"Head of Digital Products, Motilal Oswal","x":112,"y":7945,"w":204,"h":40,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(75, 85, 99)","lines":2},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Let's Talk","x":44,"y":8005,"w":272,"h":51,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/lets-talk"},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":229,"y":8021,"w":19,"h":18,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[272,51]},"href":"/lets-talk"},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Still deciding whether to bring us your hardest documentation problem?","x":20,"y":8228,"w":320,"h":101,"fontFamily":"Satoshi Variable","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"We've helped enterprise teams get from fragmented, hard-to-govern content to a …","x":20,"y":8353,"w":320,"h":128,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":25.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(22, 22, 22, 0.75)","lines":5},
+  {"section":9,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":8512,"w":360,"h":1095,"bg":true,"fit":"contain","src":"https://hashouttech.com/banner-bg-mobile.webp"},
+  {"section":9,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Reserve your conversation","x":37,"y":8641,"w":286,"h":140,"fontFamily":"Satoshi Variable","fontSize":40,"lineHeight":64,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0)","lines":2},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"Tell us a little about your situation and we'll follow up with the right person.","x":37,"y":8791,"w":286,"h":52,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":26,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":9,"region":"main","kind":"image","tag":"img","role":null,"text":"email","x":37,"y":8875,"w":30,"h":31,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,37],"src":"https://hashouttech.com/email.svg"},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"contact@hashouttech.com","x":79,"y":8878,"w":188,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":9,"region":"main","kind":"control","tag":"input","role":"field","text":"Full Name","x":37,"y":8921,"w":286,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":9,"region":"main","kind":"control","tag":"input","role":"field","text":"Email Address","x":37,"y":8985,"w":286,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":9,"region":"main","kind":"control","tag":"input","role":"field","text":"Company","x":37,"y":9049,"w":286,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":9,"region":"main","kind":"control","tag":"textarea","role":"field","text":"Enter Message","x":37,"y":9113,"w":286,"h":168,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":9,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":37,"y":9301,"w":16,"h":16,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":9,"region":"main","kind":"text","tag":"span","role":null,"text":"Yes, I do. I agree to the terms & conditions and privacy policy.","x":65,"y":9297,"w":258,"h":40,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":2},
+  {"section":9,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":37,"y":9357,"w":16,"h":16,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":9,"region":"main","kind":"text","tag":"span","role":null,"text":"Yes, I want to stay on top of digital trends! Keep me up to date with interesti…","x":65,"y":9353,"w":258,"h":60,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":3},
+  {"section":9,"region":"main","kind":"control","tag":"button","role":"button","text":"SUBMIT","x":37,"y":9429,"w":286,"h":48,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"STC","x":24,"y":9646,"w":312,"h":44,"fontFamily":"Satoshi Variable","fontSize":40,"lineHeight":44,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"Summit","x":24,"y":9690,"w":312,"h":44,"fontFamily":"Satoshi Variable","fontSize":40,"lineHeight":44,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"2026","x":24,"y":9734,"w":312,"h":44,"fontFamily":"Satoshi Variable","fontSize":40,"lineHeight":44,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"Where to find us","x":48,"y":9834,"w":264,"h":32,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":32,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"dt","role":null,"text":"Event","x":48,"y":10021,"w":44,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":16.8,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"dd","role":null,"text":"STC India Summit 2026","x":162,"y":10022,"w":150,"h":14,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":14,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"dt","role":null,"text":"Date","x":48,"y":10063,"w":34,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":16.8,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"dd","role":null,"text":"4 - 5 December 2026","x":173,"y":10064,"w":139,"h":14,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":14,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"dt","role":null,"text":"VENUE","x":48,"y":10110,"w":46,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":16.8,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"dd","role":null,"text":"The Chancery Pavilion, Bengaluru","x":110,"y":10105,"w":202,"h":28,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":14,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(22, 22, 22)","lines":2},
+  {"section":10,"region":"footer","kind":"text","tag":"dt","role":null,"text":"SPONSORSHIP TIER","x":48,"y":10158,"w":129,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":16.8,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"dd","role":null,"text":"Platinum","x":257,"y":10159,"w":55,"h":14,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":14,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(22, 22, 22)","lines":1},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"hashout","x":24,"y":10280,"w":128,"h":18,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[180,26],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Hashout_Logo_SVG_fc3b3ba449.svg","href":"/"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":null,"text":"adobe logo","x":24,"y":10323,"w":128,"h":34,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[655,173],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/adobe_logo_655_f86d7f840c.png"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":null,"text":"ISO 27001","x":184,"y":10283,"w":70,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[86,86],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/iso_27001_ac461745c1.png"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":null,"text":"soc logo","x":266,"y":10283,"w":70,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[85,85],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/soc2_43ca94b69a.png"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms","x":91,"y":10381,"w":36,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/terms/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":152,"y":10381,"w":44,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/privacy/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookies","x":220,"y":10381,"w":49,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/cookies/"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"linkedin logo","x":128,"y":10420,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/linked_In_57b6e8445c.svg","href":"https://www.linkedin.com/company/hashout-technologies/posts/?feedView=all"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"Twitter Logo","x":186,"y":10420,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/twitter_c1607611fc.svg","href":"https://x.com/hashouttech"}
+ ]
+}

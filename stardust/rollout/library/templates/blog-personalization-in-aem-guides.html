@@ -1,0 +1,72 @@
+<body>
+<header></header>
+<main>
+<div>
+<div class="blog-hero"><div><div><p>BUSINESS</p><p>TECHNOLOGY</p></div></div><div><div><h1>Personalization in AEM Guides: Publish-Time Variants, Runtime Experiences, and Which One You Actually Need</h1></div></div><div><div><img src="https://content.da.live/aemcoder/39f437f2/media/blog/Aravind_Anand_c834cd1d40-77b3c642.jpg" alt="Aravind Anand"></div><div><p>Aravind Anand</p><p>November 20, 2026 &bull; 6 min read</p></div></div></div>
+</div>
+<div>
+<div class="blog-article"><div><div><p>6 MIN READ</p></div></div></div>
+      <p>Two things get called personalization. Only one of them lives inside your content system.</p>
+      <p>"Can our documentation show each customer only what applies to them?" Is a common question usually right after someone has seen a demo where a technician and an end user get different versions of the same manual. The answer is yes. But hidden inside that yes are two completely different capabilities, with different costs, different owners, and different failure modes.</p>
+      <p>Confusing them is the most expensive misunderstanding I see in this space. So let's separate them.</p>
+      <h2>Publish-Time Variants: What AEM Guides Actually Does</h2>
+      <p>Here's the mechanism, in plain terms.</p>
+      <p>While writing, authors mark pieces of content with labels: this paragraph is for administrators, this warning is for the European market, this whole section applies only to the cloud version. The labels sit alongside the text and don't affect how the content reads.</p>
+      <p>When it's time to publish, you choose a filter that says which labels to keep and which to drop. AEM Guides then generates an output that contains only the content matching that filter.</p>
+      <p>You can set up these filters as reusable presets and attach them to your publishing configurations, so "Administrator Guide, EU, Cloud" becomes a saved combination rather than something someone reconstructs by hand each quarter.</p>
+      <p>The result is a fixed, finished deliverable. A PDF. A help site. A set of pages. It was reviewed in that form, it can be versioned and archived in that form, and if a regulator asks what the German field technician was told in March, you can produce exactly that.</p>
+      <p>This is real personalization. It's just decided before the reader shows up.</p>
+      <h2>Where It Works Beautifully</h2>
+      <p>Publish-time variants are the right tool more often than people expect.</p>
+      <p>They're the only workable option when your output isn't a web page. PDFs, printed manuals, and content shipped inside a product or onto a device have no runtime to speak of. Whatever you filtered is what the reader gets.</p>
+      <p>They're also the safer option in regulated environments.</p>
+      <p>Content excluded during publish-time processing is not present in that generated output. With runtime personalization, the outcome depends on the delivery architecture: some implementations filter content before it reaches the browser, while others deliver a larger payload and hide portions of it. If the content is sensitive, unreleased, or not approved for a market, server-side filtering and appropriate access controls are essential.</p>
+      <p>And they reduce translation cost. If an audience only ever sees a subset, you can build translation packages around that subset instead of translating everything for everyone.</p>
+      <h2>The Part Nobody Mentions: Variants Multiply</h2>
+      <p>Now the honest caveat.</p>
+      <p>Every dimension you add multiplies your outputs. Two audiences and two platforms give you four combinations. Add three regions and you're at twelve. Add a product tier and you're at twenty-four &mdash; twenty-four things to generate, spot-check, and republish every time the source changes.</p>
+      <p>Teams don't usually plan their way into this. They arrive one reasonable request at a time.</p>
+      <p>A few things keep it manageable:</p>
+      <ul>
+<li>
+<p>Be ruthless about the vocabulary. Agree upfront on which distinctions genuinely justify a separate output. "Enterprise vs. Standard" might. "Slightly different screenshot" almost certainly doesn't.</p>
+</li>
+<li>
+<p>Use variables for small swaps. If the only difference is a product name or a support URL, that's a placeholder resolved at publish time, not a new variant. This alone eliminates a surprising number of conditions.</p>
+</li>
+<li>
+<p>Watch the review burden. Reviewers looking at a topic with five overlapping labels can't easily tell what any given reader will actually see. Recent versions let reviewers see which conditions apply to the content in front of them, which helps considerably &mdash; but the underlying point stands.</p>
+</li>
+</ul>
+      <h2>Runtime Experiences: A Different Layer Entirely</h2>
+      <p>Runtime personalization is what most people picture: a reader lands on a page, the system recognises who they are, and the page adapts &mdash; their product, their entitlement level, their region.</p>
+      <p>This is a real capability.</p>
+      <p>In the standard AEM Guides publishing model, conditional processing happens when output is generated. AEM Guides does not, by itself, evaluate an individual reader&rsquo;s identity or entitlements to decide which conditional content to display. The adaptation happens wherever that content is delivered: a web platform, such as AEM Sites, that knows the logged-in user, a support portal with its own entitlement logic, or an application consuming the content as structured data through an API.</p>
+      <p>If you need that kind of dynamic experience, the logic belongs in the delivery layer or an integration around it.</p>
+      <p>So a runtime setup usually means publishing content into a delivery layer, connecting that layer to whatever holds your customer identity, and building the rules that decide what appears. That's a development project alongside the content project. Perfectly achievable &mdash; but it isn't a setting you switch on.</p>
+      <p>Be cautious of any claim that user profiles or single sign-on can drive content filtering automatically. The filtering in AEM Guides happens when output is generated. Anything more dynamic is built downstream, by you.</p>
+      <h2>There's Also a Middle Path</h2>
+      <p>It's worth knowing that these aren't strictly either/or.</p>
+      <p>You can publish a set of variants as reusable content and let the web layer choose between them for each visitor. The variants are produced, reviewed, and governed in the content system; the selection happens at delivery. For many organisations this is the practical answer &mdash; controlled content, flexible presentation, no bespoke filtering engine.</p>
+      <h2>Which One You Actually Need</h2>
+      <p>A rough decision guide, based on what tends to hold up.</p>
+      <p>Choose publish-time variants when your audiences are known in advance and stable, when output has to be archived or audited, when PDF or offline delivery matters, or when different audiences need different translations.</p>
+      <p>Look at runtime when your readers self-identify the moment they arrive, when delivery is web-only and you already have an identity system, or when the number of possible combinations has grown past what anyone can sensibly publish and check.</p>
+      <p>Most organisations we work with land on both. Conditions handle the structural differences &mdash; product line, market, major audience. Runtime handles the individual ones &mdash; entitlement, account, history.</p>
+      <h2>The Question Worth Asking First</h2>
+      <p>Before choosing a mechanism, it's worth asking what personalization is actually for.</p>
+      <p>Personalization is powerful. It's also a commitment to maintaining more content paths than you have today. Worth being sure you need it before you build for it. In short, publish-time variants decide what content exists in an output. Runtime personalization decides what an individual reader sees. Know the difference before you build either one.</p>
+</div>
+<div>
+<div class="template-metadata">
+  <div><div>JSON-LD</div><div></div></div>
+  <div><div>Title</div><div></div></div>
+  <div><div>Description</div><div></div></div>
+  <div><div>Image</div><div></div></div>
+  <div><div>Publication-Date</div><div>2026-11-20</div></div>
+  <div><div>Template</div><div>article</div></div>
+</div>
+</div>
+</main>
+<footer></footer>
+</body>

@@ -1,0 +1,21 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:58:47.376Z",
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 3,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "[class*=SolutionsSection_content] .grid > div > div=.solution-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   "[class*=QuotesSection_quoteWrapper] > div=.quote-card — no visible unit on the origin side (5 / 5 DOM matches)",
+   "[class*=WorkWithUs_engagementCard]=.work-card — no visible unit on the origin side (4 / 4 DOM matches)"
+  ]
+ }
+}

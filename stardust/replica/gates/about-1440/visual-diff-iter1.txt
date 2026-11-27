@@ -1,0 +1,884 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/about-1440/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6021,
+  "textLen": 1161,
+  "images": [
+   {
+    "src": "asian_paint_2_bb237c5876.svg",
+    "natural": "794x1123",
+    "rendered": "85x120",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "160x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_97a82c7e74.png",
+    "natural": "136x72",
+    "rendered": "136x72",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "JLL_fe5fca74d9.png",
+    "natural": "800x356",
+    "rendered": "160x71",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "500px_Avaya_Logo_svg_be31f76dca.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "asian_paint_2_bb237c5876.svg",
+    "natural": "794x1123",
+    "rendered": "85x120",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "160x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_97a82c7e74.png",
+    "natural": "136x72",
+    "rendered": "136x72",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "JLL_fe5fca74d9.png",
+    "natural": "800x356",
+    "rendered": "160x71",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "500px_Avaya_Logo_svg_be31f76dca.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "pexels_shkrabaanthony_5466285_1_a06d25549b.png",
+    "natural": "1696x628",
+    "rendered": "1136x421",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "224x59",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "IMG_20251005_WA_0005_1_919323959f.png",
+    "natural": "396x408",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Shiva_profile_43a51cc9c1.png",
+    "natural": "320x340",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png",
+    "natural": "396x420",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Millie_profile_pic_5d028aac0e.png",
+    "natural": "404x454",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sri_Lakshmi_profile_2a880e37c9.png",
+    "natural": "320x340",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Image_1_04b7a4238e.jpeg",
+    "natural": "520x640",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Container_3d968df9d7.png",
+    "natural": "320x339",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "world_map_desktop_12f5455328.png",
+    "natural": "1170x669",
+    "rendered": "1170x669",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Engineering Digital Outcomes at ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "80px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Clients that Trust Us Again and ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A Strategic Performance Architec",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Leadership with Platform Depth",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "54px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h1",
+    "text": "Clients Across",
+    "color": "rgb(31, 41, 55)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "16-hr Coverage, 5 Time Zones",
+    "color": "rgb(104, 140, 196)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "60+ Adobe Certified Experts",
+    "color": "rgb(104, 140, 196)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Local Fluency of Standards",
+    "color": "rgb(104, 140, 196)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "VideoBanner_container__A_zhk",
+    "width": 1340,
+    "left": 50
+   },
+   {
+    "sel": "flex",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "mx-auto",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "flex",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "ContactSection_contactGrid__4mWen",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6021,
+  "textLen": 1159,
+  "images": [
+   {
+    "src": "asian_paint_2_bb237c5876.svg",
+    "natural": "794x1123",
+    "rendered": "85x120",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "160x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_97a82c7e74.png",
+    "natural": "136x72",
+    "rendered": "136x72",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "JLL_fe5fca74d9.png",
+    "natural": "800x356",
+    "rendered": "160x71",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "160x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "500px_Avaya_Logo_svg_be31f76dca.png",
+    "natural": "500x143",
+    "rendered": "160x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "2212x540",
+    "rendered": "160x39",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "asian_paint_2_bb237c5876.svg",
+    "natural": "794x1123",
+    "rendered": "85x120",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "160x50",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp_97a82c7e74.png",
+    "natural": "136x72",
+    "rendered": "136x72",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_15_1536a436c8.png",
+    "natural": "206x111",
+    "rendered": "160x86",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_140x80_4x_0fd78529e5.png",
+    "natural": "560x320",
+    "rendered": "160x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_29_min_56d011d437.png",
+    "natural": "157x78",
+    "rendered": "157x78",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "JLL_fe5fca74d9.png",
+    "natural": "800x356",
+    "rendered": "160x71",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "160x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "500px_Avaya_Logo_svg_be31f76dca.png",
+    "natural": "500x143",
+    "rendered": "160x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "LI_Logo_2d2c9ba299.png",
+    "natural": "2212x540",
+    "rendered": "160x39",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pexels_shkrabaanthony_5466285_1_a06d25549b.png",
+    "natural": "1696x628",
+    "rendered": "1136x421",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "224x59",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "IMG_20251005_WA_0005_1_919323959f.png",
+    "natural": "396x408",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Shiva_profile_43a51cc9c1.png",
+    "natural": "320x340",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png",
+    "natural": "396x420",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Millie_profile_pic_5d028aac0e.png",
+    "natural": "404x454",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sri_Lakshmi_profile_2a880e37c9.png",
+    "natural": "320x340",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Image_1_04b7a4238e.svg",
+    "natural": "520x640",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Container_3d968df9d7.png",
+    "natural": "320x339",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "world_map_desktop_12f5455328.png",
+    "natural": "1170x669",
+    "rendered": "1170x669",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Engineering Digital Outcomes at ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "80px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Clients that Trust Us Again and ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A Strategic Performance Architec",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Leadership with Platform Depth",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "54px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h1",
+    "text": "Clients Across",
+    "color": "rgb(31, 41, 55)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "16-hr Coverage, 5 Time Zones",
+    "color": "rgb(104, 140, 196)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "60+ Adobe Certified Experts",
+    "color": "rgb(104, 140, 196)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Local Fluency of Standards",
+    "color": "rgb(104, 140, 196)",
+    "fontSize": "32px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "vb-hero__container",
+    "width": 1340,
+    "left": 50
+   },
+   {
+    "sel": "logo-marquee",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "arch__row",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "leaders__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "map-loc",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "contact-cards__grid",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+chrome-parity @ 360px, tolerance 1px
+  live:  https://hashouttech.com/lets-talk/ (live side from cache stardust/replica/gates/lets-talk-360/chrome-live.json, probed 2026-11-26T13:21:52.807Z — delete the file to re-probe)
+  build: http://localhost:8791/lets-talk-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+  region live:  header.Header_header__MwWvM.flex — outermost <header>, box 0,0 360×65; selector #__next > header
+  region build: header#site-header.site-header — outermost <header>, box 0,0 360×65; selector #site-header
+  🟢 REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)  — accepted: index archetype, 2026-11-26: header turns white on scroll (live Header_scrolled when scrollY > 0; build .is-scrolled, same threshold). Verified identical on both sides with a scroll 0->3000->0 probe (transparent at rest, white when scrolled). chrome-parity reads the live header before Next.js hydration attaches the listener and the build after its listener ran, so the scrolled state differs only by instrument timing.
+
+■ footer: ✓ parity — 37 paired of 37/37 texts, 6/6 icons
+  region live:  footer.rounded-t-[24px].md:rounded-t-[80px] — outermost <footer>, box 0,4038 360×1837; selector #__next > footer
+  region build: footer.site-footer — outermost <footer>, box 0,4014 360×1837; selector body > footer
+  advisory     REGION OFFSET: page Δy -24px (4038→4014) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  🟢 PAIR         "today, tomorrow, always"  Δy +29px (68→97); Δw -27px (278→251); Δh -29px (59→30)  — accepted: index archetype @360, 2026-11-26: footer title span box only — live reports the leading space hanging at the end of line 2 as part of the span (box 278x59 from y 14742), the build starts the span box on line 3 (251x30). The h1 (312x86, 3 lines), its strong and first span measure identically on both sides (measure.mjs --against); glyph positions are unchanged.
+
+✓ chrome parity within tolerance, 1 advisory group(s), 2 accepted — run crop-compare (pass bar item 5) to confirm in pixels.

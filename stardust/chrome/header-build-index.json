@@ -1,0 +1,1250 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-11-26T12:08:21.490Z",
+ "shots": "stardust/.work/chrome/header-build-index",
+ "widths": {
+  "360": {
+   "root": "#site-header",
+   "controls": [
+    {
+     "name": "Home",
+     "key": "home",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-header>div:nth-of-type(1)>a",
+     "href": "http://localhost:8791/",
+     "expanded": null,
+     "rect": [
+      20,
+      17,
+      120,
+      26
+     ],
+     "actions": {}
+    },
+    {
+     "name": "MENU",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#site-header>button",
+     "expanded": "false",
+     "rect": [
+      253,
+      10,
+      87,
+      45
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "AI Engineering",
+          "href": "http://localhost:8791/ai-engineering/"
+         },
+         {
+          "text": "Insights",
+          "href": "http://localhost:8791/insights/"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/careers/"
+         },
+         {
+          "text": "TALK TO AN EXPERT",
+          "href": "http://localhost:8791/lets-talk"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "What We Do",
+         "Adobe Expertise",
+         "Industries",
+         "Company"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         65,
+         360,
+         515
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "padding-bottom",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-left",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-top",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-right",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.site-header"
+        }
+       ],
+       "shot": "360-001-MENU-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "AI Engineering",
+          "href": "http://localhost:8791/ai-engineering/"
+         },
+         {
+          "text": "Insights",
+          "href": "http://localhost:8791/insights/"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/careers/"
+         },
+         {
+          "text": "TALK TO AN EXPERT",
+          "href": "http://localhost:8791/lets-talk"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "What We Do",
+         "Adobe Expertise",
+         "Industries",
+         "Company"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         65,
+         360,
+         515
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "padding-bottom",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-left",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-top",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "padding-right",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.site-header__nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "header.site-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-color",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "button.site-header__menu"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "button.site-header__menu"
+        }
+       ],
+       "shot": "360-002-MENU-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "What We Do",
+       "key": "what we do",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(1)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        89,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [
+           {
+            "text": "Web Experience",
+            "href": "http://localhost:8791/what-we-do/web-experience/"
+           },
+           {
+            "text": "Run and Operate",
+            "href": "http://localhost:8791/what-we-do/run-and-operate/"
+           },
+           {
+            "text": "Commerce Experience",
+            "href": "http://localhost:8791/what-we-do/e-commerce/"
+           },
+           {
+            "text": "Personalisation at Scale",
+            "href": "http://localhost:8791/what-we-do/personalisation-at-scale/"
+           },
+           {
+            "text": "Technical Documentation AEM Guides",
+            "href": "http://localhost:8791/what-we-do/tech-docs/"
+           },
+           {
+            "text": "B2B & B2C Campaign Adobe Campaign",
+            "href": "http://localhost:8791/what-we-do/b2b-b2c/"
+           }
+          ],
+          "headings": [
+           "Web Experience",
+           "Run and Operate",
+           "Commerce Experience",
+           "Personalisation at Scale",
+           "Technical Documentation",
+           "B2B & B2C Campaign"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           162,
+           288,
+           282
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          }
+         ],
+         "shot": "360-003-What-We-Do-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [
+           {
+            "text": "Web Experience",
+            "href": "http://localhost:8791/what-we-do/web-experience/"
+           },
+           {
+            "text": "Run and Operate",
+            "href": "http://localhost:8791/what-we-do/run-and-operate/"
+           },
+           {
+            "text": "Commerce Experience",
+            "href": "http://localhost:8791/what-we-do/e-commerce/"
+           },
+           {
+            "text": "Personalisation at Scale",
+            "href": "http://localhost:8791/what-we-do/personalisation-at-scale/"
+           },
+           {
+            "text": "Technical Documentation AEM Guides",
+            "href": "http://localhost:8791/what-we-do/tech-docs/"
+           },
+           {
+            "text": "B2B & B2C Campaign Adobe Campaign",
+            "href": "http://localhost:8791/what-we-do/b2b-b2c/"
+           }
+          ],
+          "headings": [
+           "Web Experience",
+           "Run and Operate",
+           "Commerce Experience",
+           "Personalisation at Scale",
+           "Technical Documentation",
+           "B2B & B2C Campaign"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           162,
+           288,
+           282
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          }
+         ],
+         "shot": "360-004-What-We-Do-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Adobe Expertise",
+       "key": "adobe expertise",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        149,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "AEM Sites Deep, hands-on expertise in enterprise AEM Sites delivery",
+            "href": "http://localhost:8791/adobe-expertise/aem-sites/"
+           },
+           {
+            "text": "AEM Edge Delivery Services (EDS) Some of the world's fastest websites, built on Adobe EDS",
+            "href": "http://localhost:8791/adobe-expertise/aem-edge-delivery-services/"
+           },
+           {
+            "text": "AEM Assets Governed, scalable asset management for enterprise teams",
+            "href": "http://localhost:8791/adobe-expertise/aem-assets/"
+           },
+           {
+            "text": "AEM Forms Enterprise forms, built for compliance and scale",
+            "href": "http://localhost:8791/adobe-expertise/aem-forms/"
+           }
+          ],
+          "headings": [
+           "Adobe Expertise",
+           "AEM Sites",
+           "AEM Edge Delivery Services (EDS)",
+           "AEM Assets",
+           "AEM Forms",
+           "AEM Guides (CCMS)"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           41,
+           238,
+           319,
+           606
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          }
+         ],
+         "shot": "360-005-Adobe-Expertise-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 6,
+         "panel": {
+          "links": [
+           {
+            "text": "AEM Sites Deep, hands-on expertise in enterprise AEM Sites delivery",
+            "href": "http://localhost:8791/adobe-expertise/aem-sites/"
+           },
+           {
+            "text": "AEM Edge Delivery Services (EDS) Some of the world's fastest websites, built on Adobe EDS",
+            "href": "http://localhost:8791/adobe-expertise/aem-edge-delivery-services/"
+           },
+           {
+            "text": "AEM Assets Governed, scalable asset management for enterprise teams",
+            "href": "http://localhost:8791/adobe-expertise/aem-assets/"
+           },
+           {
+            "text": "AEM Forms Enterprise forms, built for compliance and scale",
+            "href": "http://localhost:8791/adobe-expertise/aem-forms/"
+           }
+          ],
+          "headings": [
+           "Adobe Expertise",
+           "AEM Sites",
+           "AEM Edge Delivery Services (EDS)",
+           "AEM Assets",
+           "AEM Forms",
+           "AEM Guides (CCMS)"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           41,
+           238,
+           319,
+           606
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          }
+         ],
+         "shot": "360-006-Adobe-Expertise-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "AEM Sites Deep, hands-on expertise in enterprise AEM Sites delivery",
+         "key": "aem sites deep handson expertise in enterprise aem sites delivery",
+         "role": "link",
+         "kind": "link",
+         "sel": "#submenu-16>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(1)",
+         "href": "http://localhost:8791/adobe-expertise/aem-sites/",
+         "expanded": null,
+         "rect": [
+          41,
+          464,
+          278,
+          79
+         ],
+         "actions": {}
+        },
+        {
+         "name": "AEM Edge Delivery Services (EDS) Some of the world's fastest websites, built on ",
+         "key": "aem edge delivery services eds some of the worlds fastest websites built on",
+         "role": "link",
+         "kind": "link",
+         "sel": "#submenu-16>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(2)",
+         "href": "http://localhost:8791/adobe-expertise/aem-edge-delivery-services/",
+         "expanded": null,
+         "rect": [
+          41,
+          534,
+          278,
+          79
+         ],
+         "actions": {}
+        },
+        {
+         "name": "AEM Assets Governed, scalable asset management for enterprise teams",
+         "key": "aem assets governed scalable asset management for enterprise teams",
+         "role": "link",
+         "kind": "link",
+         "sel": "#submenu-16>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(3)",
+         "href": "http://localhost:8791/adobe-expertise/aem-assets/",
+         "expanded": null,
+         "rect": [
+          41,
+          605,
+          278,
+          79
+         ],
+         "actions": {}
+        },
+        {
+         "name": "AEM Forms Enterprise forms, built for compliance and scale",
+         "key": "aem forms enterprise forms built for compliance and scale",
+         "role": "link",
+         "kind": "link",
+         "sel": "#submenu-16>div>div:nth-of-type(2)>div>div>div:nth-of-type(1)>div>a:nth-of-type(4)",
+         "href": "http://localhost:8791/adobe-expertise/aem-forms/",
+         "expanded": null,
+         "rect": [
+          41,
+          676,
+          278,
+          63
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Industries",
+       "key": "industries",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(4)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        269,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Banking and Financial Services",
+            "href": "http://localhost:8791/industries/bfsi/"
+           },
+           {
+            "text": "Healthcare and Life Sciences",
+            "href": "http://localhost:8791/industries/health/"
+           },
+           {
+            "text": "Retail and e-Commerce",
+            "href": "http://localhost:8791/industries/retail-and-ecommerce/"
+           },
+           {
+            "text": "High-Tech",
+            "href": "http://localhost:8791/industries/high-tech/"
+           },
+           {
+            "text": "Manufacturing Sector",
+            "href": "http://localhost:8791/industries/manufacturing-industries/"
+           },
+           {
+            "text": "Higher Education",
+            "href": "http://localhost:8791/industries/higher-ed/"
+           }
+          ],
+          "headings": [
+           "Industries",
+           "Banking and Financial Services",
+           "Healthcare and Life Sciences",
+           "Retail and e-Commerce",
+           "High-Tech",
+           "Manufacturing Sector",
+           "Higher Education"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           342,
+           323,
+           412
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          }
+         ],
+         "shot": "360-007-Industries-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Banking and Financial Services",
+            "href": "http://localhost:8791/industries/bfsi/"
+           },
+           {
+            "text": "Healthcare and Life Sciences",
+            "href": "http://localhost:8791/industries/health/"
+           },
+           {
+            "text": "Retail and e-Commerce",
+            "href": "http://localhost:8791/industries/retail-and-ecommerce/"
+           },
+           {
+            "text": "High-Tech",
+            "href": "http://localhost:8791/industries/high-tech/"
+           },
+           {
+            "text": "Manufacturing Sector",
+            "href": "http://localhost:8791/industries/manufacturing-industries/"
+           },
+           {
+            "text": "Higher Education",
+            "href": "http://localhost:8791/industries/higher-ed/"
+           }
+          ],
+          "headings": [
+           "Industries",
+           "Banking and Financial Services",
+           "Healthcare and Life Sciences",
+           "Retail and e-Commerce",
+           "High-Tech",
+           "Manufacturing Sector",
+           "Higher Education"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           342,
+           323,
+           412
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          }
+         ],
+         "shot": "360-008-Industries-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Company",
+       "key": "company",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#primary-navigation>ul>li:nth-of-type(5)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        329,
+        320,
+        48
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "About",
+            "href": "http://localhost:8791/about/"
+           },
+           {
+            "text": "How We Do",
+            "href": "http://localhost:8791/how-we-do/"
+           },
+           {
+            "text": "Lets talk",
+            "href": "http://localhost:8791/lets-talk/"
+           }
+          ],
+          "headings": [
+           "About",
+           "How We Do",
+           "Lets talk"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           402,
+           286,
+           180
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          }
+         ],
+         "shot": "360-009-Company-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "About",
+            "href": "http://localhost:8791/about/"
+           },
+           {
+            "text": "How We Do",
+            "href": "http://localhost:8791/how-we-do/"
+           },
+           {
+            "text": "Lets talk",
+            "href": "http://localhost:8791/lets-talk/"
+           }
+          ],
+          "headings": [
+           "About",
+           "How We Do",
+           "Lets talk"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           37,
+           402,
+           286,
+           180
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "svg.site-header__arrow"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "li.site-header__item"
+          }
+         ],
+         "shot": "360-010-Company-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": []
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 10,
+   "truncated": null,
+   "loads": 1,
+   "requests": 70,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "#site-header",
+   "controls": [
+    {
+     "name": "Home",
+     "key": "home",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-header>div:nth-of-type(1)>a",
+     "href": "http://localhost:8791/",
+     "expanded": null,
+     "rect": [
+      20,
+      20,
+      180,
+      26
+     ],
+     "actions": {}
+    },
+    {
+     "name": "What We Do",
+     "key": "what we do",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      252,
+      21,
+      114,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Adobe Expertise",
+     "key": "adobe expertise",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      399,
+      21,
+      138,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "AI Engineering",
+     "key": "ai engineering",
+     "role": "link",
+     "kind": "link",
+     "sel": "#primary-navigation>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/ai-engineering/",
+     "expanded": null,
+     "rect": [
+      569,
+      21,
+      103,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Industries",
+     "key": "industries",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(4)>button",
+     "expanded": "false",
+     "rect": [
+      704,
+      21,
+      91,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Company",
+     "key": "company",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#primary-navigation>ul>li:nth-of-type(5)>button",
+     "expanded": "false",
+     "rect": [
+      827,
+      21,
+      92,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Insights",
+     "key": "insights",
+     "role": "link",
+     "kind": "link",
+     "sel": "#primary-navigation>ul>li:nth-of-type(6)>a",
+     "href": "http://localhost:8791/insights/",
+     "expanded": null,
+     "rect": [
+      951,
+      21,
+      53,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#primary-navigation>ul>li:nth-of-type(7)>a",
+     "href": "http://localhost:8791/careers/",
+     "expanded": null,
+     "rect": [
+      1036,
+      21,
+      54,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "TALK TO AN EXPERT",
+     "key": "talk to an expert",
+     "role": "link",
+     "kind": "link",
+     "sel": "#site-header>div:nth-of-type(2)>a",
+     "href": "http://localhost:8791/lets-talk",
+     "expanded": null,
+     "rect": [
+      1135,
+      11,
+      198,
+      43
+     ],
+     "actions": {}
+    },
+    {
+     "name": "MENU",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#site-header>button",
+     "expanded": "false",
+     "rect": [
+      1333,
+      10,
+      87,
+      45
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 65,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 58,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

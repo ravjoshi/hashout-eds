@@ -1,0 +1,4065 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-26T19:57:34.503Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/campaign/lavacon-2026/",
+  "at": "2026-11-26T19:57:16.387Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10506,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.items-center > div > a",
+    "x": 20,
+    "y": 19,
+    "w": 180,
+    "h": 26,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img.Campaigneader_headerLogo__hnazr",
+    "x": 20,
+    "y": 19,
+    "w": 180,
+    "h": 26,
+    "text": "hashout logo",
+    "file": "Hashout_Logo_SVG_fc3b3ba449"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.font-medium.tracking-normal > h1",
+    "x": 37,
+    "y": 145,
+    "w": 286,
+    "h": 70,
+    "level": 1,
+    "text": "from broken scrapes to"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.font-medium.tracking-normal > h1",
+    "x": 37,
+    "y": 215,
+    "w": 286,
+    "h": 35,
+    "level": 1,
+    "text": "ai-ready docs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.font-medium.tracking-normal > h1 > span",
+    "x": 37,
+    "y": 212,
+    "w": 133,
+    "h": 40,
+    "text": "AI-Ready"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.font-normal.CampaignContactForm_mainDescription__Din99 > p",
+    "x": 37,
+    "y": 267,
+    "w": 286,
+    "h": 120,
+    "text": "See how we helped an enterprise documentation program spanning multiple business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CampaignContactForm_subContent__Uleqk > p > strong",
+    "x": 49,
+    "y": 423,
+    "w": 229,
+    "h": 92,
+    "text": "Standardizing documentation across a private-equity-owned portfolio meant fixing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.CampaignContactForm_subContent__Uleqk > p",
+    "x": 49,
+    "y": 517,
+    "w": 262,
+    "h": 48,
+    "text": "What if your next migration didn't start from broken source content?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mb-6.md:mb-12 > p > strong",
+    "x": 37,
+    "y": 611,
+    "w": 286,
+    "h": 48,
+    "text": "Reserve your conversation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.mb-6.md:mb-12 > p",
+    "x": 37,
+    "y": 671,
+    "w": 286,
+    "h": 32,
+    "text": "Tell us a little about your situation and we'll follow up with the right person."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.space-y-2.font-regular > div.relative > button.w-full.flex",
+    "x": 37,
+    "y": 895,
+    "w": 286,
+    "h": 50,
+    "text": "preferred time slot"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.space-y-2.font-regular > div.relative > button.w-full.flex",
+    "x": 37,
+    "y": 895,
+    "w": 286,
+    "h": 50,
+    "label": "preferred time slot",
+    "value": "preferred time slot",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.space-y-2.font-regular > div.relative > button.w-full.flex",
+    "x": 37,
+    "y": 953,
+    "w": 286,
+    "h": 50,
+    "text": "what would you like to discuss"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.space-y-2.font-regular > div.relative > button.w-full.flex",
+    "x": 37,
+    "y": 953,
+    "w": 286,
+    "h": 50,
+    "label": "what would you like to discuss",
+    "value": "what would you like to discuss",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.flex.items-start > div.text-sm > p.font-medium.leading-none",
+    "x": 73,
+    "y": 1043,
+    "w": 250,
+    "h": 48,
+    "text": "Get a documentation readiness read from our AEM Guides Practice Lead"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.flex.items-start > div.text-sm > p.font-normal.leading-none",
+    "x": 73,
+    "y": 1099,
+    "w": 250,
+    "h": 65,
+    "text": "A short review of your current documentation setup, authoring workflow, migratio"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.space-y-2.font-regular > div.pt-8.md:pt-12 > button.relative.w-full",
+    "x": 37,
+    "y": 1204,
+    "w": 286,
+    "h": 48,
+    "text": "book slot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.p-6.rounded-xl > strong.block.text-lg",
+    "x": 69,
+    "y": 1354,
+    "w": 222,
+    "h": 72,
+    "text": "Documentation Standardization: AEM Guides, DocsHub accelerator"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.p-6.rounded-xl > strong.block.text-lg",
+    "x": 69,
+    "y": 1486,
+    "w": 222,
+    "h": 54,
+    "text": "Marketing Experience: AEM Edge Delivery Services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.p-6.rounded-xl > strong.block.text-lg",
+    "x": 69,
+    "y": 1600,
+    "w": 222,
+    "h": 54,
+    "text": "AI-First Execution: AI-assisted, human-verified delivery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ServicesSection_headerWrapper__u91f6 > div.ServicesSection_sectionBody__CMJw5 > p",
+    "x": 20,
+    "y": 1930,
+    "w": 320,
+    "h": 51,
+    "text": "AEM Guides is the platform. The difficult part is designing the content ecosyste"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.block-wrapper.ho-container > div.bg-white > h2.text-left.md:text-center",
+    "x": 20,
+    "y": 4686,
+    "w": 320,
+    "h": 38,
+    "level": 2,
+    "text": "featured speakers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.block-wrapper.ho-container > div.bg-white > h2.text-left.md:text-center",
+    "x": 20,
+    "y": 5619,
+    "w": 320,
+    "h": 38,
+    "level": 2,
+    "text": "at the booth"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CarouselSlider_carouselSliderContainer__qXxN1 > div.CarouselSlider_carouselTitle__1UJ0d.text-center > h1",
+    "x": 0,
+    "y": 7516,
+    "w": 360,
+    "h": 38,
+    "level": 1,
+    "text": "our impact"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div > img.object-contain.object-left-top",
+    "x": 44,
+    "y": 7623,
+    "w": 165,
+    "h": 36,
+    "text": "company logo",
+    "file": "Screenshot_2025_08_11_at_5_42_15_PM_1_01"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RecommendationCard_content__vPTj7.flex > div.flex.flex-col > p.text-md.RecommendationCard_recommendationText__umZg3",
+    "x": 44,
+    "y": 7695,
+    "w": 272,
+    "h": 176,
+    "text": "“We never felt like Hashout was a vendor; we felt like they were an extension of"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > div.relative.flex-shrink-0 > img.object-contain",
+    "x": 44,
+    "y": 7926,
+    "w": 56,
+    "h": 56,
+    "text": "vipul nirwani",
+    "file": "MO_Vipul_Nirwani_297744bcbb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > div.RecommendationCard_userName__3HewB.text-left > div",
+    "x": 112,
+    "y": 7923,
+    "w": 204,
+    "h": 22,
+    "text": "Vipul Nirwani"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > div.RecommendationCard_userName__3HewB.text-left > div.text-sm.text-gray-600",
+    "x": 112,
+    "y": 7945,
+    "w": 204,
+    "h": 40,
+    "text": "Head of Digital Products, Motilal Oswal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RecommendationCard_content__vPTj7.flex > div.w-full > a.Button_primaryCTAButton__KTs6k",
+    "x": 44,
+    "y": 8005,
+    "w": 272,
+    "h": 51,
+    "text": "let's talk",
+    "href": "/lets-talk"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CampaignFooter_title__hZcwC.font-medium > p > span",
+    "x": 24,
+    "y": 9643,
+    "w": 74,
+    "h": 50,
+    "text": "STC"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CampaignFooter_title__hZcwC.font-medium > p > span",
+    "x": 24,
+    "y": 9687,
+    "w": 137,
+    "h": 50,
+    "text": "Summit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.undefined.flex > div.CampaignFooter_title__hZcwC.font-medium > p",
+    "x": 24,
+    "y": 9734,
+    "w": 312,
+    "h": 44,
+    "text": "2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CampaignFooter_card__C3JZd.max-lg:mx-auto > div.CampaignFooter_cardTitle__lfKe4.[&>*]:mb-6 > p",
+    "x": 48,
+    "y": 9834,
+    "w": 264,
+    "h": 32,
+    "text": "Where to find us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dt.CampaignFooter_cardLabel__vOZGl.text-sm",
+    "x": 48,
+    "y": 10021,
+    "w": 44,
+    "h": 17,
+    "text": "Event"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dd.CampaignFooter_cardValue__TZM9a.text-right",
+    "x": 162,
+    "y": 10022,
+    "w": 150,
+    "h": 14,
+    "text": "STC India Summit 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dt.CampaignFooter_cardLabel__vOZGl.text-sm",
+    "x": 48,
+    "y": 10063,
+    "w": 34,
+    "h": 17,
+    "text": "Date"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dd.CampaignFooter_cardValue__TZM9a.text-right",
+    "x": 173,
+    "y": 10064,
+    "w": 139,
+    "h": 14,
+    "text": "4 - 5 December 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dt.CampaignFooter_cardLabel__vOZGl.text-sm",
+    "x": 48,
+    "y": 10110,
+    "w": 46,
+    "h": 17,
+    "text": "VENUE"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dd.CampaignFooter_cardValue__TZM9a.text-right",
+    "x": 110,
+    "y": 10105,
+    "w": 202,
+    "h": 28,
+    "text": "The Chancery Pavilion, Bengaluru"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dt.CampaignFooter_cardLabel__vOZGl.text-sm",
+    "x": 48,
+    "y": 10158,
+    "w": 129,
+    "h": 17,
+    "text": "SPONSORSHIP TIER"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex > dd.CampaignFooter_cardValue__TZM9a.text-right",
+    "x": 257,
+    "y": 10159,
+    "w": 55,
+    "h": 14,
+    "text": "Platinum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.undefined.flex > div > a",
+    "x": 24,
+    "y": 10280,
+    "w": 128,
+    "h": 18,
+    "text": "hashout",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 24,
+    "y": 10280,
+    "w": 128,
+    "h": 18,
+    "text": "hashout",
+    "file": "Hashout_Logo_SVG_fc3b3ba449"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.undefined.flex > div > img",
+    "x": 24,
+    "y": 10323,
+    "w": 128,
+    "h": 34,
+    "text": "adobe logo",
+    "file": "adobe_logo_655_f86d7f840c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CampaignFooter_certsMobile__RBPgf.flex > div > img",
+    "x": 184,
+    "y": 10283,
+    "w": 70,
+    "h": 70,
+    "text": "iso 27001",
+    "file": "iso_27001_ac461745c1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.CampaignFooter_certsMobile__RBPgf.flex > div > img",
+    "x": 266,
+    "y": 10283,
+    "w": 70,
+    "h": 70,
+    "text": "soc logo",
+    "file": "soc2_43ca94b69a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.CampaignFooter_policies__IgVIg.m-0 > li > a",
+    "x": 91,
+    "y": 10381,
+    "w": 36,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.CampaignFooter_policies__IgVIg.m-0 > li > a",
+    "x": 152,
+    "y": 10381,
+    "w": 44,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.CampaignFooter_policies__IgVIg.m-0 > li > a",
+    "x": 220,
+    "y": 10381,
+    "w": 49,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.undefined.flex > div > a",
+    "x": 128,
+    "y": 10420,
+    "w": 46,
+    "h": 46,
+    "text": "linkedin logo",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 128,
+    "y": 10420,
+    "w": 46,
+    "h": 46,
+    "text": "linkedin logo",
+    "file": "linked_In_57b6e8445c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.undefined.flex > div > a",
+    "x": 186,
+    "y": 10420,
+    "w": 46,
+    "h": 46,
+    "text": "twitter logo",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 186,
+    "y": 10420,
+    "w": 46,
+    "h": 46,
+    "text": "twitter logo",
+    "file": "twitter_c1607611fc"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 36,
+    "controls": 11,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/campaign/lavacon-2026",
+  "at": "2026-11-26T19:57:34.410Z",
+  "status": 200,
+  "settlePasses": 4,
+  "docH": 10433,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.camp-header-brand > p > a",
+    "x": 20,
+    "y": 19,
+    "w": 180,
+    "h": 26,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 19,
+    "w": 180,
+    "h": 26,
+    "text": "hashout logo",
+    "file": "media_1e4ff117c0faedd945972d1b0650698a42"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.camp-hero-heading > h1#from-broken-scrapes-to",
+    "x": 37,
+    "y": 145,
+    "w": 286,
+    "h": 70,
+    "level": 1,
+    "text": "from broken scrapes to"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.camp-hero-heading > h2#ai-ready-docs",
+    "x": 37,
+    "y": 215,
+    "w": 286,
+    "h": 35,
+    "level": 2,
+    "text": "ai-ready docs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-hero-heading > h2#ai-ready-docs > strong",
+    "x": 37,
+    "y": 212,
+    "w": 133,
+    "h": 40,
+    "text": "AI-Ready"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.camp-hero-desc > p",
+    "x": 37,
+    "y": 267,
+    "w": 286,
+    "h": 120,
+    "text": "See how we helped an enterprise documentation program spanning multiple business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-hero-sub > p > strong",
+    "x": 49,
+    "y": 423,
+    "w": 229,
+    "h": 92,
+    "text": "Standardizing documentation across a private-equity-owned portfolio meant fixing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.camp-hero-sub > p",
+    "x": 49,
+    "y": 517,
+    "w": 262,
+    "h": 48,
+    "text": "What if your next migration didn't start from broken source content?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-hero-slot-title > p > strong",
+    "x": 37,
+    "y": 611,
+    "w": 286,
+    "h": 48,
+    "text": "Reserve your conversation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-hero-slot > div.camp-hero-slot-lead > p",
+    "x": 37,
+    "y": 671,
+    "w": 286,
+    "h": 32,
+    "text": "Tell us a little about your situation and we'll follow up with the right person."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.camp-form > div.camp-select > button.camp-select-button",
+    "x": 37,
+    "y": 895,
+    "w": 286,
+    "h": 50,
+    "text": "preferred time slot"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.camp-form > div.camp-select > button.camp-select-button",
+    "x": 37,
+    "y": 895,
+    "w": 286,
+    "h": 50,
+    "label": "preferred time slot",
+    "value": "preferred time slot",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.camp-form > div.camp-select > button.camp-select-button",
+    "x": 37,
+    "y": 953,
+    "w": 286,
+    "h": 50,
+    "text": "what would you like to discuss"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.camp-form > div.camp-select > button.camp-select-button",
+    "x": 37,
+    "y": 953,
+    "w": 286,
+    "h": 50,
+    "label": "what would you like to discuss",
+    "value": "what would you like to discuss",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-form-consent-text > div.camp-form-consent-title > p",
+    "x": 73,
+    "y": 1043,
+    "w": 250,
+    "h": 48,
+    "text": "Get a documentation readiness read from our AEM Guides Practice Lead"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-form-consent-text > div.camp-form-consent-desc > p",
+    "x": 73,
+    "y": 1099,
+    "w": 250,
+    "h": 65,
+    "text": "A short review of your current documentation setup, authoring workflow, migratio"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.camp-form > div.camp-form-submit-wrap > div.camp-submit",
+    "x": 37,
+    "y": 1204,
+    "w": 286,
+    "h": 48,
+    "text": "book slot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-info-card > p > strong",
+    "x": 69,
+    "y": 1354,
+    "w": 222,
+    "h": 72,
+    "text": "Documentation Standardization: AEM Guides, DocsHub accelerator"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-info-card > p > strong",
+    "x": 69,
+    "y": 1486,
+    "w": 222,
+    "h": 54,
+    "text": "Marketing Experience: AEM Edge Delivery Services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-info-card > p > strong",
+    "x": 69,
+    "y": 1600,
+    "w": 222,
+    "h": 54,
+    "text": "AI-First Execution: AI-assisted, human-verified delivery"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-head > div.services-heading.aos-init > h2#is-this-your-problemif-any-of-these-sound-familiar-lets-talk",
+    "x": 20,
+    "y": 1799,
+    "w": 320,
+    "h": 115,
+    "level": 2,
+    "text": "is this your problem? if any of these sound familiar, let's talk."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-heading.aos-init > h2#is-this-your-problemif-any-of-these-sound-familiar-lets-talk > strong",
+    "x": 26,
+    "y": 1836,
+    "w": 309,
+    "h": 78,
+    "text": "If any of these sound familiar, let's talk."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-head > div.services-body > p",
+    "x": 20,
+    "y": 1930,
+    "w": 320,
+    "h": 51,
+    "text": "AEM Guides is the platform. The difficult part is designing the content ecosyste"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card",
+    "x": 20,
+    "y": 2013,
+    "w": 320,
+    "h": 264,
+    "text": "you're evaluating a new ccms architecture, dita, migration strategy, governance ",
+    "href": "/campaign/lavacon-2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.service-card-text > div.service-card-title.aos-init > h2#youre-evaluating-a-new-ccms",
+    "x": 44,
+    "y": 2037,
+    "w": 272,
+    "h": 72,
+    "level": 2,
+    "text": "you're evaluating a new ccms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card",
+    "x": 20,
+    "y": 2283,
+    "w": 320,
+    "h": 264,
+    "text": "you're moving from another ccms you have years of content and need to know what ",
+    "href": "/campaign/lavacon-2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.service-card-text > div.service-card-title.aos-init > h2#youre-moving-from-another-ccms",
+    "x": 44,
+    "y": 2307,
+    "w": 272,
+    "h": 72,
+    "level": 2,
+    "text": "you're moving from another ccms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card",
+    "x": 20,
+    "y": 2553,
+    "w": 320,
+    "h": 264,
+    "text": "your documentation spans business units different teams have different processes",
+    "href": "/campaign/lavacon-2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.service-card-text > div.service-card-title.aos-init > h2#your-documentation-spans-business-units",
+    "x": 44,
+    "y": 2577,
+    "w": 272,
+    "h": 72,
+    "level": 2,
+    "text": "your documentation spans business units"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card",
+    "x": 20,
+    "y": 2823,
+    "w": 320,
+    "h": 264,
+    "text": "you're already on aem guides the platform is live, but adoption, workflows, publ",
+    "href": "/campaign/lavacon-2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.service-card-text > div.service-card-title.aos-init > h2#youre-already-on-aem-guides",
+    "x": 44,
+    "y": 2847,
+    "w": 272,
+    "h": 72,
+    "level": 2,
+    "text": "you're already on aem guides"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card",
+    "x": 20,
+    "y": 3093,
+    "w": 320,
+    "h": 264,
+    "text": "publishing is still a bottleneck multiple products, brands, formats, languages a",
+    "href": "/campaign/lavacon-2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.service-card-text > div.service-card-title.aos-init > h2#publishing-is-still-a-bottleneck",
+    "x": 44,
+    "y": 3117,
+    "w": 272,
+    "h": 72,
+    "level": 2,
+    "text": "publishing is still a bottleneck"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card",
+    "x": 20,
+    "y": 3363,
+    "w": 320,
+    "h": 250,
+    "text": "you're preparing for ai you want structured, governed content that can support e",
+    "href": "/campaign/lavacon-2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.service-card-text > div.service-card-title.aos-init > h2#youre-preparing-for-ai",
+    "x": 44,
+    "y": 3398,
+    "w": 272,
+    "h": 36,
+    "level": 2,
+    "text": "you're preparing for ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-block-inner > div.text-block-heading.aos-init > p",
+    "x": 20,
+    "y": 3709,
+    "w": 320,
+    "h": 38,
+    "text": "session"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-block-body.aos-init > div.text-block-group > h4#beyond-the-success-story-technical-lessons-from-enterprise-content-transformations-at-linkedin-and-other-enterprise-teams",
+    "x": 20,
+    "y": 3771,
+    "w": 320,
+    "h": 132,
+    "level": 4,
+    "text": "beyond the success story: technical lessons from enterprise content transformations at linkedin and other enterprise tea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-block-body.aos-init > div.text-block-group > p",
+    "x": 20,
+    "y": 3927,
+    "w": 320,
+    "h": 563,
+    "text": "Enterprise content transformation initiatives are often presented through busine"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.leaders-inner > div.leaders-heading.aos-init > h2#featured-speakers",
+    "x": 20,
+    "y": 4586,
+    "w": 320,
+    "h": 38,
+    "level": 2,
+    "text": "featured speakers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.leaders-inner > div.leaders-grid > a.leader-card.aos-init",
+    "x": 20,
+    "y": 4649,
+    "w": 320,
+    "h": 381,
+    "text": "janine traktenbherg director, enterprise sales (na)",
+    "href": "/in/janinetrakhtenberg/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 33,
+    "y": 4662,
+    "w": 294,
+    "h": 294,
+    "text": "janine traktenbherg",
+    "file": "media_130379998066da4f24b0fa0fe024146c3e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.leaders-inner > div.leaders-grid > a.leader-card.aos-init",
+    "x": 20,
+    "y": 5042,
+    "w": 320,
+    "h": 381,
+    "text": "raj adepu aem guides practice leader",
+    "href": "/in/raj-adepu/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 33,
+    "y": 5055,
+    "w": 294,
+    "h": 294,
+    "text": "raj adepu",
+    "file": "media_1188de453bffd743695f4bf40b49ee0eda"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.leaders-inner > div.leaders-heading.aos-init > h2#at-the-booth",
+    "x": 20,
+    "y": 5519,
+    "w": 320,
+    "h": 38,
+    "level": 2,
+    "text": "at the booth"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.leaders-inner > div.leaders-grid > a.leader-card.aos-init",
+    "x": 20,
+    "y": 5581,
+    "w": 320,
+    "h": 381,
+    "text": "shankar krishnan co-founder and ceo",
+    "href": "/in/shankar-krishnan-9780351"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 33,
+    "y": 5594,
+    "w": 294,
+    "h": 294,
+    "text": "shankar krishnan",
+    "file": "media_19d52bf34243ec844d088ce03ed3ed5b89"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.leaders-inner > div.leaders-grid > a.leader-card.aos-init",
+    "x": 20,
+    "y": 5974,
+    "w": 320,
+    "h": 381,
+    "text": "millie mathew vp, enterprise sales (na)",
+    "href": "/in/millie-mathew-0080044/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 33,
+    "y": 5987,
+    "w": 294,
+    "h": 294,
+    "text": "millie mathew",
+    "file": "media_16b0c4b33ab6f248dca92e7615bbf563bb"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.leaders-inner > div.leaders-grid > a.leader-card.aos-init",
+    "x": 20,
+    "y": 6367,
+    "w": 320,
+    "h": 381,
+    "text": "chella kumar vp, growth & digital strategy",
+    "href": "/in/chella-kumar-p-m-8a045149/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 33,
+    "y": 6380,
+    "w": 294,
+    "h": 294,
+    "text": "chella kumar",
+    "file": "media_12901bd0e851b66b2446417014bf61ac8b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-inner > div.testimonials-title > h2#told-by-the-people-who-worked-with-us",
+    "x": 20,
+    "y": 6844,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "told by the people who worked with us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 45,
+    "y": 6989,
+    "w": 166,
+    "h": 37,
+    "text": "company logo",
+    "file": "media_1911b0ca6caecc148b80d92fbfca6cf425"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-card.is-active > div.testimonials-quote > p",
+    "x": 45,
+    "y": 7062,
+    "w": 270,
+    "h": 144,
+    "text": "\"Hashout did a great job capturing all the functions we were looking to have in "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 45,
+    "y": 7242,
+    "w": 48,
+    "h": 48,
+    "text": "ahmed badreldin",
+    "file": "media_1df54c695e332634c82a25d351eab490e0"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-card.is-active > div.testimonials-author > p",
+    "x": 109,
+    "y": 7254,
+    "w": 122,
+    "h": 24,
+    "text": "Ahmed Badreldin"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-inner > div.testimonials-dots > button.testimonials-dot",
+    "x": 128,
+    "y": 7347,
+    "w": 24,
+    "h": 8,
+    "text": "show testimonial 1"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-inner > div.testimonials-dots > button.testimonials-dot",
+    "x": 156,
+    "y": 7347,
+    "w": 24,
+    "h": 8,
+    "text": "show testimonial 2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-inner > div.testimonials-dots > button.testimonials-dot.is-active",
+    "x": 184,
+    "y": 7347,
+    "w": 48,
+    "h": 8,
+    "text": "show testimonial 3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.impact.block > div.impact-title > h2#our-impact",
+    "x": 0,
+    "y": 7443,
+    "w": 360,
+    "h": 38,
+    "level": 2,
+    "text": "our impact"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 44,
+    "y": 7550,
+    "w": 165,
+    "h": 36,
+    "text": "company logo",
+    "file": "media_1f53ab206c8e3ed1ff4902e193e99b9d9f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rec-card-main > div.rec-card-quote > p",
+    "x": 44,
+    "y": 7622,
+    "w": 272,
+    "h": 176,
+    "text": "“We never felt like Hashout was a vendor; we felt like they were an extension of"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 44,
+    "y": 7853,
+    "w": 56,
+    "h": 56,
+    "text": "vipul nirwani",
+    "file": "media_1b1f9a87bfcc7d788c3eb903283d088b86"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rec-card-user > div.rec-card-name > p",
+    "x": 112,
+    "y": 7850,
+    "w": 204,
+    "h": 22,
+    "text": "Vipul Nirwani"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rec-card-name > div.rec-card-role > p",
+    "x": 112,
+    "y": 7872,
+    "w": 204,
+    "h": 40,
+    "text": "Head of Digital Products, Motilal Oswal"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.rec-card-cta > p.button-wrapper > a.button.primary",
+    "x": 44,
+    "y": 7932,
+    "w": 272,
+    "h": 51,
+    "text": "let's talk",
+    "href": "/lets-talk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.impact.block > div.impact-dots > button.impact-dot.is-active",
+    "x": 128,
+    "y": 8059,
+    "w": 48,
+    "h": 8,
+    "text": "slide 1"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.impact.block > div.impact-dots > button.impact-dot",
+    "x": 180,
+    "y": 8059,
+    "w": 24,
+    "h": 8,
+    "text": "slide 2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.impact.block > div.impact-dots > button.impact-dot",
+    "x": 208,
+    "y": 8059,
+    "w": 24,
+    "h": 8,
+    "text": "slide 3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-intro.aos-init > div.feature-grid-heading > h3#still-deciding-whether-to-bring-us-your-hardest-documentation-problem",
+    "x": 20,
+    "y": 8155,
+    "w": 320,
+    "h": 101,
+    "level": 3,
+    "text": "still deciding whether to bring us your hardest documentation problem?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-grid-intro.aos-init > div.feature-grid-body > p",
+    "x": 20,
+    "y": 8280,
+    "w": 320,
+    "h": 128,
+    "text": "We've helped enterprise teams get from fragmented, hard-to-govern content to a p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-intro > div.contact-us-title > h2#reserve-your-conversation",
+    "x": 37,
+    "y": 8568,
+    "w": 286,
+    "h": 140,
+    "level": 2,
+    "text": "reserve your conversation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-title > h2#reserve-your-conversation > strong",
+    "x": 37,
+    "y": 8581,
+    "w": 225,
+    "h": 120,
+    "text": "Reserve your conversation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-intro > div.contact-us-lead > p",
+    "x": 37,
+    "y": 8718,
+    "w": 286,
+    "h": 52,
+    "text": "Tell us a little about your situation and we'll follow up with the right person."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 37,
+    "y": 8802,
+    "w": 30,
+    "h": 30,
+    "text": "email",
+    "file": "media_1e6c799eb8b4535e2dc21eba8e00f18bf4"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-contacts > div.contact-us-mail > p",
+    "x": 79,
+    "y": 8805,
+    "w": 188,
+    "h": 24,
+    "text": "contact@hashouttech.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.contact-form-check > div.contact-form-check-text > p",
+    "x": 65,
+    "y": 9224,
+    "w": 258,
+    "h": 40,
+    "text": "Yes, I do. I agree to the terms & conditions and privacy policy."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.contact-form-check > div.contact-form-check-text > p",
+    "x": 65,
+    "y": 9280,
+    "w": 258,
+    "h": 60,
+    "text": "Yes, I want to stay on top of digital trends! Keep me up to date with interestin"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-us-right > form.contact-form > div.camp-submit",
+    "x": 37,
+    "y": 9356,
+    "w": 286,
+    "h": 48,
+    "text": "submit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-title > p > strong",
+    "x": 24,
+    "y": 9570,
+    "w": 74,
+    "h": 50,
+    "text": "STC"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-title > p > strong",
+    "x": 24,
+    "y": 9614,
+    "w": 137,
+    "h": 50,
+    "text": "Summit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-top > div.camp-footer-title > p",
+    "x": 24,
+    "y": 9661,
+    "w": 312,
+    "h": 44,
+    "text": "2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-card > div.camp-footer-card-title > p",
+    "x": 48,
+    "y": 9761,
+    "w": 264,
+    "h": 32,
+    "text": "Where to find us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-label > p",
+    "x": 48,
+    "y": 9947,
+    "w": 44,
+    "h": 17,
+    "text": "Event"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-value > p",
+    "x": 162,
+    "y": 9949,
+    "w": 150,
+    "h": 14,
+    "text": "STC India Summit 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-label > p",
+    "x": 48,
+    "y": 9989,
+    "w": 34,
+    "h": 17,
+    "text": "Date"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-value > p",
+    "x": 173,
+    "y": 9990,
+    "w": 139,
+    "h": 14,
+    "text": "4 - 5 December 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-label > p",
+    "x": 48,
+    "y": 10036,
+    "w": 46,
+    "h": 17,
+    "text": "VENUE"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-value > p",
+    "x": 110,
+    "y": 10031,
+    "w": 202,
+    "h": 28,
+    "text": "The Chancery Pavilion, Bengaluru"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-label > p",
+    "x": 48,
+    "y": 10084,
+    "w": 129,
+    "h": 17,
+    "text": "SPONSORSHIP TIER"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-row > div.camp-footer-value > p",
+    "x": 257,
+    "y": 10085,
+    "w": 55,
+    "h": 14,
+    "text": "Platinum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-pic > p > a",
+    "x": 24,
+    "y": 10199,
+    "w": 147,
+    "h": 21,
+    "text": "hashout",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 24,
+    "y": 10199,
+    "w": 147,
+    "h": 21,
+    "text": "hashout",
+    "file": "media_1e4ff117c0faedd945972d1b0650698a42"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 10244,
+    "w": 147,
+    "h": 39,
+    "text": "adobe logo",
+    "file": "media_141e77be76a20baca072fe7402f48d707f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 203,
+    "y": 10210,
+    "w": 61,
+    "h": 61,
+    "text": "iso 27001",
+    "file": "media_146f20e618ce88836fbf7ad78bb11e73b5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 275,
+    "y": 10210,
+    "w": 61,
+    "h": 61,
+    "text": "soc logo",
+    "file": "media_122c621000b4076cbdf1b6fb6303ae25fc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.camp-footer-policies > li > a",
+    "x": 91,
+    "y": 10308,
+    "w": 36,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.camp-footer-policies > li > a",
+    "x": 152,
+    "y": 10308,
+    "w": 44,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.camp-footer-policies > li > a",
+    "x": 220,
+    "y": 10308,
+    "w": 49,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-icon > p > a",
+    "x": 128,
+    "y": 10347,
+    "w": 46,
+    "h": 46,
+    "text": "linkedin logo",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 128,
+    "y": 10347,
+    "w": 46,
+    "h": 46,
+    "text": "linkedin logo",
+    "file": "media_1f97050d8c9f3e2e5a2ac2618d13b25c55"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.camp-footer-icon > p > a",
+    "x": 186,
+    "y": 10347,
+    "w": 46,
+    "h": 46,
+    "text": "twitter logo",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 186,
+    "y": 10347,
+    "w": 46,
+    "h": 46,
+    "text": "twitter logo",
+    "file": "media_15d9fdee7c931bc0178c1781c81624723f"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 79,
+    "controls": 29,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "from broken scrapes to",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "ai-ready docs",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 3,
+    "text": 11,
+    "image": 0
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 14,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "featured speakers",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "at the booth",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "our impact",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 3,
+    "image": 2
+   },
+   "eds": {
+    "link": 7,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 21,
+    "textHidden": 0,
+    "image": 9,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"is this your problem? if any of these sound familiar, let's talk.\" (y 1799) has no origin heading",
+   "text": "is this your problem? if any of these sound familiar, let's talk."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"you're evaluating a new ccms\" (y 2037) has no origin heading",
+   "text": "you're evaluating a new ccms"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"you're moving from another ccms\" (y 2307) has no origin heading",
+   "text": "you're moving from another ccms"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"your documentation spans business units\" (y 2577) has no origin heading",
+   "text": "your documentation spans business units"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"you're already on aem guides\" (y 2847) has no origin heading",
+   "text": "you're already on aem guides"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"publishing is still a bottleneck\" (y 3117) has no origin heading",
+   "text": "publishing is still a bottleneck"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"you're preparing for ai\" (y 3398) has no origin heading",
+   "text": "you're preparing for ai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"told by the people who worked with us\" (y 6844) has no origin heading",
+   "text": "told by the people who worked with us"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"still deciding whether to bring us your hardest documentation problem?\" (y 8155) has no origin heading",
+   "text": "still deciding whether to bring us your hardest documentation problem?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"reserve your conversation\" (y 8568) has no origin heading",
+   "text": "reserve your conversation"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"you're evaluating a new ccms architecture, dita, migration strategy, governance \" served in band \"ai-ready docs\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "you're evaluating a new ccms architecture, dita, migration strategy, governance "
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"you're moving from another ccms you have years of content and need to know what \" served in band \"ai-ready docs\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "you're moving from another ccms you have years of content and need to know what "
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"your documentation spans business units different teams have different processes\" served in band \"ai-ready docs\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "your documentation spans business units different teams have different processes"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"you're already on aem guides the platform is live, but adoption, workflows, publ\" served in band \"ai-ready docs\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "you're already on aem guides the platform is live, but adoption, workflows, publ"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"publishing is still a bottleneck multiple products, brands, formats, languages a\" served in band \"ai-ready docs\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "publishing is still a bottleneck multiple products, brands, formats, languages a"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"you're preparing for ai you want structured, governed content that can support e\" served in band \"ai-ready docs\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "you're preparing for ai you want structured, governed content that can support e"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"janine traktenbherg director, enterprise sales (na)\" served in band \"featured speakers\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "janine traktenbherg director, enterprise sales (na)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"raj adepu aem guides practice leader\" served in band \"featured speakers\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "raj adepu aem guides practice leader"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"shankar krishnan co-founder and ceo\" served in band \"at the booth\", no origin link or button",
+   "band": 4,
+   "n": 1,
+   "text": "shankar krishnan co-founder and ceo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"millie mathew vp, enterprise sales (na)\" served in band \"at the booth\", no origin link or button",
+   "band": 4,
+   "n": 1,
+   "text": "millie mathew vp, enterprise sales (na)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"chella kumar vp, growth & digital strategy\" served in band \"at the booth\", no origin link or button",
+   "band": 4,
+   "n": 1,
+   "text": "chella kumar vp, growth & digital strategy"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×3 \"show testimonial 1\" served in band \"at the booth\", no origin link or button",
+   "band": 4,
+   "n": 3,
+   "text": "show testimonial 1"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"at the booth\": 0 origin → 5 served visible",
+   "band": 4,
+   "origin": 0,
+   "eds": 5,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×3 \"slide 1\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 3,
+   "text": "slide 1"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"submit\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "submit"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"hashout\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "hashout"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"terms\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "terms"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"privacy\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "privacy"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"cookies\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "cookies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"linkedin logo\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "linkedin logo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"twitter logo\" served in band \"our impact\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "twitter logo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"our impact\": 3 origin → 21 served visible",
+   "band": 5,
+   "origin": 3,
+   "eds": 21,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"our impact\": 2 origin → 9 served visible",
+   "band": 5,
+   "origin": 2,
+   "eds": 9,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 10,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 24,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 3,
+  "findings": 33,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 37,
+    "y": 142,
+    "w": 185,
+    "h": 40
+   },
+   {
+    "x": 37,
+    "y": 177,
+    "w": 152,
+    "h": 40
+   },
+   {
+    "x": 37,
+    "y": 212,
+    "w": 133,
+    "h": 40
+   },
+   {
+    "x": 170,
+    "y": 212,
+    "w": 82,
+    "h": 40
+   },
+   {
+    "x": 37,
+    "y": 269,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 293,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 317,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 341,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 365,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 423,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 447,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 471,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 495,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 519,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 543,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 608,
+    "w": 145,
+    "h": 30
+   },
+   {
+    "x": 37,
+    "y": 632,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 37,
+    "y": 669,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 685,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 54,
+    "y": 910,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 54,
+    "y": 968,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1041,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1057,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1073,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1097,
+    "w": 168,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1110,
+    "w": 239,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1123,
+    "w": 236,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1136,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1149,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 138,
+    "y": 1218,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 1352,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1370,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1388,
+    "w": 146,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1406,
+    "w": 95,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1484,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1502,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1520,
+    "w": 70,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1598,
+    "w": 184,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1616,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1634,
+    "w": 66,
+    "h": 22
+   },
+   {
+    "x": 98,
+    "y": 7515,
+    "w": 163,
+    "h": 40
+   },
+   {
+    "x": 44,
+    "y": 7696,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7718,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7740,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7762,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7784,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7806,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7828,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7850,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 112,
+    "y": 7924,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 112,
+    "y": 7946,
+    "w": 197,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 7966,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 8021,
+    "w": 93,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9643,
+    "w": 74,
+    "h": 50
+   },
+   {
+    "x": 24,
+    "y": 9687,
+    "w": 137,
+    "h": 50
+   },
+   {
+    "x": 24,
+    "y": 9731,
+    "w": 98,
+    "h": 50
+   },
+   {
+    "x": 48,
+    "y": 9835,
+    "w": 179,
+    "h": 30
+   },
+   {
+    "x": 48,
+    "y": 10020,
+    "w": 44,
+    "h": 17
+   },
+   {
+    "x": 162,
+    "y": 10020,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 48,
+    "y": 10062,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 173,
+    "y": 10062,
+    "w": 139,
+    "h": 17
+   },
+   {
+    "x": 48,
+    "y": 10109,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 10103,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 247,
+    "y": 10117,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 48,
+    "y": 10157,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 257,
+    "y": 10157,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 91,
+    "y": 10381,
+    "w": 36,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 10381,
+    "w": 44,
+    "h": 17
+   },
+   {
+    "x": 220,
+    "y": 10381,
+    "w": 49,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 37,
+    "y": 142,
+    "w": 185,
+    "h": 40
+   },
+   {
+    "x": 37,
+    "y": 177,
+    "w": 152,
+    "h": 40
+   },
+   {
+    "x": 37,
+    "y": 212,
+    "w": 133,
+    "h": 40
+   },
+   {
+    "x": 170,
+    "y": 212,
+    "w": 82,
+    "h": 40
+   },
+   {
+    "x": 37,
+    "y": 269,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 293,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 317,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 341,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 365,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 423,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 447,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 471,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 495,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 519,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 543,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 608,
+    "w": 145,
+    "h": 30
+   },
+   {
+    "x": 37,
+    "y": 632,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 37,
+    "y": 669,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 685,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 54,
+    "y": 910,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 54,
+    "y": 968,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1041,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1057,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1073,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 73,
+    "y": 1097,
+    "w": 168,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1110,
+    "w": 239,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1123,
+    "w": 236,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1136,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 73,
+    "y": 1149,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 138,
+    "y": 1218,
+    "w": 84,
+    "h": 19
+   },
+   {
+    "x": 69,
+    "y": 1352,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1370,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1388,
+    "w": 146,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1406,
+    "w": 95,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1484,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1502,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1520,
+    "w": 70,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1598,
+    "w": 184,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1616,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 1634,
+    "w": 66,
+    "h": 22
+   },
+   {
+    "x": 30,
+    "y": 1798,
+    "w": 300,
+    "h": 40
+   },
+   {
+    "x": 26,
+    "y": 1836,
+    "w": 309,
+    "h": 40
+   },
+   {
+    "x": 52,
+    "y": 1874,
+    "w": 256,
+    "h": 40
+   },
+   {
+    "x": 23,
+    "y": 1932,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 22,
+    "y": 1957,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2040,
+    "w": 253,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2076,
+    "w": 70,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2119,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2143,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2167,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2310,
+    "w": 210,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2346,
+    "w": 160,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2389,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2413,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2437,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2461,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2580,
+    "w": 218,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2616,
+    "w": 219,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2659,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2683,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2707,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2731,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2850,
+    "w": 243,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2886,
+    "w": 76,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 2929,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2953,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2977,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3120,
+    "w": 196,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 3156,
+    "w": 114,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 3199,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3223,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3247,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3401,
+    "w": 243,
+    "h": 30
+   },
+   {
+    "x": 44,
+    "y": 3444,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3468,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3492,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 3516,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 28,
+    "y": 3708,
+    "w": 190,
+    "h": 40
+   },
+   {
+    "x": 218,
+    "y": 3708,
+    "w": 113,
+    "h": 40
+   },
+   {
+    "x": 20,
+    "y": 3770,
+    "w": 263,
+    "h": 27
+   },
+   {
+    "x": 20,
+    "y": 3797,
+    "w": 230,
+    "h": 27
+   },
+   {
+    "x": 20,
+    "y": 3823,
+    "w": 187,
+    "h": 27
+   },
+   {
+    "x": 20,
+    "y": 3850,
+    "w": 316,
+    "h": 27
+   },
+   {
+    "x": 20,
+    "y": 3876,
+    "w": 232,
+    "h": 27
+   },
+   {
+    "x": 20,
+    "y": 3929,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3955,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 3981,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4006,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4032,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4057,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4083,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4108,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4134,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4160,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4185,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4236,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4262,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4288,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4313,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4339,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4364,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4390,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4416,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4441,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4467,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 4584,
+    "w": 263,
+    "h": 41
+   },
+   {
+    "x": 41,
+    "y": 4974,
+    "w": 153,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 4998,
+    "w": 183,
+    "h": 17
+   },
+   {
+    "x": 41,
+    "y": 5367,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 5391,
+    "w": 175,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 5517,
+    "w": 171,
+    "h": 41
+   },
+   {
+    "x": 41,
+    "y": 5906,
+    "w": 130,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 5930,
+    "w": 132,
+    "h": 17
+   },
+   {
+    "x": 41,
+    "y": 6299,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 6323,
+    "w": 151,
+    "h": 17
+   },
+   {
+    "x": 41,
+    "y": 6692,
+    "w": 100,
+    "h": 20
+   },
+   {
+    "x": 41,
+    "y": 6716,
+    "w": 178,
+    "h": 17
+   },
+   {
+    "x": 22,
+    "y": 6843,
+    "w": 316,
+    "h": 37
+   },
+   {
+    "x": 78,
+    "y": 6879,
+    "w": 203,
+    "h": 37
+   },
+   {
+    "x": 45,
+    "y": 7064,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7088,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7112,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7136,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7160,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 7184,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 109,
+    "y": 7256,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 98,
+    "y": 7442,
+    "w": 163,
+    "h": 40
+   },
+   {
+    "x": 44,
+    "y": 7623,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7645,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7667,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7689,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7711,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7733,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7755,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 7777,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 112,
+    "y": 7851,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 112,
+    "y": 7873,
+    "w": 197,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 7893,
+    "w": 37,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 7948,
+    "w": 93,
+    "h": 19
+   },
+   {
+    "x": 27,
+    "y": 8154,
+    "w": 305,
+    "h": 35
+   },
+   {
+    "x": 46,
+    "y": 8187,
+    "w": 267,
+    "h": 35
+   },
+   {
+    "x": 21,
+    "y": 8221,
+    "w": 319,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 8282,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 8307,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 8333,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 8358,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 20,
+    "y": 8384,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 8581,
+    "w": 225,
+    "h": 50
+   },
+   {
+    "x": 37,
+    "y": 8651,
+    "w": 223,
+    "h": 50
+   },
+   {
+    "x": 37,
+    "y": 8721,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 8747,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 79,
+    "y": 8807,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 9225,
+    "w": 257,
+    "h": 17
+   },
+   {
+    "x": 65,
+    "y": 9245,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 65,
+    "y": 9281,
+    "w": 254,
+    "h": 17
+   },
+   {
+    "x": 65,
+    "y": 9301,
+    "w": 217,
+    "h": 17
+   },
+   {
+    "x": 65,
+    "y": 9321,
+    "w": 117,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 9370,
+    "w": 56,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9570,
+    "w": 74,
+    "h": 50
+   },
+   {
+    "x": 24,
+    "y": 9614,
+    "w": 137,
+    "h": 50
+   },
+   {
+    "x": 24,
+    "y": 9658,
+    "w": 98,
+    "h": 50
+   },
+   {
+    "x": 48,
+    "y": 9762,
+    "w": 179,
+    "h": 30
+   },
+   {
+    "x": 48,
+    "y": 9946,
+    "w": 44,
+    "h": 17
+   },
+   {
+    "x": 162,
+    "y": 9947,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 48,
+    "y": 9988,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 173,
+    "y": 9988,
+    "w": 139,
+    "h": 17
+   },
+   {
+    "x": 48,
+    "y": 10035,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 10029,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 247,
+    "y": 10043,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 48,
+    "y": 10083,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 257,
+    "y": 10083,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 91,
+    "y": 10308,
+    "w": 36,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 10308,
+    "w": 44,
+    "h": 17
+   },
+   {
+    "x": 220,
+    "y": 10308,
+    "w": 49,
+    "h": 17
+   }
+  ]
+ }
+}

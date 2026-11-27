@@ -1,0 +1,557 @@
+{
+  "a": "stardust/replica/gates/all-360/blog-demystifying-adobe-apos-s-edge-delivery-services/origin.png",
+  "b": "stardust/replica/gates/all-360/blog-demystifying-adobe-apos-s-edge-delivery-services/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 16501,
+    "mode": "overlap"
+  },
+  "heightDelta": 10,
+  "differingPixels": 368400,
+  "pct": 6.23,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/blog-demystifying-adobe-apos-s-edge-delivery-services/diff.png",
+  "masks": [
+    {
+      "yA": 1352,
+      "h": 76,
+      "yB": 1352
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 7.5,
+  "textBoxes": 56,
+  "textPixels": 216256,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 10.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 3.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 8
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 11
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 5.4
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 9
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 9.9
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 12.5
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 12.3
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 20.8
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 20.1
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 7.7
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 5.7
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 4.6
+    },
+    {
+      "y0": 15000,
+      "y1": 15500,
+      "pct": 2.8
+    },
+    {
+      "y0": 15500,
+      "y1": 16000,
+      "pct": 2.7
+    },
+    {
+      "y0": 16000,
+      "y1": 16500,
+      "pct": 8.1
+    },
+    {
+      "y0": 16500,
+      "y1": 16501,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.26,
+    "differingPixels": 15114,
+    "compared": {
+      "width": 360,
+      "height": 16435,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2534,
+        "shift": -10,
+        "cumulative": -10
+      }
+    ],
+    "maxOffset": 10,
+    "totalShift": 10,
+    "insertedRows": 0,
+    "deletedRows": 10,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.1,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 8
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 11
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.1,
+        "unaligned": 9
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0.3,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.3,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0.4,
+        "unaligned": 12.3
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0.5,
+        "unaligned": 20.8
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0.1,
+        "unaligned": 20.1
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0.4,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 0,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 0,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 15500,
+        "y1": 16000,
+        "pct": 0,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 16000,
+        "y1": 16500,
+        "pct": 0,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 16500,
+        "y1": 16511,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blog-demystifying-adobe-apos-s-edge-delivery-services/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 165,
+    "totalShift": 10,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.02%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--39f437f2--aemcoder.aem.live/blog/demystifying-adobe-apos-s-edge-delivery-services",
+    "key": {
+      "v": 3,
+      "build": "https://main--39f437f2--aemcoder.aem.live/blog/demystifying-adobe-apos-s-edge-delivery-services",
+      "source": "https://hashouttech.com/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "19fc7979658f5f73",
+      "options": "bf5047b0a5c65691",
+      "reference": "fb119ee6a1b89d29",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "feee2f635a9fba94",
+      "instruments": "eb81d8f0db728617",
+      "page content": "8b451199e581c01f",
+      "shared code": "8ee78a359a0dab52"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 29,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 37,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 64,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 6,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 4,
+          "textNodes": 149,
+          "controls": 81,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 6,
+            "clipper": "p",
+            "path": "div.blog-card-inner > div.blog-card-body > div.blog-card-excerpt > p",
+            "text": "most enterprise content challenges are not cms problems. the",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.showcase-carousel",
+            "path": "div.showcase-carousel > div.showcase-slide > div.showcase-card > h3#context-aware-ai-development",
+            "text": "context-aware ai development",
+            "cutMin": 183,
+            "cutMax": 183
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.showcase-carousel",
+            "path": "div.showcase-carousel > div.showcase-slide > div.showcase-card > p",
+            "text": "ai agents are grounded in each client's own developer guides",
+            "cutMin": 200,
+            "cutMax": 200
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 46,
+          "controls": 43,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 18,
+          "within": 45,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-26T19:51:42.636Z"
+  }
+}

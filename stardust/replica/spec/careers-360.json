@@ -1,0 +1,504 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-26T13:46:20.774Z",
+  "url": "https://hashouttech.com/careers/",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://hashouttech.com/careers/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 10642,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Satoshi Variable\", \"Satoshi Fallback\", system-ui, -apple-system, sans-serif",
+    "n": 90
+   },
+   {
+    "stack": "\"Sometype Mono\", \"Sometype Mono Fallback\", \"SF Mono\", Consolas, monospace",
+    "n": 16
+   },
+   {
+    "stack": "\"Satoshi Variable\", \"Satoshi Fallback\", sans-serif",
+    "n": 2
+   },
+   {
+    "stack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Satoshi Variable 400 normal",
+   "Satoshi Variable 500 normal",
+   "Satoshi Variable 700 normal",
+   "Sometype Mono 400 normal",
+   "Sometype Mono 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/normal 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 27,
+    "roles": {
+     "link": 27
+    },
+    "sample": "About Us"
+   },
+   {
+    "key": "16/24 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 17,
+    "roles": {
+     "button": 1,
+     "p": 16
+    },
+    "sample": "SCHEDULE A CALL"
+   },
+   {
+    "key": "24/36 500 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 15,
+    "roles": {
+     "p": 15
+    },
+    "sample": "QA Lead, AEM Guides ( Bangalore)"
+   },
+   {
+    "key": "16/19.2 500 Sometype Mono uppercase",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "uppercase",
+    "n": 15,
+    "roles": {
+     "link": 15
+    },
+    "sample": "APPLY NOW"
+   },
+   {
+    "key": "32/48 500 Satoshi Variable",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h1": 1,
+     "h2": 4
+    },
+    "sample": "Strategically Located"
+   },
+   {
+    "key": "18/28 500 Satoshi Variable",
+    "fontSize": 18,
+    "lineHeight": 28,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "button": 5
+    },
+    "sample": "What services does Hashout provide for enterprises?"
+   },
+   {
+    "key": "16/37.33 700 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 37.33,
+    "fontWeight": "700",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "Company"
+   },
+   {
+    "key": "24/28 500 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 28,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Transparency & Communication"
+   },
+   {
+    "key": "20/25 500 Satoshi Variable",
+    "fontSize": 20,
+    "lineHeight": 25,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "US"
+   },
+   {
+    "key": "16/20 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "16192 Coastal Hwy, Lewes, DE 19958,"
+   },
+   {
+    "key": "14/normal 500 Satoshi Variable",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Terms"
+   },
+   {
+    "key": "40/48 500 Satoshi Variable",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Why become an Adobe Architect?"
+   },
+   {
+    "key": "32/38.4 500 Satoshi Variable",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "We’re Hiring Dreamers, Doers, and Builders"
+   },
+   {
+    "key": "32/40 500 ui-sans-serif",
+    "fontSize": 32,
+    "lineHeight": 40,
+    "fontWeight": "500",
+    "fontFamily": "ui-sans-serif",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Our Leadership"
+   },
+   {
+    "key": "24/33.6 400 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 33.6,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Digital disruption, evolving customer expectations, and the relentless pace of …"
+   },
+   {
+    "key": "24/28.8 400 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Your digital partner for Exceptional Experiences today, tomorrow, always"
+   },
+   {
+    "key": "20/28 600 Satoshi Variable",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "600",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Shankar Krishnan"
+   },
+   {
+    "key": "16/19.2 400 Sometype Mono uppercase",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "MENU"
+   },
+   {
+    "key": "16/24 500 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Co-founder and CEO"
+   },
+   {
+    "key": "16/28 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "We believe that when people are empowered, trusted, and given space to grow, ex…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(22, 22, 22)",
+    "n": 54
+   },
+   {
+    "color": "rgb(10, 20, 47)",
+    "n": 31
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 19
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 3
+   },
+   {
+    "color": "rgb(119, 119, 119)",
+    "n": 1
+   },
+   {
+    "color": "rgb(31, 41, 55)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 20,
+   "right": 3,
+   "content": 337,
+   "leftCommon": {
+    "x": 62,
+    "n": 30
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":65,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"header.Header_header__MwWvM.flex","firstText":"MENU"},
+  {"i":1,"region":"main","y":-16,"h":900,"background":"rgb(255, 255, 255) + image(banner-bg-mobile.webp)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.w-full","firstText":"Why become an Adobe Architect?"},
+  {"i":2,"region":"main","y":884,"h":541,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"We’re Hiring Dreamers, Doers, and Builders"},
+  {"i":3,"region":"main","y":1425,"h":375,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Strategically Located"},
+  {"i":4,"region":"main","y":1800,"h":392,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.ho-container","firstText":"US"},
+  {"i":5,"region":"main","y":2240,"h":762,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-spacing","firstText":"Our Leadership"},
+  {"i":6,"region":"main","y":3002,"h":969,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Our Culture at Hashout"},
+  {"i":7,"region":"main","y":3971,"h":3796,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Join Our Team"},
+  {"i":8,"region":"main","y":7767,"h":1038,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"div.block-wrapper.ho-container","firstText":"Everything You Need to"},
+  {"i":9,"region":"footer","y":8805,"h":1837,"background":"rgb(244, 249, 255)","paddingTop":40,"paddingBottom":40,"selectorHint":"footer.rounded-t-[24px].md:rounded-t-[80px]","firstText":"Your digital partner for Exceptional Experiences today, tom…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":20,"y":17,"w":120,"h":26,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"MENU","x":253,"y":10,"w":87,"h":45,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":-16,"w":360,"h":900,"bg":true,"fit":"cover","src":"https://hashouttech.com/banner-bg-mobile.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Why become an Adobe Architect?","x":20,"y":273,"w":320,"h":96,"fontFamily":"Satoshi Variable","fontSize":40,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Digital disruption, evolving customer expectations, and the relentless pace of …","x":20,"y":369,"w":320,"h":226,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":33.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":6},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"We’re Hiring Dreamers, Doers, and Builders","x":20,"y":932,"w":320,"h":115,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Video thumbnail","x":41,"y":1100,"w":278,"h":256,"fit":"cover","shape":{"pos":"50% 50%","r":"16px"},"natural":[1919,978],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/image_5697271868.png"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Play","x":164,"y":1210,"w":33,"h":36,"fit":"fill","shape":{"pos":"50% 50%","r":"28px","by":[320,298]},"natural":[41,45],"src":"https://hashouttech.com/play-button.svg"},
+  {"section":3,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Strategically Located","x":30,"y":1473,"w":300,"h":48,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 41, 55)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"map","x":20,"y":1569,"w":320,"h":183,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[400,229],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/mobile_view_b3b011a80c.png"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"US","x":44,"y":1824,"w":26,"h":40,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":25,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"16192 Coastal Hwy, Lewes, DE 19958,","x":160,"y":1824,"w":156,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"India","x":44,"y":1936,"w":44,"h":100,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":25,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Indiqube Aura, Below IBIS hotel, 26/1, Hosur Road, Bommanahalli, Bengaluru, Kar…","x":160,"y":1936,"w":156,"h":100,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":5},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Australia","x":44,"y":2108,"w":77,"h":60,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":25,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Suite 475 585 Little Collins Street Melbourne Vic 3000","x":160,"y":2108,"w":156,"h":60,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Our Leadership","x":20,"y":2288,"w":208,"h":80,"fontFamily":"ui-sans-serif","fontSize":32,"lineHeight":40,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"button","text":"PreviousIcon","x":228,"y":2304,"w":48,"h":49,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[56,57],"src":"https://hashouttech.com/previous-button.svg"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"button","text":"NextIcon","x":292,"y":2304,"w":48,"h":49,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[56,57],"src":"https://hashouttech.com/next-button.svg"},
+  {"section":5,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":33,"y":2429,"w":324,"h":320,"bg":true,"fit":"cover","src":"https://hashouttech.com/_next/static/media/deafult-bg.1ef9a60c.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"link","text":"Shankar Krishnan","x":33,"y":2429,"w":324,"h":320,"fit":"cover","shape":{"pos":"50% 0%"},"natural":[396,408],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/IMG_20251005_WA_0005_1_919323959f.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"Shankar Krishnan","x":41,"y":2749,"w":308,"h":64,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":"link","text":"Co-founder and CEO","x":41,"y":2819,"w":272,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"button","text":"LinkedIn","x":313,"y":2813,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,36],"src":"https://hashouttech.com/linkedin.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"control","tag":"button","role":"button","text":"SCHEDULE A CALL","x":33,"y":2889,"w":324,"h":52,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"button","text":"Phone","x":313,"y":2905,"w":20,"h":21,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[24,25],"src":"https://hashouttech.com/Phone.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"Background","x":20,"y":3050,"w":320,"h":960,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1005,1005],"src":"https://hashouttech.com/support_area_background.png"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our Culture at Hashout","x":20,"y":3050,"w":320,"h":96,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":48,"fontWeight":"500","letterSpacing":-0.32,"textTransform":"none","textAlign":"center","color":"rgb(22, 22, 22)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"We believe that when people are empowered, trusted, and given space to grow, ex…","x":20,"y":3194,"w":320,"h":112,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":28,"fontWeight":"400","letterSpacing":-0.32,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":4},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"Transparency & Communication","x":49,"y":3383,"w":36,"h":37,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,37],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Chat_Teardrop_Dots_61ecb22670.svg"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Transparency & Communication","x":49,"y":3436,"w":262,"h":56,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":28,"fontWeight":"500","letterSpacing":-0.32,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"Growth through Collaboration","x":49,"y":3586,"w":36,"h":37,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,37],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Users_Three_e06ff5ba4b.svg"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Growth through Collaboration","x":49,"y":3639,"w":262,"h":56,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":28,"fontWeight":"500","letterSpacing":-0.32,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"Support and Belonging","x":49,"y":3789,"w":36,"h":37,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,37],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Clover_1eeb538ffd.svg"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Support and Belonging","x":49,"y":3842,"w":262,"h":28,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":28,"fontWeight":"500","letterSpacing":-0.32,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Join Our Team","x":20,"y":4019,"w":320,"h":48,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Discover exciting career opportunities and become part of our innovative team.","x":20,"y":4091,"w":320,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"QA Lead, AEM Guides ( Bangalore)","x":62,"y":4213,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":4293,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":4325,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/91767"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Business Analyst-(Mumbai/Bangalore)","x":62,"y":4457,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":4537,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":4569,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/88848"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"PMO Head - Bengaluru","x":62,"y":4700,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":4780,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":4812,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/86097"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Senior RTCDP Developer","x":62,"y":4943,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":5023,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":5055,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/74576"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Data Architect","x":62,"y":5186,"w":236,"h":36,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":5230,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":5262,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/74572"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"RTCDP Developer","x":62,"y":5393,"w":236,"h":36,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":5437,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":5469,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/74567"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Front-End Developer","x":62,"y":5601,"w":236,"h":36,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Remote","x":62,"y":5645,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":5677,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/65303"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"DevOps Engineer- Mumbai","x":62,"y":5808,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Remote","x":62,"y":5888,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":5920,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/65302"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Sr Java Developer","x":62,"y":6051,"w":236,"h":36,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":6095,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":6127,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/64757"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Java Fullstack Architect","x":62,"y":6258,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Bangalore","x":62,"y":6338,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":6370,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/61704"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Full Stack Lead - (Bangalore / Mumbai)","x":62,"y":6501,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":6581,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":6613,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/57341"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"QA Engineer-Mumbai","x":62,"y":6745,"w":236,"h":36,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":6789,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":6821,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/52616"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Technical Project Manager( Mumbai/Bangalore)","x":62,"y":6952,"w":236,"h":108,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":3},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Head Office","x":62,"y":7068,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":7100,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/35647"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Architect AEM ( Mumbai)","x":62,"y":7231,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Bangalore","x":62,"y":7311,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":7343,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/18745"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Lead / Sr. AEM Developer","x":62,"y":7474,"w":236,"h":72,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Location: Bangalore","x":62,"y":7554,"w":236,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"APPLY NOW","x":174,"y":7586,"w":124,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://hashout.keka.com/careers/default/jobdetails/18743"},
+  {"section":8,"region":"main","kind":"text","tag":"span","role":"h2","text":"Everything You Need to","x":20,"y":7823,"w":320,"h":96,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":2},
+  {"section":8,"region":"main","kind":"text","tag":"span","role":"h2","text":"Know Before You Apply","x":20,"y":7919,"w":320,"h":96,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":2},
+  {"section":8,"region":"main","kind":"control","tag":"button","role":"button","text":"What services does Hashout provide for enterprises?","x":45,"y":8088,"w":270,"h":84,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":3},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":"button","text":"Open","x":281,"y":8113,"w":34,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[64,65],"src":"https://hashouttech.com/plus.svg"},
+  {"section":8,"region":"main","kind":"control","tag":"button","role":"button","text":"Which industries does Hashout specialize in?","x":45,"y":8238,"w":270,"h":56,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":2},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":"button","text":"Open","x":281,"y":8249,"w":34,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[64,65],"src":"https://hashouttech.com/plus.svg"},
+  {"section":8,"region":"main","kind":"control","tag":"button","role":"button","text":"How does Hashout help enterprises accelerate digital transformation?","x":45,"y":8360,"w":270,"h":84,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":3},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":"button","text":"Open","x":281,"y":8385,"w":34,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[64,65],"src":"https://hashouttech.com/plus.svg"},
+  {"section":8,"region":"main","kind":"control","tag":"button","role":"button","text":"Can Hashout support large-scale marketing and personalization initiatives?","x":45,"y":8510,"w":270,"h":84,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":3},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":"button","text":"Open","x":281,"y":8535,"w":34,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[64,65],"src":"https://hashouttech.com/plus.svg"},
+  {"section":8,"region":"main","kind":"control","tag":"button","role":"button","text":"What career opportunities are available at Hashout?","x":45,"y":8660,"w":270,"h":56,"fontFamily":"Satoshi Variable","fontSize":18,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":2},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":"button","text":"Open","x":281,"y":8671,"w":34,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[64,65],"src":"https://hashouttech.com/plus.svg"},
+  {"section":9,"region":"footer","kind":"text","tag":"h1","role":"h1","text":"Your digital partner for Exceptional Experiences today, tomorrow, always","x":24,"y":8845,"w":312,"h":86,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":3},
+  {"section":9,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Company","x":24,"y":9004,"w":84,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Us","x":24,"y":9054,"w":65,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/about/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":24,"y":9084,"w":78,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/lets-talk/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":24,"y":9114,"w":54,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/careers/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"How We Do","x":24,"y":9144,"w":84,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/how-we-do/"},
+  {"section":9,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"What We Do","x":24,"y":9245,"w":178,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Web Experience","x":24,"y":9295,"w":114,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/web-experience/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Commerce Experience","x":24,"y":9325,"w":160,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/e-commerce/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Technical Documentation","x":24,"y":9355,"w":178,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/tech-docs/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Run and Operate","x":24,"y":9385,"w":120,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/run-and-operate/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Personalization at Scale","x":24,"y":9415,"w":165,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/personalisation-at-scale/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"B2B & B2C Campaigns","x":24,"y":9445,"w":163,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/b2b-b2c/"},
+  {"section":9,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Industries","x":24,"y":9546,"w":121,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Higher Education","x":24,"y":9597,"w":121,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/higher-ed/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"High Tech","x":24,"y":9627,"w":71,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/high-tech/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Healthcare","x":24,"y":9657,"w":76,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/health/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"BFSI","x":24,"y":9687,"w":32,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/bfsi/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"E-Commerce","x":24,"y":9717,"w":94,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/retail-and-ecommerce/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Manufacturing","x":24,"y":9747,"w":102,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/manufacturing-industries/"},
+  {"section":9,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Adobe Expertise","x":24,"y":9848,"w":192,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Sites","x":24,"y":9898,"w":70,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-sites/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Assets","x":24,"y":9928,"w":82,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-assets/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Forms","x":24,"y":9958,"w":80,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-forms/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Journey Optimizer","x":24,"y":9988,"w":179,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-journey-optimizer/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Experience Platform","x":24,"y":10018,"w":192,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-experience-platform/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Real-Time CDP","x":24,"y":10048,"w":157,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/real-time-cdp/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Target","x":24,"y":10199,"w":94,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-target/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Guides","x":24,"y":10229,"w":86,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-guides/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Edge Delivery Services","x":24,"y":10259,"w":197,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-edge-delivery-services/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Analytics","x":24,"y":10289,"w":113,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-analytics/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Journey Analytics","x":24,"y":10319,"w":196,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/cja/"},
+  {"section":9,"region":"footer","kind":"image","tag":"img","role":"link","text":"Hashout Logo","x":24,"y":10412,"w":132,"h":19,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[180,26],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Hashout_Logo_SVG_fc3b3ba449.svg","href":"/"},
+  {"section":9,"region":"footer","kind":"image","tag":"img","role":null,"text":"Gold Partner","x":24,"y":10456,"w":132,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[655,173],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/adobe_logo_655_f86d7f840c.png"},
+  {"section":9,"region":"footer","kind":"image","tag":"img","role":null,"text":"ISO 27001","x":192,"y":10412,"w":66,"h":66,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[86,86],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/iso_27001_ac461745c1.png"},
+  {"section":9,"region":"footer","kind":"image","tag":"img","role":null,"text":"AICPA SOC","x":270,"y":10412,"w":66,"h":66,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[85,85],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/soc2_43ca94b69a.png"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms","x":77,"y":10514,"w":38,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/terms/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":151,"y":10514,"w":46,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/privacy/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookies","x":232,"y":10514,"w":51,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/cookies/"},
+  {"section":9,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social Media Link","x":124,"y":10556,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/linked_In_57b6e8445c.svg","href":"https://www.linkedin.com/company/hashout-technologies/posts/?feedView=all"},
+  {"section":9,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social Media Link","x":190,"y":10556,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/twitter_c1607611fc.svg","href":"https://x.com/hashouttech"}
+ ]
+}

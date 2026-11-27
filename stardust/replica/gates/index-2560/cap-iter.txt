@@ -1,0 +1,23 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://hashouttech.com/
+  modules  13 sections: capped 1210 ×10, 1280 ×1 · full-bleed ×2
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > div > main
+build  http://localhost:8791/index-proposed.html
+  modules  13 sections: capped 1210 ×10, 1280 ×1 · full-bleed ×2
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > main
+rows
+  ✓ content cap: live 1210px = build 1210px (±20, shared module cap)
+  ✓ module 1/13: 1280px = 1280px
+  ✓ module 2/13: full-bleed on both
+  ✓ module 3/13: 1210px = 1210px
+  ✓ module 4/13: 1210px = 1210px
+  ✓ module 5/13: 1210px = 1210px
+  ✓ module 6/13: 1210px = 1210px
+  ✓ module 7/13: 1210px = 1210px
+  ✓ module 8/13: 1210px = 1210px
+  ✓ module 9/13: 1210px = 1210px
+  ✓ module 10/13: 1210px = 1210px
+  ✓ module 11/13: 1210px = 1210px
+  ✓ module 12/13: 1210px = 1210px
+  ✓ module 13/13: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 14 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

@@ -1,0 +1,146 @@
+/* systems — TraditionalSystems (stardust/prototypes/adobe-expertise-aem-sites.css § problem-solution) */
+.systems {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.systems [data-aos][data-aos][data-aos-duration="200"] {
+  transition-duration: 0.2s;
+}
+
+.systems .systems-title {
+  margin-bottom: 3rem;
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.systems .systems-grid {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow: hidden;
+}
+
+.systems .systems-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  border-radius: inherit;
+  background: radial-gradient(ellipse 60% 40% at center, rgb(240 72 29 / 70%) 0,
+    rgb(240 72 29 / 0%) 70%);
+  opacity: 0.7;
+  pointer-events: none;
+  animation: systems-glow 0.8s infinite alternate;
+}
+
+@keyframes systems-glow {
+  0% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.systems .systems-cell {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.systems .systems-cell-end {
+  justify-content: flex-end;
+}
+
+.systems .system-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 70vw;
+  max-width: 90%;
+  padding: 36px 24px;
+  border: 1px solid #4b4b4b33;
+  border-radius: 24px;
+  background-color: #fff;
+  box-shadow: 0 0 10px 0 #0000000d;
+}
+
+.systems .system-card-logo {
+  display: flex;
+  align-items: center;
+}
+
+.systems .system-card-logo picture {
+  display: contents;
+}
+
+.systems .system-card-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.systems .system-card-text {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@media (width >= 768px) {
+  .systems {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .systems .systems-title {
+    margin-bottom: 4rem;
+  }
+
+  .systems .systems-grid {
+    gap: 1.5rem;
+  }
+
+  .systems .system-card {
+    max-width: 85%;
+  }
+
+  .systems .system-card-title {
+    font-size: 2rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .systems .systems-title {
+    font-size: 3.375rem;
+  }
+
+  .systems .systems-grid {
+    flex-flow: row wrap;
+    gap: 2rem;
+  }
+
+  .systems .systems-cell,
+  .systems .systems-cell-end {
+    flex: 0 0 calc(50% - 1rem);
+    justify-content: flex-start;
+  }
+
+  .systems .system-card {
+    width: 100%;
+    max-width: 100%;
+    padding: 48px;
+    border: none;
+  }
+
+  .systems .system-card-text {
+    font-size: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .systems .systems-grid::before {
+    animation: none;
+  }
+}

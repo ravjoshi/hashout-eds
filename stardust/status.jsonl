@@ -1,0 +1,64 @@
+{"ts":"2026-11-26T10:41:10Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"extract --prep --dynamics on 60 planned pages of hashouttech.com"}
+{"ts":"2026-11-26T11:21:09Z","skill":"stardust:extract","phase":"prep","event":"end","detail":"60/60 pages live (Playwright, 2 passes: AOS end-state recapture); 10 types; 38 module candidates; uncaptured first-level targets: none (no locale root captured)","artifact":"stardust/current/_crawl-log.json"}
+{"ts":"2026-11-26T11:21:42Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"60/60 captured; 10 types (landing 2, article 20, program 13, solution 7, industry 6, campaign 3, static 3, form 1, listing 1, unique 4); 38 modules; AOS revealed via preload; roster = fixed 60-page plan (no cap)"}
+{"ts":"2026-11-26T11:22:27Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"verbatim promotion, empty register, dynamics triage"}
+{"ts":"2026-11-26T11:22:57Z","skill":"stardust:dynamics","phase":"detect","event":"start","detail":"dynamics-detect on 9 archetype reps + careers, ai-engineering, 2 extra campaigns; reach from 60 captured pages"}
+{"ts":"2026-11-26T11:25:18Z","skill":"stardust:dynamics","phase":"detect","event":"end","detail":"13 source pages probed (all 200); 64 raw findings; reach folded from 60 captures","artifact":"stardust/current/_dynamics.json"}
+{"ts":"2026-11-26T11:26:09Z","skill":"stardust:dynamics","phase":"classify","event":"start","detail":"vendor-table classification of 64 findings; unknown hosts resolved by XHR body / JS evidence"}
+{"ts":"2026-11-26T11:28:13Z","skill":"stardust:dynamics","phase":"classify","event":"end","detail":"64 findings → 13 curated features; 4 vendor rows added (Strapi API, Strapi media, Keka, LinkedIn px); I18N rows = LinkedIn /in/ profile noise; 40 _next/data rows merged; Azure analysis service CORS allowlists hashouttech.com only (host-bound)","artifact":"stardust/dynamics/dynamic-features.generated-plan.json"}
+{"ts":"2026-11-26T11:28:45Z","skill":"stardust:dynamics","phase":"triage","event":"start","detail":"curate 64 draft rows into stardust/dynamic-features.md + plan (hands-off: named assumptions, interim tiers)"}
+{"ts":"2026-11-26T11:30:04Z","skill":"stardust:dynamics","phase":"triage","event":"end","detail":"16 features dispositioned (self 7 · owner batch 9 via named assumptions A-1..A-6); 0 blocked; 0 decided-out","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-11-26T11:30:22Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"verbatim promotion; register empty (pure replica); 16 dynamic features triaged, 0 blocked"}
+{"ts":"2026-11-26T11:30:33Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"13 archetypes; home (landing) first as the canon"}
+{"ts":"2026-11-26T11:48:51Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"index","detail":"index"}
+{"ts":"2026-11-26T12:23:20Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"index","detail":"index: 1440 0.10% Δh 0px; 360 0.23% Δh 0px; cap-probe PASS"}
+{"ts":"2026-11-26T12:28:38Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"blog-why-your-tech-stack-needs-to-speak-two-language","detail":"blog-why-your-tech-stack-needs-to-speak-two-language"}
+{"ts":"2026-11-26T12:36:57Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"blog-why-your-tech-stack-needs-to-speak-two-language","detail":"blog-why-your-tech-stack-needs-to-speak-two-language: 1440 0.00% Δh 0px; 360 0.00% Δh 0px; cap-probe PASS"}
+{"ts":"2026-11-26T12:36:57Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"adobe-expertise-aem-sites","detail":"adobe-expertise-aem-sites"}
+{"ts":"2026-11-26T12:45:56Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"what-we-do-web-experience","detail":"what-we-do-web-experience"}
+{"ts":"2026-11-26T12:53:55Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"adobe-expertise-aem-sites","detail":"adobe-expertise-aem-sites: 1440 0.36% Δh 0; 360 0.01% Δh 0; cap-probe PASS"}
+{"ts":"2026-11-26T12:56:28Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"what-we-do-web-experience","detail":"what-we-do-web-experience: 1440 0.11% Δh 0; 360 0.10% Δh 0; cap-probe PASS"}
+{"ts":"2026-11-26T13:06:01Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"industries-bfsi","detail":"industries-bfsi"}
+{"ts":"2026-11-26T13:08:04Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"campaign-lavacon-2026","detail":"campaign-lavacon-2026"}
+{"ts":"2026-11-26T13:19:35Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"campaign-lavacon-2026","detail":"campaign-lavacon-2026: 1440 0.00% Δh 0; 360 0.00% Δh 0; cap-probe PASS"}
+{"ts":"2026-11-26T13:20:49Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"industries-bfsi","detail":"industries-bfsi: 1440 0.14% Δh 0; 360 0.02% Δh 0; cap-probe PASS"}
+{"ts":"2026-11-26T13:23:44Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"terms","detail":"terms"}
+{"ts":"2026-11-26T13:25:55Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"lets-talk","detail":"lets-talk"}
+{"ts":"2026-11-26T13:29:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"terms","detail":"terms: 1440 0.00% Δh 0px; 360 0.00% Δh 0px; cap-probe PASS"}
+{"ts":"2026-11-26T13:35:12Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"insights","detail":"insights"}
+{"ts":"2026-11-26T13:36:21Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"lets-talk","detail":"lets-talk: 1440 0.03% Δh 0; 360 0.01% Δh 0; cap-probe PASS"}
+{"ts":"2026-11-26T13:44:28Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"insights","detail":"insights: 1440 0.00% Δh 0px; 360 0.00% Δh 0px; cap-probe PASS"}
+{"ts":"2026-11-26T13:45:11Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"about","detail":"about"}
+{"ts":"2026-11-26T13:53:22Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"careers","detail":"careers"}
+{"ts":"2026-11-26T13:57:19Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"about","detail":"about: 1440 0.00% Δh 0; 360 0.00% Δh 0; cap-probe PASS"}
+{"ts":"2026-11-26T14:08:36Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"careers","detail":"careers: 1440 0.00% Δh 0px; 360 0.00% Δh 0px; cap-probe PASS"}
+{"ts":"2026-11-26T14:09:40Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"Phase 5: migrate → deploy → rollout of 60 pages (11 archetypes)"}
+{"ts":"2026-11-26T14:10:10Z","skill":"stardust:migrate","phase":"plan","event":"start","detail":"plan: 11 archetypes Path A, 49 siblings A' after their archetype is live"}
+{"ts":"2026-11-26T14:10:43Z","skill":"stardust:migrate","phase":"plan","event":"end","detail":"11 archetypes rendered; 49 siblings queued in 11 render units","artifact":"stardust/migrate/progress.json"}
+{"ts":"2026-11-26T14:10:58Z","skill":"stardust:rollout","phase":"A-inventory","event":"start","detail":"archetypes-only inventory, 60-page roster"}
+{"ts":"2026-11-26T14:11:05Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"60 pages (11 pending, 49 content-pending)","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-11-26T14:11:14Z","skill":"stardust:rollout","phase":"B-block","event":"start","detail":"block dedup + plan"}
+{"ts":"2026-11-26T14:11:23Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"48 distinct blocks, 73 instances","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-11-26T14:11:31Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start","detail":"verify dynamic surface vs fresh evidence"}
+{"ts":"2026-11-26T14:13:54Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"61 fresh findings, 0 new rows; inventory verified","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-11-26T14:15:00Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"foundation → per-template archetype → render → cluster → gate-all → final"}
+{"ts":"2026-11-26T14:56:31Z","skill":"stardust:migrate","phase":"render","event":"start","detail":"sibling render units, per template after its archetype unit"}
+{"ts":"2026-11-26T17:42:05Z","skill":"stardust:migrate","phase":"render","event":"end","detail":"12/12 render units done: 49 siblings rendered A′ (content-count 49/49)","artifact":"stardust/migrate/progress.json"}
+{"ts":"2026-11-26T22:10:08Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"60/60 pages live and gated on .aem.live: 1440 60/60 (worst 4.63%), 360 60/60 (19+21 units waivers confirmed under AOS reveal), wide 2560 0 over","artifact":"stardust/rollout/progress.json"}
+{"ts":"2026-11-26T22:10:48Z","skill":"stardust:rollout","phase":"D-site","event":"start","detail":"site assembly: sitemap, robots, redirects sheet, / 200, chrome noindex"}
+{"ts":"2026-11-26T22:15:16Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 60 = assembled 60; redirects wired (65 sheet rows, 4 CDN rows); / 200; library 56 blocks / 37 templates","artifact":"stardust/rollout/site/manifest.json"}
+{"ts":"2026-11-26T22:15:27Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start","detail":"dynamic features: implement + replay parity rows"}
+{"ts":"2026-11-26T22:23:29Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"query-index 60 rows; parity 13 features, 19/19 checks PASS on .aem.live; 6 owner decisions recorded interim","artifact":"stardust/dynamics/parity.json"}
+{"ts":"2026-11-26T22:23:44Z","skill":"stardust:rollout","phase":"E-full-site","event":"start","detail":"verify all 60 pages on .aem.live + render check per template"}
+{"ts":"2026-11-26T22:28:13Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"verify 60/60 verified; render check 37/37 templates PASS; 1 out-of-scope link repointed to source","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-11-26T22:28:22Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start","detail":"nav/footer/landing targets + every internal href against the live tree"}
+{"ts":"2026-11-26T22:30:16Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"15 links localized, 166 normalized, 25 docs re-published; 47 internal targets 200; 1 out-of-scope target repointed to source","artifact":"stardust/rollout/link-audit.json"}
+{"ts":"2026-11-26T22:30:29Z","skill":"stardust:rollout","phase":"F-optimize","event":"start","detail":"optimize: CWV, SEO, a11y findings; gate on open P1"}
+{"ts":"2026-11-26T22:30:50Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"GATE pass: open P1 0 · P2 60 (JSON-LD missing, all pages) · P3 1; 14 source-parity informational","artifact":"stardust/rollout/optimize/scorecard.json"}
+{"ts":"2026-11-26T22:31:00Z","skill":"stardust:rollout","phase":"G-aem","event":"start","detail":"autofix: restore source JSON-LD on 60 pages + registered fixers"}
+{"ts":"2026-11-26T22:34:05Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"JSON-LD restored 60/60 from captures; verify 60/60; optimize open 0/0/0, health 100","artifact":"stardust/rollout/optimize/scorecard.json"}
+{"ts":"2026-11-26T22:34:13Z","skill":"stardust:rollout","phase":"H-report","event":"start","detail":"summary block + learnings"}
+{"ts":"2026-11-26T22:34:42Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"60/60 verified; 48/48 blocks; health 100, open 0/0/0; pixel 1440 60/60, 360 60/60; parity 19/19; 3 learnings","artifact":"stardust/rollout/report.md"}
+{"ts":"2026-11-26T22:34:51Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start","detail":"dashboard + done-check"}
+{"ts":"2026-11-26T22:40:55Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"dashboard 60/60; header parity on live host 0 errors; library republished","artifact":"stardust/rollout/dashboard/index.html"}
+{"ts":"2026-11-26T22:41:55Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"60 pages delivered; published-origin gate 1440 60/60, 360 60/60; verify 60/60; health 100; done-check complete","artifact":"stardust/rollout/"}

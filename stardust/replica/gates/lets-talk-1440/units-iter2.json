@@ -1,0 +1,1163 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T13:34:21.285Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/lets-talk/",
+  "at": "2026-11-26T13:34:06.224Z",
+  "docH": 5379
+ },
+ "eds": {
+  "url": "http://localhost:8791/lets-talk-proposed.html",
+  "at": "2026-11-26T13:34:21.214Z",
+  "docH": 5379
+ },
+ "results": [
+  {
+   "sel": "a[class*=OurLeadership_card]=.team-card",
+   "family": "team-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.OurLeadership_teamCarousel__Ijlnt.flex > div.undefined.relative > a.OurLeadership_card__yV0ek.relative"
+     },
+     "eds": {
+      "path": "div.team__track.aos-init > div.team__slot > a.team-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.OurLeadership_imageWrapper__4nUXZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420,
+        "sel": "div.team-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shankar krishnan",
+       "role": "image",
+       "text": "shankar krishnan",
+       "edsText": "shankar krishnan",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.OurLeadership_linkedinIcon__APqb_.cursor-pointer#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36,
+        "sel": "button.team-card__li",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:linkedin",
+       "role": "image",
+       "text": "linkedin",
+       "edsText": "linkedin",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:co-founder and ceo",
+       "role": "text",
+       "text": "co-founder and ceo",
+       "edsText": "co-founder and ceo",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 505,
+        "w": 322,
+        "h": 28
+       },
+       "eds": {
+        "x": 21,
+        "y": 505,
+        "w": 322,
+        "h": 28,
+        "sel": "p.team-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1241,
+       "w": 400,
+       "h": 566
+      },
+      "eds": {
+       "x": 135,
+       "y": 1241,
+       "w": 400,
+       "h": 566
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.OurLeadership_teamCarousel__Ijlnt.flex > div.undefined.relative > a.OurLeadership_card__yV0ek.relative"
+     },
+     "eds": {
+      "path": "div.team__track.aos-init > div.team__slot > a.team-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.OurLeadership_imageWrapper__4nUXZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420,
+        "sel": "div.team-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:chella kumar",
+       "role": "image",
+       "text": "chella kumar",
+       "edsText": "chella kumar",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.OurLeadership_linkedinIcon__APqb_.cursor-pointer#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36,
+        "sel": "button.team-card__li",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:linkedin",
+       "role": "image",
+       "text": "linkedin",
+       "edsText": "linkedin",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:vp, growth & digital strategy",
+       "role": "text",
+       "text": "vp, growth & digital strategy",
+       "edsText": "vp, growth & digital strategy",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 505,
+        "w": 322,
+        "h": 28
+       },
+       "eds": {
+        "x": 21,
+        "y": 505,
+        "w": 322,
+        "h": 28,
+        "sel": "p.team-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 547,
+       "y": 1241,
+       "w": 400,
+       "h": 566
+      },
+      "eds": {
+       "x": 547,
+       "y": 1241,
+       "w": 400,
+       "h": 566
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.OurLeadership_teamCarousel__Ijlnt.flex > div.undefined.relative > a.OurLeadership_card__yV0ek.relative"
+     },
+     "eds": {
+      "path": "div.team__track.aos-init > div.team__slot > a.team-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.OurLeadership_imageWrapper__4nUXZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420,
+        "sel": "div.team-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:millie",
+       "role": "image",
+       "text": "millie",
+       "edsText": "millie",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 374,
+        "h": 420,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:millie mathew",
+       "role": "text",
+       "text": "millie mathew",
+       "edsText": "millie mathew",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 433,
+        "w": 358,
+        "h": 68
+       },
+       "eds": {
+        "x": 21,
+        "y": 433,
+        "w": 358,
+        "h": 68,
+        "sel": "p.team-card__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/600",
+        "eds": "24/32/600"
+       }
+      },
+      {
+       "key": "button:button.OurLeadership_linkedinIcon__APqb_.cursor-pointer#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36,
+        "sel": "button.team-card__li",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:linkedin",
+       "role": "image",
+       "text": "linkedin",
+       "edsText": "linkedin",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 343,
+        "y": 501,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:vp, enterprise sales (na)",
+       "role": "text",
+       "text": "vp, enterprise sales (na)",
+       "edsText": "vp, enterprise sales (na)",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 505,
+        "w": 322,
+        "h": 28
+       },
+       "eds": {
+        "x": 21,
+        "y": 505,
+        "w": 322,
+        "h": 28,
+        "sel": "p.team-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 959,
+       "y": 1241,
+       "w": 400,
+       "h": 566
+      },
+      "eds": {
+       "x": 959,
+       "y": 1241,
+       "w": 400,
+       "h": 566
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=ContactSection_contactCard__]=.contact-card",
+   "family": "contact-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:us sales",
+       "role": "heading",
+       "text": "us sales",
+       "edsText": "us sales",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 34,
+        "w": 302,
+        "h": 40
+       },
+       "eds": {
+        "x": 34,
+        "y": 34,
+        "w": 302,
+        "h": 40,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      },
+      {
+       "key": "text:16192 coastal hwy, lewes, de 19958, unit",
+       "role": "text",
+       "text": "16192 coastal hwy, lewes, de 19958, united states",
+       "edsText": "16192 coastal hwy, lewes, de 19958, united states",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 98,
+        "w": 302,
+        "h": 56
+       },
+       "eds": {
+        "x": 34,
+        "y": 98,
+        "w": 302,
+        "h": 56,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "text:+1 (703) 622-1689",
+       "role": "text",
+       "text": "+1 (703) 622-1689",
+       "edsText": "+1 (703) 622-1689",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 270,
+        "w": 302,
+        "h": 28
+       },
+       "eds": {
+        "x": 34,
+        "y": 270,
+        "w": 302,
+        "h": 28,
+        "sel": "p.contact-card__line",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "link:millie.mathew@hashouttech.com",
+       "role": "link",
+       "text": "millie.mathew@hashouttech.com",
+       "edsText": "millie.mathew@hashouttech.com",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 310,
+        "w": 302,
+        "h": 28
+       },
+       "eds": {
+        "x": 34,
+        "y": 310,
+        "w": 302,
+        "h": 28,
+        "sel": "a.contact-card__line.contact-card__email",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 2893,
+       "w": 370,
+       "h": 372
+      },
+      "eds": {
+       "x": 135,
+       "y": 2893,
+       "w": 370,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:india sales",
+       "role": "heading",
+       "text": "india sales",
+       "edsText": "india sales",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 34,
+        "w": 302,
+        "h": 40
+       },
+       "eds": {
+        "x": 34,
+        "y": 34,
+        "w": 302,
+        "h": 40,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      },
+      {
+       "key": "text:indiqube aura, below ibis hotel, 26/1, h",
+       "role": "text",
+       "text": "indiqube aura, below ibis hotel, 26/1, hosur road, bommanaha",
+       "edsText": "indiqube aura, below ibis hotel, 26/1, hosur road, bommanaha",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 98,
+        "w": 302,
+        "h": 112
+       },
+       "eds": {
+        "x": 34,
+        "y": 98,
+        "w": 302,
+        "h": 112,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "text:+91 98867 00898",
+       "role": "text",
+       "text": "+91 98867 00898",
+       "edsText": "+91 98867 00898",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 270,
+        "w": 302,
+        "h": 28
+       },
+       "eds": {
+        "x": 34,
+        "y": 270,
+        "w": 302,
+        "h": 28,
+        "sel": "p.contact-card__line",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "link:chella.kumar@hashouttech.com",
+       "role": "link",
+       "text": "chella.kumar@hashouttech.com",
+       "edsText": "chella.kumar@hashouttech.com",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 310,
+        "w": 302,
+        "h": 28
+       },
+       "eds": {
+        "x": 34,
+        "y": 310,
+        "w": 302,
+        "h": 28,
+        "sel": "a.contact-card__line.contact-card__email",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 535,
+       "y": 2893,
+       "w": 370,
+       "h": 372
+      },
+      "eds": {
+       "x": 535,
+       "y": 2893,
+       "w": 370,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:australia sales",
+       "role": "heading",
+       "text": "australia sales",
+       "edsText": "australia sales",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 34,
+        "w": 302,
+        "h": 40
+       },
+       "eds": {
+        "x": 34,
+        "y": 34,
+        "w": 302,
+        "h": 40,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      },
+      {
+       "key": "text:suite 475 585 little collins street melb",
+       "role": "text",
+       "text": "suite 475 585 little collins street melbourne vic 3000",
+       "edsText": "suite 475 585 little collins street melbourne vic 3000",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 98,
+        "w": 302,
+        "h": 56
+       },
+       "eds": {
+        "x": 34,
+        "y": 98,
+        "w": 302,
+        "h": 56,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "text:+61 478 136 437",
+       "role": "text",
+       "text": "+61 478 136 437",
+       "edsText": "+61 478 136 437",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 270,
+        "w": 302,
+        "h": 28
+       },
+       "eds": {
+        "x": 34,
+        "y": 270,
+        "w": 302,
+        "h": 28,
+        "sel": "p.contact-card__line",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "link:chella.kumar@hashouttech.com",
+       "role": "link",
+       "text": "chella.kumar@hashouttech.com",
+       "edsText": "chella.kumar@hashouttech.com",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 310,
+        "w": 302,
+        "h": 28
+       },
+       "eds": {
+        "x": 34,
+        "y": 310,
+        "w": 302,
+        "h": 28,
+        "sel": "a.contact-card__line.contact-card__email",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 935,
+       "y": 2893,
+       "w": 370,
+       "h": 372
+      },
+      "eds": {
+       "x": 935,
+       "y": 2893,
+       "w": 370,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 28,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

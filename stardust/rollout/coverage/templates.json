@@ -1,0 +1,733 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-26T14:58:44.267Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-26T22:33:31.900Z",
+  "templates": [
+    {
+      "id": "about",
+      "representativeSlug": "about",
+      "pages": [
+        "about"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "ab-matrix",
+        "arch",
+        "contact-cards",
+        "leaders",
+        "logo-marquee",
+        "map-loc",
+        "vb-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "adobe-expertise-aem-sites",
+      "representativeSlug": "adobe-expertise-aem-sites",
+      "pages": [
+        "adobe-expertise-aem-sites"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "bonus",
+        "docs",
+        "expert",
+        "feature-grid",
+        "impact",
+        "insights",
+        "logo-marquee",
+        "pg-hero",
+        "solutions",
+        "stats",
+        "systems"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+      "representativeSlug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+      "pages": [
+        "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+      "representativeSlug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+      "pages": [
+        "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-aem-as-a-cloud-service-overview",
+      "representativeSlug": "blog-aem-as-a-cloud-service-overview",
+      "pages": [
+        "blog-aem-as-a-cloud-service-overview"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+      "representativeSlug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+      "pages": [
+        "blog-aem-sites-2025-ai-powered-seo-ux-personalization"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-aep-licensing-guardrails-smart-architecture",
+      "representativeSlug": "blog-aep-licensing-guardrails-smart-architecture",
+      "pages": [
+        "blog-aep-licensing-guardrails-smart-architecture"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-before-you-migrate-aem-guides",
+      "representativeSlug": "blog-before-you-migrate-aem-guides",
+      "pages": [
+        "blog-before-you-migrate-aem-guides"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-beyond-the-chatbot",
+      "representativeSlug": "blog-beyond-the-chatbot",
+      "pages": [
+        "blog-beyond-the-chatbot"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+      "representativeSlug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+      "pages": [
+        "blog-cloud-enterprise-cms-benefits-of-moving-to-aem"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+      "representativeSlug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+      "pages": [
+        "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+      "representativeSlug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+      "pages": [
+        "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-dita-content-ai-assistants-llm-discovery",
+      "representativeSlug": "blog-dita-content-ai-assistants-llm-discovery",
+      "pages": [
+        "blog-dita-content-ai-assistants-llm-discovery"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-hashout-named-adobe-gold-partner",
+      "representativeSlug": "blog-hashout-named-adobe-gold-partner",
+      "pages": [
+        "blog-hashout-named-adobe-gold-partner"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+      "representativeSlug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+      "pages": [
+        "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-jamstack-for-authorable-content-centric-sites",
+      "representativeSlug": "blog-jamstack-for-authorable-content-centric-sites",
+      "pages": [
+        "blog-jamstack-for-authorable-content-centric-sites"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-lessons-from-customer-zero",
+      "representativeSlug": "blog-lessons-from-customer-zero",
+      "pages": [
+        "blog-lessons-from-customer-zero"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-personalization-in-aem-guides",
+      "representativeSlug": "blog-personalization-in-aem-guides",
+      "pages": [
+        "blog-personalization-in-aem-guides"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-the-30-seconds-audit",
+      "representativeSlug": "blog-the-30-seconds-audit",
+      "pages": [
+        "blog-the-30-seconds-audit"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-the-ten-blue-links-are-dead",
+      "representativeSlug": "blog-the-ten-blue-links-are-dead",
+      "pages": [
+        "blog-the-ten-blue-links-are-dead"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-what-zoomin-customers-need-to-know",
+      "representativeSlug": "blog-what-zoomin-customers-need-to-know",
+      "pages": [
+        "blog-what-zoomin-customers-need-to-know"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "representativeSlug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "pages": [
+        "blog-why-your-tech-stack-needs-to-speak-two-language"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-article",
+        "blog-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "campaign",
+      "representativeSlug": "campaign-stc-india-summit-2026",
+      "pages": [
+        "campaign-stc-india-summit-2026",
+        "campaign-webinar-pratheep-arun-raj"
+      ],
+      "pageCount": 2,
+      "blocks": [],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "campaign-lavacon-2026",
+      "representativeSlug": "campaign-lavacon-2026",
+      "pages": [
+        "campaign-lavacon-2026"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "camp-hero",
+        "contact-us",
+        "feature-grid",
+        "impact",
+        "leaders",
+        "services",
+        "testimonials",
+        "text-block"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "careers",
+      "representativeSlug": "careers",
+      "pages": [
+        "careers"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "car-gallery",
+        "car-hero",
+        "contact-cards",
+        "culture",
+        "faq",
+        "jobs",
+        "map-loc",
+        "team"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "alert-strip",
+        "blog-rail",
+        "capabilities",
+        "cases",
+        "cta-card",
+        "faq",
+        "hero",
+        "industries",
+        "logo-marquee",
+        "services",
+        "showcase",
+        "stats",
+        "text-cta"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "industries-bfsi",
+      "representativeSlug": "industries-bfsi",
+      "pages": [
+        "industries-bfsi"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "blog-rail",
+        "cta-card",
+        "expert",
+        "impact",
+        "ind-about",
+        "ind-hero",
+        "services",
+        "stack",
+        "systems"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "industry",
+      "representativeSlug": "industries-health",
+      "pages": [
+        "industries-health",
+        "industries-high-tech",
+        "industries-higher-ed",
+        "industries-manufacturing-industries",
+        "industries-retail-and-ecommerce"
+      ],
+      "pageCount": 5,
+      "blocks": [],
+      "delivery": {
+        "verified": 5,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "insights",
+      "representativeSlug": "insights",
+      "pages": [
+        "insights"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "listing-banner",
+        "listing-tabs"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "landing",
+      "representativeSlug": "blog-demystifying-adobe-apos-s-edge-delivery-services",
+      "pages": [
+        "blog-demystifying-adobe-apos-s-edge-delivery-services"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "lets-talk",
+      "representativeSlug": "lets-talk",
+      "pages": [
+        "lets-talk"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "contact-cards",
+        "contact-us",
+        "cta-card",
+        "map-loc",
+        "team",
+        "testimonials"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "program",
+      "representativeSlug": "adobe-expertise-adobe-analytics",
+      "pages": [
+        "adobe-expertise-adobe-analytics",
+        "adobe-expertise-adobe-experience-platform",
+        "adobe-expertise-adobe-journey-optimizer",
+        "adobe-expertise-adobe-target",
+        "adobe-expertise-aem-assets",
+        "adobe-expertise-aem-edge-delivery-services",
+        "adobe-expertise-aem-forms",
+        "adobe-expertise-aem-guides",
+        "adobe-expertise-cja",
+        "adobe-expertise-real-time-cdp",
+        "aem-expertise-aem-real-time-cdp",
+        "ai-engineering"
+      ],
+      "pageCount": 12,
+      "blocks": [],
+      "delivery": {
+        "verified": 12,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "solution",
+      "representativeSlug": "what-we-do",
+      "pages": [
+        "what-we-do",
+        "what-we-do-b2b-b2c",
+        "what-we-do-e-commerce",
+        "what-we-do-personalisation-at-scale",
+        "what-we-do-run-and-operate",
+        "what-we-do-tech-docs"
+      ],
+      "pageCount": 6,
+      "blocks": [],
+      "delivery": {
+        "verified": 6,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "static",
+      "representativeSlug": "cookies",
+      "pages": [
+        "cookies",
+        "privacy"
+      ],
+      "pageCount": 2,
+      "blocks": [],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "terms",
+      "representativeSlug": "terms",
+      "pages": [
+        "terms"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "legal-page"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "unique",
+      "representativeSlug": "how-we-do",
+      "pages": [
+        "how-we-do",
+        "industries"
+      ],
+      "pageCount": 2,
+      "blocks": [],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "what-we-do-web-experience",
+      "representativeSlug": "what-we-do-web-experience",
+      "pages": [
+        "what-we-do-web-experience"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "expert",
+        "impact",
+        "quotes",
+        "sol-hero",
+        "solutions",
+        "work"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

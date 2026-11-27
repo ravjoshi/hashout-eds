@@ -1,0 +1,205 @@
+/* methodology — MethodologySection (live how-we-do; 214df8e88cfdf90b.css + utility classes) */
+.methodology {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.methodology [data-aos][data-aos][data-aos-duration="300"] {
+  transition-duration: 0.3s;
+}
+
+.methodology [data-aos][data-aos][data-aos-delay="50"].aos-animate {
+  transition-delay: 0.05s;
+}
+
+.methodology [data-aos][data-aos][data-aos-delay="150"].aos-animate {
+  transition-delay: 0.15s;
+}
+
+.methodology .methodology-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  max-width: 73.125rem;
+  margin: 0 auto;
+  padding: 5rem 1.25rem;
+  color: var(--dark-void);
+}
+
+.methodology .methodology-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.methodology .methodology-title {
+  max-width: 28rem;
+  margin-bottom: 3rem;
+  font-size: 1.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.methodology .methodology-title :is(h2, h3) {
+  margin: 0;
+  font: inherit;
+}
+
+.methodology .methodology-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 2.25rem;
+  border: 1px solid var(--color-card-border);
+  border-radius: 0.75rem;
+}
+
+.methodology .methodology-media {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+}
+
+.methodology .methodology-media :is(p, picture) {
+  display: contents;
+}
+
+.methodology .methodology-media img {
+  display: block;
+  width: 7.5rem;
+  height: 7.5rem;
+}
+
+.methodology .methodology-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.methodology .methodology-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  margin-bottom: 0.125rem;
+}
+
+.methodology .methodology-group :is(h3, h4, p) {
+  margin: 0;
+}
+
+.methodology .methodology-group h3 {
+  margin-top: 0.1875rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+}
+
+.methodology .methodology-group h4 {
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.75rem;
+}
+
+.methodology .methodology-group p {
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+@media (width >= 300px) {
+  .methodology .methodology-inner {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+@media (width >= 768px) {
+  .methodology .methodology-inner {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+
+  .methodology .methodology-title {
+    font-size: 2.25rem;
+    line-height: 1.2;
+  }
+
+  .methodology .methodology-card {
+    padding: 1.25rem;
+    border-radius: 1rem;
+  }
+
+  .methodology .methodology-media img {
+    width: 9.375rem;
+    height: 9.375rem;
+  }
+
+  .methodology .methodology-group {
+    gap: 0.1875rem;
+  }
+
+  .methodology .methodology-group h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .methodology .methodology-group h4 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+
+  .methodology .methodology-group p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .methodology .methodology-inner {
+    gap: 4.5rem;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .methodology .methodology-row {
+    flex-direction: row;
+    gap: 4.5rem;
+  }
+
+  .methodology .methodology-title {
+    margin-bottom: 0;
+    font-size: 3.375rem;
+    line-height: 120%;
+  }
+
+  /* live: the heading is the stretched flex item itself (row height) */
+  .methodology .methodology-title :is(h2, h3) {
+    height: 100%;
+  }
+
+  .methodology .methodology-card {
+    flex-direction: row;
+    gap: 1.25rem;
+    width: 40.625rem;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+  }
+
+  .methodology .methodology-media {
+    justify-content: flex-start;
+  }
+
+  .methodology .methodology-media img {
+    width: 12.25rem;
+    height: 12.25rem;
+  }
+
+  .methodology .methodology-text {
+    gap: 1.625rem;
+    max-width: 20.5rem;
+  }
+
+  .methodology .methodology-group h3 {
+    margin-top: 0.375rem;
+  }
+}

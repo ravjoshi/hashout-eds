@@ -1,0 +1,142 @@
+/* listing-banner — CardListingBanner (stardust/prototypes/insights.css § listing banner) */
+
+/* the banner band is the section: the heading block and the blog-rail (listing) share it */
+main > .section.listing-banner-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+  margin-top: -5.0625rem;
+  padding: 5rem 0;
+  overflow: hidden;
+  background: var(--color-light-blue);
+  backdrop-filter: blur(4.735rem);
+}
+
+main > .section.listing-banner-container > div {
+  width: 100%;
+}
+
+.listing-banner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.listing-banner .listing-banner-glow {
+  position: absolute;
+  top: 30rem;
+  right: -22rem;
+  z-index: 0;
+  width: 70rem;
+  height: 10rem;
+  filter: blur(4.375rem);
+  opacity: 0.75;
+  transform: rotate(-165deg);
+}
+
+.listing-banner .listing-banner-glow span {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.listing-banner .listing-banner-glow span:nth-child(1) {
+  background: linear-gradient(238deg, #f0481d 8.69%, #9f54e3 38.22%, #92b9f6 68.6%,
+    #e2edff 99.55%);
+  animation: listing-glow-1 3s ease-in-out infinite;
+}
+
+.listing-banner .listing-banner-glow span:nth-child(2) {
+  background: linear-gradient(238deg, #e2edff 0.06%, #92b9f6 31.02%, #9f54e3 61.4%,
+    #f0481d 90.93%);
+  animation: listing-glow-2 3s ease-in-out infinite;
+}
+
+.listing-banner .listing-banner-glow span:nth-child(3) {
+  background: linear-gradient(58deg, #e2edff 0.45%, #92b9f6 31.4%, #9f54e3 61.78%,
+    #f0481d 91.31%);
+  animation: listing-glow-3 3s ease-in-out infinite;
+}
+
+@keyframes listing-glow-1 {
+  0%,
+  66%,
+  100% {
+    opacity: 1;
+  }
+
+  33% {
+    opacity: 0;
+  }
+}
+
+@keyframes listing-glow-2 {
+  0%,
+  33%,
+  100% {
+    opacity: 1;
+  }
+
+  66% {
+    opacity: 0;
+  }
+}
+
+@keyframes listing-glow-3 {
+  0%,
+  66%,
+  100% {
+    opacity: 1;
+  }
+
+  33% {
+    opacity: 0;
+  }
+}
+
+.listing-banner .listing-banner-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 4rem;
+  color: #fff;
+  text-align: center;
+}
+
+.listing-banner .listing-banner-title {
+  max-width: 52.875rem;
+  margin: 0 auto;
+  color: var(--dark-void);
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: left;
+}
+
+@media (width >= 768px) {
+  .listing-banner .listing-banner-glow {
+    top: 30rem;
+    right: -5rem;
+    bottom: 30%;
+    width: 130rem;
+    height: 18rem;
+    filter: blur(8.125rem);
+    transform: rotate(-15deg);
+  }
+
+  .listing-banner .listing-banner-title {
+    font-size: 4.375rem;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .listing-banner .listing-banner-glow span {
+    opacity: 1;
+    animation: none;
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "industries-manufacturing-industries",
+  "type": "industry",
+  "renderBranch": "A'",
+  "template": "industries-bfsi",
+  "modules": [
+    "ind-hero",
+    "ind-about",
+    "systems",
+    "stack",
+    "services",
+    "expert",
+    "impact",
+    "blog-rail",
+    "cta-card"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "ind-hero-wrap",
+    "ind-about-wrap",
+    "ho-container",
+    "ho-container",
+    "ho-container",
+    "ho-container",
+    "impact-wrap",
+    "blog-rail",
+    "ho-container"
+  ],
+  "canonShas": {
+    "header": "8186eba8c9be",
+    "footer": "3ca125d4b79d",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Manufacturing Digital Experience Solutions | Hashout",
+    "description": "Hashout empowers manufacturers to modernize legacy systems, unify data, and build Industry 4.0-ready digital ecosystems with AI, IoT, and predictive analytics.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Manufacturing Digital Experience Solutions | Hashout",
+    "description": "Hashout empowers manufacturers to modernize legacy systems, unify data, and build Industry 4.0-ready digital ecosystems with AI, IoT, and predictive analytics.",
+    "url": "https://hashouttech.com/industries/manufacturing-industries/"
+  },
+  "migratedAt": "2026-11-26T16:08:27Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "c1c188e52316",
+  "sourceProposedSha": "4899550f9a81",
+  "fidelityTier": "sibling",
+  "archetypeSource": "industries-bfsi",
+  "archetypeSha": "5a16b16f8594",
+  "variants": [
+    "expert-card--logo"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "count-check.py capture main vs migrated main: equal role counts (h1=2 h2=11 h3=12 p=26 img=55 a=15 button=5 words 847), identical word sequence, heading texts, link targets and image alt set; deviations: 0 structural (foreign sections carried verbatim)",
+    "content-fidelity": "industry encoder (stardust/rollout/encoders/industry.py, reproduces the archetype content) from the A' render; block-roundtrip --ew 0 structural, EW all editable; published .plain.html 200, 1 h1, 0 about:error; gate-all preview 1440 + 360 content MISSING 0 / HIDDEN 0, pixel PASS (units waived: origin AOS-hidden, overrides.json)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 57,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/Demystifying-Adobe's-Edge-Delivery-Services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/cookies/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "industries/manufacturing-industries/index.html",
+  "outputPathDefault": null,
+  "sidecar": "industries/manufacturing-industries/_meta.json",
+  "driverVersion": "1"
+}

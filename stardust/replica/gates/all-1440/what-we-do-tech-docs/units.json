@@ -1,0 +1,1325 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T18:40:47.787Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/what-we-do/tech-docs/",
+  "at": "2026-11-26T16:40:37.050Z",
+  "docH": 6635
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/what-we-do/tech-docs",
+  "at": "2026-11-26T18:40:47.691Z",
+  "docH": 6635
+ },
+ "results": [
+  {
+   "sel": "[class*=SolutionsSection_content] .grid > div > div=.solution-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.grid.gap-3 > div.aos-init > div.w-full.h-full"
+     },
+     "eds": {
+      "path": "div.solutions-grid.aos-init > div.aos-init.aos-animate > div.solution-card"
+     },
+     "rows": [
+      {
+       "key": "text:accelerate product launches with",
+       "role": "text",
+       "text": "accelerate product launches with",
+       "edsText": "accelerate product launches with",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 47,
+        "w": 258,
+        "h": 73
+       },
+       "eds": {
+        "x": 48,
+        "y": 47,
+        "w": 258,
+        "h": 73,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/500",
+        "eds": "30/36/500"
+       }
+      },
+      {
+       "key": "text:hashbuild™",
+       "role": "text",
+       "text": "hashbuild™",
+       "edsText": "hashbuild™",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 119,
+        "w": 160,
+        "h": 37
+       },
+       "eds": {
+        "x": 48,
+        "y": 119,
+        "w": 160,
+        "h": 37,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/700",
+        "eds": "30/36/700"
+       }
+      },
+      {
+       "key": "text:faceted filters, intelligent search, and",
+       "role": "text",
+       "text": "faceted filters, intelligent search, and api-connected store",
+       "edsText": "faceted filters, intelligent search, and api-connected store",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 180,
+        "w": 293,
+        "h": 84
+       },
+       "eds": {
+        "x": 48,
+        "y": 180,
+        "w": 293,
+        "h": 84,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 104,
+       "y": 2504,
+       "w": 389,
+       "h": 312
+      },
+      "eds": {
+       "x": 104,
+       "y": 2504,
+       "w": 389,
+       "h": 312
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.grid.gap-3 > div.aos-init > div.w-full.h-full"
+     },
+     "eds": {
+      "path": "div.solutions-grid.aos-init > div.aos-init.aos-animate > div.solution-card"
+     },
+     "rows": [
+      {
+       "key": "text:build trust and compliance",
+       "role": "text",
+       "text": "build trust and compliance",
+       "edsText": "build trust and compliance",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 47,
+        "w": 202,
+        "h": 73
+       },
+       "eds": {
+        "x": 48,
+        "y": 47,
+        "w": 202,
+        "h": 73,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/500",
+        "eds": "30/36/500"
+       }
+      },
+      {
+       "key": "text:deliver the right information to the rig",
+       "role": "text",
+       "text": "deliver the right information to the right audience, every t",
+       "edsText": "deliver the right information to the right audience, every t",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 144,
+        "w": 293,
+        "h": 120
+       },
+       "eds": {
+        "x": 48,
+        "y": 144,
+        "w": 293,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 525,
+       "y": 2504,
+       "w": 389,
+       "h": 312
+      },
+      "eds": {
+       "x": 525,
+       "y": 2504,
+       "w": 389,
+       "h": 312
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.grid.gap-3 > div.aos-init > div.w-full.h-full"
+     },
+     "eds": {
+      "path": "div.solutions-grid.aos-init > div.aos-init.aos-animate > div.solution-card"
+     },
+     "rows": [
+      {
+       "key": "text:empower every team",
+       "role": "text",
+       "text": "empower every team",
+       "edsText": "empower every team",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 47,
+        "w": 291,
+        "h": 37
+       },
+       "eds": {
+        "x": 48,
+        "y": 47,
+        "w": 291,
+        "h": 37,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/36/500",
+        "eds": "30/36/500"
+       }
+      },
+      {
+       "key": "text:enable engineers, marketers, and custome",
+       "role": "text",
+       "text": "enable engineers, marketers, and customer support to contrib",
+       "edsText": "enable engineers, marketers, and customer support to contrib",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 108,
+        "w": 293,
+        "h": 156
+       },
+       "eds": {
+        "x": 48,
+        "y": 108,
+        "w": 293,
+        "h": 156,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 947,
+       "y": 2504,
+       "w": 389,
+       "h": 312
+      },
+      "eds": {
+       "x": 947,
+       "y": 2504,
+       "w": 389,
+       "h": 312
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=QuotesSection_quoteWrapper] > div=.quote-card",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.QuotesSection_quotesColumn__2tZQq.QuotesSection_firstColumn__evp8v > div.QuotesSection_quoteWrapper__XRClC.aos-init > div.max-w-60.lg:max-w-7xl"
+     },
+     "eds": {
+      "path": "div.quotes-col.quotes-col-first > div.quotes-wrap.aos-init > div.quote-card"
+     },
+     "rows": [
+      {
+       "key": "image:quote icon",
+       "role": "image",
+       "text": "quote icon",
+       "edsText": "quote icon",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14,
+        "sel": "img.quote-card-icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:our product changes fast — and our docs ",
+       "role": "text",
+       "text": "our product changes fast — and our docs are always outdated",
+       "edsText": "our product changes fast — and our docs are always outdated",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120
+       },
+       "eds": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1206,
+       "w": 569,
+       "h": 280
+      },
+      "eds": {
+       "x": 135,
+       "y": 1206,
+       "w": 569,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.QuotesSection_quotesColumn__2tZQq.QuotesSection_firstColumn__evp8v > div.QuotesSection_quoteWrapper__XRClC.aos-init > div.max-w-60.lg:max-w-7xl"
+     },
+     "eds": {
+      "path": "div.quotes-col.quotes-col-first > div.quotes-wrap.quotes-wrap-end > div.quote-card"
+     },
+     "rows": [
+      {
+       "key": "image:quote icon",
+       "role": "image",
+       "text": "quote icon",
+       "edsText": "quote icon",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14,
+        "sel": "img.quote-card-icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:customers are raising tickets for things",
+       "role": "text",
+       "text": "customers are raising tickets for things that are already do",
+       "edsText": "customers are raising tickets for things that are already do",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120
+       },
+       "eds": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1518,
+       "w": 569,
+       "h": 280
+      },
+      "eds": {
+       "x": 135,
+       "y": 1518,
+       "w": 569,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.QuotesSection_quotesColumn__2tZQq.QuotesSection_firstColumn__evp8v > div.QuotesSection_quoteWrapper__XRClC.aos-init > div.max-w-60.lg:max-w-7xl"
+     },
+     "eds": {
+      "path": "div.quotes-col.quotes-col-first > div.quotes-wrap.aos-init > div.quote-card"
+     },
+     "rows": [
+      {
+       "key": "image:quote icon",
+       "role": "image",
+       "text": "quote icon",
+       "edsText": "quote icon",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14,
+        "sel": "img.quote-card-icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:we have five teams writing docs — and no",
+       "role": "text",
+       "text": "we have five teams writing docs — and no one’s following the",
+       "edsText": "we have five teams writing docs — and no one’s following the",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120
+       },
+       "eds": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1830,
+       "w": 569,
+       "h": 280
+      },
+      "eds": {
+       "x": 135,
+       "y": 1830,
+       "w": 569,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.QuotesSection_quotesColumn__2tZQq.QuotesSection_secondColumn__s47Ly > div.QuotesSection_quoteWrapper__XRClC.aos-init > div.max-w-60.lg:max-w-7xl"
+     },
+     "eds": {
+      "path": "div.quotes-col.quotes-col-second > div.quotes-wrap.quotes-wrap-end > div.quote-card"
+     },
+     "rows": [
+      {
+       "key": "image:quote icon",
+       "role": "image",
+       "text": "quote icon",
+       "edsText": "quote icon",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14,
+        "sel": "img.quote-card-icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:new engineers take weeks to onboard, eve",
+       "role": "text",
+       "text": "new engineers take weeks to onboard, even with existing mate",
+       "edsText": "new engineers take weeks to onboard, even with existing mate",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120
+       },
+       "eds": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 1382,
+       "w": 569,
+       "h": 280
+      },
+      "eds": {
+       "x": 736,
+       "y": 1382,
+       "w": 569,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.QuotesSection_quotesColumn__2tZQq.QuotesSection_secondColumn__s47Ly > div.QuotesSection_quoteWrapper__XRClC.aos-init > div.max-w-60.lg:max-w-7xl"
+     },
+     "eds": {
+      "path": "div.quotes-col.quotes-col-second > div.quotes-wrap.aos-init > div.quote-card"
+     },
+     "rows": [
+      {
+       "key": "image:quote icon",
+       "role": "image",
+       "text": "quote icon",
+       "edsText": "quote icon",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14
+       },
+       "eds": {
+        "x": 49,
+        "y": 49,
+        "w": 16,
+        "h": 14,
+        "sel": "img.quote-card-icon",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:our docs are written by devs — but not f",
+       "role": "text",
+       "text": "our docs are written by devs — but not for devs",
+       "edsText": "our docs are written by devs — but not for devs",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 80
+       },
+       "eds": {
+        "x": 49,
+        "y": 111,
+        "w": 471,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/40/500",
+        "eds": "32/40/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 1694,
+       "w": 569,
+       "h": 240
+      },
+      "eds": {
+       "x": 736,
+       "y": 1694,
+       "w": 569,
+       "h": 240
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=WorkWithUs_engagementCard]=.work-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:run & operate model from hashout",
+       "role": "image",
+       "text": "run & operate model from hashout",
+       "edsText": "run & operate model from hashout",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:from uptime slas to full-site maintenanc",
+       "role": "text",
+       "text": "from uptime slas to full-site maintenance, we take ownership",
+       "edsText": "from uptime slas to full-site maintenance, we take ownership",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200
+       },
+       "eds": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 135,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:staff augmentation (aem specialists)",
+       "role": "image",
+       "text": "staff augmentation (aem specialists)",
+       "edsText": "staff augmentation (aem specialists)",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:deploy deeply experienced aem resources,",
+       "role": "text",
+       "text": "deploy deeply experienced aem resources, backed by proactive",
+       "edsText": "deploy deeply experienced aem resources, backed by proactive",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 266,
+        "w": 221,
+        "h": 160
+       },
+       "eds": {
+        "x": 29,
+        "y": 266,
+        "w": 221,
+        "h": 160,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 432,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 432,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:flexible retainer pods from hashout",
+       "role": "image",
+       "text": "flexible retainer pods from hashout",
+       "edsText": "flexible retainer pods from hashout",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:custom-curated teams aligned to your roa",
+       "role": "text",
+       "text": "custom-curated teams aligned to your roadmap — with the free",
+       "edsText": "custom-curated teams aligned to your roadmap — with the free",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200
+       },
+       "eds": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 729,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 729,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:engineering-led fixed projects",
+       "role": "image",
+       "text": "engineering-led fixed projects",
+       "edsText": "engineering-led fixed projects",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:defined scope, clear outcomes, high tran",
+       "role": "text",
+       "text": "defined scope, clear outcomes, high transparency. we deliver",
+       "edsText": "defined scope, clear outcomes, high transparency. we deliver",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200
+       },
+       "eds": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1026,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 1026,
+       "y": 5201,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 12,
+  "within": 25,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

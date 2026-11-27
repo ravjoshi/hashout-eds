@@ -1,0 +1,104 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+unit-geometry @ 360px, tol 4px — https://hashouttech.com/ vs http://localhost:8791/index-proposed.html
+unit 1 of blog-card (required) .bg-section-background-light a.cardHoverGlowWrap=.blog-card: origin 20,10906 320×537 vs served 20,10906 320×537 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "demystifying aem: why enterprises ne" | 20,20 280×192 | 20,20 280×192 | 0 | 0 | 0 | 0 | ✓ |
+| heading "demystifying aem: why enterprises ne" | 32,240 256×144 | 32,240 256×144 | 0 | 0 | 0 | 0 | ✓ |
+| text "most enterprise content challenges a" | 32,392 256×60 | 32,392 256×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "business" | 32,468 97×37 | 32,468 97×37 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 137,468 113×37 | 137,468 113×37 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of blog-card (required) .bg-section-background-light a.cardHoverGlowWrap=.blog-card: origin 20,11455 320×645 vs served 20,11455 320×645 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "what zoomin customers need to know: " | 20,20 280×192 | 20,20 280×192 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what zoomin customers need to know: " | 32,240 256×252 | 32,240 256×252 | 0 | 0 | 0 | 0 | ✓ |
+| text "in the fast-evolving enterprise docu" | 32,500 256×60 | 32,500 256×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 32,576 113×37 | 32,576 113×37 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of blog-card (required) .bg-section-background-light a.cardHoverGlowWrap=.blog-card: origin 20,12112 320×537 vs served 20,12112 320×537 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "the "dual audience" dilemma: why you" | 20,20 280×192 | 20,20 280×192 | 0 | 0 | 0 | 0 | ✓ |
+| heading "the "dual audience" dilemma: why you" | 32,240 256×144 | 32,240 256×144 | 0 | 0 | 0 | 0 | ✓ |
+| text "modern web architecture faces a para" | 32,392 256×60 | 32,392 256×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "ai" | 32,468 48×37 | 32,468 48×37 | 0 | 0 | 0 | 0 | ✓ |
+| text "technology" | 88,468 113×37 | 88,468 113×37 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 20,7642 320×250 vs served 20,7642 320×250 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "web experience" | 24,35 272×36 | 24,35 272×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "user-first, scalable websites with a" | 24,79 272×120 | 24,79 272×120 | 0 | 0 | 0 | 0 | ✓ |
+| image "web experience" | 256,186 48×48 | 256,186 48×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 20,7898 320×250 vs served 20,7898 320×250 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "commerce experience" | 24,35 272×36 | 24,35 272×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "frictionless buying journeys powered" | 24,79 272×120 | 24,79 272×120 | 0 | 0 | 0 | 0 | ✓ |
+| image "commerce experience" | 256,186 48×48 | 256,186 48×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of service-card (required) a.cardHoverGlowWrap.bg-light-blue=.service-card: origin 20,8154 320×250 vs served 20,8154 320×250 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "b2b & b2c campaigns" | 24,35 272×36 | 24,35 272×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "lead-gen, nurture, and engagement fl" | 24,79 272×120 | 24,79 272×120 | 0 | 0 | 0 | 0 | ✓ |
+| image "b2b & b2c campaigns" | 256,186 48×48 | 256,186 48×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of icon-card (required) a[class*='IconCards_card']=.icon-card: origin 44,5717 272×132 vs served 44,5717 272×132 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.inline-flex.p-3#1" | 17,17 48×48 | 17,17 48×48 | 0 | 0 | 0 | 0 | ✓ |
+| image "high tech" | 29,29 24×24 | 29,29 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of icon-card (required) a[class*='IconCards_card']=.icon-card: origin 44,5865 272×132 vs served 44,5865 272×132 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.inline-flex.p-3#1" | 17,17 48×48 | 17,17 48×48 | 0 | 0 | 0 | 0 | ✓ |
+| image "manufacturing" | 29,29 24×24 | 29,29 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of icon-card (required) a[class*='IconCards_card']=.icon-card: origin 44,6013 272×158 vs served 44,6013 272×158 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.inline-flex.p-3#1" | 17,17 48×48 | 17,17 48×48 | 0 | 0 | 0 | 0 | ✓ |
+| image "healthcare and life sciences" | 29,29 24×24 | 29,29 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "healthcare & life sciences" | 17,89 238×52 | 17,89 238×52 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of faq-item (required) [class*='Accordion_accordionItem']=.faq__item: origin 20,10012 320×134 vs served 20,10012 320×134 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what services does hashout provide f" | 25,25 270×84 | 25,25 270×84 | 0 | 0 | 0 | 0 | ✓ |
+| image "open" | 261,50 34×35 | 261,50 34×35 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of faq-item (required) [class*='Accordion_accordionItem']=.faq__item: origin 20,10162 320×106 vs served 20,10162 320×106 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "which industries does hashout specia" | 25,25 270×56 | 25,25 270×56 | 0 | 0 | 0 | 0 | ✓ |
+| image "open" | 261,36 34×35 | 261,36 34×35 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of faq-item (required) [class*='Accordion_accordionItem']=.faq__item: origin 20,10284 320×134 vs served 20,10284 320×134 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "how does hashout help enterprises ac" | 25,25 270×84 | 25,25 270×84 | 0 | 0 | 0 | 0 | ✓ |
+| image "open" | 261,50 34×35 | 261,50 34×35 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of capability-tag (required) a[class*='ConnectedCapabilityCards_plainTag']=.capability-tag: origin 53,1947 254×56 vs served 53,1947 254×56 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "aem sites" | 14,17 81×22 | 14,17 81×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of capability-tag (required) a[class*='ConnectedCapabilityCards_plainTag']=.capability-tag: origin 53,2011 254×73 vs served 53,2011 254×73 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "aem edge delivery services" | 14,14 190×45 | 14,14 190×45 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of capability-tag (required) a[class*='ConnectedCapabilityCards_plainTag']=.capability-tag: origin 53,2092 254×56 vs served 53,2092 254×56 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "aem assets" | 14,17 97×22 | 14,17 97×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of stat-card (required) [class*='MatrixCard_dataWithHighlightsCard']=.stats__card: origin 20,6905 320×118 vs served 20,6905 320×118 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "75+" | 33,25 64×40 | 33,25 64×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "adobe certified experts" | 33,73 151×20 | 33,73 151×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of stat-card (required) [class*='MatrixCard_dataWithHighlightsCard']=.stats__card: origin 20,7047 320×118 vs served 20,7047 320×118 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "200+" | 33,25 96×40 | 33,25 96×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "successful implementations" | 33,73 175×20 | 33,73 175×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of stat-card (required) [class*='MatrixCard_dataWithHighlightsCard']=.stats__card: origin 20,7188 320×118 vs served 20,7188 320×118 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "100%" | 33,25 100×40 | 33,25 100×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "client retention" | 33,73 101×20 | 33,73 101×20 | 0 | 0 | 0 | 0 | ✓ |
+Units: 18 compared; elements within 45, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/index-360/units-iter2.json

@@ -1,0 +1,121 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "stardust/prototypes",
+          "stardust/prototypes/**"
+        ],
+        "createdAt": "2026-11-26T11:41:02.566Z",
+        "reason": "replica of hashouttech.com: gradient text is the live site's own design (lifted from its CSS); pure same-design migration forbids redesign"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "stardust/prototypes",
+          "stardust/prototypes/**"
+        ],
+        "createdAt": "2026-11-26T12:24:17.453Z",
+        "reason": "replica of hashouttech.com: colours are lifted verbatim from the live site; a contrast fix needs an inconsistency-register entry, never a silent change"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "apple color emoji",
+        "files": [
+          "stardust/prototypes/campaign-lavacon-2026-proposed.html"
+        ],
+        "createdAt": "2026-11-26T13:20:22.832Z",
+        "reason": "replica of hashouttech.com (agent, hands-off): lifted verbatim from the live campaign page, which the source-fidelity gate matched at 0.00%; a change needs an inconsistency-register entry"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "apple color emoji",
+        "files": [
+          "stardust/prototypes/campaign-lavacon-2026.css"
+        ],
+        "createdAt": "2026-11-26T13:20:22.837Z",
+        "reason": "replica of hashouttech.com (agent, hands-off): lifted verbatim from the live campaign page, which the source-fidelity gate matched at 0.00%; a change needs an inconsistency-register entry"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/campaign-lavacon-2026-proposed.html"
+        ],
+        "createdAt": "2026-11-26T13:20:22.841Z",
+        "reason": "replica of hashouttech.com (agent, hands-off): lifted verbatim from the live campaign page, which the source-fidelity gate matched at 0.00%; a change needs an inconsistency-register entry"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/campaign-lavacon-2026-proposed.html"
+        ],
+        "createdAt": "2026-11-26T13:20:22.845Z",
+        "reason": "replica of hashouttech.com (agent, hands-off): lifted verbatim from the live campaign page, which the source-fidelity gate matched at 0.00%; a change needs an inconsistency-register entry"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/campaign-lavacon-2026-proposed.html"
+        ],
+        "createdAt": "2026-11-26T13:20:22.850Z",
+        "reason": "replica of hashouttech.com (agent, hands-off): lifted verbatim from the live campaign page, which the source-fidelity gate matched at 0.00%; a change needs an inconsistency-register entry"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "apple color emoji",
+        "files": [
+          "stardust/prototypes/careers.css"
+        ],
+        "createdAt": "2026-11-26T13:57:45.482Z",
+        "reason": "replica of hashouttech.com (agent, hands-off): the live site's own system/emoji fallback font stack, lifted verbatim; a change needs an inconsistency-register entry"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "styles/styles.css"
+        ],
+        "createdAt": "2026-11-26T14:19:59.646Z",
+        "reason": "replica of hashouttech.com: gradient text is the captured source design (canon.css title-gradient/rich-highlight)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "satoshi-fallback",
+        "createdAt": "2026-11-26T14:19:59.653Z",
+        "reason": "metric-matched local fallback face for the captured Satoshi brand font (deploy step 4)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "sometype-mono-fallback",
+        "createdAt": "2026-11-26T14:19:59.659Z",
+        "reason": "metric-matched local fallback face for the captured Sometype Mono brand font (deploy step 4)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "blocks/header/header.css"
+        ],
+        "createdAt": "2026-11-26T14:22:56.596Z",
+        "reason": "replica of hashouttech.com: gradient text is the captured source chrome (canon.css)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "blocks/footer/footer.css"
+        ],
+        "createdAt": "2026-11-26T14:22:56.602Z",
+        "reason": "replica of hashouttech.com: gradient text is the captured source chrome (canon.css)"
+      }
+    ]
+  }
+}

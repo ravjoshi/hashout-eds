@@ -1,0 +1,371 @@
+{
+  "blog-card": {
+    "origin": ".bg-section-background-light a.cardHoverGlowWrap",
+    "build": ".blog-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "service-card": {
+    "origin": "a.cardHoverGlowWrap.bg-light-blue",
+    "build": ".service-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "campaign-lavacon-2026"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "icon-card": {
+    "origin": "a[class*='IconCards_card']",
+    "build": ".icon-card, .industries .industries-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "faq-item": {
+    "origin": "[class*='Accordion_accordionItem']",
+    "build": ".faq__item, .faq .faq-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "careers"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "capability-tag": {
+    "origin": "a[class*='ConnectedCapabilityCards_plainTag']",
+    "build": ".capability-tag, .capabilities .capabilities-card-tags a",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "stat-card": {
+    "origin": "[class*='MatrixCard_dataWithHighlightsCard']",
+    "build": ".stats__card, .stats .stats-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "adobe-expertise-aem-sites"
+    ],
+    "templates": [
+      "landing",
+      "program"
+    ]
+  },
+  "blog-tag": {
+    "origin": "[class*=\"BlogDetails_tag\"]",
+    "build": ".blog-hero__tag, .blog-hero .blog-hero-tag",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "blog-why-your-tech-stack-needs-to-speak-two-language"
+    ],
+    "templates": [
+      "article"
+    ]
+  },
+  "blog-blockquote": {
+    "origin": "[class*=\"BlogDetails_content-section\"] blockquote",
+    "build": ".blog-article__body blockquote, .blog-article .blog-article-body blockquote",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "blog-why-your-tech-stack-needs-to-speak-two-language"
+    ],
+    "templates": [
+      "article"
+    ]
+  },
+  "solution-card": {
+    "origin": "[class*=SolutionsSection_content] .grid > div > div",
+    "build": ".solution-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "adobe-expertise-aem-sites",
+      "what-we-do-web-experience"
+    ],
+    "templates": [
+      "program",
+      "solution"
+    ]
+  },
+  "feature-card": {
+    "origin": "[class*=FeatureGrid_featureGrid__card]",
+    "build": ".feature-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "adobe-expertise-aem-sites"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "system-card": {
+    "origin": "[class*=TraditionalSystems_traditionalSystemCard]",
+    "build": ".system-card",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "adobe-expertise-aem-sites"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "insight-col": {
+    "origin": "[class*=InsightCards_insightCards__column]",
+    "build": ".insights__col, .insights .insights-col",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "adobe-expertise-aem-sites"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "doc-card": {
+    "origin": "[class*=DocumentCards_card]",
+    "build": ".doc-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "adobe-expertise-aem-sites",
+      "insights"
+    ],
+    "templates": [
+      "program",
+      "listing"
+    ]
+  },
+  "doc-tag": {
+    "origin": "[class*=DocumentCards_tag__]",
+    "build": ".doc-card__tag, .docs .doc-card-tag",
+    "n": 8,
+    "required": true,
+    "pages": [
+      "adobe-expertise-aem-sites",
+      "insights"
+    ],
+    "templates": [
+      "program",
+      "listing"
+    ]
+  },
+  "quote-card": {
+    "origin": "[class*=QuotesSection_quoteWrapper] > div",
+    "build": ".quote-card",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "what-we-do-web-experience"
+    ],
+    "templates": [
+      "solution"
+    ]
+  },
+  "work-card": {
+    "origin": "[class*=WorkWithUs_engagementCard]",
+    "build": ".work-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "what-we-do-web-experience",
+      "how-we-do"
+    ],
+    "templates": [
+      "solution"
+    ]
+  },
+  "leader-card": {
+    "origin": "a[class*=LeadershipPlatform_card]",
+    "build": ".leader-card",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "campaign-lavacon-2026",
+      "about"
+    ],
+    "templates": [
+      "campaign"
+    ]
+  },
+  "campaign-info-card": {
+    "origin": "[class*=CampaignContactForm_infoCard]",
+    "build": ".camp-info-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "campaign-lavacon-2026"
+    ],
+    "templates": [
+      "campaign"
+    ]
+  },
+  "campaign-footer-row": {
+    "origin": "[class*=CampaignFooter_cardRow]",
+    "build": ".camp-footer__row, .camp-footer .camp-footer-row",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "campaign-lavacon-2026"
+    ],
+    "templates": [
+      "campaign"
+    ]
+  },
+  "industry-system-card": {
+    "origin": "[class*=TraditionalSystems_traditionalSystemCard]",
+    "build": ".system-card",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "industries-bfsi"
+    ],
+    "templates": [
+      "industry"
+    ]
+  },
+  "industry-service-card": {
+    "origin": "a.cardHoverGlowWrap.bg-light-blue",
+    "build": ".service-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "industries-bfsi",
+      "industries"
+    ],
+    "templates": [
+      "industry"
+    ]
+  },
+  "industry-blog-card": {
+    "origin": ".bg-section-background-light a.cardHoverGlowWrap",
+    "build": ".blog-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "industries-bfsi",
+      "industries"
+    ],
+    "templates": [
+      "industry"
+    ]
+  },
+  "team-card": {
+    "origin": "a[class*=OurLeadership_card]",
+    "build": ".team-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "lets-talk",
+      "careers"
+    ],
+    "templates": [
+      "form"
+    ]
+  },
+  "contact-card": {
+    "origin": "[class*=ContactSection_contactCard__]",
+    "build": ".contact-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "lets-talk",
+      "about",
+      "careers"
+    ],
+    "templates": [
+      "form"
+    ]
+  },
+  "listing-blog-card": {
+    "origin": "[class*=CardListingBanner_banner] a.cardHoverGlowWrap",
+    "build": ".listing-banner .blog-card, .blog-rail.listing .blog-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "insights"
+    ],
+    "templates": [
+      "listing"
+    ]
+  },
+  "listing-filter": {
+    "origin": "[class*=TabsWithFilters_filterSection] button",
+    "build": ".listing-filter",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "insights"
+    ],
+    "templates": [
+      "listing"
+    ]
+  },
+  "job-card": {
+    "origin": "[class*=JobCard_card__]",
+    "build": ".job-card",
+    "n": 15,
+    "required": true,
+    "pages": [
+      "careers"
+    ],
+    "templates": []
+  },
+  "culture-card": {
+    "origin": "[class*=WorkWithUs_engagementCard]",
+    "build": ".culture-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "careers"
+    ],
+    "templates": []
+  },
+  "methodology-row": {
+    "origin": "[class*=MethodologySection_methodologySection__]",
+    "build": ".methodology-row",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "how-we-do"
+    ],
+    "templates": []
+  },
+  "strategy-card": {
+    "origin": "[class*=StrategySolutions_solutionCard]",
+    "build": ".strategy-card",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "industries"
+    ],
+    "templates": []
+  }
+}

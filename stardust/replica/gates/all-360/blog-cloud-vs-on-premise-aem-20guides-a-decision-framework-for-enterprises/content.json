@@ -1,0 +1,4304 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-26T19:51:04.130Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/",
+  "at": "2026-11-26T19:51:03.943Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5588,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.Header_header__MwWvM.flex > div.Header_logoContainer__dC_In.flex-shrink-0 > a.undefined.flex",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > div.flex.flex-wrap > div.BlogDetails_tag__8jYAX",
+    "x": 24,
+    "y": 156,
+    "w": 135,
+    "h": 34,
+    "text": "TECHNOLOGY"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > div.flex.flex-wrap > div.BlogDetails_tag__8jYAX",
+    "x": 167,
+    "y": 156,
+    "w": 109,
+    "h": 34,
+    "text": "BUSINESS"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_hero-banner___jWR1 > div.BlogDetails_banner-content__kjWy2 > h1",
+    "x": 24,
+    "y": 222,
+    "w": 312,
+    "h": 154,
+    "level": 1,
+    "text": "cloud vs on-premise aem guides: a decision framework for enterprises"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > h1 > span",
+    "x": 24,
+    "y": 221,
+    "w": 294,
+    "h": 155,
+    "text": "Cloud vs On-Premise AEM Guides: A Decision Framework for Enterprises"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-avatar__6HSEh > img",
+    "x": 24,
+    "y": 408,
+    "w": 48,
+    "h": 48,
+    "text": "aravind anand",
+    "file": "Aravind_Anand_c834cd1d40"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-details__l3uNh > div.BlogDetails_author-name__d06Zw",
+    "x": 88,
+    "y": 408,
+    "w": 185,
+    "h": 24,
+    "text": "Aravind Anand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-details__l3uNh > div.BlogDetails_author-meta__tkYe4",
+    "x": 88,
+    "y": 436,
+    "w": 185,
+    "h": 21,
+    "text": "January 7, 2026 • 10 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > div.BlogDetails_content-header__lgDkn > span.BlogDetails_read-time__ZPXGr",
+    "x": 49,
+    "y": 601,
+    "w": 95,
+    "h": 24,
+    "text": "10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h3",
+    "x": 45,
+    "y": 710,
+    "w": 270,
+    "h": 48,
+    "level": 3,
+    "text": "understanding the deployment choice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h3 > span",
+    "x": 45,
+    "y": 709,
+    "w": 179,
+    "h": 49,
+    "text": "Understanding the Deployment Choice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 782,
+    "w": 270,
+    "h": 120,
+    "text": "Both cloud and on-premise deployments support core AEM Guides capabilities. The "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h4",
+    "x": 45,
+    "y": 934,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "cost and operating model"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h4 > span",
+    "x": 45,
+    "y": 936,
+    "w": 221,
+    "h": 22,
+    "text": "Cost and Operating Model"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 977,
+    "w": 246,
+    "h": 96,
+    "text": "On-premise requires upfront capital investment, infrastructure planning, and ong"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 1081,
+    "w": 246,
+    "h": 72,
+    "text": "Cloud shifts this to an operational model with predictable costs and managed ser"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1201,
+    "w": 270,
+    "h": 96,
+    "text": "For organizations with fluctuating documentation volumes, cloud economics align "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > blockquote > p",
+    "x": 81,
+    "y": 1381,
+    "w": 202,
+    "h": 120,
+    "text": "\"The cloud versus on-premise decision for AEM Guides is a maturity decision, not"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h4",
+    "x": 45,
+    "y": 1557,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "scalability and performance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h4 > span",
+    "x": 45,
+    "y": 1559,
+    "w": 235,
+    "h": 22,
+    "text": "Scalability and Performance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1600,
+    "w": 270,
+    "h": 24,
+    "text": "Cloud environments allow teams to:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 1640,
+    "w": 246,
+    "h": 48,
+    "text": "Scale publishing workloads on demand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 1696,
+    "w": 246,
+    "h": 48,
+    "text": "Handle peak release cycles efficiently"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 1752,
+    "w": 246,
+    "h": 24,
+    "text": "Avoid infrastructure bottlenecks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1824,
+    "w": 270,
+    "h": 72,
+    "text": "On-premise scaling, by contrast, requires manual planning and hardware provision"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h4",
+    "x": 45,
+    "y": 1928,
+    "w": 270,
+    "h": 54,
+    "level": 4,
+    "text": "security and compliance considerations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h4 > span",
+    "x": 45,
+    "y": 1930,
+    "w": 210,
+    "h": 49,
+    "text": "Security and Compliance Considerations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 1998,
+    "w": 246,
+    "h": 96,
+    "text": "On-premise deployments provide maximum infrastructure control, often required in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 2102,
+    "w": 246,
+    "h": 96,
+    "text": "Cloud environments benefit from enterprise-grade security investments and certif"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2246,
+    "w": 270,
+    "h": 72,
+    "text": "The decision is less about \"which is more secure\" and more about where responsib"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h4",
+    "x": 45,
+    "y": 2350,
+    "w": 270,
+    "h": 54,
+    "level": 4,
+    "text": "customization and feature evolution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h4 > span",
+    "x": 45,
+    "y": 2352,
+    "w": 224,
+    "h": 49,
+    "text": "Customization and Feature Evolution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 2420,
+    "w": 246,
+    "h": 72,
+    "text": "On-premise offers deeper low-level customization, including custom DITA-OT pipel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 2500,
+    "w": 246,
+    "h": 72,
+    "text": "Cloud environments prioritize standardization, faster innovation, and AI-driven "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2620,
+    "w": 270,
+    "h": 72,
+    "text": "Enterprises must balance customization freedom with long-term maintainability."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h4",
+    "x": 45,
+    "y": 2724,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "decision heuristics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h4 > span",
+    "x": 45,
+    "y": 2726,
+    "w": 159,
+    "h": 22,
+    "text": "Decision Heuristics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2767,
+    "w": 270,
+    "h": 24,
+    "text": "Cloud-first makes sense when:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 2807,
+    "w": 246,
+    "h": 24,
+    "text": "Scalability and speed matter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 2839,
+    "w": 246,
+    "h": 48,
+    "text": "IT teams want reduced operational overhead"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 2895,
+    "w": 246,
+    "h": 48,
+    "text": "Continuous feature innovation is important"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2991,
+    "w": 270,
+    "h": 24,
+    "text": "On-premise remains valid when:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 3031,
+    "w": 246,
+    "h": 48,
+    "text": "Regulatory constraints demand full infrastructure control"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 3087,
+    "w": 246,
+    "h": 48,
+    "text": "Deep system customization is non-negotiable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > ul > li",
+    "x": 69,
+    "y": 3143,
+    "w": 246,
+    "h": 48,
+    "text": "Internal IT maturity supports long-term maintenance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > blockquote > p",
+    "x": 81,
+    "y": 3291,
+    "w": 202,
+    "h": 96,
+    "text": "\"The right deployment model aligns with long-term content strategy, not short-te"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h4",
+    "x": 45,
+    "y": 3443,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "key takeaway"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h4 > span",
+    "x": 45,
+    "y": 3445,
+    "w": 116,
+    "h": 22,
+    "text": "Key Takeaway"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3486,
+    "w": 270,
+    "h": 120,
+    "text": "The right deployment model is the one that aligns with organizational maturity, "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.rounded-t-[24px].md:rounded-t-[80px] > div.flex.flex-col > h1.text-2xl.md:text-[54px]",
+    "x": 24,
+    "y": 3791,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 3790,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > strong",
+    "x": 24,
+    "y": 3819,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 3819,
+    "w": 278,
+    "h": 59,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 3950,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4000,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4030,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4060,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4090,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 4191,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4241,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4271,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4301,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4331,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4361,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4391,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 4492,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4543,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4573,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4603,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4633,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4663,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4693,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 4794,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4844,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4874,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4904,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4934,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4964,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 4994,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 5145,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 5175,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 5205,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 5235,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 5265,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > a",
+    "x": 24,
+    "y": 5358,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 24,
+    "y": 5358,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "Hashout_Logo_SVG_fc3b3ba449"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > img",
+    "x": 24,
+    "y": 5401,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "adobe_logo_655_f86d7f840c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 192,
+    "y": 5358,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "iso_27001_ac461745c1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 270,
+    "y": 5358,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "soc2_43ca94b69a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 77,
+    "y": 5460,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 151,
+    "y": 5460,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 232,
+    "y": 5460,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 124,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 124,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "linked_In_57b6e8445c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 190,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 190,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "twitter_c1607611fc"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 81,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/blog/cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+  "at": "2026-11-26T19:51:04.028Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5588,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-logo > p > a",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-hashout-logo > img",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "",
+    "file": "hashout-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-tags > div.blog-hero-tag > p",
+    "x": 48,
+    "y": 164,
+    "w": 87,
+    "h": 18,
+    "text": "TECHNOLOGY"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-tags > div.blog-hero-tag > p",
+    "x": 191,
+    "y": 164,
+    "w": 61,
+    "h": 18,
+    "text": "BUSINESS"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-content > div.blog-hero-title > h1#cloud-vs-on-premise-aem-guides-a-decision-framework-for-enterprises",
+    "x": 24,
+    "y": 222,
+    "w": 312,
+    "h": 154,
+    "level": 1,
+    "text": "cloud vs on-premise aem guides: a decision framework for enterprises"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-avatar > picture > img",
+    "x": 24,
+    "y": 408,
+    "w": 48,
+    "h": 48,
+    "text": "aravind anand",
+    "file": "media_1424ae6b0fb51d7505af6901fe3da9e5f8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-author-details > div.blog-hero-author-name > p",
+    "x": 88,
+    "y": 408,
+    "w": 185,
+    "h": 24,
+    "text": "Aravind Anand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-author-details > div.blog-hero-author-meta > p",
+    "x": 88,
+    "y": 436,
+    "w": 185,
+    "h": 21,
+    "text": "January 7, 2026 • 10 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-header > div.blog-article-read-time > p",
+    "x": 49,
+    "y": 601,
+    "w": 95,
+    "h": 24,
+    "text": "10 MIN READ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h3#understanding-the-deployment-choice",
+    "x": 45,
+    "y": 710,
+    "w": 270,
+    "h": 48,
+    "level": 3,
+    "text": "understanding the deployment choice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 782,
+    "w": 270,
+    "h": 120,
+    "text": "Both cloud and on-premise deployments support core AEM Guides capabilities. The "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h4#cost-and-operating-model",
+    "x": 45,
+    "y": 934,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "cost and operating model"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 977,
+    "w": 246,
+    "h": 96,
+    "text": "On-premise requires upfront capital investment, infrastructure planning, and ong"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 1081,
+    "w": 246,
+    "h": 72,
+    "text": "Cloud shifts this to an operational model with predictable costs and managed ser"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1201,
+    "w": 270,
+    "h": 96,
+    "text": "For organizations with fluctuating documentation volumes, cloud economics align "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > blockquote > p",
+    "x": 81,
+    "y": 1381,
+    "w": 202,
+    "h": 120,
+    "text": "\"The cloud versus on-premise decision for AEM Guides is a maturity decision, not"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h4#scalability-and-performance",
+    "x": 45,
+    "y": 1557,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "scalability and performance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1600,
+    "w": 270,
+    "h": 24,
+    "text": "Cloud environments allow teams to:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 1640,
+    "w": 246,
+    "h": 48,
+    "text": "Scale publishing workloads on demand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 1696,
+    "w": 246,
+    "h": 48,
+    "text": "Handle peak release cycles efficiently"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 1752,
+    "w": 246,
+    "h": 24,
+    "text": "Avoid infrastructure bottlenecks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1824,
+    "w": 270,
+    "h": 72,
+    "text": "On-premise scaling, by contrast, requires manual planning and hardware provision"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h4#security-and-compliance-considerations",
+    "x": 45,
+    "y": 1928,
+    "w": 270,
+    "h": 54,
+    "level": 4,
+    "text": "security and compliance considerations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 1998,
+    "w": 246,
+    "h": 96,
+    "text": "On-premise deployments provide maximum infrastructure control, often required in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 2102,
+    "w": 246,
+    "h": 96,
+    "text": "Cloud environments benefit from enterprise-grade security investments and certif"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2246,
+    "w": 270,
+    "h": 72,
+    "text": "The decision is less about \"which is more secure\" and more about where responsib"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h4#customization-and-feature-evolution",
+    "x": 45,
+    "y": 2350,
+    "w": 270,
+    "h": 54,
+    "level": 4,
+    "text": "customization and feature evolution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 2420,
+    "w": 246,
+    "h": 72,
+    "text": "On-premise offers deeper low-level customization, including custom DITA-OT pipel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 2500,
+    "w": 246,
+    "h": 72,
+    "text": "Cloud environments prioritize standardization, faster innovation, and AI-driven "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2620,
+    "w": 270,
+    "h": 72,
+    "text": "Enterprises must balance customization freedom with long-term maintainability."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h4#decision-heuristics",
+    "x": 45,
+    "y": 2724,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "decision heuristics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2767,
+    "w": 270,
+    "h": 24,
+    "text": "Cloud-first makes sense when:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 2807,
+    "w": 246,
+    "h": 24,
+    "text": "Scalability and speed matter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 2839,
+    "w": 246,
+    "h": 48,
+    "text": "IT teams want reduced operational overhead"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 2895,
+    "w": 246,
+    "h": 48,
+    "text": "Continuous feature innovation is important"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2991,
+    "w": 270,
+    "h": 24,
+    "text": "On-premise remains valid when:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 3031,
+    "w": 246,
+    "h": 48,
+    "text": "Regulatory constraints demand full infrastructure control"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 3087,
+    "w": 246,
+    "h": 48,
+    "text": "Deep system customization is non-negotiable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > ul > li",
+    "x": 69,
+    "y": 3143,
+    "w": 246,
+    "h": 48,
+    "text": "Internal IT maturity supports long-term maintenance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-body > blockquote > p",
+    "x": 81,
+    "y": 3291,
+    "w": 202,
+    "h": 96,
+    "text": "\"The right deployment model aligns with long-term content strategy, not short-te"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h4#key-takeaway",
+    "x": 45,
+    "y": 3443,
+    "w": 270,
+    "h": 27,
+    "level": 4,
+    "text": "key takeaway"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3486,
+    "w": 270,
+    "h": 120,
+    "text": "The right deployment model is the one that aligns with organizational maturity, "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-intro > div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always",
+    "x": 24,
+    "y": 3791,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 3790,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > strong",
+    "x": 24,
+    "y": 3819,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 3848,
+    "w": 251,
+    "h": 30,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#company",
+    "x": 24,
+    "y": 3950,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4000,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4030,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4060,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4090,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#what-we-do",
+    "x": 24,
+    "y": 4191,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4241,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4271,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4301,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4331,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4361,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4391,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#industries",
+    "x": 24,
+    "y": 4492,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4543,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4573,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4603,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4633,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4663,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4693,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#adobe-expertise",
+    "x": 24,
+    "y": 4794,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4844,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4874,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4904,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4934,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4964,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 4994,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 5145,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 5175,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 5205,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 5235,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 5265,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 5358,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 24,
+    "y": 5358,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "media_1e4ff117c0faedd945972d1b0650698a42"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 5401,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "media_141e77be76a20baca072fe7402f48d707f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 192,
+    "y": 5358,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "media_146f20e618ce88836fbf7ad78bb11e73b5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 270,
+    "y": 5358,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "media_122c621000b4076cbdf1b6fb6303ae25fc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 77,
+    "y": 5460,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 151,
+    "y": 5460,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 232,
+    "y": 5460,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 124,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 124,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_1f97050d8c9f3e2e5a2ac2618d13b25c55"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 190,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 190,
+    "y": 5502,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_15d9fdee7c931bc0178c1781c81624723f"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 77,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "cloud vs on-premise aem guides: a decision framework for enterprises",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "understanding the deployment choice",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 32,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 26,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 48,
+    "y": 165,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 191,
+    "y": 165,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 221,
+    "w": 294,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 259,
+    "w": 208,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 298,
+    "w": 281,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 336,
+    "w": 200,
+    "h": 40
+   },
+   {
+    "x": 88,
+    "y": 410,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 438,
+    "w": 100,
+    "h": 17
+   },
+   {
+    "x": 188,
+    "y": 438,
+    "w": 13,
+    "h": 17
+   },
+   {
+    "x": 201,
+    "y": 438,
+    "w": 14,
+    "h": 17
+   },
+   {
+    "x": 215,
+    "y": 438,
+    "w": 58,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 603,
+    "w": 16,
+    "h": 20
+   },
+   {
+    "x": 65,
+    "y": 603,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 709,
+    "w": 168,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 733,
+    "w": 179,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 784,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 808,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 832,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 856,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 880,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 936,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 979,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1003,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1027,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1051,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1083,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1107,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1131,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1203,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1227,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1251,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1275,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1383,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1407,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1431,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1455,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1479,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1559,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 1602,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1642,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1666,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1698,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1722,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1754,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1826,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1850,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1874,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1930,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 1957,
+    "w": 125,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 2000,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2024,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2048,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2072,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2104,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2128,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2152,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2176,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2248,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2272,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2296,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2352,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 2379,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 2422,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2446,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2470,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2502,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2526,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2550,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2622,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2646,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2670,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2726,
+    "w": 159,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 2769,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2809,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2841,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2865,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2897,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2921,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2993,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3033,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3057,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3089,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3113,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3145,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3169,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3293,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3317,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3341,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3365,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3445,
+    "w": 116,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 3488,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3512,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3536,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3560,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3584,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3790,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3819,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 295,
+    "y": 3819,
+    "w": 7,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3848,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3958,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4000,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4030,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4060,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4090,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4199,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4241,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4271,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4301,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4331,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4361,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4391,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4500,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4543,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4573,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4603,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4633,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4663,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4693,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4802,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4844,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4874,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4904,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4934,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4964,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4994,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5145,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5175,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5205,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5235,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5265,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 5460,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 5460,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 5460,
+    "w": 51,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 48,
+    "y": 165,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 191,
+    "y": 165,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 221,
+    "w": 294,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 259,
+    "w": 208,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 298,
+    "w": 281,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 336,
+    "w": 200,
+    "h": 40
+   },
+   {
+    "x": 88,
+    "y": 410,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 438,
+    "w": 185,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 603,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 709,
+    "w": 168,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 733,
+    "w": 179,
+    "h": 25
+   },
+   {
+    "x": 45,
+    "y": 784,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 808,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 832,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 856,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 880,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 936,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 979,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1003,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1027,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1051,
+    "w": 77,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1083,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1107,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1131,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1203,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1227,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1251,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1275,
+    "w": 61,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1383,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1407,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1431,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1455,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 1479,
+    "w": 87,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1559,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 1602,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1642,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1666,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1698,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1722,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 1754,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1826,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1850,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1874,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1930,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 1957,
+    "w": 125,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 2000,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2024,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2048,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2072,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2104,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2128,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2152,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2176,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2248,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2272,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2296,
+    "w": 164,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2352,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 2379,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 69,
+    "y": 2422,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2446,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2470,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2502,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2526,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2550,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2622,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2646,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2670,
+    "w": 103,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2726,
+    "w": 159,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 2769,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2809,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2841,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2865,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2897,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2921,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2993,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3033,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3057,
+    "w": 146,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3089,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3113,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3145,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 3169,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3293,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3317,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3341,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 81,
+    "y": 3365,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3445,
+    "w": 116,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 3488,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3512,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3536,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3560,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3584,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3790,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3819,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3848,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3958,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4000,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4030,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4060,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4090,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4199,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4241,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4271,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4301,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4331,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4361,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4391,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4500,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4543,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4573,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4603,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4633,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4663,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4693,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4802,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4844,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4874,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4904,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4934,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4964,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4994,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5145,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5175,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5205,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5235,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5265,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 5460,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 5460,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 5460,
+    "w": 51,
+    "h": 17
+   }
+  ]
+ }
+}

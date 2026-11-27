@@ -1,0 +1,473 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-26T13:20:56.594Z",
+  "url": "https://hashouttech.com/lets-talk/",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://hashouttech.com/lets-talk/",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 5379,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Satoshi Variable\", \"Satoshi Fallback\", system-ui, -apple-system, sans-serif",
+    "n": 89
+   },
+   {
+    "stack": "\"Sometype Mono\", \"Sometype Mono Fallback\", \"SF Mono\", Consolas, monospace",
+    "n": 2
+   },
+   {
+    "stack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Satoshi Variable 400 normal",
+   "Satoshi Variable 500 normal",
+   "Satoshi Variable 700 normal",
+   "Sometype Mono 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 34,
+    "roles": {
+     "button": 4,
+     "link": 5,
+     "p": 19,
+     "field": 6
+    },
+    "sample": "What We Do"
+   },
+   {
+    "key": "16/normal 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 27,
+    "roles": {
+     "link": 27
+    },
+    "sample": "About Us"
+   },
+   {
+    "key": "20/28 500 Satoshi Variable",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "link": 6,
+     "p": 6
+    },
+    "sample": "Co-founder and CEO"
+   },
+   {
+    "key": "16/37.33 700 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 37.33,
+    "fontWeight": "700",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "Company"
+   },
+   {
+    "key": "32/40 500 Satoshi Variable",
+    "fontSize": 32,
+    "lineHeight": 40,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "US Sales"
+   },
+   {
+    "key": "24/32 600 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 32,
+    "fontWeight": "600",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Shankar Krishnan"
+   },
+   {
+    "key": "14/normal 500 Satoshi Variable",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Terms"
+   },
+   {
+    "key": "32/48 500 Satoshi Variable",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Let's Talk"
+   },
+   {
+    "key": "14/20 400 Satoshi Variable",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "span": 2
+    },
+    "sample": "Yes, I do. I agree to the terms & conditions and privacy policy."
+   },
+   {
+    "key": "54/67.5 500 ui-sans-serif",
+    "fontSize": 54,
+    "lineHeight": 67.5,
+    "fontWeight": "500",
+    "fontFamily": "ui-sans-serif",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Talk to our team"
+   },
+   {
+    "key": "54/81 500 Satoshi Variable",
+    "fontSize": 54,
+    "lineHeight": 81,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Our Locations"
+   },
+   {
+    "key": "54/64.8 400 Satoshi Variable",
+    "fontSize": 54,
+    "lineHeight": 64.8,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Your digital partner for Exceptional Experiences today, tomorrow, always"
+   },
+   {
+    "key": "48/48 500 Satoshi Variable",
+    "fontSize": 48,
+    "lineHeight": 48,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Partners to Partners"
+   },
+   {
+    "key": "40/64 300 Satoshi Variable",
+    "fontSize": 40,
+    "lineHeight": 64,
+    "fontWeight": "300",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Reach Out to us"
+   },
+   {
+    "key": "24/39 400 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 39,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "For business opportunities, career opportunities, or media inquiries, connect w…"
+   },
+   {
+    "key": "16/19.2 500 Sometype Mono uppercase",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "TALK TO AN EXPERT"
+   },
+   {
+    "key": "16/24 500 Sometype Mono",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "SUBMIT"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(10, 20, 47)",
+    "n": 31
+   },
+   {
+    "color": "rgb(22, 22, 22)",
+    "n": 26
+   },
+   {
+    "color": "rgb(75, 85, 99)",
+    "n": 12
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 10
+   },
+   {
+    "color": "rgb(95, 95, 95)",
+    "n": 6
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 5
+   },
+   {
+    "color": "rgb(119, 119, 119)",
+    "n": 3
+   },
+   {
+    "color": "rgb(17, 24, 39)",
+    "n": 3
+   },
+   {
+    "color": "rgb(31, 41, 55)",
+    "n": 1
+   },
+   {
+    "color": "rgba(0, 0, 0, 0)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 135,
+   "right": 102,
+   "content": 1203,
+   "leftCommon": {
+    "x": 226,
+    "n": 13
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":65,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"header.Header_header__MwWvM.flex","firstText":"What We Do"},
+  {"i":1,"region":"main","y":-16,"h":1046,"background":"rgb(244, 249, 255) + image(banner-bg.webp)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.w-full","firstText":"Reach Out to us"},
+  {"i":2,"region":"main","y":1030,"h":874,"background":"none","paddingTop":96,"paddingBottom":96,"selectorHint":"div.block-wrapper.ho-spacing","firstText":"Talk to our team"},
+  {"i":3,"region":"main","y":1903,"h":990,"background":"none","paddingTop":96,"paddingBottom":96,"selectorHint":"div.block-wrapper.ho-container","firstText":"Our Locations"},
+  {"i":4,"region":"main","y":2893,"h":372,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.ho-container","firstText":"US Sales"},
+  {"i":5,"region":"main","y":3361,"h":752,"background":"none","paddingTop":96,"paddingBottom":96,"selectorHint":"div.block-wrapper.ho-container","firstText":"Partners to Partners"},
+  {"i":6,"region":"main","y":4113,"h":382,"background":"none","paddingTop":96,"paddingBottom":96,"selectorHint":"div.block-wrapper.ho-container","firstText":"Let’s shape what’s next"},
+  {"i":7,"region":"footer","y":4495,"h":884,"background":"rgb(244, 249, 255)","paddingTop":96,"paddingBottom":96,"selectorHint":"footer.rounded-t-[24px].md:rounded-t-[80px]","firstText":"Your digital partner for Exceptional Experiences today, tom…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":20,"y":20,"w":180,"h":26,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"What We Do","x":296,"y":21,"w":114,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":394,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Adobe Expertise","x":442,"y":21,"w":138,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":564,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"AI Engineering","x":612,"y":21,"w":103,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/ai-engineering/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Industries","x":747,"y":21,"w":91,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":822,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Company","x":870,"y":21,"w":92,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":947,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Insights","x":995,"y":21,"w":53,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/insights/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":1080,"y":21,"w":54,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/careers/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"TALK TO AN EXPERT","x":1222,"y":11,"w":198,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/lets-talk","scroll":"sticky 0"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":-16,"w":1440,"h":1046,"bg":true,"fit":"contain","src":"https://hashouttech.com/banner-bg.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Reach Out to us","x":184,"y":193,"w":471,"h":70,"fontFamily":"Satoshi Variable","fontSize":40,"lineHeight":64,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"For business opportunities, career opportunities, or media inquiries, connect w…","x":184,"y":273,"w":471,"h":117,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":39,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"map","x":184,"y":422,"w":30,"h":31,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,37],"src":"https://hashouttech.com/map_pin.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"US:","x":226,"y":422,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(17, 24, 39)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"16192 Coastal Hwy,","x":226,"y":446,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Lewes, DE 19958,","x":226,"y":470,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"India:","x":226,"y":510,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(17, 24, 39)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Indiqube Aura, Below IBIS hotel,","x":226,"y":534,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"26/1, Hosur Road, Bommanahalli,","x":226,"y":558,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Bengaluru, Karnataka 560068.","x":226,"y":582,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Australia:","x":226,"y":622,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(17, 24, 39)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Suite 475","x":226,"y":646,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"585","x":226,"y":670,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Little Collins Street","x":226,"y":694,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Melbourne Vic 3000.","x":226,"y":718,"w":233,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"email","x":184,"y":790,"w":30,"h":31,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,37],"src":"https://hashouttech.com/email.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"contact@hashouttech.com","x":226,"y":793,"w":188,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Full Name","x":785,"y":209,"w":471,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Email Address","x":785,"y":273,"w":471,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Company","x":785,"y":337,"w":471,"h":48,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"textarea","role":"field","text":"Enter Message","x":785,"y":401,"w":471,"h":168,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":785,"y":589,"w":16,"h":16,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Yes, I do. I agree to the terms & conditions and privacy policy.","x":813,"y":585,"w":374,"h":20,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":785,"y":625,"w":16,"h":16,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Yes, I want to stay on top of digital trends! Keep me up to date with interesti…","x":813,"y":621,"w":443,"h":40,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"SUBMIT","x":785,"y":677,"w":471,"h":48,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Talk to our team","x":135,"y":1126,"w":386,"h":68,"fontFamily":"ui-sans-serif","fontSize":54,"lineHeight":67.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":148,"y":1254,"w":374,"h":420,"bg":true,"fit":"cover","src":"https://hashouttech.com/_next/static/media/deafult-bg.1ef9a60c.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Shankar Krishnan","x":148,"y":1254,"w":374,"h":420,"fit":"cover","shape":{"pos":"50% 0%"},"natural":[396,408],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/IMG_20251005_WA_0005_1_919323959f.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Shankar Krishnan","x":156,"y":1674,"w":358,"h":68,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":32,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Co-founder and CEO","x":156,"y":1746,"w":322,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"LinkedIn","x":478,"y":1742,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,36],"src":"https://hashouttech.com/linkedin.png","href":"https://www.linkedin.com/in/shankar-krishnan-9780351"},
+  {"section":2,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":560,"y":1254,"w":374,"h":420,"bg":true,"fit":"cover","src":"https://hashouttech.com/_next/static/media/deafult-bg.1ef9a60c.png","href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Chella Kumar","x":560,"y":1254,"w":374,"h":420,"fit":"cover","shape":{"pos":"50% 0%"},"natural":[396,420],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png","href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Chella Kumar","x":568,"y":1674,"w":358,"h":68,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":32,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"VP, Growth & Digital Strategy","x":568,"y":1746,"w":322,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"LinkedIn","x":890,"y":1742,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,36],"src":"https://hashouttech.com/linkedin.png","href":"https://www.linkedin.com/in/chella-kumar-p-m-8a045149/"},
+  {"section":2,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":972,"y":1254,"w":374,"h":420,"bg":true,"fit":"cover","src":"https://hashouttech.com/_next/static/media/deafult-bg.1ef9a60c.png","href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"millie","x":972,"y":1254,"w":374,"h":420,"fit":"cover","shape":{"pos":"50% 0%"},"natural":[404,454],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Millie_profile_pic_5d028aac0e.png","href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Millie Mathew","x":980,"y":1674,"w":358,"h":68,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":32,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"VP, Enterprise Sales (NA)","x":980,"y":1746,"w":322,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1,"href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"LinkedIn","x":1302,"y":1742,"w":36,"h":36,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[36,36],"src":"https://hashouttech.com/linkedin.png","href":"https://www.linkedin.com/in/millie-mathew-0080044/"},
+  {"section":3,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Our Locations","x":550,"y":1999,"w":339,"h":81,"fontFamily":"Satoshi Variable","fontSize":54,"lineHeight":81,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 41, 55)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"map","x":135,"y":2128,"w":1170,"h":669,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1170,669],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/world_map_desktop_12f5455328.png"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"US Sales","x":169,"y":2927,"w":302,"h":40,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":40,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"16192 Coastal Hwy, Lewes, DE 19958, United States","x":169,"y":2991,"w":302,"h":56,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"+1 (703) 622-1689","x":169,"y":3163,"w":302,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"millie.mathew@hashouttech.com","x":169,"y":3203,"w":302,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"mailto:millie.mathew@hashouttech.com"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"India Sales","x":569,"y":2927,"w":302,"h":40,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":40,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Indiqube Aura, Below IBIS hotel, 26/1, Hosur Road, Bommanahalli, Bengaluru, Kar…","x":569,"y":2991,"w":302,"h":112,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"+91 98867 00898","x":569,"y":3163,"w":302,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"chella.kumar@hashouttech.com","x":569,"y":3203,"w":302,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"mailto:chella.kumar@hashouttech.com"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Australia Sales","x":969,"y":2927,"w":302,"h":40,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":40,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Suite 475 585 Little Collins Street Melbourne Vic 3000","x":969,"y":2991,"w":302,"h":56,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"+61 478 136 437","x":969,"y":3163,"w":302,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"chella.kumar@hashouttech.com","x":969,"y":3203,"w":302,"h":28,"fontFamily":"Satoshi Variable","fontSize":20,"lineHeight":28,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"mailto:chella.kumar@hashouttech.com"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Partners to Partners","x":135,"y":3457,"w":1170,"h":48,"fontFamily":"Satoshi Variable","fontSize":48,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(22, 22, 22)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Company Logo","x":168,"y":3610,"w":81,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[172,81],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"“We never felt like Hashout was a vendor; we felt like they were an extension o…","x":168,"y":3684,"w":313,"h":168,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":7},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Vipul Nirwani","x":168,"y":3936,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"50%"},"natural":[297,257],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/MO_Vipul_Nirwani_297744bcbb.png"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Vipul Nirwani","x":232,"y":3948,"w":92,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Company Logo","x":563,"y":3610,"w":123,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[800,248],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/citrix_7e1a152c5b.png"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"\"Hashout is an integral part of our team and our success. They listen to our co…","x":563,"y":3684,"w":313,"h":192,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":8},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Beth Pollock","x":563,"y":3936,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"50%"},"natural":[400,400],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/beth_be3572de09.jpeg"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Beth Pollock","x":627,"y":3948,"w":87,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Swinburne university","x":959,"y":3610,"w":76,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[140,70],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/swinburne_logo_69dcc12d9d.png"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"\"Hashout has been an invaluable partner, providing the technical expertise and …","x":959,"y":3684,"w":313,"h":216,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":9},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Jordan Capp","x":959,"y":3936,"w":48,"h":48,"fit":"cover","shape":{"pos":"50% 50%","r":"50%"},"natural":[400,400],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/swinburne_557ee288c4.jpeg"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Jordan Capp","x":1023,"y":3948,"w":92,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(95, 95, 95)","lines":1},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Card image","x":159,"y":4233,"w":142,"h":142,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[4096,4096],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/cac146b25e03d91e20cc4624836fabacbcd542ae_1_416e94b542.png","href":"/lets-talk/"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":"link","text":"Let’s shape what’s next","x":321,"y":4260,"w":160,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/lets-talk/"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Let's Talk","x":321,"y":4300,"w":160,"h":48,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/lets-talk/"},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":615,"y":4309,"w":64,"h":64,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/lets-talk/"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"Card image","x":753,"y":4233,"w":142,"h":142,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[1024,1024],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/bb9abca0caef7a3245852e5def232c16aee48908_f65fa83b4c.png","href":"/careers/"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":"link","text":"Drive lasting digital impact","x":915,"y":4260,"w":229,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/careers/"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Explore Careers","x":915,"y":4300,"w":229,"h":48,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":48,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/careers/"},
+  {"section":6,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1209,"y":4309,"w":64,"h":64,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/careers/"},
+  {"section":7,"region":"footer","kind":"text","tag":"h1","role":"h1","text":"Your digital partner for Exceptional Experiences today, tomorrow, always","x":108,"y":4591,"w":1120,"h":130,"fontFamily":"Satoshi Variable","fontSize":54,"lineHeight":64.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":2},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Company","x":108,"y":4849,"w":84,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Us","x":108,"y":4899,"w":65,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/about/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":108,"y":4929,"w":78,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/lets-talk/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":108,"y":4959,"w":54,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/careers/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"How We Do","x":108,"y":4989,"w":84,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/how-we-do/"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"What We Do","x":272,"y":4849,"w":178,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Web Experience","x":272,"y":4899,"w":114,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/web-experience/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Commerce Experience","x":272,"y":4929,"w":160,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/e-commerce/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Technical Documentation","x":272,"y":4959,"w":178,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/tech-docs/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Run and Operate","x":272,"y":4989,"w":120,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/run-and-operate/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Personalization at Scale","x":272,"y":5019,"w":165,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/personalisation-at-scale/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"B2B & B2C Campaigns","x":272,"y":5049,"w":163,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/b2b-b2c/"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Industries","x":530,"y":4849,"w":121,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Higher Education","x":530,"y":4899,"w":121,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/higher-ed/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"High Tech","x":530,"y":4929,"w":71,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/high-tech/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Healthcare","x":530,"y":4959,"w":76,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/health/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"BFSI","x":530,"y":4989,"w":32,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/bfsi/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"E-Commerce","x":530,"y":5019,"w":94,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/retail-and-ecommerce/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Manufacturing","x":530,"y":5049,"w":102,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/manufacturing-industries/"},
+  {"section":7,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Adobe Expertise","x":732,"y":4849,"w":192,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Sites","x":732,"y":4899,"w":70,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-sites/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Assets","x":732,"y":4929,"w":82,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-assets/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Forms","x":732,"y":4959,"w":80,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-forms/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Journey Optimizer","x":732,"y":4989,"w":179,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-journey-optimizer/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Experience Platform","x":732,"y":5019,"w":192,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-experience-platform/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Real-Time CDP","x":732,"y":5049,"w":157,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/real-time-cdp/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Target","x":1003,"y":4899,"w":94,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-target/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Guides","x":1003,"y":4929,"w":86,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-guides/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Edge Delivery Services","x":1003,"y":4959,"w":197,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-edge-delivery-services/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Analytics","x":1003,"y":4989,"w":113,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-analytics/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Journey Analytics","x":1003,"y":5019,"w":196,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/cja/"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":"link","text":"Hashout Logo","x":108,"y":5229,"w":167,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[180,26],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Hashout_Logo_SVG_fc3b3ba449.svg","href":"/"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":null,"text":"Gold Partner","x":311,"y":5219,"w":167,"h":44,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[655,173],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/adobe_logo_655_f86d7f840c.png"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms","x":635,"y":5232,"w":38,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/terms/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":709,"y":5232,"w":46,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/privacy/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookies","x":790,"y":5232,"w":51,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/cookies/"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social Media Link","x":873,"y":5218,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/linked_In_57b6e8445c.svg","href":"https://www.linkedin.com/company/hashout-technologies/posts/?feedView=all"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social Media Link","x":939,"y":5218,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/twitter_c1607611fc.svg","href":"https://x.com/hashouttech"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":null,"text":"ISO 27001","x":1142,"y":5198,"w":85,"h":85,"fit":"fill","shape":{"pos":"50% 50%","r":"80px 80px 0px 0px","by":[1440,884]},"natural":[86,86],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/iso_27001_ac461745c1.png"},
+  {"section":7,"region":"footer","kind":"image","tag":"img","role":null,"text":"AICPA SOC","x":1247,"y":5198,"w":85,"h":85,"fit":"fill","shape":{"pos":"50% 50%","r":"80px 80px 0px 0px","by":[1440,884]},"natural":[85,85],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/soc2_43ca94b69a.png"}
+ ]
+}

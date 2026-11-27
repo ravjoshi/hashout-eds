@@ -1,0 +1,420 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-26T13:31:00.454Z",
+  "url": "https://hashouttech.com/insights/",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://hashouttech.com/insights/",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3371,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Satoshi Variable\", \"Satoshi Fallback\", system-ui, -apple-system, sans-serif",
+    "n": 62
+   },
+   {
+    "stack": "\"Sometype Mono\", \"Sometype Mono Fallback\", \"SF Mono\", Consolas, monospace",
+    "n": 10
+   },
+   {
+    "stack": "\"Satoshi Variable\", \"Satoshi Fallback\", sans-serif",
+    "n": 6
+   },
+   {
+    "stack": "\"Sometype Mono\", \"Sometype Mono Fallback\", monospace",
+    "n": 4
+   }
+  ],
+  "loadedFaces": [
+   "Satoshi Variable 400 normal",
+   "Satoshi Variable 500 normal",
+   "Satoshi Variable 700 normal",
+   "Sometype Mono 400 normal",
+   "Sometype Mono 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/normal 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 27,
+    "roles": {
+     "link": 27
+    },
+    "sample": "About Us"
+   },
+   {
+    "key": "16/24 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "button": 4,
+     "link": 3,
+     "p": 4
+    },
+    "sample": "What We Do"
+   },
+   {
+    "key": "16/24 500 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "div": 8
+    },
+    "sample": "Business"
+   },
+   {
+    "key": "16/19.2 500 Sometype Mono uppercase",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "link": 1,
+     "button": 4
+    },
+    "sample": "TALK TO AN EXPERT"
+   },
+   {
+    "key": "28/36.4 500 Satoshi Variable",
+    "fontSize": 28,
+    "lineHeight": 36.4,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "How Motilal Oswal cut page load times by 94%, using Hashout to transform CX"
+   },
+   {
+    "key": "16/20 400 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "button": 4
+    },
+    "sample": "All"
+   },
+   {
+    "key": "16/37.33 700 Satoshi Variable",
+    "fontSize": 16,
+    "lineHeight": 37.33,
+    "fontWeight": "700",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "Company"
+   },
+   {
+    "key": "14/20 500 Sometype Mono uppercase",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "span": 4
+    },
+    "sample": "2025-08-05 . 10 MIN READ"
+   },
+   {
+    "key": "24/36 500 Satoshi Variable",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe …"
+   },
+   {
+    "key": "14/21 500 Sometype Mono",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "500",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Technology"
+   },
+   {
+    "key": "14/normal 500 Satoshi Variable",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Terms"
+   },
+   {
+    "key": "32/40 500 Satoshi Variable",
+    "fontSize": 32,
+    "lineHeight": 40,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 2
+    },
+    "sample": "Case Studies"
+   },
+   {
+    "key": "70/87.5 500 Satoshi Variable",
+    "fontSize": 70,
+    "lineHeight": 87.5,
+    "fontWeight": "500",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Explore Ideas That Move Business Forward"
+   },
+   {
+    "key": "54/64.8 400 Satoshi Variable",
+    "fontSize": 54,
+    "lineHeight": 64.8,
+    "fontWeight": "400",
+    "fontFamily": "Satoshi Variable",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Your digital partner for Exceptional Experiences today, tomorrow, always"
+   },
+   {
+    "key": "24/32 400 Sometype Mono",
+    "fontSize": 24,
+    "lineHeight": 32,
+    "fontWeight": "400",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "RECOMMENDED ARTICLES"
+   },
+   {
+    "key": "16/24 400 Sometype Mono uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Sometype Mono",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "VIEW MORE"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(10, 20, 47)",
+    "n": 31
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 14
+   },
+   {
+    "color": "rgb(22, 22, 22)",
+    "n": 9
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 9
+   },
+   {
+    "color": "rgb(119, 119, 119)",
+    "n": 8
+   },
+   {
+    "color": "rgb(75, 85, 99)",
+    "n": 6
+   },
+   {
+    "color": "rgb(127, 134, 151)",
+    "n": 4
+   },
+   {
+    "color": "rgb(107, 114, 128)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 135,
+   "right": 143,
+   "content": 1162,
+   "leftCommon": {
+    "x": 168,
+    "n": 8
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":65,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"header.Header_header__MwWvM.flex","firstText":"What We Do"},
+  {"i":1,"region":"main","y":65,"h":1439,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.ho-container","firstText":"Case Studies"},
+  {"i":2,"region":"main","y":1423,"h":1064,"background":"rgb(244, 249, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.block-wrapper.w-full","firstText":"Explore Ideas That Move Business Forward"},
+  {"i":3,"region":"footer","y":2487,"h":884,"background":"rgb(244, 249, 255)","paddingTop":96,"paddingBottom":96,"selectorHint":"footer.rounded-t-[24px].md:rounded-t-[80px]","firstText":"Your digital partner for Exceptional Experiences today, tom…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":20,"y":20,"w":180,"h":26,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"What We Do","x":296,"y":21,"w":114,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":394,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Adobe Expertise","x":442,"y":21,"w":138,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":564,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"AI Engineering","x":612,"y":21,"w":103,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/ai-engineering/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Industries","x":747,"y":21,"w":91,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":822,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Company","x":870,"y":21,"w":92,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":947,"y":25,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Insights","x":995,"y":21,"w":53,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/insights/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":1080,"y":21,"w":54,"h":24,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(22, 22, 22)","lines":1,"href":"/careers/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"TALK TO AN EXPERT","x":1222,"y":11,"w":198,"h":43,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/lets-talk","scroll":"sticky 0"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Case Studies","x":135,"y":141,"w":258,"h":64,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":40,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Blogs","x":409,"y":141,"w":152,"h":64,"fontFamily":"Satoshi Variable","fontSize":32,"lineHeight":40,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(107, 114, 128)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"All","x":908,"y":155,"w":65,"h":36,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Technology","x":982,"y":155,"w":129,"h":36,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Business","x":1118,"y":155,"w":108,"h":36,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"AI","x":1235,"y":155,"w":62,"h":36,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(75, 85, 99)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Business","x":168,"y":414,"w":94,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Technology","x":270,"y":414,"w":115,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"2025-08-05 . 10 MIN READ","x":444,"y":414,"w":227,"h":36,"fontFamily":"Sometype Mono","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(127, 134, 151)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How Motilal Oswal cut page load times by 94%, using Hashout to transform CX","x":168,"y":494,"w":503,"h":83,"fontFamily":"Satoshi Variable","fontSize":28,"lineHeight":36.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"How AEM helped a global brand transform their digital presence.","x":168,"y":593,"w":503,"h":44,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"DOWNLOAD DOCUMENT","x":168,"y":750,"w":503,"h":51,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":501,"y":766,"w":19,"h":18,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[503,51]}},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Business","x":767,"y":414,"w":94,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Technology","x":869,"y":414,"w":115,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"2025-07-10 . 10 MIN READ","x":1043,"y":414,"w":227,"h":36,"fontFamily":"Sometype Mono","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(127, 134, 151)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How Swinburne University Boosted Their Digital Capabilities and Development Vel…","x":767,"y":494,"w":503,"h":156,"fontFamily":"Satoshi Variable","fontSize":28,"lineHeight":36.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"How Hashout helped Swinburne University enhance their digital infrastructure an…","x":767,"y":666,"w":503,"h":68,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"DOWNLOAD DOCUMENT","x":767,"y":750,"w":503,"h":51,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1100,"y":766,"w":19,"h":18,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[503,51]}},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Business","x":168,"y":921,"w":94,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Technology","x":270,"y":921,"w":115,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"2024-12-12","x":558,"y":921,"w":113,"h":36,"fontFamily":"Sometype Mono","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(127, 134, 151)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How Citrix created a simple, scalable Product Documentation experience—and cut …","x":168,"y":1001,"w":503,"h":119,"fontFamily":"Satoshi Variable","fontSize":28,"lineHeight":36.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"\"How Hashout helped Citrix create a streamlined and cost-effective product docu…","x":168,"y":1136,"w":503,"h":68,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"DOWNLOAD DOCUMENT","x":168,"y":1220,"w":503,"h":51,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":501,"y":1237,"w":19,"h":18,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[503,51]}},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Business","x":767,"y":921,"w":94,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Technology","x":869,"y":921,"w":115,"h":40,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(119, 119, 119)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"2023-05-10 . 10 MIN READ","x":1043,"y":921,"w":227,"h":36,"fontFamily":"Sometype Mono","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(127, 134, 151)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How Straumann's Digital Marketing Team Turned Campaign Insights into Well-Quali…","x":767,"y":1001,"w":503,"h":119,"fontFamily":"Satoshi Variable","fontSize":28,"lineHeight":36.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"How Straumann's Digital Marketing Team Turned Campaign Insights into Well-Quali…","x":767,"y":1136,"w":503,"h":68,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"DOWNLOAD DOCUMENT","x":767,"y":1220,"w":503,"h":51,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":19.2,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1100,"y":1237,"w":19,"h":18,"fit":"fill","shape":{"pos":"50% 50%","r":"16px","by":[503,51]}},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"VIEW MORE","x":644,"y":1354,"w":153,"h":54,"fontFamily":"Sometype Mono","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"h1","text":"Explore Ideas That Move Business Forward","x":297,"y":1567,"w":846,"h":175,"fontFamily":"Satoshi Variable","fontSize":70,"lineHeight":87.5,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(22, 22, 22)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"RECOMMENDED ARTICLES","x":159,"y":1814,"w":1122,"h":32,"fontFamily":"Sometype Mono","fontSize":24,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe …","x":155,"y":1890,"w":339,"h":192,"fit":"cover","shape":{"pos":"50% 50%","r":"8px","by":[339,192]},"natural":[1200,750],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Blog_eec0e6263e.png","href":"/blog/what-zoomin-customers-need-to-know/"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe …","x":167,"y":2110,"w":315,"h":180,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5,"href":"/blog/what-zoomin-customers-need-to-know/"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Technology","x":167,"y":2314,"w":113,"h":37,"fontFamily":"Sometype Mono","fontSize":14,"lineHeight":21,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1,"href":"/blog/what-zoomin-customers-need-to-know/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Adobe Experience Manager As a Cloud Service - Features and Benefits","x":550,"y":1890,"w":339,"h":192,"fit":"cover","shape":{"pos":"50% 50%","r":"8px","by":[339,192]},"natural":[1302,732],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/20210316_blog_implementing_adobe_experience_manager_in_the_cloud_for_seamless_deployments_website_v01_ebd995755e.png","href":"/blog/AEM-As-a-Cloud-Service-Overview/"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Adobe Experience Manager As a Cloud Service - Features and Benefits","x":562,"y":2110,"w":315,"h":108,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"/blog/AEM-As-a-Cloud-Service-Overview/"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Technology","x":562,"y":2314,"w":113,"h":37,"fontFamily":"Sometype Mono","fontSize":14,"lineHeight":21,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1,"href":"/blog/AEM-As-a-Cloud-Service-Overview/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"7 Benefits of Adobe Experience Manager for the Healthcare Industry","x":946,"y":1890,"w":339,"h":192,"fit":"cover","shape":{"pos":"50% 50%","r":"8px","by":[339,192]},"natural":[1180,660],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/aem_healthcare_50c555fb37.png","href":"/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"7 Benefits of Adobe Experience Manager for the Healthcare Industry","x":958,"y":2110,"w":315,"h":108,"fontFamily":"Satoshi Variable","fontSize":24,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3,"href":"/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Technology","x":958,"y":2314,"w":113,"h":37,"fontFamily":"Sometype Mono","fontSize":14,"lineHeight":21,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(75, 85, 99)","lines":1,"href":"/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/"},
+  {"section":3,"region":"footer","kind":"text","tag":"h1","role":"h1","text":"Your digital partner for Exceptional Experiences today, tomorrow, always","x":108,"y":2583,"w":1120,"h":130,"fontFamily":"Satoshi Variable","fontSize":54,"lineHeight":64.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(22, 22, 22)","lines":2},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Company","x":108,"y":2841,"w":84,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Us","x":108,"y":2891,"w":65,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/about/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":108,"y":2921,"w":78,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/lets-talk/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":108,"y":2951,"w":54,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/careers/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"How We Do","x":108,"y":2981,"w":84,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/how-we-do/"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"What We Do","x":272,"y":2841,"w":178,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Web Experience","x":272,"y":2891,"w":114,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/web-experience/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Commerce Experience","x":272,"y":2921,"w":160,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/e-commerce/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Technical Documentation","x":272,"y":2951,"w":178,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/tech-docs/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Run and Operate","x":272,"y":2981,"w":120,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/run-and-operate/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Personalization at Scale","x":272,"y":3011,"w":165,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/personalisation-at-scale/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"B2B & B2C Campaigns","x":272,"y":3041,"w":163,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/what-we-do/b2b-b2c/"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Industries","x":530,"y":2841,"w":121,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Higher Education","x":530,"y":2891,"w":121,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/higher-ed/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"High Tech","x":530,"y":2921,"w":71,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/high-tech/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Healthcare","x":530,"y":2951,"w":76,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/health/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"BFSI","x":530,"y":2981,"w":32,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/bfsi/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"E-Commerce","x":530,"y":3011,"w":94,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/retail-and-ecommerce/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Manufacturing","x":530,"y":3041,"w":102,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/industries/manufacturing-industries/"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Adobe Expertise","x":732,"y":2841,"w":192,"h":37,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":37.33,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Sites","x":732,"y":2891,"w":70,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-sites/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Assets","x":732,"y":2921,"w":82,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-assets/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Forms","x":732,"y":2951,"w":80,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-forms/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Journey Optimizer","x":732,"y":2981,"w":179,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-journey-optimizer/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Experience Platform","x":732,"y":3011,"w":192,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-experience-platform/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Real-Time CDP","x":732,"y":3041,"w":157,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/real-time-cdp/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Target","x":1003,"y":2891,"w":94,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-target/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Guides","x":1003,"y":2921,"w":86,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-guides/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"AEM Edge Delivery Services","x":1003,"y":2951,"w":197,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/aem-edge-delivery-services/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Adobe Analytics","x":1003,"y":2981,"w":113,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/adobe-analytics/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Journey Analytics","x":1003,"y":3011,"w":196,"h":20,"fontFamily":"Satoshi Variable","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(10, 20, 47)","lines":1,"href":"/adobe-expertise/cja/"},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":"link","text":"Hashout Logo","x":108,"y":3221,"w":167,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[180,26],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/Hashout_Logo_SVG_fc3b3ba449.svg","href":"/"},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":null,"text":"Gold Partner","x":311,"y":3211,"w":167,"h":44,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[655,173],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/adobe_logo_655_f86d7f840c.png"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms","x":635,"y":3224,"w":38,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/terms/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":709,"y":3224,"w":46,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/privacy/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookies","x":790,"y":3224,"w":51,"h":17,"fontFamily":"Satoshi Variable","fontSize":14,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/cookies/"},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social Media Link","x":873,"y":3210,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/linked_In_57b6e8445c.svg","href":"https://www.linkedin.com/company/hashout-technologies/posts/?feedView=all"},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social Media Link","x":939,"y":3210,"w":46,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[49,49],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/twitter_c1607611fc.svg","href":"https://x.com/hashouttech"},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":null,"text":"ISO 27001","x":1142,"y":3190,"w":85,"h":85,"fit":"fill","shape":{"pos":"50% 50%","r":"80px 80px 0px 0px","by":[1440,884]},"natural":[86,86],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/iso_27001_ac461745c1.png"},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":null,"text":"AICPA SOC","x":1247,"y":3190,"w":85,"h":85,"fit":"fill","shape":{"pos":"50% 50%","r":"80px 80px 0px 0px","by":[1440,884]},"natural":[85,85],"src":"https://favorable-car-4949e1f525.media.strapiapp.com/soc2_43ca94b69a.png"}
+ ]
+}

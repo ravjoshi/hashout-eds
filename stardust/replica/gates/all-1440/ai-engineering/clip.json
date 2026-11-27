@@ -1,0 +1,57 @@
+{
+ "url": "https://main--39f437f2--aemcoder.aem.live/ai-engineering",
+ "at": "2026-11-26T19:11:23.350Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 8,
+  "textNodes": 115,
+  "controls": 55,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.impact-slider",
+   "path": "div.rec-card-content > div.rec-card-main > div.rec-card-quote > p",
+   "text": "“we never felt like hashout was a vendor; we felt like they ",
+   "cutMin": 436,
+   "cutMax": 436
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.impact-slider",
+   "path": "div.rec-card-content > div.rec-card-cta > p.button-wrapper > a.button.primary",
+   "text": "let's talk",
+   "cutMin": 436,
+   "cutMax": 436
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 8,
+   "textNodes": 78,
+   "controls": 50,
+   "total": 0
+  }
+ }
+}

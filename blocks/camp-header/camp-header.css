@@ -1,0 +1,68 @@
+/* camp-header — campaign chrome bar (stardust/prototypes/campaign-lavacon-2026.css § campaign header).
+   The site header is switched off on campaign pages; its 65px sticky reservation stays in the
+   flow, so this bar is fixed over it at the same height. */
+.camp-header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 110;
+  width: 100%;
+  height: 4.0625rem;
+  border-bottom: 0.0625rem solid rgb(0 0 0 / 0%);
+  background-color: rgb(0 0 0 / 0%);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.camp-header.is-scrolled {
+  border-bottom-color: var(--color-border);
+  background-color: #fff;
+}
+
+.camp-header .camp-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0 1.25rem;
+}
+
+.camp-header .camp-header-bar p {
+  margin: 0;
+}
+
+.camp-header .camp-header-bar a {
+  display: block;
+}
+
+.camp-header .camp-header-bar :is(picture, img) {
+  display: block;
+}
+
+.camp-header .camp-header-bar img {
+  width: auto;
+  max-height: 3rem;
+  object-fit: contain;
+}
+
+.camp-header .camp-header-brand img {
+  height: 26px;
+}
+
+.camp-header .camp-header-partner img {
+  height: 48px;
+}
+
+.camp-header .camp-header-partner {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .camp-header .camp-header-bar {
+    padding: 0 1.5rem;
+  }
+
+  .camp-header .camp-header-partner {
+    display: block;
+  }
+}

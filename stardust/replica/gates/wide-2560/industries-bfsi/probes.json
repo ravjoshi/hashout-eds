@@ -1,0 +1,21 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:37:38.984Z",
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 3,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "[class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (4 / 4 DOM matches)",
+   "a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   ".bg-section-background-light a.cardHoverGlowWrap=.blog-card — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

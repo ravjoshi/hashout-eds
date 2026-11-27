@@ -1,0 +1,68 @@
+{
+  "slug": "campaign-lavacon-2026",
+  "type": "campaign",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "camp-hero",
+    "services",
+    "text-block",
+    "leaders",
+    "testimonials",
+    "impact",
+    "feature-grid",
+    "contact-us"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "dynamic-page-content"
+  ],
+  "canonShas": {
+    "header": "1d9484ce8556",
+    "footer": "3ea7af31f3da",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Meet Hashout at LavaCon 2026 | AEM Guides at Scale",
+    "description": "Hashout is at LavaCon 2026 in Charlotte. See how we standardized documentation across six business units on Adobe AEM Guides. Book a booth slot.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Meet Hashout at LavaCon 2026 | AEM Guides at Scale",
+    "description": "Hashout is at LavaCon 2026 in Charlotte. See how we standardized documentation across six business units on Adobe AEM Guides. Book a booth slot.",
+    "url": "https://hashouttech.com/campaign/lavacon-2026/"
+  },
+  "migratedAt": "2026-11-26T14:10:10Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "962173b0d609",
+  "sourceProposedSha": "33de1d172494",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 36,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/privacy/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/cookies/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "campaign/lavacon-2026/index.html",
+  "outputPathDefault": null,
+  "sidecar": "campaign/lavacon-2026/_meta.json",
+  "driverVersion": "1"
+}

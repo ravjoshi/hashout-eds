@@ -1,0 +1,85 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T21:24:53.563Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/",
+  "at": "2026-11-26T21:24:25.547Z",
+  "docH": 11217
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/blog/demystifying-adobe-apos-s-edge-delivery-services",
+  "at": "2026-11-26T21:24:53.484Z",
+  "docH": 11217
+ },
+ "results": [
+  {
+   "sel": ".bg-section-background-light a.cardHoverGlowWrap=.blog-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [],
+   "error": "no visible unit on the origin side (6 / 6 DOM matches)"
+  },
+  {
+   "sel": "a.cardHoverGlowWrap.bg-light-blue=.service-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [],
+   "error": "no visible unit on the origin side (6 / 6 DOM matches)"
+  },
+  {
+   "sel": "a[class*='IconCards_card']=.icon-card, .industries .industries-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [],
+   "error": "no visible unit on the origin side (6 / 6 DOM matches)"
+  },
+  {
+   "sel": "[class*='Accordion_accordionItem']=.faq__item, .faq .faq-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [],
+   "error": "no visible unit on the origin side (5 / 5 DOM matches)"
+  },
+  {
+   "sel": "a[class*='ConnectedCapabilityCards_plainTag']=.capability-tag, .capabilities .capabilities-card-tags a",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [],
+   "error": "no visible unit on the origin side (9 / 9 DOM matches)"
+  },
+  {
+   "sel": "[class*='MatrixCard_dataWithHighlightsCard']=.stats__card, .stats .stats-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [],
+   "error": "no visible unit on the origin side (3 / 3 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 6,
+  "requiredOff": 0
+ }
+}

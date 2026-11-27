@@ -1,0 +1,49 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T19:12:37.335Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/how-we-do/",
+  "at": "2026-11-26T17:56:46.620Z",
+  "docH": 5871
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/how-we-do",
+  "at": "2026-11-26T19:12:37.238Z",
+  "docH": 5871
+ },
+ "results": [
+  {
+   "sel": "[class*=WorkWithUs_engagementCard]=.work-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [],
+   "error": "no visible unit on the origin side (4 / 4 DOM matches)"
+  },
+  {
+   "sel": "[class*=MethodologySection_methodologySection__]=.methodology-row",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [],
+   "error": "no visible unit on the origin side (5 / 5 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 2,
+  "requiredOff": 0
+ }
+}

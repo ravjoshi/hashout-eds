@@ -1,0 +1,92 @@
+{
+  "slug": "campaign-stc-india-summit-2026",
+  "type": "campaign",
+  "renderBranch": "A'",
+  "template": "campaign-lavacon-2026",
+  "modules": [
+    "camp-hero",
+    "text-block",
+    "leaders",
+    "hero"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "dynamic-page-content"
+  ],
+  "canonShas": {
+    "header": "1d9484ce8556",
+    "footer": "3ea7af31f3da",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "heading-level-verbatim",
+      "text-block": "heading is h2"
+    },
+    {
+      "kind": "select-options-source",
+      "source": "__NEXT_DATA__ CampaignContactForm time_slots / discussion_topics (the live listboxes are closed in the capture), as the archetype",
+      "note": "options carried in <template> (inert); dynamic-features D-02 interim form"
+    },
+    {
+      "kind": "campaign-chrome",
+      "header": "same",
+      "footer": "same",
+      "note": "Campaigneader / CampaignFooter identical to the archetype capture (texts, hrefs, images); the shell chrome is kept verbatim"
+    },
+    {
+      "kind": "foreign-section-target",
+      "component": "BannerWithFeatureCards",
+      "block": "hero",
+      "note": "the closing banner is the index hero component (BannerWithFeatureCards) without description or feature cards: reused `hero` unchanged (background row = home banner images the live module paints, title authored as <h2> so the page keeps one <h1>, primary CTA); no variant needed — the 1200+ content cap (58.625rem) and min-height match the live banner"
+    }
+  ],
+  "metadata": {
+    "title": "Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru",
+    "description": "Join Hashout at the STC India Annual Summit 2026 in Bengaluru: a hands-on workshop on 4 December and a talk and booth on 5 December.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru",
+    "description": "Join Hashout at the STC India Annual Summit 2026 in Bengaluru: a hands-on workshop on 4 December and a talk and booth on 5 December.",
+    "url": "https://hashouttech.com/campaign/stc-india-summit-2026/"
+  },
+  "migratedAt": "2026-11-26T17:34:15Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "a6c4e360b5ab",
+  "sourceProposedSha": "98cec5cf4804",
+  "fidelityTier": "sibling",
+  "archetypeSource": "campaign-lavacon-2026",
+  "archetypeSha": "33de1d172494",
+  "variants": [
+    "camp-form__consent--title-only camp-form__note text-block--left text-block--no-bg"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "count-check.py capture main vs migrated main: equal role counts (h1=2 h2=3 p=64 img=5 a=4 button=3 input=6 words 1145), identical word sequence, heading texts, link targets and image alt set; deviations: 1 structural (foreign sections carried verbatim)",
+    "content-fidelity": "encoder stardust/rollout/encoders/campaign.py from the A' render (content-count OK, verbatim strings, select options from __NEXT_DATA__); block-roundtrip --ew closed (0 structural, 0 dead/duplicated); gate-all 1440 + 360 content MISSING 0 / HIDDEN 0, clip 0; delivered /campaign/stc-india-summit-2026 live"
+  },
+  "contentDeviations": [
+    {
+      "kind": "structural",
+      "source": "BannerWithFeatureCards section (Summit tickets and Day 1 track selection)",
+      "target": "section.campaign-foreign[data-source-component=BannerWithFeatureCards] -> cta-band",
+      "reason": "section without archetype counterpart (component absent from the archetype); captured markup carried verbatim (strings, order, hrefs, alts), not re-authored; target: no gated block: closing banner (h1 title + primary CTA to the external STC India registration) — NEW block or a `cta-card`/`text-cta` variant decided at the cluster step"
+    }
+  ],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [],
+  "outputPath": "campaign/stc-india-summit-2026/index.html",
+  "outputPathDefault": null,
+  "sidecar": "campaign/stc-india-summit-2026/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://hashouttech.com/careers/
+  modules  8 sections: capped 1210 ×7, 1170 ×1 · full-bleed ×0
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > div > main
+build  http://localhost:8791/careers-proposed.html
+  modules  8 sections: capped 1210 ×7, 1170 ×1 · full-bleed ×0
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > main
+rows
+  ✓ content cap: live 1210px = build 1210px (±20, shared module cap)
+  ✓ module 1/8: 1210px = 1210px
+  ✓ module 2/8: 1210px = 1210px
+  ✓ module 3/8: 1210px = 1210px
+  ✓ module 4/8: 1210px = 1210px
+  ✓ module 5/8: 1170px = 1170px
+  ✓ module 6/8: 1210px = 1210px
+  ✓ module 7/8: 1210px = 1210px
+  ✓ module 8/8: 1210px = 1210px
+cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/careers-2560/cap-iter.json)

@@ -1,0 +1,146 @@
+/* car-hero — HeroBanner V2 (stardust/prototypes/careers.css § hero) */
+.car-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: clamp(50rem, 100vh, 71.25rem);
+  margin-top: -81px;
+  overflow: hidden;
+  background: var(--hash-white, #fff);
+}
+
+.car-hero .car-hero-bg,
+.car-hero .car-hero-bg > div {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.car-hero .car-hero-bg picture {
+  display: contents;
+}
+
+.car-hero .car-hero-bg img {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: right bottom;
+}
+
+.car-hero .car-hero-bg-mobile + .car-hero-bg-desktop {
+  display: none;
+}
+
+.car-hero .car-hero-glow {
+  display: none;
+}
+
+.car-hero .car-hero-text {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.car-hero .car-hero-title :is(h1, h2, h3) {
+  color: var(--dark-void);
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 120%;
+}
+
+.car-hero .car-hero-desc p {
+  padding-top: 1.5rem;
+  color: var(--dark-void);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 140%;
+}
+
+@media (width >= 768px) {
+  .car-hero {
+    background: var(--color-light-blue);
+  }
+
+  .car-hero .car-hero-bg-mobile {
+    display: none;
+  }
+
+  .car-hero .car-hero-bg-mobile + .car-hero-bg-desktop {
+    display: block;
+  }
+
+  .car-hero .car-hero-bg img {
+    object-fit: contain;
+  }
+
+  .car-hero .car-hero-title :is(h1, h2, h3) {
+    font-size: 5rem;
+    text-align: center;
+  }
+
+  .car-hero .car-hero-desc p {
+    font-size: 1.375rem;
+    line-height: 150%;
+    text-align: center;
+  }
+}
+
+/* v3 variant (industries, live HeroBanner V3): blue-glass backdrop (tiled from bottom right),
+   rotating-gradient glow layer, logo circle, title with 1.5rem block padding, CTA. Additive. */
+.car-hero.v3 {
+  background: url("blue-glass-effect.webp") right bottom var(--color-light-blue);
+}
+
+.car-hero.v3 .car-hero-glow {
+  position: absolute;
+  inset: 0;
+  display: block;
+  background: url("rotating-gradient-bg.webp") no-repeat 50% / cover;
+}
+
+.car-hero .car-hero-circle {
+  text-align: center;
+}
+
+.car-hero .car-hero-circle :is(p, picture) {
+  display: contents;
+}
+
+.car-hero .car-hero-circle img {
+  display: inline-block;
+  width: 196px;
+  height: auto;
+}
+
+.car-hero.v3 .car-hero-title :is(h1, h2, h3) {
+  padding: 1.5rem 0;
+}
+
+.car-hero .car-hero-cta {
+  width: 100%;
+  max-width: 24rem;
+  margin-top: 3rem;
+}
+
+.car-hero .car-hero-cta p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .car-hero.v3 .car-hero-title :is(h1, h2, h3) {
+    padding: 1.5rem 0 0;
+  }
+
+  .car-hero .car-hero-cta {
+    display: flex;
+    justify-content: center;
+    margin: 6rem auto 0;
+  }
+}

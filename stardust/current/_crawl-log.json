@@ -1,0 +1,1412 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 60,
+    "concurrency": 3,
+    "technique": "user-scoped --pages (60 URLs from stardust/.labs/run.json scope.pages); no sitemap/BFS expansion",
+    "userChoice": "--prep --dynamics --hands-off --pages <60 URLs>",
+    "filteredAsJunk": []
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 90000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 60,
+    "pagesWithSameSiteData": 60,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 60,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/static/css/7392e4e867f73ce3.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_eu",
+          "_fv",
+          "_nsi",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "ec_mode",
+          "ecid",
+          "en",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/g/collect",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "c.ba.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "dh",
+          "dr",
+          "dw",
+          "ex",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.ba.contentsquare.net/pageview",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+        "pages": 57,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+        "pages": 57,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+        "pages": 57,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_et",
+          "_eu",
+          "_gaz",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "ecid",
+          "en",
+          "ep.ga_temp_client_id",
+          "ep.ga_temp_ecid",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 20,
+        "examples": [
+          "index",
+          "industries",
+          "ai-engineering"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/lets-talk.json",
+        "pages": 19,
+        "examples": [
+          "what-we-do",
+          "industries",
+          "insights"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/web-experience.json",
+        "pages": 19,
+        "examples": [
+          "industries",
+          "insights",
+          "terms"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/about.json",
+        "pages": 18,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/higher-ed.json",
+        "pages": 18,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-sites.json",
+        "pages": 18,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-target.json",
+        "pages": 18,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/e-commerce.json",
+        "pages": 17,
+        "examples": [
+          "industries",
+          "insights",
+          "terms"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/high-tech.json",
+        "pages": 16,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-assets.json",
+        "pages": 16,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-guides.json",
+        "pages": 16,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-analytics.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/run-and-operate.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/health.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/how-we-do.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/bfsi.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/tech-docs.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-journey-optimizer.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-forms.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/aem-edge-delivery-services.json",
+        "pages": 14,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/cja.json",
+        "pages": 13,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/personalisation-at-scale.json",
+        "pages": 13,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/retail-and-ecommerce.json",
+        "pages": 13,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/adobe-experience-platform.json",
+        "pages": 13,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "favorable-car-4949e1f525.strapiapp.com",
+        "path": "/graphql",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://favorable-car-4949e1f525.strapiapp.com/graphql",
+        "pages": 11,
+        "examples": [
+          "insights",
+          "adobe-expertise-aem-guides",
+          "adobe-expertise-adobe-experience-platform"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/what-we-do/b2b-b2c.json",
+        "pages": 10,
+        "examples": [
+          "industries",
+          "insights",
+          "terms"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/industries/manufacturing-industries.json",
+        "pages": 9,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/adobe-expertise/real-time-cdp.json",
+        "pages": 9,
+        "examples": [
+          "insights",
+          "terms",
+          "privacy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/cookies.json",
+        "pages": 4,
+        "examples": [
+          "insights",
+          "privacy",
+          "cookies"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/privacy.json",
+        "pages": 4,
+        "examples": [
+          "insights",
+          "privacy",
+          "cookies"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/terms.json",
+        "pages": 4,
+        "examples": [
+          "insights",
+          "privacy",
+          "cookies"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 3,
+        "examples": [
+          "campaign-lavacon-2026",
+          "campaign-webinar-pratheep-arun-raj",
+          "campaign-stc-india-summit-2026"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/campaign/stc-india-summit-2026.json",
+        "pages": 2,
+        "examples": [
+          "index",
+          "blog-demystifying-adobe-apos-s-edge-delivery-services"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-sites-2025-AI-powered-seo-ux-personalization.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-sites-2025-AI-powered-seo-ux-personalization.json",
+        "pages": 1,
+        "examples": [
+          "industries"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM.json",
+        "pages": 1,
+        "examples": [
+          "industries"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison.json",
+        "pages": 1,
+        "examples": [
+          "industries"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry.json",
+        "pages": 1,
+        "examples": [
+          "insights"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/AEM-As-a-Cloud-Service-Overview.json",
+        "pages": 1,
+        "examples": [
+          "insights"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/blog/what-zoomin-customers-need-to-know.json",
+        "pages": 1,
+        "examples": [
+          "insights"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "hashout.keka.com",
+        "path": "/careers/api/embedjobs/default/active/{uuid}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://hashout.keka.com/careers/api/embedjobs/default/active/a9bb1e67-3506-4465-8d29-9542a0d1e631",
+        "pages": 1,
+        "examples": [
+          "careers"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "t.contentsquare.net",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 3,
+        "examples": [
+          "campaign-lavacon-2026",
+          "campaign-webinar-pratheep-arun-raj",
+          "campaign-stc-india-summit-2026"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "next",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "__NEXT_DATA__",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      },
+      {
+        "name": "dataLayer",
+        "pages": 60,
+        "examples": [
+          "index",
+          "how-we-do",
+          "what-we-do"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://hashouttech.com/campaign/lavacon-2026/",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "bot-field",
+          "name",
+          "company",
+          "email",
+          "agreeConsent"
+        ],
+        "pages": 2,
+        "examples": [
+          "campaign-lavacon-2026",
+          "campaign-lavacon-2026"
+        ]
+      },
+      {
+        "action": "https://hashouttech.com/ai-engineering/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "url"
+        ],
+        "pages": 1,
+        "examples": [
+          "ai-engineering"
+        ]
+      },
+      {
+        "action": "https://hashouttech.com/lets-talk/",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "bot-field",
+          "name",
+          "email",
+          "company",
+          "message",
+          "agreeTerms",
+          "stayUpdated"
+        ],
+        "pages": 1,
+        "examples": [
+          "lets-talk"
+        ]
+      },
+      {
+        "action": "https://hashouttech.com/campaign/webinar-pratheep-arun-raj/",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "bot-field",
+          "name",
+          "company",
+          "email",
+          "agreeConsent"
+        ],
+        "pages": 1,
+        "examples": [
+          "campaign-webinar-pratheep-arun-raj"
+        ]
+      },
+      {
+        "action": "https://hashouttech.com/campaign/stc-india-summit-2026/",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "bot-field",
+          "name",
+          "company",
+          "email",
+          "agreeConsent"
+        ],
+        "pages": 1,
+        "examples": [
+          "campaign-stc-india-summit-2026"
+        ]
+      }
+    ]
+  },
+  "visionCheck": [
+    {
+      "slug": "about",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-adobe-analytics",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-adobe-experience-platform",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-adobe-journey-optimizer",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-adobe-target",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-aem-assets",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-aem-edge-delivery-services",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS blocks unrevealed (blank mid-page). Pass 2 (AOS end-state preload): content complete. Residual: StackCards section is a scroll-driven sticky stack — full-page shot shows it sparse; all its headings/copy are in the record. Gate captures must scroll-stitch this section."
+    },
+    {
+      "slug": "adobe-expertise-aem-forms",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-aem-guides",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-aem-sites",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-cja",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "adobe-expertise-real-time-cdp",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "aem-expertise-aem-real-time-cdp",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "ai-engineering",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-aem-as-a-cloud-service-overview",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-aep-licensing-guardrails-smart-architecture",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-before-you-migrate-aem-guides",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-beyond-the-chatbot",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-demystifying-adobe-apos-s-edge-delivery-services",
+      "verdict": "suspect",
+      "notes": "live URL (literal &apos; in path) serves the home page (SPA fallback, HTTP 200); record is a faithful capture of what the URL serves — duplicateOf index. The real article lives at /blog/demystifying-adobe's-edge-delivery-services/ (out of scope)."
+    },
+    {
+      "slug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-dita-content-ai-assistants-llm-discovery",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-hashout-named-adobe-gold-partner",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-jamstack-for-authorable-content-centric-sites",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-lessons-from-customer-zero",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-personalization-in-aem-guides",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-the-30-seconds-audit",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-the-ten-blue-links-are-dead",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-what-zoomin-customers-need-to-know",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "campaign-lavacon-2026",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "campaign-stc-india-summit-2026",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "campaign-webinar-pratheep-arun-raj",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "careers",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "cookies",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "how-we-do",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "index",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "industries-bfsi",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS blocks unrevealed (blank mid-page). Pass 2 (AOS end-state preload): content complete. Residual: StackCards section is a scroll-driven sticky stack — full-page shot shows it sparse; all its headings/copy are in the record. Gate captures must scroll-stitch this section."
+    },
+    {
+      "slug": "industries-health",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS blocks unrevealed (blank mid-page). Pass 2 (AOS end-state preload): content complete. Residual: StackCards section is a scroll-driven sticky stack — full-page shot shows it sparse; all its headings/copy are in the record. Gate captures must scroll-stitch this section."
+    },
+    {
+      "slug": "industries-high-tech",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS blocks unrevealed (blank mid-page). Pass 2 (AOS end-state preload): content complete. Residual: StackCards section is a scroll-driven sticky stack — full-page shot shows it sparse; all its headings/copy are in the record. Gate captures must scroll-stitch this section."
+    },
+    {
+      "slug": "industries-higher-ed",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS blocks unrevealed (blank mid-page). Pass 2 (AOS end-state preload): content complete. Residual: StackCards section is a scroll-driven sticky stack — full-page shot shows it sparse; all its headings/copy are in the record. Gate captures must scroll-stitch this section."
+    },
+    {
+      "slug": "industries-manufacturing-industries",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS blocks unrevealed (blank mid-page). Pass 2 (AOS end-state preload): content complete. Residual: StackCards section is a scroll-driven sticky stack — full-page shot shows it sparse; all its headings/copy are in the record. Gate captures must scroll-stitch this section."
+    },
+    {
+      "slug": "industries-retail-and-ecommerce",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS blocks unrevealed (blank mid-page). Pass 2 (AOS end-state preload): content complete. Residual: StackCards section is a scroll-driven sticky stack — full-page shot shows it sparse; all its headings/copy are in the record. Gate captures must scroll-stitch this section."
+    },
+    {
+      "slug": "industries",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "insights",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "lets-talk",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "privacy",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "terms",
+      "verdict": "ok",
+      "notes": "complete in both passes"
+    },
+    {
+      "slug": "what-we-do-b2b-b2c",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "what-we-do-e-commerce",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "what-we-do-personalisation-at-scale",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "what-we-do-run-and-operate",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "what-we-do-tech-docs",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "what-we-do-web-experience",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    },
+    {
+      "slug": "what-we-do",
+      "verdict": "recaptured",
+      "notes": "pass 1: AOS (data-aos) blocks left at opacity 0 by the crawler's 4-jump scroll — blank mid-page, headings/copy dropped by the visibility filter. Pass 2 with AOS forced to end state: complete."
+    }
+  ],
+  "captureNotes": [
+    "Pass 1 (crawl.mjs as shipped): 60/60 captured, but ~46/50 [data-aos] blocks per marketing page stayed at opacity 0 (crawler scrolls in 4 jumps; AOS only reveals blocks that cross the viewport) — 254 of 1253 DOM headings were dropped by the opacity filter and screenshots showed blank sections.",
+    "Pass 2 (authoritative): same crawl.mjs, unmodified, run under node --import stardust/.work/extract/aos-reveal-preload.mjs, which adds an init script forcing [data-aos] to its end state (opacity 1, transform none) — the state a visitor sees once scrolled. The injected <style id=\"__stardust_aos_reveal\"> was stripped from the pages/*.html sidecars afterwards. style-census ran under the same preload.",
+    "Gate/stitch instruments that read the live source should scroll in viewport steps (or reveal AOS) — a plain full-page capture of the live site shows AOS sections blank.",
+    "Consent: a cookie banner was dismissed via button:has-text(\"Accept\"); no headed mode needed; fetchTechnique chrome (real Chrome headless), no bot wall."
+  ],
+  "siblingCandidates": [
+    {
+      "origin": "https://hashout.keka.com",
+      "confidence": "low",
+      "evidence": "careers job links (30 CTAs) — third-party ATS (Keka), not a brand property",
+      "decision": "excluded"
+    }
+  ],
+  "waitSummary": "60 resolved at medium (avg 2500ms), 0 fallback"
+}

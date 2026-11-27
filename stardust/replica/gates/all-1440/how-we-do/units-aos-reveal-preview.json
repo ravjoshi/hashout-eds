@@ -1,0 +1,1906 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T19:04:38.936Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/how-we-do/",
+  "at": "2026-11-26T19:04:16.857Z",
+  "docH": 5871
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.page/how-we-do",
+  "at": "2026-11-26T19:04:38.848Z",
+  "docH": 5871
+ },
+ "results": [
+  {
+   "sel": "[class*=WorkWithUs_engagementCard]=.work-card",
+   "family": "work-card",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:engineering-led fixed projects",
+       "role": "image",
+       "text": "engineering-led fixed projects",
+       "edsText": "engineering-led fixed projects",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:defined scope, clear outcomes, high tran",
+       "role": "text",
+       "text": "defined scope, clear outcomes, high transparency. we deliver",
+       "edsText": "defined scope, clear outcomes, high transparency. we deliver",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200
+       },
+       "eds": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 135,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:flexible retainer pods from hashout",
+       "role": "image",
+       "text": "flexible retainer pods from hashout",
+       "edsText": "flexible retainer pods from hashout",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:custom-curated teams aligned to your roa",
+       "role": "text",
+       "text": "custom-curated teams aligned to your roadmap — with the free",
+       "edsText": "custom-curated teams aligned to your roadmap — with the free",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200
+       },
+       "eds": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 432,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 432,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:run & operate model from hashout",
+       "role": "image",
+       "text": "run & operate model from hashout",
+       "edsText": "run & operate model from hashout",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:from uptime slas to full-site maintenanc",
+       "role": "text",
+       "text": "from uptime slas to full-site maintenance, we take ownership",
+       "edsText": "from uptime slas to full-site maintenance, we take ownership",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200
+       },
+       "eds": {
+        "x": 29,
+        "y": 226,
+        "w": 221,
+        "h": 200,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 729,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 729,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.flex.WorkWithUs_cardWrapper__PoHPq > div.mx-auto.p-7"
+     },
+     "eds": {
+      "path": "div.work-grid > div.work-cell.aos-init > div.work-card"
+     },
+     "rows": [
+      {
+       "key": "image:staff augmentation (aem specialists)",
+       "role": "image",
+       "text": "staff augmentation (aem specialists)",
+       "edsText": "staff augmentation (aem specialists)",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 36,
+        "h": 37,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:deploy deeply experienced aem resources,",
+       "role": "text",
+       "text": "deploy deeply experienced aem resources, backed by proactive",
+       "edsText": "deploy deeply experienced aem resources, backed by proactive",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 266,
+        "w": 221,
+        "h": 160
+       },
+       "eds": {
+        "x": 29,
+        "y": 266,
+        "w": 221,
+        "h": 160,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/32/400",
+        "eds": "16/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1026,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "eds": {
+       "x": 1026,
+       "y": 4436,
+       "w": 279,
+       "h": 455
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=MethodologySection_methodologySection__]=.methodology-row",
+   "family": "methodology-row",
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.block-wrapper.mx-auto > div.MethodologySection_methodologyContainer__ZRMCl.mx-auto > div.MethodologySection_methodologySection__9KcHI.flex"
+     },
+     "eds": {
+      "path": "div.methodology.block > div.methodology-inner.aos-init > div.methodology-row.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:launch adobe ecosystems with clarity and",
+       "role": "heading",
+       "text": "launch adobe ecosystems with clarity and speed",
+       "edsText": "launch adobe ecosystems with clarity and speed",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 376
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 376,
+        "sel": "h2#launch-adobe-ecosystems-with-clarity-and-speed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "54/65/500",
+        "eds": "54/65/500"
+       }
+      },
+      {
+       "key": "box:div.MethodologySection_methodologySectionContent__PL2X_.flex#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 376
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 376,
+        "sel": "div.methodology-card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:launch adobe ecosystems with clarity and",
+       "role": "image",
+       "text": "launch adobe ecosystems with clarity and speed",
+       "edsText": "launch adobe ecosystems with clarity and speed",
+       "byPosition": false,
+       "origin": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196
+       },
+       "eds": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:day-one alignment",
+       "role": "heading",
+       "text": "day-one alignment",
+       "edsText": "day-one alignment",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32
+       },
+       "eds": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32,
+        "sel": "h3#day-one-alignment",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "heading:strategic onboarding",
+       "role": "heading",
+       "text": "strategic onboarding",
+       "edsText": "strategic onboarding",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#strategic-onboarding",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:we align on your business goals first, a",
+       "role": "text",
+       "text": "we align on your business goals first, accelerating clarity ",
+       "edsText": "we align on your business goals first, accelerating clarity ",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 96
+       },
+       "eds": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:agile, embedded delivery teams",
+       "role": "heading",
+       "text": "agile, embedded delivery teams",
+       "edsText": "agile, embedded delivery teams",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 246,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 246,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#agile-embedded-delivery-teams",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:fast onboarding, collaborative engineeri",
+       "role": "text",
+       "text": "fast onboarding, collaborative engineering, and integrated b",
+       "edsText": "fast onboarding, collaborative engineering, and integrated b",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 277,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 761,
+        "y": 277,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1012,
+       "w": 1170,
+       "h": 376
+      },
+      "eds": {
+       "x": 135,
+       "y": 1012,
+       "w": 1170,
+       "h": 376
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.block-wrapper.mx-auto > div.MethodologySection_methodologyContainer__ZRMCl.mx-auto > div.MethodologySection_methodologySection__9KcHI.flex"
+     },
+     "eds": {
+      "path": "div.methodology.block > div.methodology-inner.aos-init > div.methodology-row.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:make every investment measurable",
+       "role": "heading",
+       "text": "make every investment measurable",
+       "edsText": "make every investment measurable",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 328
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 328,
+        "sel": "h2#make-every-investment-measurable",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "54/65/500",
+        "eds": "54/65/500"
+       }
+      },
+      {
+       "key": "box:div.MethodologySection_methodologySectionContent__PL2X_.flex#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 328
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 328,
+        "sel": "div.methodology-card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:make every investment measurable",
+       "role": "image",
+       "text": "make every investment measurable",
+       "edsText": "make every investment measurable",
+       "byPosition": false,
+       "origin": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196
+       },
+       "eds": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:proof of value",
+       "role": "heading",
+       "text": "proof of value",
+       "edsText": "proof of value",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32
+       },
+       "eds": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32,
+        "sel": "h3#proof-of-value",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "heading:outcome intelligence",
+       "role": "heading",
+       "text": "outcome intelligence",
+       "edsText": "outcome intelligence",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#outcome-intelligence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:built-in roi tracking makes your outcome",
+       "role": "text",
+       "text": "built-in roi tracking makes your outcomes visible, with kpis",
+       "edsText": "built-in roi tracking makes your outcomes visible, with kpis",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:transparent dashboards",
+       "role": "heading",
+       "text": "transparent dashboards",
+       "edsText": "transparent dashboards",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 222,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 222,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#transparent-dashboards",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:clients can self-serve real-time progres",
+       "role": "text",
+       "text": "clients can self-serve real-time progress, adoption, and bus",
+       "edsText": "clients can self-serve real-time progress, adoption, and bus",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 253,
+        "w": 328,
+        "h": 48
+       },
+       "eds": {
+        "x": 761,
+        "y": 253,
+        "w": 328,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1460,
+       "w": 1170,
+       "h": 328
+      },
+      "eds": {
+       "x": 135,
+       "y": 1460,
+       "w": 1170,
+       "h": 328
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.block-wrapper.mx-auto > div.MethodologySection_methodologyContainer__ZRMCl.mx-auto > div.MethodologySection_methodologySection__9KcHI.flex"
+     },
+     "eds": {
+      "path": "div.methodology.block > div.methodology-inner.aos-init > div.methodology-row.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:accelerate and innovate, with discipline",
+       "role": "heading",
+       "text": "accelerate and innovate, with discipline",
+       "edsText": "accelerate and innovate, with discipline",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 352
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 352,
+        "sel": "h2#accelerate-and-innovate-with-discipline",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "54/65/500",
+        "eds": "54/65/500"
+       }
+      },
+      {
+       "key": "box:div.MethodologySection_methodologySectionContent__PL2X_.flex#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 352
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 352,
+        "sel": "div.methodology-card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:accelerate and innovate, with discipline",
+       "role": "image",
+       "text": "accelerate and innovate, with discipline",
+       "edsText": "accelerate and innovate, with discipline",
+       "byPosition": false,
+       "origin": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196
+       },
+       "eds": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:controlled velocity",
+       "role": "heading",
+       "text": "controlled velocity",
+       "edsText": "controlled velocity",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32
+       },
+       "eds": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32,
+        "sel": "h3#controlled-velocity",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "heading:accelerators",
+       "role": "heading",
+       "text": "accelerators",
+       "edsText": "accelerators",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#accelerators",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:labs-powered tools compress development ",
+       "role": "text",
+       "text": "labs-powered tools compress development cycles, ensuring ent",
+       "edsText": "labs-powered tools compress development cycles, ensuring ent",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:continuous improvement",
+       "role": "heading",
+       "text": "continuous improvement",
+       "edsText": "continuous improvement",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 222,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 222,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#continuous-improvement",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:iterative, feedback-driven sprints ensur",
+       "role": "text",
+       "text": "iterative, feedback-driven sprints ensure that new rollouts ",
+       "edsText": "iterative, feedback-driven sprints ensure that new rollouts ",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 253,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 761,
+        "y": 253,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1860,
+       "w": 1170,
+       "h": 352
+      },
+      "eds": {
+       "x": 135,
+       "y": 1860,
+       "w": 1170,
+       "h": 352
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.block-wrapper.mx-auto > div.MethodologySection_methodologyContainer__ZRMCl.mx-auto > div.MethodologySection_methodologySection__9KcHI.flex"
+     },
+     "eds": {
+      "path": "div.methodology.block > div.methodology-inner.aos-init > div.methodology-row.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:reduce complexity, scale without risk",
+       "role": "heading",
+       "text": "reduce complexity, scale without risk",
+       "edsText": "reduce complexity, scale without risk",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 376
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 376,
+        "sel": "h2#reduce-complexity-scale-without-risk",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "54/65/500",
+        "eds": "54/65/500"
+       }
+      },
+      {
+       "key": "box:div.MethodologySection_methodologySectionContent__PL2X_.flex#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 376
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 376,
+        "sel": "div.methodology-card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:reduce complexity, scale without risk",
+       "role": "image",
+       "text": "reduce complexity, scale without risk",
+       "edsText": "reduce complexity, scale without risk",
+       "byPosition": false,
+       "origin": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196
+       },
+       "eds": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:built to extend",
+       "role": "heading",
+       "text": "built to extend",
+       "edsText": "built to extend",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32
+       },
+       "eds": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32,
+        "sel": "h3#built-to-extend",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "heading:strategic onboarding",
+       "role": "heading",
+       "text": "strategic onboarding",
+       "edsText": "strategic onboarding",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#strategic-onboarding-1",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:we align on your business goals first, a",
+       "role": "text",
+       "text": "we align on your business goals first, accelerating clarity ",
+       "edsText": "we align on your business goals first, accelerating clarity ",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 96
+       },
+       "eds": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:agile, embedded delivery teams",
+       "role": "heading",
+       "text": "agile, embedded delivery teams",
+       "edsText": "agile, embedded delivery teams",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 246,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 246,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#agile-embedded-delivery-teams-1",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:fast onboarding, collaborative engineeri",
+       "role": "text",
+       "text": "fast onboarding, collaborative engineering, and integrated b",
+       "edsText": "fast onboarding, collaborative engineering, and integrated b",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 277,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 761,
+        "y": 277,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 2284,
+       "w": 1170,
+       "h": 376
+      },
+      "eds": {
+       "x": 135,
+       "y": 2284,
+       "w": 1170,
+       "h": 376
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.block-wrapper.mx-auto > div.MethodologySection_methodologyContainer__ZRMCl.mx-auto > div.MethodologySection_methodologySection__9KcHI.flex"
+     },
+     "eds": {
+      "path": "div.methodology.block > div.methodology-inner.aos-init > div.methodology-row.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:crafting connected experiences, end-to-e",
+       "role": "heading",
+       "text": "crafting connected experiences, end-to-end",
+       "edsText": "crafting connected experiences, end-to-end",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 376
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 376,
+        "sel": "h2#crafting-connected-experiences-end-to-end",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "54/65/500",
+        "eds": "54/65/500"
+       }
+      },
+      {
+       "key": "box:div.MethodologySection_methodologySectionContent__PL2X_.flex#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 376
+       },
+       "eds": {
+        "x": 520,
+        "y": 0,
+        "w": 650,
+        "h": 376,
+        "sel": "div.methodology-card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:crafting connected experiences, end-to-e",
+       "role": "image",
+       "text": "crafting connected experiences, end-to-end",
+       "edsText": "crafting connected experiences, end-to-end",
+       "byPosition": false,
+       "origin": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196
+       },
+       "eds": {
+        "x": 545,
+        "y": 25,
+        "w": 196,
+        "h": 196,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:seamless by design",
+       "role": "heading",
+       "text": "seamless by design",
+       "edsText": "seamless by design",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32
+       },
+       "eds": {
+        "x": 761,
+        "y": 31,
+        "w": 328,
+        "h": 32,
+        "sel": "h3#seamless-by-design",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/32/700",
+        "eds": "24/32/700"
+       }
+      },
+      {
+       "key": "heading:flow architects",
+       "role": "heading",
+       "text": "flow architects",
+       "edsText": "flow architects",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 91,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#flow-architects",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:expert teams design seamless, goal-orien",
+       "role": "text",
+       "text": "expert teams design seamless, goal-oriented digital journeys",
+       "edsText": "expert teams design seamless, goal-oriented digital journeys",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 72
+       },
+       "eds": {
+        "x": 761,
+        "y": 122,
+        "w": 328,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:insight-driven optimization",
+       "role": "heading",
+       "text": "insight-driven optimization",
+       "edsText": "insight-driven optimization",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 222,
+        "w": 328,
+        "h": 28
+       },
+       "eds": {
+        "x": 761,
+        "y": 222,
+        "w": 328,
+        "h": 28,
+        "sel": "h4#insight-driven-optimization",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:real-time analytics and iterative user f",
+       "role": "text",
+       "text": "real-time analytics and iterative user feedback power ongoin",
+       "edsText": "real-time analytics and iterative user feedback power ongoin",
+       "byPosition": false,
+       "origin": {
+        "x": 761,
+        "y": 253,
+        "w": 328,
+        "h": 96
+       },
+       "eds": {
+        "x": 761,
+        "y": 253,
+        "w": 328,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 2732,
+       "w": 1170,
+       "h": 376
+      },
+      "eds": {
+       "x": 135,
+       "y": 2732,
+       "w": 1170,
+       "h": 376
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 48,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

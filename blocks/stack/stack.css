@@ -1,0 +1,245 @@
+/* stack — StackCards (stardust/prototypes/industries-bfsi.css § stack cards); the JS pins the
+   section (>= 768) or the right panel (< 768) for 3 x innerHeight, as GSAP does on live */
+.stack {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.stack .stack-root {
+  position: relative;
+}
+
+.stack .stack-section {
+  --header-offset: 65px;
+
+  width: 100%;
+  scroll-margin-top: 65px;
+}
+
+.stack .stack-title :is(h1, h2, h3) {
+  position: static;
+  margin: 0 0 3rem;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.stack .stack-layout {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-height: calc(100vh - var(--header-offset));
+  margin: 0 auto;
+}
+
+.stack .stack-blob {
+  position: absolute;
+  top: 8.75rem;
+  right: 12.5625rem;
+  z-index: -1;
+  width: 25.3125rem;
+  height: 20rem;
+  border-radius: 405px;
+  background: var(--poly-gradient);
+  filter: blur(150px);
+  pointer-events: none;
+  transform: rotate(0deg);
+  animation: stack-blob 18s linear infinite;
+}
+
+@keyframes stack-blob {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(1turn);
+  }
+}
+
+.stack .stack-left {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  max-height: 600px;
+}
+
+.stack .stack-image {
+  position: relative;
+  width: 100%;
+  max-width: 29.75rem;
+  max-height: 600px;
+  overflow: hidden;
+  border: 8px solid #fff;
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, #fff, #f3f6f8);
+}
+
+.stack .stack-image p {
+  margin: 0;
+}
+
+.stack .stack-image picture {
+  display: contents;
+}
+
+.stack .stack-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 600px;
+  object-fit: cover;
+}
+
+.stack .stack-image-glow {
+  position: absolute;
+  top: 30rem;
+  left: -15rem;
+  display: none;
+  width: 1179.861px;
+  height: 230.135px;
+  opacity: 0.75;
+  background: linear-gradient(93deg, var(--color-fiery) 23.53%, var(--color-lavender) 49.98%,
+    var(--color-electric-eel) 74.57%, var(--color-chip-background) 101.04%);
+  filter: blur(100px);
+  transform: rotate(150deg);
+}
+
+.stack .stack-pin-m {
+  position: relative;
+}
+
+.stack .stack-right {
+  position: relative;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 65px);
+}
+
+.stack .stack-cards {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 41.875rem;
+  height: 420px;
+}
+
+.stack .stack-card {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 41.875rem;
+  height: 26.25rem;
+  min-height: 26.25rem;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: #fff;
+  box-shadow: 0 2px 10px 0 rgb(0 0 0 / 5%);
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.stack .stack-card p {
+  margin: 0;
+}
+
+.stack .stack-card-icon picture {
+  display: contents;
+}
+
+.stack .stack-card-icon img {
+  display: block;
+  width: auto;
+  height: 2.25rem;
+}
+
+.stack .stack-card-title :is(h2, h3, h4) {
+  display: inline-block;
+  margin: 0;
+  padding: 1.5rem 0;
+  background: linear-gradient(90deg, var(--color-fiery) 0, var(--color-lavender) 60%,
+    var(--color-electric-eel) 95%, var(--color-chip-background) 100%);
+  background-size: 100% 100%;
+  background-clip: text;
+  color: transparent;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.2;
+  box-decoration-break: clone;
+}
+
+.stack .stack-card-text p {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000;
+}
+
+/* pin spacers: 3 x viewport (live pinDuration 3) */
+.stack .stack-spacer {
+  display: none;
+  height: 300vh;
+}
+
+.stack .stack-spacer-m {
+  height: 300vh;
+}
+
+@media (width >= 768px) {
+  .stack .stack-title :is(h1, h2, h3) {
+    font-size: 3.375rem;
+  }
+
+  .stack .stack-layout {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .stack .stack-spacer {
+    display: block;
+  }
+
+  .stack .stack-spacer-m {
+    display: none;
+  }
+
+  .stack .stack-pin-m {
+    display: flex;
+    flex: 1;
+    align-self: stretch;
+  }
+
+  .stack .stack-image-glow {
+    display: block;
+  }
+
+  .stack .stack-card {
+    padding: 4rem;
+  }
+
+  .stack .stack-card-title :is(h2, h3, h4) {
+    padding: 1.5rem 0 2.25rem;
+    font-size: 2rem;
+  }
+
+  .stack .stack-card-text p {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--color-secondary);
+  }
+
+  .stack .stack-card-icon img {
+    height: 3rem;
+  }
+}

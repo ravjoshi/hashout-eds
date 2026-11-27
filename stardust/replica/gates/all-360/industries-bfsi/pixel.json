@@ -1,0 +1,490 @@
+{
+  "a": "stardust/replica/gates/all-360/industries-bfsi/origin.png",
+  "b": "stardust/replica/gates/all-360/industries-bfsi/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 14272,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 11368,
+  "pct": 0.22,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/industries-bfsi/diff.png",
+  "masks": [
+    {
+      "yA": 1612,
+      "h": 136,
+      "yB": 1612
+    }
+  ],
+  "maskedRows": 136,
+  "textPct": 0.26,
+  "textBoxes": 255,
+  "textPixels": 390649,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 0
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 0
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 0
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 0
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 0.6
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 0
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 0
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 0.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 0.2
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 0.1
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 0
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 0
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 0
+    },
+    {
+      "y0": 14000,
+      "y1": 14272,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.22,
+    "differingPixels": 11368,
+    "compared": {
+      "width": 360,
+      "height": 14272,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 14000,
+        "y1": 14272,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.22,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.29%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--39f437f2--aemcoder.aem.live/industries/bfsi",
+    "key": {
+      "v": 3,
+      "build": "https://main--39f437f2--aemcoder.aem.live/industries/bfsi",
+      "source": "https://hashouttech.com/industries/bfsi/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "28cecace28e86ddb",
+      "options": "bf5047b0a5c65691",
+      "reference": "b280bbfeaf3e69de",
+      "archetype": "210c5d38518c52b1",
+      "captures": "21c95a1a2d839a53",
+      "instruments": "eb81d8f0db728617",
+      "page content": "e5c9c548c464dcc4",
+      "shared code": "8ee78a359a0dab52",
+      "block blog-rail": "9c60939f6c25c9e8",
+      "block cta-card": "a716dbb0a6768fa9",
+      "block expert": "f344ae1a4adaf677",
+      "block impact": "cf99b0f666e43fdd",
+      "block ind-about": "681d9f88f5790c9c",
+      "block ind-hero": "67daa725c94f314e",
+      "block services": "7c886f2d06ba8e08",
+      "block stack": "6a7e0085016e1e55",
+      "block systems": "47b4f1f6baf0d70d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 18,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 14,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 4,
+          "findings": 33,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 262,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "p",
+            "path": "div.blog-card-inner > div.blog-card-body > div.blog-card-excerpt > p",
+            "text": "in our fast-paced digital world, where attention spans are s",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 221,
+          "controls": 37,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 10,
+          "within": 33,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-26T20:03:09.270Z"
+  }
+}

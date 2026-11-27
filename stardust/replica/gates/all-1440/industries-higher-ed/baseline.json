@@ -1,0 +1,110 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T16:30:34.768Z",
+  "url": "https://hashouttech.com/industries/higher-ed/",
+  "width": 1440,
+  "vh": 900,
+  "height": 11198,
+  "settle": true,
+  "chunks": 13,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 11198,
+    "pct": 0.05,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    11198,
+    11198
+  ],
+  "noiseFloor": 1.82,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 52,
+      "h": 736,
+      "pct": 43.5
+    },
+    {
+      "y": 1192,
+      "h": 96,
+      "pct": 11.5
+    },
+    {
+      "y": 1312,
+      "h": 76,
+      "pct": 4.9
+    },
+    {
+      "y": 1432,
+      "h": 76,
+      "pct": 11.2
+    },
+    {
+      "y": 1552,
+      "h": 76,
+      "pct": 3.6
+    },
+    {
+      "y": 1652,
+      "h": 76,
+      "pct": 10.1
+    },
+    {
+      "y": 2392,
+      "h": 236,
+      "pct": 29
+    }
+  ],
+  "variableShare": 12.25,
+  "maskArg": "52:736,1192:96,1312:76,1432:76,1552:76,1652:76,2392:236",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T16:31:50.332Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

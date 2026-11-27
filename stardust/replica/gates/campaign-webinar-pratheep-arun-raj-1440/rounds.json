@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-26T17-42-55-161Z",
+          "at": "2026-11-26T17:44:52.296Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-26T17-48-12-474Z",
+          "at": "2026-11-26T17:50:09.516Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T17-50-31-154Z",
+          "at": "2026-11-26T17:51:59.482Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T17-56-10-301Z",
+          "at": "2026-11-26T17:57:34.950Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T18-09-35-330Z",
+          "at": "2026-11-26T18:41:13.372Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-26T19-05-18-359Z",
+          "at": "2026-11-26T19:16:17.685Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.02 % dh 0 clip 0 content 0 from round 2; only the units criterion fails: gate-all measures the AOS-hidden live leader cards unscrolled (no visible unit on the origin side); unit-geometry under the AOS-reveal preload passes (probes/units-refresh-*.log); waived in gates/all-1440/overrides.json",
+          "at": "2026-11-26T18:03:01.106Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

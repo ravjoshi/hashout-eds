@@ -1,0 +1,100 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T21:51:28.063Z",
+  "url": "https://hashouttech.com/industries/health/",
+  "width": 2560,
+  "vh": 900,
+  "height": 11151,
+  "settle": true,
+  "chunks": 13,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 11151,
+    "pct": 0.07,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    11151,
+    11151
+  ],
+  "noiseFloor": 0.08,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1172,
+      "h": 56,
+      "pct": 6.5
+    },
+    {
+      "y": 1272,
+      "h": 76,
+      "pct": 0.9
+    },
+    {
+      "y": 1392,
+      "h": 76,
+      "pct": 6.3
+    },
+    {
+      "y": 1512,
+      "h": 56,
+      "pct": 2.5
+    },
+    {
+      "y": 1612,
+      "h": 96,
+      "pct": 4.9
+    }
+  ],
+  "variableShare": 3.23,
+  "maskArg": "1172:56,1272:76,1392:76,1512:56,1612:96",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T21:52:20.216Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

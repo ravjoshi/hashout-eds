@@ -1,0 +1,178 @@
+/* showcase — feature showcase (stardust/prototypes/index.css § feature showcase) */
+.showcase {
+  position: relative;
+  width: 100%;
+  padding: 4rem 0;
+  background: var(--color-light-blue);
+}
+
+.showcase .showcase-inner {
+  max-width: 75.625rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.showcase .showcase-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 56rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.showcase .showcase-title {
+  color: var(--color-secondary);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 120%;
+}
+
+.showcase .showcase-title :is(h1, h2, h3) {
+  color: inherit;
+  font: inherit;
+}
+
+.showcase .showcase-desc {
+  color: var(--color-secondary);
+  font-size: 1rem;
+  line-height: 120%;
+}
+
+.showcase .showcase-graphic {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 12.5rem;
+  margin: 0 auto;
+  aspect-ratio: 564 / 807;
+}
+
+.showcase .showcase-graphic img,
+.showcase .showcase-center img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.showcase .showcase-carousel {
+  display: flex;
+  align-items: stretch;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1.25rem;
+  scrollbar-width: none;
+}
+
+.showcase .showcase-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.showcase .showcase-slide {
+  flex-shrink: 0;
+  width: 82%;
+  scroll-snap-align: center;
+}
+
+.showcase .showcase-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  height: 100%;
+  padding: 1.5rem;
+  border: 1px solid var(--color-card-border);
+  border-radius: 1.5rem;
+  background: #fff;
+}
+
+.showcase .showcase-card :is(h3, h4) {
+  color: var(--color-secondary);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 120%;
+}
+
+.showcase .showcase-card p {
+  color: var(--color-secondary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+
+.showcase .showcase-grid {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .showcase .showcase-title {
+    font-size: 3.375rem;
+  }
+
+  .showcase .showcase-carousel {
+    padding: 0 1.25rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .showcase {
+    padding: 5rem 0;
+  }
+
+  .showcase .showcase-head {
+    margin-bottom: 4rem;
+  }
+
+  .showcase .showcase-desc {
+    font-size: 1.5rem;
+    line-height: 150%;
+  }
+
+  .showcase .showcase-graphic,
+  .showcase .showcase-carousel {
+    display: none;
+  }
+
+  .showcase .showcase-grid {
+    display: grid;
+    grid-template-columns: 3fr 4fr 3fr;
+    align-items: start;
+    gap: 2rem;
+    margin: 6rem auto 0;
+  }
+
+  .showcase .showcase-col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .showcase .showcase-col-offset {
+    margin-top: 10rem;
+  }
+
+  .showcase .showcase-card {
+    padding: 2rem;
+  }
+
+  .showcase .showcase-col .showcase-card + .showcase-card {
+    margin-top: 5rem;
+  }
+
+  .showcase .showcase-center {
+    position: relative;
+    max-width: 31.25rem;
+    height: 46.8944rem;
+  }
+
+  .showcase .showcase-card :is(h3, h4) {
+    font-size: 2rem;
+  }
+
+  .showcase .showcase-card p {
+    font-size: 1rem;
+  }
+}

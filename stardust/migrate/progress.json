@@ -1,0 +1,145 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "article",
+        "program",
+        "solution",
+        "industry",
+        "campaign",
+        "static",
+        "form",
+        "listing",
+        "unique"
+      ],
+      "pages": 60,
+      "startedAt": "2026-11-26T14:10:10.262Z",
+      "endedAt": "2026-11-26T14:10:43.174Z",
+      "verdict": "plan: 11 archetypes Path A rendered (rendered 11, unchanged 0, refused 0, passthrough 0); 49 siblings A-prime, rendered per template after its archetype unit"
+    },
+    "landing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-26T15:17:12.991Z",
+      "endedAt": "2026-11-26T15:25:09.716Z",
+      "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0"
+    },
+    "article-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 7,
+      "startedAt": "2026-11-26T14:56:31.072Z",
+      "endedAt": "2026-11-26T14:59:17.164Z",
+      "verdict": "render article (19 siblings, one call): rendered 19, unchanged 0, refused 0, passthrough 0"
+    },
+    "article-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 7,
+      "startedAt": "2026-11-26T14:56:31.072Z",
+      "endedAt": "2026-11-26T14:59:17.164Z",
+      "verdict": "render article (19 siblings, one call): rendered 19, unchanged 0, refused 0, passthrough 0"
+    },
+    "article-3": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 5,
+      "startedAt": "2026-11-26T14:56:31.072Z",
+      "endedAt": "2026-11-26T14:59:17.164Z",
+      "verdict": "render article (19 siblings, one call): rendered 19, unchanged 0, refused 0, passthrough 0"
+    },
+    "program-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 6,
+      "startedAt": "2026-11-26T15:44:00.000Z",
+      "endedAt": "2026-11-26T15:53:19.821Z",
+      "verdict": "render program (12 siblings, one call): rendered 12, unchanged 0, refused 0, passthrough 0; content-count 12/12; 13 foreign-section deviations"
+    },
+    "program-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 6,
+      "startedAt": "2026-11-26T15:44:00.000Z",
+      "endedAt": "2026-11-26T15:53:19.821Z",
+      "verdict": "render program (12 siblings, one call): rendered 12, unchanged 0, refused 0, passthrough 0; content-count 12/12; 13 foreign-section deviations"
+    },
+    "solution": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "solution"
+      ],
+      "pages": 6,
+      "startedAt": "2026-11-26T16:03:13.506Z",
+      "endedAt": "2026-11-26T16:08:31.939Z",
+      "verdict": "render solution: rendered 6, unchanged 0, refused 0; content-count 6/6; 1 deviation (what-we-do closing cta-card pair)"
+    },
+    "industry": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "industry"
+      ],
+      "pages": 5,
+      "startedAt": "2026-11-26T16:05:13.009Z",
+      "endedAt": "2026-11-26T16:09:01.208Z",
+      "verdict": "render industry: rendered 5, unchanged 0, refused 0; content-count 5/5; 0 deviations"
+    },
+    "campaign": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "campaign"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-26T17:29:50.000Z",
+      "endedAt": "2026-11-26T17:34:39.000Z",
+      "verdict": "render campaign: rendered 2, unchanged 0, refused 0; content-count 2/2; 1 deviation (stc closing BannerWithFeatureCards carried as campaign-foreign)"
+    },
+    "static": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-26T17:06:24.000Z",
+      "endedAt": "2026-11-26T17:08:56.000Z",
+      "verdict": "render static: rendered 2, unchanged 0, refused 0; content-count 2/2; 0 deviations"
+    },
+    "unique": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "unique"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-26T17:37:42.000Z",
+      "endedAt": "2026-11-26T17:41:57.000Z",
+      "verdict": "render unique: rendered 2, unchanged 0, refused 0; content-count 2/2; 2 deviations (how-we-do methodology, industries strategy carried as foreign sections)"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 360px, tol 4px — https://hashouttech.com/lets-talk/ vs http://localhost:8791/lets-talk-proposed.html
+unit 1 of team-card (required) a[class*=OurLeadership_card]=.team-card: origin 20,1171 350×538 vs served 20,1171 350×538 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.OurLeadership_imageWrapper__" | 13,13 324×320 | 13,13 324×320 | 0 | 0 | 0 | 0 | ✓ |
+| image "shankar krishnan" | 13,13 324×320 | 13,13 324×320 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.OurLeadership_linkedin" | 293,397 36×36 | 293,397 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| image "linkedin" | 293,397 36×36 | 293,397 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "co-founder and ceo" | 21,403 272×24 | 21,403 272×24 | 0 | 0 | 0 | 0 | ✓ |
+| button "schedule a call" | 13,473 324×52 | 13,473 324×52 | 0 | 0 | 0 | 0 | ✓ |
+| image "phone" | 293,489 20×21 | 293,489 20×21 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of contact-card (required) [class*=ContactSection_contactCard__]=.contact-card: origin 20,2132 320×208 vs served 20,2132 320×208 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "us sales" | 24,24 78×60 | 24,24 78×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "16192 coastal hwy, lewes, de 19958, " | 140,24 156×60 | 140,24 156×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "+1 (703) 622-1689" | 24,132 272×20 | 24,132 272×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "millie.mathew@hashouttech.com" | 24,164 272×20 | 24,164 272×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of contact-card (required) [class*=ContactSection_contactCard__]=.contact-card: origin 20,2364 320×268 vs served 20,2364 320×268 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "india sales" | 24,24 95×120 | 24,24 95×120 | 0 | 0 | 0 | 0 | ✓ |
+| text "indiqube aura, below ibis hotel, 26/" | 143,24 153×120 | 143,24 153×120 | 0 | 0 | 0 | 0 | ✓ |
+| text "+91 98867 00898" | 24,192 272×20 | 24,192 272×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "chella.kumar@hashouttech.com" | 24,224 272×20 | 24,224 272×20 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of contact-card (required) [class*=ContactSection_contactCard__]=.contact-card: origin 20,2656 320×228 vs served 20,2656 320×228 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "australia sales" | 24,24 112×80 | 24,24 112×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "suite 475 585 little collins street " | 160,24 136×80 | 160,24 136×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "+61 478 136 437" | 24,152 272×20 | 24,152 272×20 | 0 | 0 | 0 | 0 | ✓ |
+| link "chella.kumar@hashouttech.com" | 24,184 272×20 | 24,184 272×20 | 0 | 0 | 0 | 0 | ✓ |
+Units: 4 compared; elements within 19, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/lets-talk-360/units-iter1.json

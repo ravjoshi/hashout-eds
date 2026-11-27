@@ -1,0 +1,705 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-26T10:56:40.890Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "blog-personalization-in-aem-guides",
+  "url": "https://hashouttech.com/blog/personalization-in-aem-guides/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-26T10:56:40.890Z",
+  "finalUrl": "https://hashouttech.com/blog/personalization-in-aem-guides/",
+  "title": "Personalization in AEM Guides: Two Approaches | Hashout",
+  "description": "Understand publish-time variants and runtime personalization in AEM Guides, including delivery architecture, governance, and when to use each.",
+  "og": {
+    "title": "Personalization in AEM Guides: Two Approaches | Hashout",
+    "description": "Understand publish-time variants and runtime personalization in AEM Guides, including delivery architecture, governance, and when to use each.",
+    "image": "https://www.hashouttech.com/og-image.webp",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Personalization in AEM Guides: Publish-Time Variants, Runtime Experiences, and Which One You Actually Need"
+    },
+    {
+      "tag": "h2",
+      "text": "Publish-Time Variants: What AEM Guides Actually Does"
+    },
+    {
+      "tag": "h2",
+      "text": "Where It Works Beautifully"
+    },
+    {
+      "tag": "h2",
+      "text": "The Part Nobody Mentions: Variants Multiply"
+    },
+    {
+      "tag": "h2",
+      "text": "Runtime Experiences: A Different Layer Entirely"
+    },
+    {
+      "tag": "h2",
+      "text": "There's Also a Middle Path"
+    },
+    {
+      "tag": "h2",
+      "text": "Which One You Actually Need"
+    },
+    {
+      "tag": "h2",
+      "text": "The Question Worth Asking First"
+    },
+    {
+      "tag": "h1",
+      "text": "Your digital partner for Exceptional Experiences today, tomorrow, always"
+    },
+    {
+      "tag": "h2",
+      "text": "Company"
+    },
+    {
+      "tag": "h2",
+      "text": "What We Do"
+    },
+    {
+      "tag": "h2",
+      "text": "Industries"
+    },
+    {
+      "tag": "h2",
+      "text": "Adobe Expertise"
+    }
+  ],
+  "body": [
+    "Two things get called personalization. Only one of them lives inside your content system.",
+    "\"Can our documentation show each customer only what applies to them?\" Is a common question usually right after someone has seen a demo where a technician and an end user get different versions of the same manual. The answer is yes. But hidden inside that yes are two completely different capabilities, with different costs, different owners, and different failure modes.",
+    "Confusing them is the most expensive misunderstanding I see in this space. So let's separate them.",
+    "Here's the mechanism, in plain terms.",
+    "While writing, authors mark pieces of content with labels: this paragraph is for administrators, this warning is for the European market, this whole section applies only to the cloud version. The labels sit alongside the text and don't affect how the content reads.",
+    "When it's time to publish, you choose a filter that says which labels to keep and which to drop. AEM Guides then generates an output that contains only the content matching that filter.",
+    "You can set up these filters as reusable presets and attach them to your publishing configurations, so \"Administrator Guide, EU, Cloud\" becomes a saved combination rather than something someone reconstructs by hand each quarter.",
+    "The result is a fixed, finished deliverable. A PDF. A help site. A set of pages. It was reviewed in that form, it can be versioned and archived in that form, and if a regulator asks what the German field technician was told in March, you can produce exactly that.",
+    "This is real personalization. It's just decided before the reader shows up.",
+    "Publish-time variants are the right tool more often than people expect.",
+    "They're the only workable option when your output isn't a web page. PDFs, printed manuals, and content shipped inside a product or onto a device have no runtime to speak of. Whatever you filtered is what the reader gets.",
+    "They're also the safer option in regulated environments.",
+    "Content excluded during publish-time processing is not present in that generated output. With runtime personalization, the outcome depends on the delivery architecture: some implementations filter content before it reaches the browser, while others deliver a larger payload and hide portions of it. If the content is sensitive, unreleased, or not approved for a market, server-side filtering and appropriate access controls are essential.",
+    "And they reduce translation cost. If an audience only ever sees a subset, you can build translation packages around that subset instead of translating everything for everyone.",
+    "Now the honest caveat.",
+    "Every dimension you add multiplies your outputs. Two audiences and two platforms give you four combinations. Add three regions and you're at twelve. Add a product tier and you're at twenty-four — twenty-four things to generate, spot-check, and republish every time the source changes.",
+    "Teams don't usually plan their way into this. They arrive one reasonable request at a time.",
+    "A few things keep it manageable:",
+    "Be ruthless about the vocabulary. Agree upfront on which distinctions genuinely justify a separate output. \"Enterprise vs. Standard\" might. \"Slightly different screenshot\" almost certainly doesn't.",
+    "Be ruthless about the vocabulary. Agree upfront on which distinctions genuinely justify a separate output. \"Enterprise vs. Standard\" might. \"Slightly different screenshot\" almost certainly doesn't.",
+    "Use variables for small swaps. If the only difference is a product name or a support URL, that's a placeholder resolved at publish time, not a new variant. This alone eliminates a surprising number of conditions.",
+    "Use variables for small swaps. If the only difference is a product name or a support URL, that's a placeholder resolved at publish time, not a new variant. This alone eliminates a surprising number of conditions.",
+    "Watch the review burden. Reviewers looking at a topic with five overlapping labels can't easily tell what any given reader will actually see. Recent versions let reviewers see which conditions apply to the content in front of them, which helps considerably — but the underlying point stands.",
+    "Watch the review burden. Reviewers looking at a topic with five overlapping labels can't easily tell what any given reader will actually see. Recent versions let reviewers see which conditions apply to the content in front of them, which helps considerably — but the underlying point stands.",
+    "Runtime personalization is what most people picture: a reader lands on a page, the system recognises who they are, and the page adapts — their product, their entitlement level, their region.",
+    "This is a real capability.",
+    "In the standard AEM Guides publishing model, conditional processing happens when output is generated. AEM Guides does not, by itself, evaluate an individual reader’s identity or entitlements to decide which conditional content to display. The adaptation happens wherever that content is delivered: a web platform, such as AEM Sites, that knows the logged-in user, a support portal with its own entitlement logic, or an application consuming the content as structured data through an API.",
+    "If you need that kind of dynamic experience, the logic belongs in the delivery layer or an integration around it.",
+    "So a runtime setup usually means publishing content into a delivery layer, connecting that layer to whatever holds your customer identity, and building the rules that decide what appears. That's a development project alongside the content project. Perfectly achievable — but it isn't a setting you switch on.",
+    "Be cautious of any claim that user profiles or single sign-on can drive content filtering automatically. The filtering in AEM Guides happens when output is generated. Anything more dynamic is built downstream, by you.",
+    "It's worth knowing that these aren't strictly either/or.",
+    "You can publish a set of variants as reusable content and let the web layer choose between them for each visitor. The variants are produced, reviewed, and governed in the content system; the selection happens at delivery. For many organisations this is the practical answer — controlled content, flexible presentation, no bespoke filtering engine.",
+    "A rough decision guide, based on what tends to hold up.",
+    "Choose publish-time variants when your audiences are known in advance and stable, when output has to be archived or audited, when PDF or offline delivery matters, or when different audiences need different translations.",
+    "Look at runtime when your readers self-identify the moment they arrive, when delivery is web-only and you already have an identity system, or when the number of possible combinations has grown past what anyone can sensibly publish and check.",
+    "Most organisations we work with land on both. Conditions handle the structural differences — product line, market, major audience. Runtime handles the individual ones — entitlement, account, history.",
+    "Before choosing a mechanism, it's worth asking what personalization is actually for.",
+    "Personalization is powerful. It's also a commitment to maintaining more content paths than you have today. Worth being sure you need it before you build for it. In short, publish-time variants decide what content exists in an output. Runtime personalization decides what an individual reader sees. Know the difference before you build either one."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "What We Do",
+      "href": null
+    },
+    {
+      "label": "Adobe Expertise",
+      "href": null
+    },
+    {
+      "label": "AI Engineering",
+      "href": "/ai-engineering/"
+    },
+    {
+      "label": "Industries",
+      "href": null
+    },
+    {
+      "label": "Company",
+      "href": null
+    },
+    {
+      "label": "Insights",
+      "href": "/insights/"
+    },
+    {
+      "label": "Careers",
+      "href": "/careers/"
+    },
+    {
+      "label": "TALK TO AN EXPERT",
+      "href": "/lets-talk"
+    },
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/lets-talk/"
+    },
+    {
+      "label": "Careers",
+      "href": "/careers/"
+    },
+    {
+      "label": "How We Do",
+      "href": "/how-we-do/"
+    },
+    {
+      "label": "Web Experience",
+      "href": "/what-we-do/web-experience/"
+    },
+    {
+      "label": "Commerce Experience",
+      "href": "/what-we-do/e-commerce/"
+    },
+    {
+      "label": "Technical Documentation",
+      "href": "/what-we-do/tech-docs/"
+    },
+    {
+      "label": "Run and Operate",
+      "href": "/what-we-do/run-and-operate/"
+    },
+    {
+      "label": "Personalization at Scale",
+      "href": "/what-we-do/personalisation-at-scale/"
+    },
+    {
+      "label": "B2B & B2C Campaigns",
+      "href": "/what-we-do/b2b-b2c/"
+    },
+    {
+      "label": "Higher Education",
+      "href": "/industries/higher-ed/"
+    },
+    {
+      "label": "High Tech",
+      "href": "/industries/high-tech/"
+    },
+    {
+      "label": "Healthcare",
+      "href": "/industries/health/"
+    },
+    {
+      "label": "BFSI",
+      "href": "/industries/bfsi/"
+    },
+    {
+      "label": "E-Commerce",
+      "href": "/industries/retail-and-ecommerce/"
+    },
+    {
+      "label": "Manufacturing",
+      "href": "/industries/manufacturing-industries/"
+    },
+    {
+      "label": "AEM Sites",
+      "href": "/adobe-expertise/aem-sites/"
+    },
+    {
+      "label": "AEM Assets",
+      "href": "/adobe-expertise/aem-assets/"
+    },
+    {
+      "label": "AEM Forms",
+      "href": "/adobe-expertise/aem-forms/"
+    },
+    {
+      "label": "Adobe Journey Optimizer",
+      "href": "/adobe-expertise/adobe-journey-optimizer/"
+    },
+    {
+      "label": "Adobe Experience Platform",
+      "href": "/adobe-expertise/adobe-experience-platform/"
+    },
+    {
+      "label": "Adobe Real-Time CDP",
+      "href": "/adobe-expertise/real-time-cdp/"
+    },
+    {
+      "label": "Adobe Target",
+      "href": "/adobe-expertise/adobe-target/"
+    },
+    {
+      "label": "AEM Guides",
+      "href": "/adobe-expertise/aem-guides/"
+    },
+    {
+      "label": "AEM Edge Delivery Services",
+      "href": "/adobe-expertise/aem-edge-delivery-services/"
+    },
+    {
+      "label": "Adobe Analytics",
+      "href": "/adobe-expertise/adobe-analytics/"
+    },
+    {
+      "label": "Customer Journey Analytics",
+      "href": "/adobe-expertise/cja/"
+    },
+    {
+      "label": "Terms",
+      "href": "/terms/"
+    },
+    {
+      "label": "Privacy",
+      "href": "/privacy/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/cookies/"
+    }
+  ],
+  "links": [
+    "https://hashouttech.com/",
+    "https://hashouttech.com/ai-engineering/",
+    "https://hashouttech.com/insights/",
+    "https://hashouttech.com/careers/",
+    "https://hashouttech.com/lets-talk",
+    "https://hashouttech.com/about/",
+    "https://hashouttech.com/lets-talk/",
+    "https://hashouttech.com/how-we-do/",
+    "https://hashouttech.com/what-we-do/web-experience/",
+    "https://hashouttech.com/what-we-do/e-commerce/",
+    "https://hashouttech.com/what-we-do/tech-docs/",
+    "https://hashouttech.com/what-we-do/run-and-operate/",
+    "https://hashouttech.com/what-we-do/personalisation-at-scale/",
+    "https://hashouttech.com/what-we-do/b2b-b2c/",
+    "https://hashouttech.com/industries/higher-ed/",
+    "https://hashouttech.com/industries/high-tech/",
+    "https://hashouttech.com/industries/health/",
+    "https://hashouttech.com/industries/bfsi/",
+    "https://hashouttech.com/industries/retail-and-ecommerce/",
+    "https://hashouttech.com/industries/manufacturing-industries/",
+    "https://hashouttech.com/adobe-expertise/aem-sites/",
+    "https://hashouttech.com/adobe-expertise/aem-assets/",
+    "https://hashouttech.com/adobe-expertise/aem-forms/",
+    "https://hashouttech.com/adobe-expertise/adobe-journey-optimizer/",
+    "https://hashouttech.com/adobe-expertise/adobe-experience-platform/",
+    "https://hashouttech.com/adobe-expertise/real-time-cdp/",
+    "https://hashouttech.com/adobe-expertise/adobe-target/",
+    "https://hashouttech.com/adobe-expertise/aem-guides/",
+    "https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/",
+    "https://hashouttech.com/adobe-expertise/adobe-analytics/",
+    "https://hashouttech.com/adobe-expertise/cja/",
+    "https://hashouttech.com/terms/",
+    "https://hashouttech.com/privacy/",
+    "https://hashouttech.com/cookies/",
+    "https://www.linkedin.com/company/hashout-technologies/posts/?feedView=all",
+    "https://x.com/hashouttech"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/Aravind_Anand_c834cd1d40.jpg",
+        "alt": "Aravind Anand",
+        "w": 368,
+        "h": 470
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/Hashout_Logo_SVG_fc3b3ba449.svg",
+        "alt": "Hashout Logo",
+        "w": 180,
+        "h": 26
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/adobe_logo_655_f86d7f840c.png",
+        "alt": "Gold Partner",
+        "w": 655,
+        "h": 173
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/iso_27001_ac461745c1.png",
+        "alt": "ISO 27001",
+        "w": 86,
+        "h": 86
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/soc2_43ca94b69a.png",
+        "alt": "AICPA SOC",
+        "w": 85,
+        "h": 85
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/linked_In_57b6e8445c.svg",
+        "alt": "Social Media Link",
+        "w": 49,
+        "h": 49
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/twitter_c1607611fc.svg",
+        "alt": "Social Media Link",
+        "w": 49,
+        "h": 49
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/iso_27001_ac461745c1.png",
+        "alt": "ISO 27001",
+        "w": 86,
+        "h": 86
+      },
+      {
+        "src": "https://favorable-car-4949e1f525.media.strapiapp.com/soc2_43ca94b69a.png",
+        "alt": "AICPA SOC",
+        "w": 85,
+        "h": 85
+      }
+    ],
+    "allImgCount": 9,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--background": "#ffffff",
+    "--foreground": "#171717",
+    "--poly-gradient": "linear-gradient(238deg,#f0481d 8.69%,#9f54e3 38.22%,#92b9f6 68.6%,#e2edff 99.55%)",
+    "--poly-gradient-blur": "blur(45px)",
+    "--glow-gradient": "linear-gradient(261.11deg,#e2edff -33.93%,#92b9f6 0.19%,#9f54e3 33.68%,#f0481d 66.23%)",
+    "--banner-gradient": "linear-gradient(93deg,#e2edff 10.99%,#92b9f6 37.69%,#9f54e3 63.89%,#f0481d 89.37%)",
+    "--gradient-marquee-vertical": "linear-gradient(90deg,transparent 0,#f0481d 0%,rgba(159,84,227,0.6980392157) 59%,#92b9f6 100%,#93bdff 100%,transparent 100%)",
+    "--card-glow-gradient": "linear-gradient(268.22deg,#f0481d 12%,rgba(159,84,227,0.7) 30.67%,#92b9f6 49.88%,#93bdff 69.46%)",
+    "--brand-highlight-gradient": "linear-gradient(92.91deg,#f0481d 18.43%,#9f54e3 43.9%,#92b9f6 103.68%)",
+    "--dark-void": "#161616",
+    "--hash-white": "#ffffff",
+    "--color-border-soft": "#eeeeee",
+    "--color-border-blue-tint": "#9ec0e866",
+    "--font-satoshi-variable": "\"Satoshi Variable\",\"Satoshi Fallback\",system-ui,-apple-system,sans-serif",
+    "--font-sometype-mono": "\"Sometype Mono\",\"Sometype Mono Fallback\",\"SF Mono\",Consolas,monospace",
+    "--container-width": "73.125rem",
+    "--color-fiery-glow": "#f0481d",
+    "--color-fiery": "#f0481d",
+    "--color-lavender": "#9f54e3",
+    "--color-lavender-70": "#9f54e3b3",
+    "--color-electric-eel": "#92b9f6",
+    "--color-sky-blue": "#93bdff",
+    "--color-cotton-ball": "#e2dfff",
+    "--color-hash-white": "#ffffff",
+    "--color-black": "#000000",
+    "--color-white": "#fff",
+    "--color-inherit": "inherit",
+    "--color-transparent": "transparent",
+    "--color-light-blue": "#f4f9ff",
+    "--color-secondary": "#161616",
+    "--color-line": "#ebebeb",
+    "--color-line-active": "#d4e2ff",
+    "--color-card-background-light": "#f9fbff",
+    "--color-section-background-light": "#e1ecff",
+    "--color-chip-background": "#e2edff",
+    "--color-card-border": "#d4d4d4",
+    "--color-card-bot-color": "#92b9f64d",
+    "--color-gray-color": "#e3e3e3",
+    "--color-input-bg": "#f9f9f9",
+    "--color-radio-gray": "#d4d4d8",
+    "--color-border": "#e5e7eb",
+    "--color-ash-gray": "#e9f1fd",
+    "--color-background-light-blue": "#a0c5ff33",
+    "--color-text-color": "#777777",
+    "--color-grey-light": "#5f5f5f",
+    "--color-border-grey": "#d7d7d7",
+    "--color-light-text": "#7f8697",
+    "--color-background-blue": "#6886b6",
+    "--color-void-opaque": "#1616161a",
+    "--color-progress-bar": "#292929",
+    "--color-campaign-card": "#f0f6ff",
+    "--color-error": "#ef4444",
+    "--color-progress-track": "#f7f7f7",
+    "--color-border-light": "#efefef",
+    "--color-border-light-grey": "#f3f3f3",
+    "--color-border-blue": "#d8e6f7",
+    "--card-border": "#efefef",
+    "--color-border-dark": "#4b4b4b33",
+    "--color-menu-border": "#dbdbdb",
+    "--color-menu-background": "#fbfbfb",
+    "--color-menu-border-hover": "#c7e0ff",
+    "--color-menu-mobile": "#eff5fe",
+    "--color-submenu": "#fafcff",
+    "--color-submenu-border": "#bfd6f9",
+    "--color-imagecard-bg": "#e2eeff",
+    "--color-box-shadow": "0px 0px 10px 0px #0000000d",
+    "--color-base-default-100": "#f4f4f5",
+    "--color-avatar-border": "#cde3ff",
+    "--color-gray-100": "#f8f9fa",
+    "--color-secondary-75": "#161616bf",
+    "--color-fiery-tint": "#f0481d1f",
+    "--color-card-shadow": "rgba(0,0,0,0.06)"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 13,
+    "mainTextLen": 7057,
+    "realImageCount": 9,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 6273
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/static/css/7392e4e867f73ce3.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": 4034,
+        "hits": 1,
+        "example": "https://hashouttech.com/_next/static/css/7392e4e867f73ce3.css",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/index.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/insights.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/careers.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "hashouttech.com",
+        "path": "/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://hashouttech.com/_next/data/u5o9NCjEC1ZvwzEQBnsfG/ai-engineering.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_eu",
+          "_fv",
+          "_nsi",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "ec_mode",
+          "ecid",
+          "en",
+          "frm",
+          "gcd",
+          "gcs",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.google-analytics.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "c.ba.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "dh",
+          "dr",
+          "dw",
+          "ex",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.ba.contentsquare.net/pageview",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "t.contentsquare.net",
+        "count": 2
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [
+      {
+        "id": "__NEXT_DATA__",
+        "type": "application/json",
+        "bytes": 25084,
+        "topLevelKeys": [
+          "props",
+          "page",
+          "query",
+          "buildId",
+          "isFallback",
+          "dynamicIds",
+          "gsp",
+          "scriptLoader"
+        ]
+      }
+    ],
+    "globalState": [
+      "__NEXT_DATA__",
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "next"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 1,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 2,
+      "thirdPartyScriptHosts": 2,
+      "inlineDataBlobs": 1,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/blog-personalization-in-aem-guides.png",
+  "renderedHtml": "pages/blog-personalization-in-aem-guides.html",
+  "slots": {
+    "type": "article",
+    "headline": "Personalization in AEM Guides: Publish-Time Variants, Runtime Experiences, and Which One You Actually Need",
+    "deck": "Understand publish-time variants and runtime personalization in AEM Guides, including delivery architecture, governance, and when to use each.",
+    "tags": [
+      "BUSINESS",
+      "TECHNOLOGY"
+    ],
+    "byline": {
+      "name": "Aravind Anand",
+      "image": "https://favorable-car-4949e1f525.media.strapiapp.com/Aravind_Anand_c834cd1d40.jpg"
+    },
+    "meta": {
+      "authorMeta": "November 20, 2026 • 6 min read",
+      "readTime": "6 MIN READ",
+      "date": "November 20, 2026"
+    },
+    "blockquotes": [],
+    "tables": 0,
+    "inlineImages": [],
+    "lead-image": null,
+    "body": {
+      "paragraphs": 38,
+      "sections": [
+        "Publish-Time Variants: What AEM Guides Actually Does",
+        "Where It Works Beautifully",
+        "The Part Nobody Mentions: Variants Multiply",
+        "Runtime Experiences: A Different Layer Entirely",
+        "There's Also a Middle Path",
+        "Which One You Actually Need",
+        "The Question Worth Asking First"
+      ]
+    },
+    "pullquotes": [],
+    "related": []
+  }
+}

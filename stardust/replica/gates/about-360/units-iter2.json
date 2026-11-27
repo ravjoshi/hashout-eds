@@ -1,0 +1,1028 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T13:56:33.795Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/about/",
+  "at": "2026-11-26T13:51:20.427Z",
+  "docH": 7934
+ },
+ "eds": {
+  "url": "http://localhost:8791/about-proposed.html",
+  "at": "2026-11-26T13:56:33.475Z",
+  "docH": 7934
+ },
+ "results": [
+  {
+   "sel": "a[class*=LeadershipPlatform_card]=.leader-card",
+   "family": "leader-card",
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.bg-white > div.grid.md:gap-x-9 > a.LeadershipPlatform_card___6_oT.block"
+     },
+     "eds": {
+      "path": "div.leaders > div.leaders__grid > a.leader-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "box:div.LeadershipPlatform_imageWrapper__FzFBi#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "div.leader-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shankar krishnan",
+       "role": "image",
+       "text": "shankar krishnan",
+       "edsText": "shankar krishnan",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:co-founder and ceo",
+       "role": "text",
+       "text": "co-founder and ceo",
+       "edsText": "co-founder and ceo",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 347,
+        "w": 132,
+        "h": 21
+       },
+       "eds": {
+        "x": 21,
+        "y": 347,
+        "w": 132,
+        "h": 21,
+        "sel": "p.leader-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2487,
+       "w": 320,
+       "h": 381
+      },
+      "eds": {
+       "x": 20,
+       "y": 2487,
+       "w": 320,
+       "h": 381
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.bg-white > div.grid.md:gap-x-9 > a.LeadershipPlatform_card___6_oT.block"
+     },
+     "eds": {
+      "path": "div.leaders > div.leaders__grid > a.leader-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "box:div.LeadershipPlatform_imageWrapper__FzFBi#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "div.leader-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shivanand yeurkar",
+       "role": "image",
+       "text": "shivanand yeurkar",
+       "edsText": "shivanand yeurkar",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:co-founder & cto/cdo",
+       "role": "text",
+       "text": "co-founder & cto/cdo",
+       "edsText": "co-founder & cto/cdo",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 347,
+        "w": 151,
+        "h": 21
+       },
+       "eds": {
+        "x": 21,
+        "y": 347,
+        "w": 151,
+        "h": 21,
+        "sel": "p.leader-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2880,
+       "w": 320,
+       "h": 381
+      },
+      "eds": {
+       "x": 20,
+       "y": 2880,
+       "w": 320,
+       "h": 381
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.bg-white > div.grid.md:gap-x-9 > a.LeadershipPlatform_card___6_oT.block"
+     },
+     "eds": {
+      "path": "div.leaders > div.leaders__grid > a.leader-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "box:div.LeadershipPlatform_imageWrapper__FzFBi#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "div.leader-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:chella kumar",
+       "role": "image",
+       "text": "chella kumar",
+       "edsText": "chella kumar",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:vp, growth & digital strategy",
+       "role": "text",
+       "text": "vp, growth & digital strategy",
+       "edsText": "vp, growth & digital strategy",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 347,
+        "w": 178,
+        "h": 21
+       },
+       "eds": {
+        "x": 21,
+        "y": 347,
+        "w": 178,
+        "h": 21,
+        "sel": "p.leader-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3273,
+       "w": 320,
+       "h": 381
+      },
+      "eds": {
+       "x": 20,
+       "y": 3273,
+       "w": 320,
+       "h": 381
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.bg-white > div.grid.md:gap-x-9 > a.LeadershipPlatform_card___6_oT.block"
+     },
+     "eds": {
+      "path": "div.leaders > div.leaders__grid > a.leader-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "box:div.LeadershipPlatform_imageWrapper__FzFBi#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "div.leader-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:millie mathew",
+       "role": "image",
+       "text": "millie mathew",
+       "edsText": "millie mathew",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:vp, enterprise sales (na)",
+       "role": "text",
+       "text": "vp, enterprise sales (na)",
+       "edsText": "vp, enterprise sales (na)",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 347,
+        "w": 151,
+        "h": 21
+       },
+       "eds": {
+        "x": 21,
+        "y": 347,
+        "w": 151,
+        "h": 21,
+        "sel": "p.leader-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3666,
+       "w": 320,
+       "h": 381
+      },
+      "eds": {
+       "x": 20,
+       "y": 3666,
+       "w": 320,
+       "h": 381
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.bg-white > div.grid.md:gap-x-9 > a.LeadershipPlatform_card___6_oT.block"
+     },
+     "eds": {
+      "path": "div.leaders > div.leaders__grid > a.leader-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "box:div.LeadershipPlatform_imageWrapper__FzFBi#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "div.leader-card__media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:srilakshmi v t",
+       "role": "image",
+       "text": "srilakshmi v t",
+       "edsText": "srilakshmi v t",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 294,
+        "h": 294,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:head of hr",
+       "role": "text",
+       "text": "head of hr",
+       "edsText": "head of hr",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 347,
+        "w": 71,
+        "h": 21
+       },
+       "eds": {
+        "x": 21,
+        "y": 347,
+        "w": 71,
+        "h": 21,
+        "sel": "p.leader-card__role",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4059,
+       "w": 320,
+       "h": 381
+      },
+      "eds": {
+       "x": 20,
+       "y": 4059,
+       "w": 320,
+       "h": 381
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=ContactSection_contactCard__]=.contact-card",
+   "family": "contact-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.contact-card--v2"
+     },
+     "rows": [
+      {
+       "key": "heading:16-hr coverage, 5 time zones",
+       "role": "heading",
+       "text": "16-hr coverage, 5 time zones",
+       "edsText": "16-hr coverage, 5 time zones",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 272,
+        "h": 25
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 272,
+        "h": 25,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:with global clients",
+       "role": "text",
+       "text": "with global clients",
+       "edsText": "with global clients",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 73,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 73,
+        "w": 272,
+        "h": 20,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 5650,
+       "w": 320,
+       "h": 117
+      },
+      "eds": {
+       "x": 20,
+       "y": 5650,
+       "w": 320,
+       "h": 117
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.contact-card--v2"
+     },
+     "rows": [
+      {
+       "key": "heading:60+ adobe certified experts",
+       "role": "heading",
+       "text": "60+ adobe certified experts",
+       "edsText": "60+ adobe certified experts",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 272,
+        "h": 25
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 272,
+        "h": 25,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:with best practices",
+       "role": "text",
+       "text": "with best practices",
+       "edsText": "with best practices",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 73,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 73,
+        "w": 272,
+        "h": 20,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 5791,
+       "w": 320,
+       "h": 117
+      },
+      "eds": {
+       "x": 20,
+       "y": 5791,
+       "w": 320,
+       "h": 117
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards > div.contact-cards__grid > div.contact-card.contact-card--v2"
+     },
+     "rows": [
+      {
+       "key": "heading:local fluency of standards",
+       "role": "heading",
+       "text": "local fluency of standards",
+       "edsText": "local fluency of standards",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 272,
+        "h": 25
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 272,
+        "h": 25,
+        "sel": "h3.contact-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:across the globe",
+       "role": "text",
+       "text": "across the globe",
+       "edsText": "across the globe",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 73,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 73,
+        "w": 272,
+        "h": 20,
+        "sel": "p.contact-card__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 5932,
+       "w": 320,
+       "h": 117
+      },
+      "eds": {
+       "x": 20,
+       "y": 5932,
+       "w": 320,
+       "h": 117
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 21,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

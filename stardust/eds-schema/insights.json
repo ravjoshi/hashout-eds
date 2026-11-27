@@ -1,0 +1,67 @@
+{
+ "source": "http://localhost:4817/insights-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "listing-banner",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Explore Ideas That Move Business Forward"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "RECOMMENDED ARTICLES"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Technology"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Adobe Experience Manager As a Cloud Service - Features and Benefits"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Technology"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "7 Benefits of Adobe Experience Manager for the Healthcare Industry"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Technology"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "A.blog-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

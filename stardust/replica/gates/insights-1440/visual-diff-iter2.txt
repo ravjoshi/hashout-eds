@@ -1,0 +1,465 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/insights-1440/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2422,
+  "textLen": 1420,
+  "images": [
+   {
+    "src": "stars.0e9c98dc.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Blog_eec0e6263e.png",
+    "natural": "1200x750",
+    "rendered": "339x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "20210316_blog_implementing_adobe_experience_manager_in_the_cloud_for_seamless_deployments_website_v01_ebd995755e.png",
+    "natural": "1302x732",
+    "rendered": "339x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aem_healthcare_50c555fb37.png",
+    "natural": "1180x660",
+    "rendered": "339x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "How Motilal Oswal cut page load ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Swinburne University Boosted",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Citrix created a simple, sca",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Straumann's Digital Marketin",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Explore Ideas That Move Business",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "70px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What Zoomin Customers Need to Kn",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Adobe Experience Manager As a Cl",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "7 Benefits of Adobe Experience M",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "2025-08-05 . 10 MIN READ",
+    "color": "rgb(127, 134, 151)"
+   },
+   {
+    "text": "DOWNLOAD DOCUMENT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "2025-07-10 . 10 MIN READ",
+    "color": "rgb(127, 134, 151)"
+   },
+   {
+    "text": "DOWNLOAD DOCUMENT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "2024-12-12",
+    "color": "rgb(127, 134, 151)"
+   },
+   {
+    "text": "DOWNLOAD DOCUMENT",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "CardListingBanner_container__5WFIf",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "mt-12",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "mt-6",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2422,
+  "textLen": 1420,
+  "images": [
+   {
+    "src": "stars.0e9c98dc.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Blog_eec0e6263e.png",
+    "natural": "1200x750",
+    "rendered": "339x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "20210316_blog_implementing_adobe_experience_manager_in_the_cloud_for_seamless_deployments_website_v01_ebd995755e.png",
+    "natural": "1302x732",
+    "rendered": "339x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aem_healthcare_50c555fb37.png",
+    "natural": "1180x660",
+    "rendered": "339x192",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "How Motilal Oswal cut page load ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Swinburne University Boosted",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Citrix created a simple, sca",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Straumann's Digital Marketin",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "28px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Explore Ideas That Move Business",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "70px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What Zoomin Customers Need to Kn",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Adobe Experience Manager As a Cl",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "7 Benefits of Adobe Experience M",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "TALK TO AN EXPERT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "2025-08-05 . 10 MIN READ",
+    "color": "rgb(127, 134, 151)"
+   },
+   {
+    "text": "DOWNLOAD DOCUMENT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "2025-07-10 . 10 MIN READ",
+    "color": "rgb(127, 134, 151)"
+   },
+   {
+    "text": "DOWNLOAD DOCUMENT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "2024-12-12",
+    "color": "rgb(127, 134, 151)"
+   },
+   {
+    "text": "DOWNLOAD DOCUMENT",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "doc-list__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "listing-banner__content",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "listing-banner__label",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "listing-banner__grid",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ }
+}

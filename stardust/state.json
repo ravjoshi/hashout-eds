@@ -1,0 +1,2570 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-11-26T17:41:34Z",
+    "stardustVersion": "0.46.8"
+  },
+  "site": {
+    "originUrl": "https://hashouttech.com",
+    "deployUrl": null,
+    "extractedAt": "2026-11-26T11:01:04.452Z",
+    "pageCap": 60,
+    "totalDiscovered": 60,
+    "crawled": 60,
+    "discovery": "user-scoped --pages list (stardust/.labs/run.json scope.pages); no sitemap expansion",
+    "typeReps": {
+      "landing": "index",
+      "article": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "program": "adobe-expertise-aem-sites",
+      "solution": "what-we-do-web-experience",
+      "industry": "industries-bfsi",
+      "campaign": "campaign-lavacon-2026",
+      "static": "terms",
+      "listing": "insights",
+      "form": "lets-talk"
+    },
+    "captureGaps": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-26T10:42:13.063Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://hashouttech.com/",
+      "title": "Hashout Technologies | AI-First Adobe Solution Partner",
+      "type": "landing",
+      "typeBasis": "home: multi-audience landing",
+      "archetype": true,
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:07.694Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T12:22:56Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "stardust/migrated/index.html"
+    },
+    {
+      "slug": "how-we-do",
+      "url": "https://hashouttech.com/how-we-do/",
+      "title": "How We Deliver Digital Success | Hashout Adobe Experts",
+      "type": "unique",
+      "typeBasis": "one-off composition",
+      "archetype": true,
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:08.629Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:41:01Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:41:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/how-we-do.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/how-we-do/index.html"
+    },
+    {
+      "slug": "what-we-do",
+      "url": "https://hashouttech.com/what-we-do/",
+      "title": "Web Experience Solutions with Adobe AEM | Hashout",
+      "type": "solution",
+      "typeBasis": "solution page: HeroBanner V2 + QuotesSection + WorkWithUs",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:09.650Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:07:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-we-do.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "industries",
+      "url": "https://hashouttech.com/industries/",
+      "title": "Adobe Experience Solutions Across Industries | Hashout",
+      "type": "unique",
+      "typeBasis": "one-off composition",
+      "archetype": true,
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:15.268Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:41:01Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:41:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/industries.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/industries/index.html"
+    },
+    {
+      "slug": "careers",
+      "url": "https://hashouttech.com/careers/",
+      "title": "Careers at Hashout | Join Adobe Architects & Innovators",
+      "type": "unique",
+      "typeBasis": "one-off composition",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:16.611Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T14:08:09Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/careers.json",
+      "prototypePath": "stardust/prototypes/careers-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "insights",
+      "url": "https://hashouttech.com/insights/",
+      "title": "Adobe Digital Experience Partner for Enterprises | Hashout",
+      "type": "listing",
+      "typeBasis": "case-study + blog listing with tabs/filters",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:16.607Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T13:44:08Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/insights.json",
+      "prototypePath": "stardust/prototypes/insights-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "ai-engineering",
+      "url": "https://hashouttech.com/ai-engineering/",
+      "title": "AI-First Engineering, By Design | Hashout Technologies",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:23.297Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/ai-engineering.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "lets-talk",
+      "url": "https://hashouttech.com/lets-talk/",
+      "title": "Contact Hashout | Global Adobe Experts Across US, India & AU",
+      "type": "form",
+      "typeBasis": "contact form + locations",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:24.311Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T13:36:15Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/lets-talk.json",
+      "prototypePath": "stardust/prototypes/lets-talk-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "about",
+      "url": "https://hashouttech.com/about/",
+      "title": "About Hashout | Adobe Digital Experience Partner",
+      "type": "unique",
+      "typeBasis": "one-off composition",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:26.198Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T13:57:12Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about.json",
+      "prototypePath": "stardust/prototypes/about-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "terms",
+      "url": "https://hashouttech.com/terms/",
+      "title": "Terms of Service | Hashout Technologies",
+      "type": "static",
+      "typeBasis": "legal text page",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:30.049Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T13:29:22Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/terms.json",
+      "prototypePath": "stardust/prototypes/terms-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "privacy",
+      "url": "https://hashouttech.com/privacy/",
+      "title": "Privacy Policy | Hashout Technologies",
+      "type": "static",
+      "typeBasis": "legal text page",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:31.219Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:07:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:08:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/privacy.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "cookies",
+      "url": "https://hashouttech.com/cookies/",
+      "title": "Cookie Policy | Hashout Technologies",
+      "type": "static",
+      "typeBasis": "legal text page",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:32.021Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:07:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:08:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/cookies.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+      "url": "https://hashouttech.com/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/",
+      "title": "AEM Sites 2025: AI-Powered SEO, UX & Personalization",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:36.980Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:28Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-aem-sites-2025-ai-powered-seo-ux-personalization.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/index.html"
+    },
+    {
+      "slug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+      "url": "https://hashouttech.com/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/",
+      "title": "Adobe Experience Manager 6.5 vs WordPress - Feature Comparison",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:38.322Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:28Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/index.html"
+    },
+    {
+      "slug": "blog-aem-as-a-cloud-service-overview",
+      "url": "https://hashouttech.com/blog/AEM-As-a-Cloud-Service-Overview/",
+      "title": "Adobe Experience Manager As a Cloud Service - Features and Benefits",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:39.123Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:28Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-aem-as-a-cloud-service-overview.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/AEM-As-a-Cloud-Service-Overview/index.html"
+    },
+    {
+      "slug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+      "url": "https://hashouttech.com/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/",
+      "title": "Cloud enterprise CMS - Benefits of moving to AEM",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:43.299Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-cloud-enterprise-cms-benefits-of-moving-to-aem.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/index.html"
+    },
+    {
+      "slug": "blog-jamstack-for-authorable-content-centric-sites",
+      "url": "https://hashouttech.com/blog/JAMStack-for-Authorable-content-Centric-Sites/",
+      "title": "JAMStack for Authorable content - Centric Sites",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:45.007Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-jamstack-for-authorable-content-centric-sites.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/JAMStack-for-Authorable-content-Centric-Sites/index.html"
+    },
+    {
+      "slug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+      "url": "https://hashouttech.com/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/",
+      "title": "7 Benefits of Adobe Experience Manager for the Healthcare Industry",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:45.785Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/index.html"
+    },
+    {
+      "slug": "what-we-do-e-commerce",
+      "url": "https://hashouttech.com/what-we-do/e-commerce/",
+      "title": "Commerce Experience Solutions with Adobe | Hashout",
+      "type": "solution",
+      "typeBasis": "solution page: HeroBanner V2 + QuotesSection + WorkWithUs",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:49.836Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:07:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-we-do-e-commerce.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "what-we-do-personalisation-at-scale",
+      "url": "https://hashouttech.com/what-we-do/personalisation-at-scale/",
+      "title": "Personalization at Scale & Omnichannel Journeys | Hashout",
+      "type": "solution",
+      "typeBasis": "solution page: HeroBanner V2 + QuotesSection + WorkWithUs",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:52.343Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:07:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-we-do-personalisation-at-scale.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "what-we-do-tech-docs",
+      "url": "https://hashouttech.com/what-we-do/tech-docs/",
+      "title": "Enterprise Technical Documentation Solutions | Hashout",
+      "type": "solution",
+      "typeBasis": "solution page: HeroBanner V2 + QuotesSection + WorkWithUs",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:53.338Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:07:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-we-do-tech-docs.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "what-we-do-web-experience",
+      "url": "https://hashouttech.com/what-we-do/web-experience/",
+      "title": "Web Experience Solutions with Adobe AEM | Hashout",
+      "type": "solution",
+      "typeBasis": "solution page: HeroBanner V2 + QuotesSection + WorkWithUs",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:56.448Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T12:56:10Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-we-do-web-experience.json",
+      "prototypePath": "stardust/prototypes/what-we-do-web-experience-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "what-we-do-b2b-b2c",
+      "url": "https://hashouttech.com/what-we-do/b2b-b2c/",
+      "title": "B2B & B2C Campaign Solutions for Enterprises | Hashout",
+      "type": "solution",
+      "typeBasis": "solution page: HeroBanner V2 + QuotesSection + WorkWithUs",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:54:59.390Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:07:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-we-do-b2b-b2c.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blog-demystifying-adobe-apos-s-edge-delivery-services",
+      "url": "https://hashouttech.com/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/",
+      "title": "Hashout Technologies | AI-First Adobe Solution Partner",
+      "type": "landing",
+      "typeBasis": "serves the home page verbatim (SPA fallback for a literal &apos; URL) — duplicateOf index",
+      "duplicateOf": "index",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:00.644Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:17:20Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-demystifying-adobe-apos-s-edge-delivery-services.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/index.html"
+    },
+    {
+      "slug": "blog-what-zoomin-customers-need-to-know",
+      "url": "https://hashouttech.com/blog/what-zoomin-customers-need-to-know/",
+      "title": "What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:02.719Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-what-zoomin-customers-need-to-know.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/what-zoomin-customers-need-to-know/index.html"
+    },
+    {
+      "slug": "blog-lessons-from-customer-zero",
+      "url": "https://hashouttech.com/blog/lessons-from-customer-zero/",
+      "title": "Lessons from \"Customer Zero\": How Adobe Solved Its Own AI Visibility Problem",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:06.390Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-lessons-from-customer-zero.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/lessons-from-customer-zero/index.html"
+    },
+    {
+      "slug": "blog-the-30-seconds-audit",
+      "url": "https://hashouttech.com/blog/the-30-seconds-audit/",
+      "title": "The 30-Second Audit: How to See What AI Bots See (And Why It Might Scare You)",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:06.959Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-the-30-seconds-audit.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/the-30-seconds-audit/index.html"
+    },
+    {
+      "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "url": "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+      "title": "The \"Dual Audience\" Dilemma: Why Your Tech Stack Needs to Speak Two Languages",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:09.076Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T12:36:39Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-why-your-tech-stack-needs-to-speak-two-language.json",
+      "prototypePath": "stardust/prototypes/blog-why-your-tech-stack-needs-to-speak-two-language-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "blog-the-ten-blue-links-are-dead",
+      "url": "https://hashouttech.com/blog/the-ten-blue-links-are-dead/",
+      "title": "The \"Ten Blue Links\" Are Dead. Is Your Brand Ready for the Era of Answers?",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:12.752Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:29Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-the-ten-blue-links-are-dead.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/the-ten-blue-links-are-dead/index.html"
+    },
+    {
+      "slug": "blog-beyond-the-chatbot",
+      "url": "https://hashouttech.com/blog/beyond-the-chatbot/",
+      "title": "Beyond the Chatbot: Preparing Your Infrastructure for the \"Agentic Economy\"",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:13.428Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-beyond-the-chatbot.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/beyond-the-chatbot/index.html"
+    },
+    {
+      "slug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+      "url": "https://hashouttech.com/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/",
+      "title": "Demystifying AEM: Why Enterprises Need Structured Content, Not Just a CMS",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:15.589Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/index.html"
+    },
+    {
+      "slug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+      "url": "https://hashouttech.com/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/",
+      "title": "Cloud vs On-Premise AEM Guides: A Decision Framework for Enterprises",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:19.340Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/index.html"
+    },
+    {
+      "slug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+      "url": "https://hashouttech.com/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/",
+      "title": "How Mature Enterprises Operationalize AEM Guides for Scaled Documentation",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:20.454Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/index.html"
+    },
+    {
+      "slug": "industries-bfsi",
+      "url": "https://hashouttech.com/industries/bfsi/",
+      "title": "BFSI Digital Experience Solutions | Hashout",
+      "type": "industry",
+      "typeBasis": "industry detail: VideoBanner hero + IndustryAboutUs + TraditionalSystems + OurExpert",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:24.988Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T13:20:17Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/industries-bfsi.json",
+      "prototypePath": "stardust/prototypes/industries-bfsi-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "industries-high-tech",
+      "url": "https://hashouttech.com/industries/high-tech/",
+      "title": "High-Tech Digital Experience Solutions | Hashout",
+      "type": "industry",
+      "typeBasis": "industry detail: VideoBanner hero + IndustryAboutUs + TraditionalSystems + OurExpert",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:30.794Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:08:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/industries-high-tech.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "industries-retail-and-ecommerce",
+      "url": "https://hashouttech.com/industries/retail-and-ecommerce/",
+      "title": "Retail & E-Commerce Digital Experience Solutions | Hashout",
+      "type": "industry",
+      "typeBasis": "industry detail: VideoBanner hero + IndustryAboutUs + TraditionalSystems + OurExpert",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:30.797Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:08:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/industries-retail-and-ecommerce.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "industries-higher-ed",
+      "url": "https://hashouttech.com/industries/higher-ed/",
+      "title": "Higher Education Digital Experience Solutions | Hashout",
+      "type": "industry",
+      "typeBasis": "industry detail: VideoBanner hero + IndustryAboutUs + TraditionalSystems + OurExpert",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:36.047Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:08:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/industries-higher-ed.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "industries-health",
+      "url": "https://hashouttech.com/industries/health/",
+      "title": "Healthcare Digital Experience Solutions | Hashout",
+      "type": "industry",
+      "typeBasis": "industry detail: VideoBanner hero + IndustryAboutUs + TraditionalSystems + OurExpert",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:41.327Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:08:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/industries-health.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-aem-guides",
+      "url": "https://hashouttech.com/adobe-expertise/aem-guides/",
+      "title": "AEM Guides | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:41.337Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-aem-guides.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "aem-expertise-aem-real-time-cdp",
+      "url": "https://hashouttech.com/aem-expertise/aem-real-time-cdp/",
+      "title": "Adobe Real-Time CDP Implementation Partner | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:46.255Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/aem-expertise-aem-real-time-cdp.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "industries-manufacturing-industries",
+      "url": "https://hashouttech.com/industries/manufacturing-industries/",
+      "title": "Manufacturing Digital Experience Solutions | Hashout",
+      "type": "industry",
+      "typeBasis": "industry detail: VideoBanner hero + IndustryAboutUs + TraditionalSystems + OurExpert",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:51.169Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:08:38Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/industries-manufacturing-industries.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "campaign-lavacon-2026",
+      "url": "https://hashouttech.com/campaign/lavacon-2026/",
+      "title": "Meet Hashout at LavaCon 2026 | AEM Guides at Scale",
+      "type": "campaign",
+      "typeBasis": "event/webinar landing: campaign header/footer + CampaignContactForm",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:51.167Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T13:19:27Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-lavacon-2026.json",
+      "prototypePath": "stardust/prototypes/campaign-lavacon-2026-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-adobe-experience-platform",
+      "url": "https://hashouttech.com/adobe-expertise/adobe-experience-platform/",
+      "title": "Adobe Experience Platform Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:55.498Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-experience-platform.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-cja",
+      "url": "https://hashouttech.com/adobe-expertise/cja/",
+      "title": "Customer Journey Analytics Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:01.267Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-cja.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-adobe-target",
+      "url": "https://hashouttech.com/adobe-expertise/adobe-target/",
+      "title": "Adobe Target Personalization & Experimentation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:55:59.674Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-target.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-real-time-cdp",
+      "url": "https://hashouttech.com/adobe-expertise/real-time-cdp/",
+      "title": "Adobe Real-Time CDP Implementation Partner | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:04.707Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-real-time-cdp.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-aem-edge-delivery-services",
+      "url": "https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/",
+      "title": "AEM Edge Delivery Services (EDS) Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:11.277Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-aem-edge-delivery-services.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-aem-sites",
+      "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+      "title": "Enterprise AEM Sites Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "archetype": true,
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:11.275Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-26T12:53:29Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-aem-sites.json",
+      "prototypePath": "stardust/prototypes/adobe-expertise-aem-sites-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-aem-assets",
+      "url": "https://hashouttech.com/adobe-expertise/aem-assets/",
+      "title": "Enterprise AEM Assets Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:15.319Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-aem-assets.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-aem-forms",
+      "url": "https://hashouttech.com/adobe-expertise/aem-forms/",
+      "title": "Enterprise AEM Forms Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:19.513Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-aem-forms.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-adobe-journey-optimizer",
+      "url": "https://hashouttech.com/adobe-expertise/adobe-journey-optimizer/",
+      "title": "Adobe Journey Optimizer Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:22.121Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-journey-optimizer.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "what-we-do-run-and-operate",
+      "url": "https://hashouttech.com/what-we-do/run-and-operate/",
+      "title": "Run and Operate | Adobe Managed Services | Hashout",
+      "type": "solution",
+      "typeBasis": "solution page: HeroBanner V2 + QuotesSection + WorkWithUs",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:23.860Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T16:07:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T16:07:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-we-do-run-and-operate.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adobe-expertise-adobe-analytics",
+      "url": "https://hashouttech.com/adobe-expertise/adobe-analytics/",
+      "title": "Adobe Analytics Implementation | Hashout",
+      "type": "program",
+      "typeBasis": "capability detail page: HeroBanner V4 gradient hero + capability blocks",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:28.911Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T15:50:48Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:52:48Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adobe-expertise-adobe-analytics.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "campaign-webinar-pratheep-arun-raj",
+      "url": "https://hashouttech.com/campaign/webinar-pratheep-arun-raj/",
+      "title": "Upcoming Webinar with Pratheep Arun Raj | Hashout",
+      "type": "campaign",
+      "typeBasis": "event/webinar landing: campaign header/footer + CampaignContactForm",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:30.862Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:33:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:33:59Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:34:09Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:34:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:34:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-webinar-pratheep-arun-raj.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blog-before-you-migrate-aem-guides",
+      "url": "https://hashouttech.com/blog/before-you-migrate-aem-guides/",
+      "title": "AEM Guides Migration: Before You Migrate | Hashout",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:31.611Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-before-you-migrate-aem-guides.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/before-you-migrate-aem-guides/index.html"
+    },
+    {
+      "slug": "blog-hashout-named-adobe-gold-partner",
+      "url": "https://hashouttech.com/blog/hashout-named-adobe-gold-partner/",
+      "title": "Hashout named an Adobe Gold Partner in the Adobe Digital Experience Partner Program",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:34.949Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-hashout-named-adobe-gold-partner.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/hashout-named-adobe-gold-partner/index.html"
+    },
+    {
+      "slug": "blog-dita-content-ai-assistants-llm-discovery",
+      "url": "https://hashouttech.com/blog/dita-content-ai-assistants-llm-discovery/",
+      "title": "DITA Content for AI Assistants and LLM Discovery | Hashout",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:37.484Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-dita-content-ai-assistants-llm-discovery.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/dita-content-ai-assistants-llm-discovery/index.html"
+    },
+    {
+      "slug": "campaign-stc-india-summit-2026",
+      "url": "https://hashouttech.com/campaign/stc-india-summit-2026/",
+      "title": "Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru",
+      "type": "campaign",
+      "typeBasis": "event/webinar landing: campaign header/footer + CampaignContactForm",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:38.290Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:33:54Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:33:59Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:34:09Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T17:34:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T17:34:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-stc-india-summit-2026.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "blog-personalization-in-aem-guides",
+      "url": "https://hashouttech.com/blog/personalization-in-aem-guides/",
+      "title": "Personalization in AEM Guides: Two Approaches | Hashout",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:40.890Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-personalization-in-aem-guides.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/personalization-in-aem-guides/index.html"
+    },
+    {
+      "slug": "blog-aep-licensing-guardrails-smart-architecture",
+      "url": "https://hashouttech.com/blog/aep-licensing-guardrails-smart-architecture/",
+      "title": "AEP Licensing Guardrails and Smart Architecture | Hashout",
+      "type": "article",
+      "typeBasis": "blog post (BlogDetails block)",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-26T10:56:44.119Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-26T14:58:27Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-26T15:39:31Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-aep-licensing-guardrails-smart-architecture.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/aep-licensing-guardrails-smart-architecture/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-11-26T17:41:02Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/how-we-do/",
+        "outputPath": "how-we-do/index.html",
+        "slug": "how-we-do",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-we-do/",
+        "outputPath": "what-we-do/index.html",
+        "slug": "what-we-do",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/industries/",
+        "outputPath": "industries/index.html",
+        "slug": "industries",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/careers/",
+        "outputPath": "careers/index.html",
+        "slug": "careers",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/insights/",
+        "outputPath": "insights/index.html",
+        "slug": "insights",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/ai-engineering/",
+        "outputPath": "ai-engineering/index.html",
+        "slug": "ai-engineering",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/lets-talk/",
+        "outputPath": "lets-talk/index.html",
+        "slug": "lets-talk",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/about/",
+        "outputPath": "about/index.html",
+        "slug": "about",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/terms/",
+        "outputPath": "terms/index.html",
+        "slug": "terms",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/privacy/",
+        "outputPath": "privacy/index.html",
+        "slug": "privacy",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/cookies/",
+        "outputPath": "cookies/index.html",
+        "slug": "cookies",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/",
+        "outputPath": "blog/AEM-sites-2025-AI-powered-seo-ux-personalization/index.html",
+        "slug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/",
+        "outputPath": "blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/index.html",
+        "slug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/AEM-As-a-Cloud-Service-Overview/",
+        "outputPath": "blog/AEM-As-a-Cloud-Service-Overview/index.html",
+        "slug": "blog-aem-as-a-cloud-service-overview",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/",
+        "outputPath": "blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/index.html",
+        "slug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/JAMStack-for-Authorable-content-Centric-Sites/",
+        "outputPath": "blog/JAMStack-for-Authorable-content-Centric-Sites/index.html",
+        "slug": "blog-jamstack-for-authorable-content-centric-sites",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/",
+        "outputPath": "blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/index.html",
+        "slug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-we-do/e-commerce/",
+        "outputPath": "what-we-do/e-commerce/index.html",
+        "slug": "what-we-do-e-commerce",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-we-do/personalisation-at-scale/",
+        "outputPath": "what-we-do/personalisation-at-scale/index.html",
+        "slug": "what-we-do-personalisation-at-scale",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-we-do/tech-docs/",
+        "outputPath": "what-we-do/tech-docs/index.html",
+        "slug": "what-we-do-tech-docs",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-we-do/web-experience/",
+        "outputPath": "what-we-do/web-experience/index.html",
+        "slug": "what-we-do-web-experience",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-we-do/b2b-b2c/",
+        "outputPath": "what-we-do/b2b-b2c/index.html",
+        "slug": "what-we-do-b2b-b2c",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/",
+        "outputPath": "blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/index.html",
+        "slug": "blog-demystifying-adobe-apos-s-edge-delivery-services",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/what-zoomin-customers-need-to-know/",
+        "outputPath": "blog/what-zoomin-customers-need-to-know/index.html",
+        "slug": "blog-what-zoomin-customers-need-to-know",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/lessons-from-customer-zero/",
+        "outputPath": "blog/lessons-from-customer-zero/index.html",
+        "slug": "blog-lessons-from-customer-zero",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/the-30-seconds-audit/",
+        "outputPath": "blog/the-30-seconds-audit/index.html",
+        "slug": "blog-the-30-seconds-audit",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/why-your-tech-stack-needs-to-speak-two-language/",
+        "outputPath": "blog/why-your-tech-stack-needs-to-speak-two-language/index.html",
+        "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/the-ten-blue-links-are-dead/",
+        "outputPath": "blog/the-ten-blue-links-are-dead/index.html",
+        "slug": "blog-the-ten-blue-links-are-dead",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/beyond-the-chatbot/",
+        "outputPath": "blog/beyond-the-chatbot/index.html",
+        "slug": "blog-beyond-the-chatbot",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/",
+        "outputPath": "blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/index.html",
+        "slug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/",
+        "outputPath": "blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/index.html",
+        "slug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/",
+        "outputPath": "blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/index.html",
+        "slug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/industries/bfsi/",
+        "outputPath": "industries/bfsi/index.html",
+        "slug": "industries-bfsi",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/industries/high-tech/",
+        "outputPath": "industries/high-tech/index.html",
+        "slug": "industries-high-tech",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/industries/retail-and-ecommerce/",
+        "outputPath": "industries/retail-and-ecommerce/index.html",
+        "slug": "industries-retail-and-ecommerce",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/industries/higher-ed/",
+        "outputPath": "industries/higher-ed/index.html",
+        "slug": "industries-higher-ed",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/industries/health/",
+        "outputPath": "industries/health/index.html",
+        "slug": "industries-health",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/aem-guides/",
+        "outputPath": "adobe-expertise/aem-guides/index.html",
+        "slug": "adobe-expertise-aem-guides",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/aem-expertise/aem-real-time-cdp/",
+        "outputPath": "aem-expertise/aem-real-time-cdp/index.html",
+        "slug": "aem-expertise-aem-real-time-cdp",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/industries/manufacturing-industries/",
+        "outputPath": "industries/manufacturing-industries/index.html",
+        "slug": "industries-manufacturing-industries",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/campaign/lavacon-2026/",
+        "outputPath": "campaign/lavacon-2026/index.html",
+        "slug": "campaign-lavacon-2026",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/adobe-experience-platform/",
+        "outputPath": "adobe-expertise/adobe-experience-platform/index.html",
+        "slug": "adobe-expertise-adobe-experience-platform",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/cja/",
+        "outputPath": "adobe-expertise/cja/index.html",
+        "slug": "adobe-expertise-cja",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/adobe-target/",
+        "outputPath": "adobe-expertise/adobe-target/index.html",
+        "slug": "adobe-expertise-adobe-target",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/real-time-cdp/",
+        "outputPath": "adobe-expertise/real-time-cdp/index.html",
+        "slug": "adobe-expertise-real-time-cdp",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/aem-edge-delivery-services/",
+        "outputPath": "adobe-expertise/aem-edge-delivery-services/index.html",
+        "slug": "adobe-expertise-aem-edge-delivery-services",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/aem-sites/",
+        "outputPath": "adobe-expertise/aem-sites/index.html",
+        "slug": "adobe-expertise-aem-sites",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/aem-assets/",
+        "outputPath": "adobe-expertise/aem-assets/index.html",
+        "slug": "adobe-expertise-aem-assets",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/aem-forms/",
+        "outputPath": "adobe-expertise/aem-forms/index.html",
+        "slug": "adobe-expertise-aem-forms",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/adobe-journey-optimizer/",
+        "outputPath": "adobe-expertise/adobe-journey-optimizer/index.html",
+        "slug": "adobe-expertise-adobe-journey-optimizer",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-we-do/run-and-operate/",
+        "outputPath": "what-we-do/run-and-operate/index.html",
+        "slug": "what-we-do-run-and-operate",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adobe-expertise/adobe-analytics/",
+        "outputPath": "adobe-expertise/adobe-analytics/index.html",
+        "slug": "adobe-expertise-adobe-analytics",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/campaign/webinar-pratheep-arun-raj/",
+        "outputPath": "campaign/webinar-pratheep-arun-raj/index.html",
+        "slug": "campaign-webinar-pratheep-arun-raj",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/before-you-migrate-aem-guides/",
+        "outputPath": "blog/before-you-migrate-aem-guides/index.html",
+        "slug": "blog-before-you-migrate-aem-guides",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/hashout-named-adobe-gold-partner/",
+        "outputPath": "blog/hashout-named-adobe-gold-partner/index.html",
+        "slug": "blog-hashout-named-adobe-gold-partner",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/dita-content-ai-assistants-llm-discovery/",
+        "outputPath": "blog/dita-content-ai-assistants-llm-discovery/index.html",
+        "slug": "blog-dita-content-ai-assistants-llm-discovery",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/campaign/stc-india-summit-2026/",
+        "outputPath": "campaign/stc-india-summit-2026/index.html",
+        "slug": "campaign-stc-india-summit-2026",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/personalization-in-aem-guides/",
+        "outputPath": "blog/personalization-in-aem-guides/index.html",
+        "slug": "blog-personalization-in-aem-guides",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/aep-licensing-guardrails-smart-architecture/",
+        "outputPath": "blog/aep-licensing-guardrails-smart-architecture/index.html",
+        "slug": "blog-aep-licensing-guardrails-smart-architecture",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 222,
+    "bundledAssets": [
+      "about.css",
+      "adobe-expertise-aem-sites.css",
+      "adobe-expertise-aem-sites.js",
+      "blog-why-your-tech-stack-needs-to-speak-two-language.css",
+      "campaign-lavacon-2026.css",
+      "campaign-lavacon-2026.js",
+      "canon.css",
+      "canon.js",
+      "careers.css",
+      "careers.js",
+      "fonts/Satoshi-Bold.woff2",
+      "fonts/Satoshi-Medium.woff2",
+      "fonts/Satoshi-Regular.woff2",
+      "fonts/SometypeMono-Bold.ttf",
+      "fonts/SometypeMono-Medium.ttf",
+      "fonts/SometypeMono-Regular.ttf",
+      "index.css",
+      "index.js",
+      "industries-bfsi.css",
+      "industries-bfsi.js",
+      "insights.css",
+      "lets-talk.css",
+      "lets-talk.js",
+      "media/0ecd6b65f758144faa434f737fb1cf9c26a80137_9d1f4f2133-aae9a844.png",
+      "media/1b6492b2b5df0af0f18ef2d8efa5713fe06b1755_1af09e441a-f865969f.jpg",
+      "media/1e3fffb30dde860fa3e0ca80486a961502f9da50_378b2a1d90-f97b95b0.jpg",
+      "media/20210316_blog_implementing_adobe_experience_manager_in_the_cloud_for_seamless_deployments_website_v01_ebd995755e.png",
+      "media/2474fd04c027612e5e94cb30d13bec6fe2e6cd21_e8a728751c-88620e3c.jpg",
+      "media/2516162_hd_1920_1080_24fps2_5bb3153aa8.mp4",
+      "media/3195703_uhd_3840_2160_25fps_ca2a424234-412b2047.mp4",
+      "media/4082b5ed0fed23fefc3b1c7ba222b6c0c203c709_c2ea565960-ef518266.jpg",
+      "media/4df27b8e62762d0dee4e3037300bea14d283a7cc_df402dfa02-60ec1e87.png",
+      "media/4f1e92172567ac3c9f7ad30ad9d2ec94866fa54f_1b6947a398-cdb3a32f.jpg",
+      "media/500px_Avaya_Logo_svg_be31f76dca.png",
+      "media/5234529_hd_1920_1080_25fps_ffc3b0b3ee-08445140.mp4",
+      "media/5519942_uhd_3840_2160_30fps_85e8ee9b06.mp4",
+      "media/7567359_hd_1920_1080_25fps_dd5e674582-942c566e.mp4",
+      "media/7cb1f389e5569dec543d3fa41b5085b0a41c8fb8_c822dc38ca-6f47a4ad.png",
+      "media/8199368_hd_1920_1080_25fps_c58864fe8b-d27ac966.mp4",
+      "media/8762946_uhd_3840_2160_25fps_05193e0654-5b06ac5d.mp4",
+      "media/Adobe_Experience_Manager_6_5_vs_Word_Press_Feature_Comparison_524dbd9792.png",
+      "media/Adobe_Gold_Solution_Partner_Logo_8e54b88582.png",
+      "media/Aravind_Anand_c834cd1d40-77b3c642.jpg",
+      "media/Arrows_Out_Simple_8feb846759-12c9f4f6.svg",
+      "media/Article_c0bc15dfee.svg",
+      "media/Arun_47c1e0480c-c3598aac.png",
+      "media/Bank_8d7aed7389.svg",
+      "media/Blog_eec0e6263e.png",
+      "media/CalendarBlank.svg",
+      "media/Chat_Teardrop_Dots_61ecb22670.svg",
+      "media/Chella_Kumar_1_fb21a755d4.png",
+      "media/Cloud_Software_Group_3bae77a28d.svg",
+      "media/Cloud_enterprise_CMS_Benefits_of_moving_to_AEM_3788eec587-477a379f.png",
+      "media/Clover_1eeb538ffd.svg",
+      "media/Container_3d968df9d7.png",
+      "media/Cyient_Lighthouse_4c4d93069f-97fc5572.png",
+      "media/Demystifying_AEM_Why_Enterprises_Need_Structured_Content_Not.png",
+      "media/Desktop_Tower_dd2abbf474.svg",
+      "media/Device_Mobile_beb0cbc4f5-ecda26a6.svg",
+      "media/FIXED_Genesis_Care_Logo_Green_Desktop_1_1_f56210129d-47813fb2.svg",
+      "media/Fast_Forward_6858fb5d18.svg",
+      "media/Feature_Card_Hero_4395073c6e-80891133.png",
+      "media/Flow_Arrow_8d36f47c4c-47f6887e.svg",
+      "media/Flow_Arrow_cad7b6d501.svg",
+      "media/Frame_1321317735_1_37042625fc.png",
+      "media/Frame_48097377_038c7eab1e.png",
+      "media/Frame_48097377_1_c26fd83519.png",
+      "media/Frame_48097377_3_b3e31a7f1f.png",
+      "media/Frame_48097377_a134a99b7c.png",
+      "media/Gear_77657b12db.svg",
+      "media/Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png",
+      "media/Gemini_Generated_Image_83tysu83tysu83ty_1_231ee76e55-3faf42f6.png",
+      "media/Gemini_Generated_Image_at9sepat9sepat9s_a92bade4f7.png",
+      "media/Gemini_Generated_Image_gbgwbtgbgwbtgbgw_2976dcf18c-772e1f14.png",
+      "media/Graduation_Cap_e4ea992275.svg",
+      "media/Hand_Pointing_892aeddcd2-e3e5ee57.svg",
+      "media/Handshake_d9dc42509a.svg",
+      "media/Hardlight.webp",
+      "media/Hashout_Gold_Partner_Hero_1200x900_535499b038.png",
+      "media/Hashout_Logo_SVG_fc3b3ba449-50ef8a2f.svg",
+      "media/Hashout_Logo_SVG_fc3b3ba449.svg",
+      "media/Hourglass_Low_24467acaed.png",
+      "media/IMG_20251005_WA_0005_1_919323959f-4ae44bb6.png",
+      "media/IMG_20251005_WA_0005_1_919323959f.png",
+      "media/Image_1_04b7a4238e-78e18fcc.jpeg",
+      "media/Image_1_04b7a4238e.svg",
+      "media/JAM_Stack_for_Authorable_content_Centric_Sites_47cde2077b-7a99fb12.png",
+      "media/JLL_fe5fca74d9.png",
+      "media/Janine_Trakhtenberg_STC_Portrait_ae1536d516-2cd6de05.png",
+      "media/Jayashri_1_a1ac4bd725-00a4edb5.png",
+      "media/LI_Logo_2d2c9ba299.png",
+      "media/LOGO_b6ac0be5b9.png",
+      "media/Laptop_cafcf9a557.svg",
+      "media/Link_Break_f3f4f3ee5c.svg",
+      "media/List_Magnifying_Glass_0640bb977a.svg",
+      "media/MO_Vipul_Nirwani_297744bcbb.png",
+      "media/MapPin.svg",
+      "media/Millie_1_7874930476-c37ae9be.png",
+      "media/Millie_profile_pic_5d028aac0e.png",
+      "media/Open_Ai_Logo_719be32555.svg",
+      "media/Phone.png",
+      "media/Pratik_Vaidya_1_11ad1900dc.png",
+      "media/Recommendation-bg.6192a7f4.png",
+      "media/Recycle_a565a40449.svg",
+      "media/Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png",
+      "media/Shiva_profile_43a51cc9c1-ead35349.png",
+      "media/Shiva_profile_43a51cc9c1.png",
+      "media/Shivanand_1_6f440d2730-c6f9313f.png",
+      "media/Sri_Lakshmi_profile_2a880e37c9.png",
+      "media/Stethoscope_902132b69f.svg",
+      "media/Tree_Structure_f9737ebce2.svg",
+      "media/Trend_Down_ff60d1db74.svg",
+      "media/User_Circle_Minus_3bc7307493.svg",
+      "media/Users_Four_10081d6de8.svg",
+      "media/Users_Three_e06ff5ba4b.svg",
+      "media/Users_e8e8c7cb05.svg",
+      "media/Vandana_9267590fbf-345f2cdc.jpg",
+      "media/Wrench_ec8c3433aa.svg",
+      "media/abstract_3d_asset_for_commerce_a_simplified_tran_1_84a5b479cc.png",
+      "media/abstract_3d_icon_for_multichannel_campaigns_two_s_1_e3789b3b0e.png",
+      "media/abstract_3d_icon_representing_run_and_operate_a_g_1_01cfc1fef0.png",
+      "media/abstract_3d_icon_representing_web_experience_thre_1_b97bd8e5dc.png",
+      "media/abstract_3d_icon_symbolizing_technical_documentati_1_9e69b40de1.png",
+      "media/abstract_3d_visual_one_large_translucent_shape_su_1_d75eaa48ac.png",
+      "media/add7867ad6ebf4c189941ac7d2ecd5fb5a84f46e_c9eabb6923-bae68712.png",
+      "media/adobe_logo_4fad3ee40a.svg",
+      "media/adobe_logo_655_f86d7f840c.png",
+      "media/aem_healthcare_50c555fb37-d7669fe9.png",
+      "media/aem_healthcare_50c555fb37.png",
+      "media/ap_92c394a418.png",
+      "media/asian_paint_2_bb237c5876.svg",
+      "media/b38eadcc3614089c7390db5aca226d6fa07cf901_400214f564-28dee140.png",
+      "media/background.png",
+      "media/banner-bg-mobile-optimized.webp",
+      "media/banner-bg-mobile.webp",
+      "media/banner-bg-optimized.webp",
+      "media/banner-bg.webp",
+      "media/banner-ho-logo-be4d920b.png",
+      "media/bb9abca0caef7a3245852e5def232c16aee48908_f65fa83b4c.png",
+      "media/beth_be3572de09.jpeg",
+      "media/bg-grad-and-glass.webp",
+      "media/bg.4df1ad7d.png",
+      "media/bonus_hero_bd1845afd3-896f6eee.png",
+      "media/bonus_ip_7740607ff7.svg",
+      "media/cac146b25e03d91e20cc4624836fabacbcd542ae_1_416e94b542.png",
+      "media/carousel-left.svg",
+      "media/carousel-right.svg",
+      "media/chart_ade102ec17-11431d54.svg",
+      "media/chella_updated_d2240a00da.png",
+      "media/citrix_7e1a152c5b.png",
+      "media/clock_user_80125328aa-bf1f3501.svg",
+      "media/cloud_801061d44a-97809efb.svg",
+      "media/cursor_click_03c0129ba9-adec08da.svg",
+      "media/cursor_click_a46180b3aa.svg",
+      "media/deafult-bg.1ef9a60c.png",
+      "media/e46d2f4bbc6b65717cf0dcf6a81361156b2668c2_0101082123.gif",
+      "media/e597400d1104c0316712e5c1611509d70e22a05d_d458683e35-aebc3b27.jpg",
+      "media/eds_230253f434.webp",
+      "media/email.svg",
+      "media/feature-plates.webp",
+      "media/glass_effect_1_e4a402c2f4-280d0d57.png",
+      "media/google_cardboard_1e0d8ebe34-db7df1e1.svg",
+      "media/head_circuit_a0bed3895a-271b55bd.svg",
+      "media/headset_9db6ec7853-701cf00c.svg",
+      "media/hero-banner-v4-bg.webp",
+      "media/hp_97a82c7e74.png",
+      "media/image_15_1536a436c8.png",
+      "media/image_29_min_56d011d437.png",
+      "media/image_44_19b3ae64d2.png",
+      "media/image_5697271868.png",
+      "media/image_7f86ec9c43-dfdb8667.jpeg",
+      "media/impact_glass_bg.svg",
+      "media/infoblox_logo_78fcc9a83e.svg",
+      "media/informatica_salesforce_lockup_creative_9b0e0867ee.svg",
+      "media/iso_27001_ac461745c1.png",
+      "media/janine_latest_90d6f33c60-78e18fcc.svg",
+      "media/linked_In_57b6e8445c.svg",
+      "media/linkedin.png",
+      "media/map_pin.svg",
+      "media/marvell_semiconductor_81c5bd818f.png",
+      "media/mobile_view_b3b011a80c.png",
+      "media/next-button.svg",
+      "media/path_67180e59c3-02653812.svg",
+      "media/path_c9613c8465-02653812.svg",
+      "media/pexels_ivan_samkov_7620576_1_a7799553d9.png",
+      "media/pexels_shkrabaanthony_5466285_1_a06d25549b.png",
+      "media/pexels_yaroslav_shuraev_6281016_1_1_70c68b89dc-0c5e8b1b.png",
+      "media/pexels_yaroslav_shuraev_6281016_1_2_91a8075b1a-1b4ed6b5.png",
+      "media/pexels_yaroslav_shuraev_6281016_1_3_b33d272054-40641df6.png",
+      "media/pexels_yaroslav_shuraev_6281016_1_9374e1a9ed-543a8584.png",
+      "media/play-button.svg",
+      "media/plus.svg",
+      "media/previous-button.svg",
+      "media/quote_e5e1df5c8e.svg",
+      "media/radial-gradient.svg",
+      "media/raj_adepu_84b638fe83.png",
+      "media/resize_87a386e00b-1beb15f7.svg",
+      "media/right_arrow_circle_f08324c63f.svg",
+      "media/right_arrow_circle_f08324c63f_65d69124ec_44bf1fc234.svg",
+      "media/rotating-grad@3x.png",
+      "media/seo_5408a62f98.jpeg",
+      "media/shield_check_42a4ae65be-22ed0e64.svg",
+      "media/shopping_cart_outline_svgrepo_com_06b6c2030f.svg",
+      "media/shriram_round_gauge_505c6d4e0a-b5b24faf.png",
+      "media/soc2_43ca94b69a.png",
+      "media/stars.0e9c98dc.svg",
+      "media/straumann_34ec5a7650.jpg",
+      "media/straumann_53fd1302c8.png",
+      "media/student_aeb811ab60-03319cea.svg",
+      "media/support_area_background.png",
+      "media/swinburne_0fc68aba1a-83ac5dd4.png",
+      "media/swinburne_557ee288c4.jpeg",
+      "media/swinburne_logo_140x80_4x_0fd78529e5.png",
+      "media/swinburne_logo_69dcc12d9d.png",
+      "media/tree_structure_4777c8d64e.svg",
+      "media/tree_structure_7b0673033b.svg",
+      "media/twitter_c1607611fc.svg",
+      "media/user_switch_c85f3f064a-9030a345.svg",
+      "media/world_map_desktop_12f5455328.png",
+      "terms.css",
+      "what-we-do-web-experience.css",
+      "what-we-do-web-experience.js"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 59
+      },
+      {
+        "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "file": "stardust/migrated/blog/why-your-tech-stack-needs-to-speak-two-language/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "adobe-expertise-aem-sites",
+        "file": "stardust/migrated/adobe-expertise/aem-sites/index.html",
+        "assetsBundled": 53
+      },
+      {
+        "slug": "what-we-do-web-experience",
+        "file": "stardust/migrated/what-we-do/web-experience/index.html",
+        "assetsBundled": 46
+      },
+      {
+        "slug": "campaign-lavacon-2026",
+        "file": "stardust/migrated/campaign/lavacon-2026/index.html",
+        "assetsBundled": 36
+      },
+      {
+        "slug": "industries-bfsi",
+        "file": "stardust/migrated/industries/bfsi/index.html",
+        "assetsBundled": 60
+      },
+      {
+        "slug": "terms",
+        "file": "stardust/migrated/terms/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "lets-talk",
+        "file": "stardust/migrated/lets-talk/index.html",
+        "assetsBundled": 39
+      },
+      {
+        "slug": "insights",
+        "file": "stardust/migrated/insights/index.html",
+        "assetsBundled": 21
+      },
+      {
+        "slug": "about",
+        "file": "stardust/migrated/about/index.html",
+        "assetsBundled": 38
+      },
+      {
+        "slug": "careers",
+        "file": "stardust/migrated/careers/index.html",
+        "assetsBundled": 42
+      },
+      {
+        "slug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+        "file": "stardust/migrated/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/index.html",
+        "assetsBundled": 26
+      },
+      {
+        "slug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "file": "stardust/migrated/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-aem-as-a-cloud-service-overview",
+        "file": "stardust/migrated/blog/AEM-As-a-Cloud-Service-Overview/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "file": "stardust/migrated/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-jamstack-for-authorable-content-centric-sites",
+        "file": "stardust/migrated/blog/JAMStack-for-Authorable-content-Centric-Sites/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "file": "stardust/migrated/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/index.html",
+        "assetsBundled": 19
+      },
+      {
+        "slug": "blog-what-zoomin-customers-need-to-know",
+        "file": "stardust/migrated/blog/what-zoomin-customers-need-to-know/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-lessons-from-customer-zero",
+        "file": "stardust/migrated/blog/lessons-from-customer-zero/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-the-30-seconds-audit",
+        "file": "stardust/migrated/blog/the-30-seconds-audit/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-the-ten-blue-links-are-dead",
+        "file": "stardust/migrated/blog/the-ten-blue-links-are-dead/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-beyond-the-chatbot",
+        "file": "stardust/migrated/blog/beyond-the-chatbot/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "file": "stardust/migrated/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "file": "stardust/migrated/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "file": "stardust/migrated/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-before-you-migrate-aem-guides",
+        "file": "stardust/migrated/blog/before-you-migrate-aem-guides/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-hashout-named-adobe-gold-partner",
+        "file": "stardust/migrated/blog/hashout-named-adobe-gold-partner/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-dita-content-ai-assistants-llm-discovery",
+        "file": "stardust/migrated/blog/dita-content-ai-assistants-llm-discovery/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-personalization-in-aem-guides",
+        "file": "stardust/migrated/blog/personalization-in-aem-guides/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-aep-licensing-guardrails-smart-architecture",
+        "file": "stardust/migrated/blog/aep-licensing-guardrails-smart-architecture/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "blog-demystifying-adobe-apos-s-edge-delivery-services",
+        "file": "stardust/migrated/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/index.html",
+        "assetsBundled": 59
+      },
+      {
+        "slug": "ai-engineering",
+        "file": "stardust/migrated/ai-engineering/index.html",
+        "assetsBundled": 55
+      },
+      {
+        "slug": "adobe-expertise-aem-guides",
+        "file": "stardust/migrated/adobe-expertise/aem-guides/index.html",
+        "assetsBundled": 42
+      },
+      {
+        "slug": "aem-expertise-aem-real-time-cdp",
+        "file": "stardust/migrated/aem-expertise/aem-real-time-cdp/index.html",
+        "assetsBundled": 41
+      },
+      {
+        "slug": "adobe-expertise-adobe-experience-platform",
+        "file": "stardust/migrated/adobe-expertise/adobe-experience-platform/index.html",
+        "assetsBundled": 41
+      },
+      {
+        "slug": "adobe-expertise-cja",
+        "file": "stardust/migrated/adobe-expertise/cja/index.html",
+        "assetsBundled": 51
+      },
+      {
+        "slug": "adobe-expertise-adobe-target",
+        "file": "stardust/migrated/adobe-expertise/adobe-target/index.html",
+        "assetsBundled": 50
+      },
+      {
+        "slug": "adobe-expertise-real-time-cdp",
+        "file": "stardust/migrated/adobe-expertise/real-time-cdp/index.html",
+        "assetsBundled": 39
+      },
+      {
+        "slug": "adobe-expertise-aem-edge-delivery-services",
+        "file": "stardust/migrated/adobe-expertise/aem-edge-delivery-services/index.html",
+        "assetsBundled": 53
+      },
+      {
+        "slug": "adobe-expertise-aem-assets",
+        "file": "stardust/migrated/adobe-expertise/aem-assets/index.html",
+        "assetsBundled": 51
+      },
+      {
+        "slug": "adobe-expertise-aem-forms",
+        "file": "stardust/migrated/adobe-expertise/aem-forms/index.html",
+        "assetsBundled": 49
+      },
+      {
+        "slug": "adobe-expertise-adobe-journey-optimizer",
+        "file": "stardust/migrated/adobe-expertise/adobe-journey-optimizer/index.html",
+        "assetsBundled": 47
+      },
+      {
+        "slug": "adobe-expertise-adobe-analytics",
+        "file": "stardust/migrated/adobe-expertise/adobe-analytics/index.html",
+        "assetsBundled": 52
+      },
+      {
+        "slug": "what-we-do",
+        "file": "stardust/migrated/what-we-do/index.html",
+        "assetsBundled": 40
+      },
+      {
+        "slug": "what-we-do-e-commerce",
+        "file": "stardust/migrated/what-we-do/e-commerce/index.html",
+        "assetsBundled": 41
+      },
+      {
+        "slug": "what-we-do-personalisation-at-scale",
+        "file": "stardust/migrated/what-we-do/personalisation-at-scale/index.html",
+        "assetsBundled": 41
+      },
+      {
+        "slug": "what-we-do-tech-docs",
+        "file": "stardust/migrated/what-we-do/tech-docs/index.html",
+        "assetsBundled": 41
+      },
+      {
+        "slug": "what-we-do-b2b-b2c",
+        "file": "stardust/migrated/what-we-do/b2b-b2c/index.html",
+        "assetsBundled": 41
+      },
+      {
+        "slug": "what-we-do-run-and-operate",
+        "file": "stardust/migrated/what-we-do/run-and-operate/index.html",
+        "assetsBundled": 41
+      },
+      {
+        "slug": "industries-high-tech",
+        "file": "stardust/migrated/industries/high-tech/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "industries-retail-and-ecommerce",
+        "file": "stardust/migrated/industries/retail-and-ecommerce/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "industries-higher-ed",
+        "file": "stardust/migrated/industries/higher-ed/index.html",
+        "assetsBundled": 57
+      },
+      {
+        "slug": "industries-health",
+        "file": "stardust/migrated/industries/health/index.html",
+        "assetsBundled": 55
+      },
+      {
+        "slug": "industries-manufacturing-industries",
+        "file": "stardust/migrated/industries/manufacturing-industries/index.html",
+        "assetsBundled": 57
+      },
+      {
+        "slug": "privacy",
+        "file": "stardust/migrated/privacy/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "cookies",
+        "file": "stardust/migrated/cookies/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "campaign-webinar-pratheep-arun-raj",
+        "file": "stardust/migrated/campaign/webinar-pratheep-arun-raj/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "campaign-stc-india-summit-2026",
+        "file": "stardust/migrated/campaign/stc-india-summit-2026/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "how-we-do",
+        "file": "stardust/migrated/how-we-do/index.html",
+        "assetsBundled": 57
+      },
+      {
+        "slug": "industries",
+        "file": "stardust/migrated/industries/index.html",
+        "assetsBundled": 43
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-11-26T17:41:02Z",
+      "rendered": [
+        "how-we-do",
+        "industries"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://hashouttech.com/what-we-do/web-experience/
+  modules  6 sections: capped 1210 ×4, 1540 ×1, 1124 ×1 · full-bleed ×0
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > div > main
+build  http://localhost:8791/what-we-do-web-experience-proposed.html
+  modules  6 sections: capped 1210 ×4, 1540 ×1, 1124 ×1 · full-bleed ×0
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > main.solution
+rows
+  ✓ content cap: live 1210px = build 1210px (±20, shared module cap)
+  ✓ module 1/6: 1210px = 1210px
+  ✓ module 2/6: 1210px = 1210px
+  ✓ module 3/6: 1540px = 1540px
+  ✓ module 4/6: 1210px = 1210px
+  ✓ module 5/6: 1124px = 1124px
+  ✓ module 6/6: 1210px = 1210px
+cap-probe: PASS at 2560 — 0 of 7 rows failed (evidence stardust/replica/gates/what-we-do-web-experience-2560/cap-iter.json)

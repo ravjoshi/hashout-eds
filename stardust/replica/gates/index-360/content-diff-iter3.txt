@@ -1,0 +1,23 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 719 ms
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 133 text nodes — 24 headings, 4 eyebrows, 24 CTAs, 81 body; 55 img
+  build: 133 text nodes — 24 headings, 4 eyebrows, 24 CTAs, 81 body; 55 img
+  editable texts (outermost h*/p/ul/ol): source 76 / build 76
+  attributes (placeholder/aria-label/title): source 11 / build 11; icons: source 34 / build 34
+root "header"
+  source: 10 text nodes — 0 headings, 1 eyebrows, 5 CTAs, 4 body; 0 img
+  build: 10 text nodes — 0 headings, 1 eyebrows, 5 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 5 / build 5
+root "footer"
+  source: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 8 img
+  build: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 10 / build 10
+  attributes (placeholder/aria-label/title): source 33 / build 33; icons: source 2 / build 2
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

@@ -1,0 +1,748 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T18:55:46.095Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/campaign/webinar-pratheep-arun-raj/",
+  "at": "2026-11-26T18:55:26.688Z",
+  "docH": 5035
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/campaign/webinar-pratheep-arun-raj",
+  "at": "2026-11-26T18:55:46.020Z",
+  "docH": 5035
+ },
+ "results": [
+  {
+   "sel": "a[class*=LeadershipPlatform_card]=.leader-card",
+   "family": "leader-card",
+   "required": true,
+   "originMatches": 1,
+   "edsMatches": 1,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.bg-white > div.grid.md:gap-x-9 > a.LeadershipPlatform_card___6_oT.block"
+     },
+     "eds": {
+      "path": "div.leaders-inner > div.leaders-grid > a.leader-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "box:div.LeadershipPlatform_imageWrapper__FzFBi#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 340,
+        "h": 340
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 340,
+        "h": 340,
+        "sel": "div.leader-card-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:pratheep arun raj b",
+       "role": "image",
+       "text": "pratheep arun raj b",
+       "edsText": "pratheep arun raj b",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 340,
+        "h": 340
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 340,
+        "h": 340,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:practice lead – adobe data & journeys",
+       "role": "text",
+       "text": "practice lead – adobe data & journeys",
+       "edsText": "practice lead – adobe data & journeys",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 399,
+        "w": 324,
+        "h": 84
+       },
+       "eds": {
+        "x": 21,
+        "y": 399,
+        "w": 324,
+        "h": 84,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 1938,
+       "w": 366,
+       "h": 496
+      },
+      "eds": {
+       "x": 135,
+       "y": 1938,
+       "w": 366,
+       "h": 496
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=CampaignContactForm_infoCard]=.camp-info-card",
+   "family": "campaign-info-card",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.bg-white.p-6 > div.flex.flex-wrap > div.p-6.rounded-xl"
+     },
+     "eds": {
+      "path": "div.camp-hero-cards > div.camp-hero-cards-row > div.camp-info-card"
+     },
+     "rows": [
+      {
+       "key": "text:hosted by hashout technologies",
+       "role": "text",
+       "text": "hosted by hashout technologies",
+       "edsText": "hosted by hashout technologies",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 506,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 506,
+        "h": 18,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/18/700",
+        "eds": "18/18/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 160,
+       "y": 923,
+       "w": 554,
+       "h": 66
+      },
+      "eds": {
+       "x": 160,
+       "y": 923,
+       "w": 554,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.bg-white.p-6 > div.flex.flex-wrap > div.p-6.rounded-xl"
+     },
+     "eds": {
+      "path": "div.camp-hero-cards > div.camp-hero-cards-row > div.camp-info-card"
+     },
+     "rows": [
+      {
+       "key": "text:adobe solution partner",
+       "role": "text",
+       "text": "adobe solution partner",
+       "edsText": "adobe solution partner",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 506,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 506,
+        "h": 18,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/18/700",
+        "eds": "18/18/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 726,
+       "y": 923,
+       "w": 554,
+       "h": 66
+      },
+      "eds": {
+       "x": 726,
+       "y": 923,
+       "w": 554,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=CampaignFooter_cardRow]=.camp-footer__row, .camp-footer .camp-footer-row",
+   "family": "campaign-footer-row",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.CampaignFooter_card__C3JZd.max-lg:mx-auto > dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex"
+     },
+     "eds": {
+      "path": "div.camp-footer-card > div.camp-footer-list > div.camp-footer-row"
+     },
+     "rows": [
+      {
+       "key": "text:stc india summit 2026",
+       "role": "text",
+       "text": "stc india summit 2026",
+       "edsText": "stc india summit 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 229,
+        "y": 13,
+        "w": 215,
+        "h": 28
+       },
+       "eds": {
+        "x": 229,
+        "y": 13,
+        "w": 215,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "text:event",
+       "role": "text",
+       "text": "event",
+       "edsText": "event",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 50,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 50,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/500",
+        "eds": "16/19/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 840,
+       "y": 4542,
+       "w": 444,
+       "h": 53
+      },
+      "eds": {
+       "x": 840,
+       "y": 4542,
+       "w": 444,
+       "h": 53
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.CampaignFooter_card__C3JZd.max-lg:mx-auto > dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex"
+     },
+     "eds": {
+      "path": "div.camp-footer-card > div.camp-footer-list > div.camp-footer-row"
+     },
+     "rows": [
+      {
+       "key": "text:4 - 5 december 2026",
+       "role": "text",
+       "text": "4 - 5 december 2026",
+       "edsText": "4 - 5 december 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 246,
+        "y": 13,
+        "w": 198,
+        "h": 28
+       },
+       "eds": {
+        "x": 246,
+        "y": 13,
+        "w": 198,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "text:date",
+       "role": "text",
+       "text": "date",
+       "edsText": "date",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 39,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 39,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/500",
+        "eds": "16/19/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 840,
+       "y": 4595,
+       "w": 444,
+       "h": 53
+      },
+      "eds": {
+       "x": 840,
+       "y": 4595,
+       "w": 444,
+       "h": 53
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.CampaignFooter_card__C3JZd.max-lg:mx-auto > dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex"
+     },
+     "eds": {
+      "path": "div.camp-footer-card > div.camp-footer-list > div.camp-footer-row"
+     },
+     "rows": [
+      {
+       "key": "text:the chancery pavilion, bengaluru",
+       "role": "text",
+       "text": "the chancery pavilion, bengaluru",
+       "edsText": "the chancery pavilion, bengaluru",
+       "byPosition": false,
+       "origin": {
+        "x": 139,
+        "y": 13,
+        "w": 305,
+        "h": 28
+       },
+       "eds": {
+        "x": 139,
+        "y": 13,
+        "w": 305,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "text:venue",
+       "role": "text",
+       "text": "venue",
+       "edsText": "venue",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 52,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 52,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/500",
+        "eds": "16/19/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 840,
+       "y": 4648,
+       "w": 444,
+       "h": 53
+      },
+      "eds": {
+       "x": 840,
+       "y": 4648,
+       "w": 444,
+       "h": 53
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.CampaignFooter_card__C3JZd.max-lg:mx-auto > dl.CampaignFooter_cardList__JiSRp.m-0 > div.CampaignFooter_cardRow__1ogBZ.flex"
+     },
+     "eds": {
+      "path": "div.camp-footer-card > div.camp-footer-list > div.camp-footer-row"
+     },
+     "rows": [
+      {
+       "key": "text:platinum",
+       "role": "text",
+       "text": "platinum",
+       "edsText": "platinum",
+       "byPosition": false,
+       "origin": {
+        "x": 365,
+        "y": 13,
+        "w": 79,
+        "h": 28
+       },
+       "eds": {
+        "x": 365,
+        "y": 13,
+        "w": 79,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/500",
+        "eds": "20/28/500"
+       }
+      },
+      {
+       "key": "text:sponsorship tier",
+       "role": "text",
+       "text": "sponsorship tier",
+       "edsText": "sponsorship tier",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 148,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 148,
+        "h": 19,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/500",
+        "eds": "16/19/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 840,
+       "y": 4701,
+       "w": 444,
+       "h": 53
+      },
+      "eds": {
+       "x": 840,
+       "y": 4701,
+       "w": 444,
+       "h": 53
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 7,
+  "within": 13,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "url": "https://main--39f437f2--aemcoder.aem.live/blog/demystifying-adobe-apos-s-edge-delivery-services",
+ "at": "2026-11-26T19:51:24.135Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 6,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 4,
+  "textNodes": 149,
+  "controls": 81,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 6,
+   "clipper": "p",
+   "path": "div.blog-card-inner > div.blog-card-body > div.blog-card-excerpt > p",
+   "text": "most enterprise content challenges are not cms problems. the",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.showcase-carousel",
+   "path": "div.showcase-carousel > div.showcase-slide > div.showcase-card > h3#context-aware-ai-development",
+   "text": "context-aware ai development",
+   "cutMin": 183,
+   "cutMax": 183
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.showcase-carousel",
+   "path": "div.showcase-carousel > div.showcase-slide > div.showcase-card > p",
+   "text": "ai agents are grounded in each client's own developer guides",
+   "cutMin": 200,
+   "cutMax": 200
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 46,
+   "controls": 43,
+   "total": 0
+  }
+ }
+}

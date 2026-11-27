@@ -1,0 +1,422 @@
+{
+  "a": "stardust/replica/gates/all-360/adobe-expertise-real-time-cdp/origin.png",
+  "b": "stardust/replica/gates/all-360/adobe-expertise-real-time-cdp/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 15973,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 99865,
+  "pct": 1.77,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/adobe-expertise-real-time-cdp/diff.png",
+  "masks": [
+    {
+      "yA": 912,
+      "h": 136,
+      "yB": 912
+    },
+    {
+      "yA": 8032,
+      "h": 76,
+      "yB": 8032
+    },
+    {
+      "yA": 8232,
+      "h": 56,
+      "yB": 8232
+    }
+  ],
+  "maskedRows": 268,
+  "textPct": 4.19,
+  "textBoxes": 150,
+  "textPixels": 640726,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 17.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 0
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 0
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 0
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 0
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 0
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 0
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 13.2
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 0
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 0
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 0
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 0
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 0
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 0
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 0
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 0
+    },
+    {
+      "y0": 15000,
+      "y1": 15500,
+      "pct": 0
+    },
+    {
+      "y0": 15500,
+      "y1": 15973,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.77,
+    "differingPixels": 99865,
+    "compared": {
+      "width": 360,
+      "height": 15973,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.2,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 17.3,
+        "unaligned": 17.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.3,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5.7,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 13.2,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 15500,
+        "y1": 15973,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 1.77,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.19%)"
+}

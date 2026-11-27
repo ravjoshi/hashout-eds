@@ -1,0 +1,2801 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/optimize",
+    "writtenAt": "2026-11-26T22:33:58.737Z",
+    "stardustVersion": "0.0.0"
+  },
+  "runs": [
+    {
+      "id": "run-1",
+      "at": "2026-11-26T22:30:33.316Z",
+      "scopePages": [
+        "about",
+        "adobe-expertise-adobe-analytics",
+        "adobe-expertise-adobe-experience-platform",
+        "adobe-expertise-adobe-journey-optimizer",
+        "adobe-expertise-adobe-target",
+        "adobe-expertise-aem-assets",
+        "adobe-expertise-aem-edge-delivery-services",
+        "adobe-expertise-aem-forms",
+        "adobe-expertise-aem-guides",
+        "adobe-expertise-aem-sites",
+        "adobe-expertise-cja",
+        "adobe-expertise-real-time-cdp",
+        "aem-expertise-aem-real-time-cdp",
+        "ai-engineering",
+        "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "blog-aem-as-a-cloud-service-overview",
+        "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+        "blog-aep-licensing-guardrails-smart-architecture",
+        "blog-before-you-migrate-aem-guides",
+        "blog-beyond-the-chatbot",
+        "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "blog-demystifying-adobe-apos-s-edge-delivery-services",
+        "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "blog-dita-content-ai-assistants-llm-discovery",
+        "blog-hashout-named-adobe-gold-partner",
+        "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "blog-jamstack-for-authorable-content-centric-sites",
+        "blog-lessons-from-customer-zero",
+        "blog-personalization-in-aem-guides",
+        "blog-the-30-seconds-audit",
+        "blog-the-ten-blue-links-are-dead",
+        "blog-what-zoomin-customers-need-to-know",
+        "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "campaign-lavacon-2026",
+        "campaign-stc-india-summit-2026",
+        "campaign-webinar-pratheep-arun-raj",
+        "careers",
+        "cookies",
+        "how-we-do",
+        "index",
+        "industries",
+        "industries-bfsi",
+        "industries-health",
+        "industries-high-tech",
+        "industries-higher-ed",
+        "industries-manufacturing-industries",
+        "industries-retail-and-ecommerce",
+        "insights",
+        "lets-talk",
+        "privacy",
+        "terms",
+        "what-we-do",
+        "what-we-do-b2b-b2c",
+        "what-we-do-e-commerce",
+        "what-we-do-personalisation-at-scale",
+        "what-we-do-run-and-operate",
+        "what-we-do-tech-docs",
+        "what-we-do-web-experience"
+      ],
+      "layersRun": [
+        "accessibility",
+        "seo",
+        "ai-search",
+        "cross-page"
+      ],
+      "trigger": "deliver",
+      "source": "https://main--39f437f2--aemcoder.aem.live"
+    },
+    {
+      "id": "run-2",
+      "at": "2026-11-26T22:33:43.065Z",
+      "scopePages": [
+        "about",
+        "adobe-expertise-adobe-analytics",
+        "adobe-expertise-adobe-experience-platform",
+        "adobe-expertise-adobe-journey-optimizer",
+        "adobe-expertise-adobe-target",
+        "adobe-expertise-aem-assets",
+        "adobe-expertise-aem-edge-delivery-services",
+        "adobe-expertise-aem-forms",
+        "adobe-expertise-aem-guides",
+        "adobe-expertise-aem-sites",
+        "adobe-expertise-cja",
+        "adobe-expertise-real-time-cdp",
+        "aem-expertise-aem-real-time-cdp",
+        "ai-engineering",
+        "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "blog-aem-as-a-cloud-service-overview",
+        "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+        "blog-aep-licensing-guardrails-smart-architecture",
+        "blog-before-you-migrate-aem-guides",
+        "blog-beyond-the-chatbot",
+        "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "blog-demystifying-adobe-apos-s-edge-delivery-services",
+        "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "blog-dita-content-ai-assistants-llm-discovery",
+        "blog-hashout-named-adobe-gold-partner",
+        "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "blog-jamstack-for-authorable-content-centric-sites",
+        "blog-lessons-from-customer-zero",
+        "blog-personalization-in-aem-guides",
+        "blog-the-30-seconds-audit",
+        "blog-the-ten-blue-links-are-dead",
+        "blog-what-zoomin-customers-need-to-know",
+        "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "campaign-lavacon-2026",
+        "campaign-stc-india-summit-2026",
+        "campaign-webinar-pratheep-arun-raj",
+        "careers",
+        "cookies",
+        "how-we-do",
+        "index",
+        "industries",
+        "industries-bfsi",
+        "industries-health",
+        "industries-high-tech",
+        "industries-higher-ed",
+        "industries-manufacturing-industries",
+        "industries-retail-and-ecommerce",
+        "insights",
+        "lets-talk",
+        "privacy",
+        "terms",
+        "what-we-do",
+        "what-we-do-b2b-b2c",
+        "what-we-do-e-commerce",
+        "what-we-do-personalisation-at-scale",
+        "what-we-do-run-and-operate",
+        "what-we-do-tech-docs",
+        "what-we-do-web-experience"
+      ],
+      "layersRun": [
+        "accessibility",
+        "seo",
+        "ai-search",
+        "cross-page"
+      ],
+      "trigger": "deliver",
+      "source": "https://main--39f437f2--aemcoder.aem.live"
+    },
+    {
+      "id": "run-3",
+      "at": "2026-11-26T22:33:46.724Z",
+      "scopePages": [
+        "about",
+        "adobe-expertise-adobe-analytics",
+        "adobe-expertise-adobe-experience-platform",
+        "adobe-expertise-adobe-journey-optimizer",
+        "adobe-expertise-adobe-target",
+        "adobe-expertise-aem-assets",
+        "adobe-expertise-aem-edge-delivery-services",
+        "adobe-expertise-aem-forms",
+        "adobe-expertise-aem-guides",
+        "adobe-expertise-aem-sites",
+        "adobe-expertise-cja",
+        "adobe-expertise-real-time-cdp",
+        "aem-expertise-aem-real-time-cdp",
+        "ai-engineering",
+        "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "blog-aem-as-a-cloud-service-overview",
+        "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+        "blog-aep-licensing-guardrails-smart-architecture",
+        "blog-before-you-migrate-aem-guides",
+        "blog-beyond-the-chatbot",
+        "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "blog-demystifying-adobe-apos-s-edge-delivery-services",
+        "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "blog-dita-content-ai-assistants-llm-discovery",
+        "blog-hashout-named-adobe-gold-partner",
+        "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "blog-jamstack-for-authorable-content-centric-sites",
+        "blog-lessons-from-customer-zero",
+        "blog-personalization-in-aem-guides",
+        "blog-the-30-seconds-audit",
+        "blog-the-ten-blue-links-are-dead",
+        "blog-what-zoomin-customers-need-to-know",
+        "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "campaign-lavacon-2026",
+        "campaign-stc-india-summit-2026",
+        "campaign-webinar-pratheep-arun-raj",
+        "careers",
+        "cookies",
+        "how-we-do",
+        "index",
+        "industries",
+        "industries-bfsi",
+        "industries-health",
+        "industries-high-tech",
+        "industries-higher-ed",
+        "industries-manufacturing-industries",
+        "industries-retail-and-ecommerce",
+        "insights",
+        "lets-talk",
+        "privacy",
+        "terms",
+        "what-we-do",
+        "what-we-do-b2b-b2c",
+        "what-we-do-e-commerce",
+        "what-we-do-personalisation-at-scale",
+        "what-we-do-run-and-operate",
+        "what-we-do-tech-docs",
+        "what-we-do-web-experience"
+      ],
+      "layersRun": [
+        "accessibility",
+        "seo",
+        "ai-search",
+        "cross-page"
+      ],
+      "trigger": "deliver",
+      "source": "https://main--39f437f2--aemcoder.aem.live"
+    },
+    {
+      "id": "run-4",
+      "at": "2026-11-26T22:33:49.981Z",
+      "scopePages": [
+        "about",
+        "adobe-expertise-adobe-analytics",
+        "adobe-expertise-adobe-experience-platform",
+        "adobe-expertise-adobe-journey-optimizer",
+        "adobe-expertise-adobe-target",
+        "adobe-expertise-aem-assets",
+        "adobe-expertise-aem-edge-delivery-services",
+        "adobe-expertise-aem-forms",
+        "adobe-expertise-aem-guides",
+        "adobe-expertise-aem-sites",
+        "adobe-expertise-cja",
+        "adobe-expertise-real-time-cdp",
+        "aem-expertise-aem-real-time-cdp",
+        "ai-engineering",
+        "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "blog-aem-as-a-cloud-service-overview",
+        "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+        "blog-aep-licensing-guardrails-smart-architecture",
+        "blog-before-you-migrate-aem-guides",
+        "blog-beyond-the-chatbot",
+        "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "blog-demystifying-adobe-apos-s-edge-delivery-services",
+        "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "blog-dita-content-ai-assistants-llm-discovery",
+        "blog-hashout-named-adobe-gold-partner",
+        "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "blog-jamstack-for-authorable-content-centric-sites",
+        "blog-lessons-from-customer-zero",
+        "blog-personalization-in-aem-guides",
+        "blog-the-30-seconds-audit",
+        "blog-the-ten-blue-links-are-dead",
+        "blog-what-zoomin-customers-need-to-know",
+        "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "campaign-lavacon-2026",
+        "campaign-stc-india-summit-2026",
+        "campaign-webinar-pratheep-arun-raj",
+        "careers",
+        "cookies",
+        "how-we-do",
+        "index",
+        "industries",
+        "industries-bfsi",
+        "industries-health",
+        "industries-high-tech",
+        "industries-higher-ed",
+        "industries-manufacturing-industries",
+        "industries-retail-and-ecommerce",
+        "insights",
+        "lets-talk",
+        "privacy",
+        "terms",
+        "what-we-do",
+        "what-we-do-b2b-b2c",
+        "what-we-do-e-commerce",
+        "what-we-do-personalisation-at-scale",
+        "what-we-do-run-and-operate",
+        "what-we-do-tech-docs",
+        "what-we-do-web-experience"
+      ],
+      "layersRun": [
+        "accessibility",
+        "seo",
+        "ai-search",
+        "cross-page"
+      ],
+      "trigger": "deliver",
+      "source": "https://main--39f437f2--aemcoder.aem.live"
+    },
+    {
+      "id": "run-5",
+      "at": "2026-11-26T22:33:58.737Z",
+      "scopePages": [
+        "about",
+        "adobe-expertise-adobe-analytics",
+        "adobe-expertise-adobe-experience-platform",
+        "adobe-expertise-adobe-journey-optimizer",
+        "adobe-expertise-adobe-target",
+        "adobe-expertise-aem-assets",
+        "adobe-expertise-aem-edge-delivery-services",
+        "adobe-expertise-aem-forms",
+        "adobe-expertise-aem-guides",
+        "adobe-expertise-aem-sites",
+        "adobe-expertise-cja",
+        "adobe-expertise-real-time-cdp",
+        "aem-expertise-aem-real-time-cdp",
+        "ai-engineering",
+        "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+        "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+        "blog-aem-as-a-cloud-service-overview",
+        "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+        "blog-aep-licensing-guardrails-smart-architecture",
+        "blog-before-you-migrate-aem-guides",
+        "blog-beyond-the-chatbot",
+        "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+        "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+        "blog-demystifying-adobe-apos-s-edge-delivery-services",
+        "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+        "blog-dita-content-ai-assistants-llm-discovery",
+        "blog-hashout-named-adobe-gold-partner",
+        "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+        "blog-jamstack-for-authorable-content-centric-sites",
+        "blog-lessons-from-customer-zero",
+        "blog-personalization-in-aem-guides",
+        "blog-the-30-seconds-audit",
+        "blog-the-ten-blue-links-are-dead",
+        "blog-what-zoomin-customers-need-to-know",
+        "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "campaign-lavacon-2026",
+        "campaign-stc-india-summit-2026",
+        "campaign-webinar-pratheep-arun-raj",
+        "careers",
+        "cookies",
+        "how-we-do",
+        "index",
+        "industries",
+        "industries-bfsi",
+        "industries-health",
+        "industries-high-tech",
+        "industries-higher-ed",
+        "industries-manufacturing-industries",
+        "industries-retail-and-ecommerce",
+        "insights",
+        "lets-talk",
+        "privacy",
+        "terms",
+        "what-we-do",
+        "what-we-do-b2b-b2c",
+        "what-we-do-e-commerce",
+        "what-we-do-personalisation-at-scale",
+        "what-we-do-run-and-operate",
+        "what-we-do-tech-docs",
+        "what-we-do-web-experience"
+      ],
+      "layersRun": [
+        "accessibility",
+        "seo",
+        "ai-search",
+        "cross-page"
+      ],
+      "trigger": "deliver",
+      "source": "https://main--39f437f2--aemcoder.aem.live"
+    }
+  ],
+  "findings": [
+    {
+      "id": "f-0a8985352b",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "industries-bfsi"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-0ae0eb64a0",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-demystifying-adobe-apos-s-edge-delivery-services"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-178eabff8a",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-personalization-in-aem-guides"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-1c238ae00a",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-1c3197eafa",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do-tech-docs"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-1d9cd6393f",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "terms"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-1db20e3d94",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do-b2b-b2c"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-1fcdc970e7",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "lets-talk"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-20307ae247",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-the-ten-blue-links-are-dead"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-21f3e064e4",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-the-30-seconds-audit"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-2c9cd1ed89",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-aem-sites-2025-ai-powered-seo-ux-personalization"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-2d9dd2df32",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-34aae5c086",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "careers"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-38502450fe",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-adobe-target"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-38b1609eca",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-dita-content-ai-assistants-llm-discovery"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-39b60da3d7",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do-personalisation-at-scale"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-3a3ba79c54",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "campaign-stc-india-summit-2026"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-3f8afa83ab",
+      "source": "rollout:baseline",
+      "layer": "cross-page",
+      "check": "duplicate-title",
+      "severity": "P2",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do",
+          "what-we-do-web-experience"
+        ]
+      },
+      "evidence": "source parity: 2 pages share <title> \"Web Experience Solutions with Adobe AEM \" — the source shares this title across the same pages",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-46a64ac46c",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-why-your-tech-stack-needs-to-speak-two-language"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-46b3908302",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-beyond-the-chatbot"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-47b8345a50",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "industries-manufacturing-industries"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-4cfcb92e9b",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-cja"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-511b4ae8df",
+      "source": "rollout:baseline",
+      "layer": "cross-page",
+      "check": "duplicate-title",
+      "severity": "P2",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-real-time-cdp",
+          "aem-expertise-aem-real-time-cdp"
+        ]
+      },
+      "evidence": "source parity: 2 pages share <title> \"Adobe Real-Time CDP Implementation Partn\" — the source shares this title across the same pages",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-5365a42d8f",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do-run-and-operate"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-54be5a397f",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "index"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-57f9d5cc34",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-hashout-named-adobe-gold-partner"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-5d17b18f19",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-real-time-cdp"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-6319a3b519",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "insights"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-688234b361",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-cloud-enterprise-cms-benefits-of-moving-to-aem"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-6a3616c092",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "ai-engineering"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-6b5a26d83f",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "about"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-6bfdb7aa94",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "industries-high-tech"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-6c7565d691",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do-e-commerce"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-6c778178ae",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-aep-licensing-guardrails-smart-architecture"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-7ae92a8a6e",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-80364f4f8f",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-aem-guides"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-82a48ec485",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-jamstack-for-authorable-content-centric-sites"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-83d315b1c8",
+      "source": "rollout:baseline",
+      "layer": "cross-page",
+      "check": "duplicate-title",
+      "severity": "P2",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-demystifying-adobe-apos-s-edge-delivery-services",
+          "index"
+        ]
+      },
+      "evidence": "source parity: 2 pages share <title> \"Hashout Technologies | AI-First Adobe So\" — the source shares this title across the same pages",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-8cc05bd684",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-adobe-analytics"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-94681dbdbf",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-aem-as-a-cloud-service-overview"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-9472895ca5",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-aem-edge-delivery-services"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-987e754162",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "industries-retail-and-ecommerce"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-9907711313",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-9a512c2827",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-adobe-experience-platform"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-9ac829f392",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "campaign-lavacon-2026"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-9d0fd9b98e",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "industries-health"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-9d8821a33f",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "how-we-do"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-a352c97f4c",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-aem-sites"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-aadc4d18d6",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "industries"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-abee90bad0",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-lessons-from-customer-zero"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-b2b1de7c36",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-bf2249f299",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-before-you-migrate-aem-guides"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-c51984c37e",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-d14e05bc23",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-what-zoomin-customers-need-to-know"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-d322efb62e",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-adobe-journey-optimizer"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-d3ac056ef1",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-aem-forms"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-d9f211b264",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "what-we-do-web-experience"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-dc1a3864da",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "aem-expertise-aem-real-time-cdp"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-e02e1dc610",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "privacy"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-e8086c7e74",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "industries-higher-ed"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-e8361e6e94",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "campaign-webinar-pratheep-arun-raj"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-eb30ecfbd8",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "cookies"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-f54483c803",
+      "source": "rollout:baseline",
+      "layer": "ai-search",
+      "check": "jsonld",
+      "severity": "P2",
+      "fixability": "platform-migration",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-aem-assets"
+        ]
+      },
+      "evidence": "no JSON-LD structured data",
+      "recommendedMove": "Emit page-type JSON-LD in the head (metadata-and-jsonld).",
+      "autofix": {
+        "available": true,
+        "target": "aem-eds",
+        "strategy": "eds-jsonld",
+        "kind": "manual",
+        "status": "pending",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "fixed",
+      "firstSeenRun": "run-1",
+      "resolvedBy": {
+        "phase": "deploy",
+        "at": "2026-11-26T22:33:43.065Z",
+        "note": "no longer detected on delivered page"
+      }
+    },
+    {
+      "id": "f-29872b5042",
+      "source": "rollout:baseline",
+      "layer": "cross-page",
+      "check": "duplicate-description",
+      "severity": "P3",
+      "fixability": "design-pass",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-demystifying-adobe-apos-s-edge-delivery-services",
+          "index"
+        ]
+      },
+      "evidence": "2 pages share a meta description",
+      "recommendedMove": "Write per-page descriptions upstream.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": null
+      },
+      "status": "accepted",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-37b749d8e8",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation"
+        ]
+      },
+      "evidence": "source parity: <title> is 73 chars (\"How Mature Enterprises Operationalize AE\") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-39c674ffc4",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-what-zoomin-customers-need-to-know"
+        ]
+      },
+      "evidence": "source parity: <title> is 114 chars (\"What Zoomin Customers Need to Know: Futu\") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-3f61e38839",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-lessons-from-customer-zero"
+        ]
+      },
+      "evidence": "source parity: <title> is 76 chars (\"Lessons from \"Customer Zero\": How Adobe \") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-73062b847b",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-the-30-seconds-audit"
+        ]
+      },
+      "evidence": "source parity: <title> is 77 chars (\"The 30-Second Audit: How to See What AI \") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-8477165a0c",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-why-your-tech-stack-needs-to-speak-two-language"
+        ]
+      },
+      "evidence": "source parity: <title> is 77 chars (\"The \"Dual Audience\" Dilemma: Why Your Te\") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-aad1ba3bd0",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-the-ten-blue-links-are-dead"
+        ]
+      },
+      "evidence": "source parity: <title> is 74 chars (\"The \"Ten Blue Links\" Are Dead. Is Your B\") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-b61a2ce8b0",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-hashout-named-adobe-gold-partner"
+        ]
+      },
+      "evidence": "source parity: <title> is 83 chars (\"Hashout named an Adobe Gold Partner in t\") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-ba16239829",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms"
+        ]
+      },
+      "evidence": "source parity: <title> is 73 chars (\"Demystifying AEM: Why Enterprises Need S\") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-c73754b646",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "blog-beyond-the-chatbot"
+        ]
+      },
+      "evidence": "source parity: <title> is 75 chars (\"Beyond the Chatbot: Preparing Your Infra\") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-d568379617",
+      "source": "rollout:baseline",
+      "layer": "cross-page",
+      "check": "duplicate-description",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "adobe-expertise-real-time-cdp",
+          "aem-expertise-aem-real-time-cdp"
+        ]
+      },
+      "evidence": "source parity: 2 pages share a meta description — the source shares this description across the same pages",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    },
+    {
+      "id": "f-d573bef574",
+      "source": "rollout:baseline",
+      "layer": "seo",
+      "check": "title-length",
+      "severity": "P3",
+      "fixability": "out-of-scope",
+      "scope": {
+        "level": "page",
+        "ids": [
+          "campaign-stc-india-summit-2026"
+        ]
+      },
+      "evidence": "source parity: <title> is 74 chars (\"Meet Hashout at STC India Annual Summit \") — the source page carries the same <title>",
+      "recommendedMove": "Mirrors the source capture — informational, not scored, no rollout action; change it on the source (or record a content decision) if wanted.",
+      "autofix": {
+        "available": false,
+        "target": "aem-eds",
+        "strategy": null,
+        "kind": null,
+        "status": "unavailable",
+        "appliedBy": null,
+        "at": null,
+        "detail": "source parity — a faithful migration is not auto-rewritten"
+      },
+      "status": "open",
+      "firstSeenRun": "run-1",
+      "resolvedBy": null
+    }
+  ]
+}

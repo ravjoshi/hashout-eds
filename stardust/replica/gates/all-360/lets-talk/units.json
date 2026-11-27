@@ -1,0 +1,802 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T20:07:56.041Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/lets-talk/",
+  "at": "2026-11-26T13:31:32.562Z",
+  "docH": 5851
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/lets-talk",
+  "at": "2026-11-26T20:07:55.964Z",
+  "docH": 5850
+ },
+ "results": [
+  {
+   "sel": "a[class*=OurLeadership_card]=.team-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.OurLeadership_teamCarousel__Ijlnt.flex > div.undefined.relative > a.OurLeadership_card__yV0ek.relative"
+     },
+     "eds": {
+      "path": "div.team-track.aos-init > div.team-slot > a.team-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.OurLeadership_imageWrapper__4nUXZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320,
+        "sel": "div.team-card-media",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shankar krishnan",
+       "role": "image",
+       "text": "shankar krishnan",
+       "edsText": "shankar krishnan",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320
+       },
+       "eds": {
+        "x": 13,
+        "y": 13,
+        "w": 324,
+        "h": 320,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.OurLeadership_linkedinIcon__APqb_.cursor-pointer#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36,
+        "sel": "button.team-card-li",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:linkedin",
+       "role": "image",
+       "text": "linkedin",
+       "edsText": "linkedin",
+       "byPosition": false,
+       "origin": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 293,
+        "y": 397,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:co-founder and ceo",
+       "role": "text",
+       "text": "co-founder and ceo",
+       "edsText": "co-founder and ceo",
+       "byPosition": false,
+       "origin": {
+        "x": 21,
+        "y": 403,
+        "w": 272,
+        "h": 24
+       },
+       "eds": {
+        "x": 21,
+        "y": 403,
+        "w": 272,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "button:schedule a call",
+       "role": "button",
+       "text": "schedule a call",
+       "edsText": "schedule a call",
+       "byPosition": false,
+       "origin": {
+        "x": 13,
+        "y": 473,
+        "w": 324,
+        "h": 52
+       },
+       "eds": {
+        "x": 13,
+        "y": 473,
+        "w": 324,
+        "h": 52,
+        "sel": "span.team-card-schedule",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:phone",
+       "role": "image",
+       "text": "phone",
+       "edsText": "phone",
+       "byPosition": false,
+       "origin": {
+        "x": 293,
+        "y": 489,
+        "w": 20,
+        "h": 21
+       },
+       "eds": {
+        "x": 293,
+        "y": 489,
+        "w": 20,
+        "h": 21,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1171,
+       "w": 350,
+       "h": 538
+      },
+      "eds": {
+       "x": 20,
+       "y": 1170,
+       "w": 350,
+       "h": 538
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=ContactSection_contactCard__]=.contact-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards.sales > div.contact-cards-grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:us sales",
+       "role": "heading",
+       "text": "us sales",
+       "edsText": "us sales",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 78,
+        "h": 60
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 78,
+        "h": 60,
+        "sel": "h3#us-sales",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:16192 coastal hwy, lewes, de 19958, unit",
+       "role": "text",
+       "text": "16192 coastal hwy, lewes, de 19958, united states",
+       "edsText": "16192 coastal hwy, lewes, de 19958, united states",
+       "byPosition": false,
+       "origin": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 60
+       },
+       "eds": {
+        "x": 140,
+        "y": 24,
+        "w": 156,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "text:+1 (703) 622-1689",
+       "role": "text",
+       "text": "+1 (703) 622-1689",
+       "edsText": "+1 (703) 622-1689",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 132,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 132,
+        "w": 272,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "link:millie.mathew@hashouttech.com",
+       "role": "link",
+       "text": "millie.mathew@hashouttech.com",
+       "edsText": "millie.mathew@hashouttech.com",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 164,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 164,
+        "w": 272,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2132,
+       "w": 320,
+       "h": 208
+      },
+      "eds": {
+       "x": 20,
+       "y": 2131,
+       "w": 320,
+       "h": 208
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards.sales > div.contact-cards-grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:india sales",
+       "role": "heading",
+       "text": "india sales",
+       "edsText": "india sales",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 95,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 95,
+        "h": 120,
+        "sel": "h3#india-sales",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:indiqube aura, below ibis hotel, 26/1, h",
+       "role": "text",
+       "text": "indiqube aura, below ibis hotel, 26/1, hosur road, bommanaha",
+       "edsText": "indiqube aura, below ibis hotel, 26/1, hosur road, bommanaha",
+       "byPosition": false,
+       "origin": {
+        "x": 143,
+        "y": 24,
+        "w": 153,
+        "h": 120
+       },
+       "eds": {
+        "x": 143,
+        "y": 24,
+        "w": 153,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "text:+91 98867 00898",
+       "role": "text",
+       "text": "+91 98867 00898",
+       "edsText": "+91 98867 00898",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 192,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 192,
+        "w": 272,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "link:chella.kumar@hashouttech.com",
+       "role": "link",
+       "text": "chella.kumar@hashouttech.com",
+       "edsText": "chella.kumar@hashouttech.com",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 224,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 224,
+        "w": 272,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2364,
+       "w": 320,
+       "h": 268
+      },
+      "eds": {
+       "x": 20,
+       "y": 2363,
+       "w": 320,
+       "h": 268
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.ContactSection_contactSection__flmrm.mb-12 > div.ContactSection_contactGrid__4mWen.grid > div.ContactSection_contactCard__6L28R.rounded-xl"
+     },
+     "eds": {
+      "path": "div.contact-cards.sales > div.contact-cards-grid > div.contact-card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "heading:australia sales",
+       "role": "heading",
+       "text": "australia sales",
+       "edsText": "australia sales",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 112,
+        "h": 80
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 112,
+        "h": 80,
+        "sel": "h3#australia-sales",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/500",
+        "eds": "20/25/500"
+       }
+      },
+      {
+       "key": "text:suite 475 585 little collins street melb",
+       "role": "text",
+       "text": "suite 475 585 little collins street melbourne vic 3000",
+       "edsText": "suite 475 585 little collins street melbourne vic 3000",
+       "byPosition": false,
+       "origin": {
+        "x": 160,
+        "y": 24,
+        "w": 136,
+        "h": 80
+       },
+       "eds": {
+        "x": 160,
+        "y": 24,
+        "w": 136,
+        "h": 80,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "text:+61 478 136 437",
+       "role": "text",
+       "text": "+61 478 136 437",
+       "edsText": "+61 478 136 437",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 152,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 152,
+        "w": 272,
+        "h": 20,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      },
+      {
+       "key": "link:chella.kumar@hashouttech.com",
+       "role": "link",
+       "text": "chella.kumar@hashouttech.com",
+       "edsText": "chella.kumar@hashouttech.com",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 184,
+        "w": 272,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 184,
+        "w": 272,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/400",
+        "eds": "16/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2656,
+       "w": 320,
+       "h": 228
+      },
+      "eds": {
+       "x": 20,
+       "y": 2655,
+       "w": 320,
+       "h": 228
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 19,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

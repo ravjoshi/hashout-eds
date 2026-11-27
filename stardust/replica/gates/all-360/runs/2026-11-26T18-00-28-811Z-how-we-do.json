@@ -1,0 +1,299 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-26T18:00:28.811Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://hashouttech.com",
+    "eds": "https://main--39f437f2--aemcoder.aem.page",
+    "edsHostOverride": "https://main--39f437f2--aemcoder.aem.page",
+    "only": [
+      "how-we-do",
+      "industries"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 0,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 2,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 2,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "how-we-do",
+      "path": "/how-we-do/",
+      "template": "unique",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.84,
+      "textPct": 13.57,
+      "heightDelta": -147,
+      "originH": 8563,
+      "edsH": 8710,
+      "alignedPct": 4.69,
+      "alignedUsed": true,
+      "totalShift": 151,
+      "steps": [
+        {
+          "y": 1782,
+          "shift": 10,
+          "cumulative": 10
+        },
+        {
+          "y": 2446,
+          "shift": 23,
+          "cumulative": 33
+        },
+        {
+          "y": 3045,
+          "shift": 48,
+          "cumulative": 81
+        },
+        {
+          "y": 3759,
+          "shift": 26,
+          "cumulative": 107
+        },
+        {
+          "y": 4590,
+          "shift": 39,
+          "cumulative": 146
+        },
+        {
+          "y": 5435,
+          "shift": 1,
+          "cumulative": 147
+        },
+        {
+          "y": 6977,
+          "shift": -1,
+          "cumulative": 146
+        },
+        {
+          "y": 7220,
+          "shift": 1,
+          "cumulative": 147
+        },
+        {
+          "y": 7821,
+          "shift": -1,
+          "cumulative": 146
+        },
+        {
+          "y": 8124,
+          "shift": 1,
+          "cumulative": 147
+        }
+      ],
+      "offsetBound": 86,
+      "offsetTolerance": 428,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [class*=WorkWithUs_engagementCard]=.work-card — no visible unit on the origin side (4 / 4 DOM matches); [class*=MethodologySection_methodologySection__]=.methodology-row — no visible unit on the origin side (5 / 5 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback",
+        "offsets within the roster tolerance: 151px total, largest step 48px (strict bound 86px, tolerance 428px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 16,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/how-we-do",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:27.1%",
+        "4500-5000:35.8%",
+        "5000-5500:48%",
+        "8000-8500:40.1%",
+        "8500-8563:84.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "industries",
+      "path": "/industries/",
+      "template": "unique",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.16,
+      "textPct": 0,
+      "heightDelta": 0,
+      "originH": 10268,
+      "edsH": 10268,
+      "alignedPct": 0.16,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Satoshi Fallback",
+          "side": "origin"
+        },
+        {
+          "family": "Sometype Mono Fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 3 selector error(s): a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (6 / 6 DOM matches); .bg-section-background-light a.cardHoverGlowWrap=.blog-card — no visible unit on the origin side (3 / 3 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:Satoshi Fallback",
+        "font-dead-on-source:Sometype Mono Fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 34,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 116,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.07%)",
+      "reference": "stardust/replica/gates/all-360/industries",
+      "noiseFloor": 0.07,
+      "variableRows": 116,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://hashouttech.com/industries/bfsi/",
+  "reference": {
+    "dir": "stardust/replica/gates/industries-bfsi-360",
+    "capturedAt": "2026-11-26T13:11:11.800Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.29,
+    "variableRows": 136,
+    "maskArg": "1612:136"
+  },
+  "note": "reused stardust/replica/gates/industries-bfsi-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "at": "2026-11-26T19:51:48.727Z"
+}

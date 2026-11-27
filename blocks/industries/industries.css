@@ -1,0 +1,129 @@
+/* industries — icon cards (stardust/prototypes/index.css § industries icon cards) */
+.industries {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.industries .industries-inner {
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: var(--color-light-blue);
+}
+
+.industries .industries-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.industries .industries-title {
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+.industries .industries-title :is(h1, h2, h3) {
+  font: inherit;
+}
+
+.industries .industries-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.industries .industries-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #b0ccef;
+  border-radius: 1.5rem;
+  background: #fff;
+  text-align: left;
+  transition: box-shadow 0.2s;
+}
+
+.industries .industries-card-logo {
+  display: inline-flex;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  background: var(--color-light-blue);
+  transition: background 0.3s;
+}
+
+.industries .industries-card-logo picture {
+  display: contents;
+}
+
+.industries .industries-card-logo img {
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
+  transition: filter 0.3s;
+}
+
+.industries .industries-card:hover .industries-card-logo {
+  background: var(--poly-gradient);
+}
+
+.industries .industries-card:hover .industries-card-logo img {
+  filter: brightness(0) invert(1);
+}
+
+.industries .industries-card-title {
+  color: var(--color-secondary);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 130%;
+}
+
+@media (width >= 768px) {
+  .industries {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .industries .industries-title {
+    font-size: 3.375rem;
+  }
+
+  .industries .industries-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .industries .industries-card {
+    padding: 2.25rem;
+  }
+
+  .industries .industries-card-logo {
+    padding: 1.25rem;
+  }
+
+  .industries .industries-card-logo img {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .industries .industries-card-title {
+    font-size: 1.5rem;
+    line-height: 120%;
+  }
+}
+
+@media (width >= 1024px) {
+  .industries .industries-inner {
+    padding: 2.5rem;
+  }
+
+  .industries .industries-head {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0 3rem 3rem;
+  }
+}

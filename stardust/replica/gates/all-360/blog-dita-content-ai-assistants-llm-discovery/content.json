@@ -1,0 +1,5917 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-26T19:52:11.899Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/blog/dita-content-ai-assistants-llm-discovery/",
+  "at": "2026-11-26T19:52:11.559Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8386,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.Header_header__MwWvM.flex > div.Header_logoContainer__dC_In.flex-shrink-0 > a.undefined.flex",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#__next > header.Header_header__MwWvM.flex > button.Header_mobileMenuButton__7Op9u.flex",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > div.flex.flex-wrap > div.BlogDetails_tag__8jYAX",
+    "x": 92,
+    "y": 156,
+    "w": 135,
+    "h": 34,
+    "text": "TECHNOLOGY"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_hero-banner___jWR1 > div.BlogDetails_banner-content__kjWy2 > h1",
+    "x": 24,
+    "y": 222,
+    "w": 312,
+    "h": 192,
+    "level": 1,
+    "text": "beyond search: structuring dita content for ai assistants and llm discovery"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_banner-content__kjWy2 > h1 > span",
+    "x": 24,
+    "y": 221,
+    "w": 263,
+    "h": 194,
+    "text": "Beyond Search: Structuring DITA Content for AI Assistants and LLM Discovery"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-avatar__6HSEh > img",
+    "x": 24,
+    "y": 447,
+    "w": 48,
+    "h": 48,
+    "text": "aravind anand",
+    "file": "Aravind_Anand_c834cd1d40"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-details__l3uNh > div.BlogDetails_author-name__d06Zw",
+    "x": 88,
+    "y": 446,
+    "w": 205,
+    "h": 24,
+    "text": "Aravind Anand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogDetails_author-info__pn2h_ > div.BlogDetails_author-details__l3uNh > div.BlogDetails_author-meta__tkYe4",
+    "x": 88,
+    "y": 474,
+    "w": 205,
+    "h": 21,
+    "text": "November 20, 2026 • 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > div.BlogDetails_content-header__lgDkn > span.BlogDetails_read-time__ZPXGr",
+    "x": 49,
+    "y": 604,
+    "w": 88,
+    "h": 24,
+    "text": "6 MIN READ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 689,
+    "w": 270,
+    "h": 48,
+    "text": "Something has quietly shifted in how people reach documentation."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 753,
+    "w": 270,
+    "h": 168,
+    "text": "A few years ago, a user typed keywords into a search box, scanned a results page"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 937,
+    "w": 270,
+    "h": 192,
+    "text": "Now a growing share of those users ask an assistant instead — sometimes a genera"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1145,
+    "w": 270,
+    "h": 96,
+    "text": "That sounds threatening. In practice it's an opportunity, because structured con"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 1289,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "the unit of value moved"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 1288,
+    "w": 264,
+    "h": 30,
+    "text": "The Unit of Value Moved"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1342,
+    "w": 270,
+    "h": 72,
+    "text": "Here's the shift in one line: search delivered pages, and assistants deliver pas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1430,
+    "w": 270,
+    "h": 144,
+    "text": "When an assistant answers a question, it isn't reading your manual. It retrieved"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1590,
+    "w": 270,
+    "h": 120,
+    "text": "So the question stops being \"can someone find this page?\" and becomes \"if a mach"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1726,
+    "w": 270,
+    "h": 72,
+    "text": "That's a demanding test. It's also, almost exactly, the test structured content "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 1846,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "where you already have an advantage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 1845,
+    "w": 268,
+    "h": 59,
+    "text": "Where You Already Have an Advantage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 1927,
+    "w": 270,
+    "h": 72,
+    "text": "If your content is already structured (DITA), three things are working in your f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 2015,
+    "w": 246,
+    "h": 240,
+    "text": "Your content is already in pieces. Each topic covers one thing and has a boundar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 2271,
+    "w": 246,
+    "h": 168,
+    "text": "Your content is already typed. A procedure is marked as a procedure. A reference"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 2455,
+    "w": 246,
+    "h": 120,
+    "text": "Your content already carries metadata. Product, version, audience, and status ar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2623,
+    "w": 270,
+    "h": 72,
+    "text": "None of that helps if it gets stripped out on the way to the reader. Which bring"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 2743,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "six things that actually move the needle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 2742,
+    "w": 255,
+    "h": 59,
+    "text": "Six Things That Actually Move the Needle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 2825,
+    "w": 270,
+    "h": 216,
+    "text": "Write titles that survive being quoted alone. \"Overview,\" \"Introduction,\" and \"S"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3057,
+    "w": 270,
+    "h": 192,
+    "text": "Kill the invisible dependencies. \"As described above,\" \"this setting,\" \"after co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3265,
+    "w": 270,
+    "h": 168,
+    "text": "Answer first, elaborate second. If a topic exists to answer a question, answer i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3449,
+    "w": 270,
+    "h": 192,
+    "text": "Keep facts in text. A specification buried in a diagram, a limit that only appea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3657,
+    "w": 270,
+    "h": 216,
+    "text": "Decide which variant the world sees. If you publish several filtered versions of"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 3889,
+    "w": 270,
+    "h": 264,
+    "text": "You can see this in almost any large documentation set that spans versions and d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4169,
+    "w": 270,
+    "h": 72,
+    "text": "Be deliberate: which variant is canonical for public access, and is the rest beh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4257,
+    "w": 270,
+    "h": 216,
+    "text": "Make sure metadata survives publishing. Version and product information that exi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 4521,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "a word on llms.txt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 4520,
+    "w": 199,
+    "h": 30,
+    "text": "A Word on llms.txt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4574,
+    "w": 270,
+    "h": 96,
+    "text": "You'll be told you need one. It's a small file at the root of your site, written"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4686,
+    "w": 270,
+    "h": 288,
+    "text": "The honest position, as of 2026: publish one if you like, but don't expect much."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 4990,
+    "w": 270,
+    "h": 96,
+    "text": "It costs an afternoon and may yet become a convention worth having. Just don't m"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 5134,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "two audiences, two levels of control"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 5133,
+    "w": 221,
+    "h": 59,
+    "text": "Two Audiences, Two Levels of Control"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5215,
+    "w": 270,
+    "h": 48,
+    "text": "It's worth separating two scenarios, because they call for different effort."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5279,
+    "w": 270,
+    "h": 192,
+    "text": "Public AI assistants are largely out of your hands. You can't control what gets "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5487,
+    "w": 270,
+    "h": 288,
+    "text": "Your own assistant is a different matter. If you're building a support chatbot o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5791,
+    "w": 270,
+    "h": 96,
+    "text": "That last point matters more than it sounds. When an answer is wrong, you want t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > h2",
+    "x": 45,
+    "y": 5935,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "the good news"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.BlogDetails_content-section__dNhPR > h2 > span",
+    "x": 45,
+    "y": 5934,
+    "w": 173,
+    "h": 30,
+    "text": "The Good News"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 5988,
+    "w": 270,
+    "h": 120,
+    "text": "None of this is exotic. Clear titles, self-contained topics, facts in text, hone"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6124,
+    "w": 270,
+    "h": 192,
+    "text": "What it has done is remove the safety net. A human reader could recover from a v"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > p",
+    "x": 45,
+    "y": 6332,
+    "w": 270,
+    "h": 72,
+    "text": "Structure was always the point. It just finally has an audience that can't work "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.rounded-t-[24px].md:rounded-t-[80px] > div.flex.flex-col > h1.text-2xl.md:text-[54px]",
+    "x": 24,
+    "y": 6589,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 6588,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > strong",
+    "x": 24,
+    "y": 6617,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > h1.text-2xl.md:text-[54px] > span",
+    "x": 24,
+    "y": 6617,
+    "w": 278,
+    "h": 59,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 6748,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 6798,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 6828,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 6858,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 6888,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 6989,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7039,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7069,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7099,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7129,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7159,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7189,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 7290,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7341,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7371,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7401,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7431,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7461,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7491,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > h2.text-md.mb-3",
+    "x": 24,
+    "y": 7592,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7642,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7672,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7702,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7732,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7762,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7792,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7943,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 7973,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8003,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8033,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.text-md.gap-2 > li > a",
+    "x": 24,
+    "y": 8063,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > a",
+    "x": 24,
+    "y": 8156,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > a > img",
+    "x": 24,
+    "y": 8156,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "Hashout_Logo_SVG_fc3b3ba449"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-col > div > img",
+    "x": 24,
+    "y": 8199,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "adobe_logo_655_f86d7f840c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 192,
+    "y": 8156,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "iso_27001_ac461745c1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.Footer_certification_logo__gJ0lj > img",
+    "x": 270,
+    "y": 8156,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "soc2_43ca94b69a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 77,
+    "y": 8258,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 151,
+    "y": 8258,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div > a",
+    "x": 232,
+    "y": 8258,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 124,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 124,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "linked_In_57b6e8445c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.flex.flex-row > div.min-w-[45px].min-h-[40px] > a",
+    "x": 190,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.min-w-[45px].min-h-[40px] > a > img",
+    "x": 190,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "twitter_c1607611fc"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 85,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/blog/dita-content-ai-assistants-llm-discovery",
+  "at": "2026-11-26T19:52:11.814Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8386,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-logo > p > a",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "home",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-hashout-logo > img",
+    "x": 20,
+    "y": 17,
+    "w": 120,
+    "h": 26,
+    "text": "",
+    "file": "hashout-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div#site-header > button.site-header-menu",
+    "x": 253,
+    "y": 10,
+    "w": 87,
+    "h": 45,
+    "label": "toggle mobile menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-tags > div.blog-hero-tag > p",
+    "x": 116,
+    "y": 164,
+    "w": 87,
+    "h": 18,
+    "text": "TECHNOLOGY"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-content > div.blog-hero-title > h1#beyond-search-structuring-dita-content-for-ai-assistants-and-llm-discovery",
+    "x": 24,
+    "y": 222,
+    "w": 312,
+    "h": 192,
+    "level": 1,
+    "text": "beyond search: structuring dita content for ai assistants and llm discovery"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-avatar > picture > img",
+    "x": 24,
+    "y": 447,
+    "w": 48,
+    "h": 48,
+    "text": "aravind anand",
+    "file": "media_1424ae6b0fb51d7505af6901fe3da9e5f8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-author-details > div.blog-hero-author-name > p",
+    "x": 88,
+    "y": 446,
+    "w": 205,
+    "h": 24,
+    "text": "Aravind Anand"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-hero-author-details > div.blog-hero-author-meta > p",
+    "x": 88,
+    "y": 474,
+    "w": 205,
+    "h": 21,
+    "text": "November 20, 2026 • 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article-header > div.blog-article-read-time > p",
+    "x": 49,
+    "y": 604,
+    "w": 88,
+    "h": 24,
+    "text": "6 MIN READ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 689,
+    "w": 270,
+    "h": 48,
+    "text": "Something has quietly shifted in how people reach documentation."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 753,
+    "w": 270,
+    "h": 168,
+    "text": "A few years ago, a user typed keywords into a search box, scanned a results page"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 937,
+    "w": 270,
+    "h": 192,
+    "text": "Now a growing share of those users ask an assistant instead — sometimes a genera"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1145,
+    "w": 270,
+    "h": 96,
+    "text": "That sounds threatening. In practice it's an opportunity, because structured con"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#the-unit-of-value-moved",
+    "x": 45,
+    "y": 1289,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "the unit of value moved"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1342,
+    "w": 270,
+    "h": 72,
+    "text": "Here's the shift in one line: search delivered pages, and assistants deliver pas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1430,
+    "w": 270,
+    "h": 144,
+    "text": "When an assistant answers a question, it isn't reading your manual. It retrieved"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1590,
+    "w": 270,
+    "h": 120,
+    "text": "So the question stops being \"can someone find this page?\" and becomes \"if a mach"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1726,
+    "w": 270,
+    "h": 72,
+    "text": "That's a demanding test. It's also, almost exactly, the test structured content "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#where-you-already-have-an-advantage",
+    "x": 45,
+    "y": 1846,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "where you already have an advantage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 1927,
+    "w": 270,
+    "h": 72,
+    "text": "If your content is already structured (DITA), three things are working in your f"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 2015,
+    "w": 246,
+    "h": 240,
+    "text": "Your content is already in pieces. Each topic covers one thing and has a boundar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 2271,
+    "w": 246,
+    "h": 168,
+    "text": "Your content is already typed. A procedure is marked as a procedure. A reference"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 69,
+    "y": 2455,
+    "w": 246,
+    "h": 120,
+    "text": "Your content already carries metadata. Product, version, audience, and status ar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2623,
+    "w": 270,
+    "h": 72,
+    "text": "None of that helps if it gets stripped out on the way to the reader. Which bring"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#six-things-that-actually-move-the-needle",
+    "x": 45,
+    "y": 2743,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "six things that actually move the needle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 2825,
+    "w": 270,
+    "h": 216,
+    "text": "Write titles that survive being quoted alone. \"Overview,\" \"Introduction,\" and \"S"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3057,
+    "w": 270,
+    "h": 192,
+    "text": "Kill the invisible dependencies. \"As described above,\" \"this setting,\" \"after co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3265,
+    "w": 270,
+    "h": 168,
+    "text": "Answer first, elaborate second. If a topic exists to answer a question, answer i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3449,
+    "w": 270,
+    "h": 192,
+    "text": "Keep facts in text. A specification buried in a diagram, a limit that only appea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3657,
+    "w": 270,
+    "h": 216,
+    "text": "Decide which variant the world sees. If you publish several filtered versions of"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 3889,
+    "w": 270,
+    "h": 264,
+    "text": "You can see this in almost any large documentation set that spans versions and d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4169,
+    "w": 270,
+    "h": 72,
+    "text": "Be deliberate: which variant is canonical for public access, and is the rest beh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4257,
+    "w": 270,
+    "h": 216,
+    "text": "Make sure metadata survives publishing. Version and product information that exi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#a-word-on-llmstxt",
+    "x": 45,
+    "y": 4521,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "a word on llms.txt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4574,
+    "w": 270,
+    "h": 96,
+    "text": "You'll be told you need one. It's a small file at the root of your site, written"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4686,
+    "w": 270,
+    "h": 288,
+    "text": "The honest position, as of 2026: publish one if you like, but don't expect much."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 4990,
+    "w": 270,
+    "h": 96,
+    "text": "It costs an afternoon and may yet become a convention worth having. Just don't m"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#two-audiences-two-levels-of-control",
+    "x": 45,
+    "y": 5134,
+    "w": 270,
+    "h": 58,
+    "level": 2,
+    "text": "two audiences, two levels of control"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5215,
+    "w": 270,
+    "h": 48,
+    "text": "It's worth separating two scenarios, because they call for different effort."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5279,
+    "w": 270,
+    "h": 192,
+    "text": "Public AI assistants are largely out of your hands. You can't control what gets "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5487,
+    "w": 270,
+    "h": 288,
+    "text": "Your own assistant is a different matter. If you're building a support chatbot o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5791,
+    "w": 270,
+    "h": 96,
+    "text": "That last point matters more than it sounds. When an answer is wrong, you want t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > h2#the-good-news",
+    "x": 45,
+    "y": 5935,
+    "w": 270,
+    "h": 29,
+    "level": 2,
+    "text": "the good news"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 5988,
+    "w": 270,
+    "h": 120,
+    "text": "None of this is exotic. Clear titles, self-contained topics, facts in text, hone"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6124,
+    "w": 270,
+    "h": 192,
+    "text": "What it has done is remove the safety net. A human reader could recover from a v"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-article.block > div.blog-article-body > p",
+    "x": 45,
+    "y": 6332,
+    "w": 270,
+    "h": 72,
+    "text": "Structure was always the point. It just finally has an audience that can't work "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-intro > div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always",
+    "x": 24,
+    "y": 6589,
+    "w": 312,
+    "h": 86,
+    "level": 2,
+    "text": "your digital partner for exceptional experiences today, tomorrow, always"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 6588,
+    "w": 235,
+    "h": 30,
+    "text": "Your digital partner for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > strong",
+    "x": 24,
+    "y": 6617,
+    "w": 271,
+    "h": 30,
+    "text": "Exceptional Experiences"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-title > h2#your-digital-partner-for-exceptional-experiences-today-tomorrow-always > span",
+    "x": 24,
+    "y": 6646,
+    "w": 251,
+    "h": 30,
+    "text": "today, tomorrow, always"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#company",
+    "x": 24,
+    "y": 6748,
+    "w": 84,
+    "h": 37,
+    "level": 2,
+    "text": "company"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 6798,
+    "w": 65,
+    "h": 20,
+    "text": "about us",
+    "href": "/about/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 6828,
+    "w": 78,
+    "h": 20,
+    "text": "contact us",
+    "href": "/lets-talk/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 6858,
+    "w": 54,
+    "h": 20,
+    "text": "careers",
+    "href": "/careers/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 6888,
+    "w": 84,
+    "h": 20,
+    "text": "how we do",
+    "href": "/how-we-do/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#what-we-do",
+    "x": 24,
+    "y": 6989,
+    "w": 178,
+    "h": 37,
+    "level": 2,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7039,
+    "w": 114,
+    "h": 20,
+    "text": "web experience",
+    "href": "/what-we-do/web-experience/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7069,
+    "w": 160,
+    "h": 20,
+    "text": "commerce experience",
+    "href": "/what-we-do/e-commerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7099,
+    "w": 178,
+    "h": 20,
+    "text": "technical documentation",
+    "href": "/what-we-do/tech-docs/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7129,
+    "w": 120,
+    "h": 20,
+    "text": "run and operate",
+    "href": "/what-we-do/run-and-operate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7159,
+    "w": 165,
+    "h": 20,
+    "text": "personalization at scale",
+    "href": "/what-we-do/personalisation-at-scale/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7189,
+    "w": 163,
+    "h": 20,
+    "text": "b2b & b2c campaigns",
+    "href": "/what-we-do/b2b-b2c/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#industries",
+    "x": 24,
+    "y": 7290,
+    "w": 121,
+    "h": 37,
+    "level": 2,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7341,
+    "w": 121,
+    "h": 20,
+    "text": "higher education",
+    "href": "/industries/higher-ed/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7371,
+    "w": 71,
+    "h": 20,
+    "text": "high tech",
+    "href": "/industries/high-tech/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7401,
+    "w": 76,
+    "h": 20,
+    "text": "healthcare",
+    "href": "/industries/health/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7431,
+    "w": 32,
+    "h": 20,
+    "text": "bfsi",
+    "href": "/industries/bfsi/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7461,
+    "w": 94,
+    "h": 20,
+    "text": "e-commerce",
+    "href": "/industries/retail-and-ecommerce/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7491,
+    "w": 102,
+    "h": 20,
+    "text": "manufacturing",
+    "href": "/industries/manufacturing-industries/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-column > div.site-footer-heading > h2#adobe-expertise",
+    "x": 24,
+    "y": 7592,
+    "w": 192,
+    "h": 37,
+    "level": 2,
+    "text": "adobe expertise"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7642,
+    "w": 70,
+    "h": 20,
+    "text": "aem sites",
+    "href": "/adobe-expertise/aem-sites/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7672,
+    "w": 82,
+    "h": 20,
+    "text": "aem assets",
+    "href": "/adobe-expertise/aem-assets/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7702,
+    "w": 80,
+    "h": 20,
+    "text": "aem forms",
+    "href": "/adobe-expertise/aem-forms/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7732,
+    "w": 179,
+    "h": 20,
+    "text": "adobe journey optimizer",
+    "href": "/adobe-expertise/adobe-journey-optimizer/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7762,
+    "w": 192,
+    "h": 20,
+    "text": "adobe experience platform",
+    "href": "/adobe-expertise/adobe-experience-platform/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7792,
+    "w": 157,
+    "h": 20,
+    "text": "adobe real-time cdp",
+    "href": "/adobe-expertise/real-time-cdp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7943,
+    "w": 94,
+    "h": 20,
+    "text": "adobe target",
+    "href": "/adobe-expertise/adobe-target/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 7973,
+    "w": 86,
+    "h": 20,
+    "text": "aem guides",
+    "href": "/adobe-expertise/aem-guides/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8003,
+    "w": 197,
+    "h": 20,
+    "text": "aem edge delivery services",
+    "href": "/adobe-expertise/aem-edge-delivery-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8033,
+    "w": 113,
+    "h": 20,
+    "text": "adobe analytics",
+    "href": "/adobe-expertise/adobe-analytics/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-list > li > a",
+    "x": 24,
+    "y": 8063,
+    "w": 196,
+    "h": 20,
+    "text": "customer journey analytics",
+    "href": "/adobe-expertise/cja/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 8156,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 24,
+    "y": 8156,
+    "w": 132,
+    "h": 19,
+    "text": "hashout logo",
+    "file": "media_1e4ff117c0faedd945972d1b0650698a42"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 8199,
+    "w": 132,
+    "h": 35,
+    "text": "gold partner",
+    "file": "media_141e77be76a20baca072fe7402f48d707f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 192,
+    "y": 8156,
+    "w": 66,
+    "h": 66,
+    "text": "iso 27001",
+    "file": "media_146f20e618ce88836fbf7ad78bb11e73b5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 270,
+    "y": 8156,
+    "w": 66,
+    "h": 66,
+    "text": "aicpa soc",
+    "file": "media_122c621000b4076cbdf1b6fb6303ae25fc"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 77,
+    "y": 8258,
+    "w": 38,
+    "h": 17,
+    "text": "terms",
+    "href": "/terms"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 151,
+    "y": 8258,
+    "w": 46,
+    "h": 17,
+    "text": "privacy",
+    "href": "/privacy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-policy-list > li > a",
+    "x": 232,
+    "y": 8258,
+    "w": 51,
+    "h": 17,
+    "text": "cookies",
+    "href": "/cookies/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 124,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/company/hashout-technologies/posts/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 124,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_1f97050d8c9f3e2e5a2ac2618d13b25c55"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social-item > p > a",
+    "x": 190,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "href": "/hashouttech"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 190,
+    "y": 8300,
+    "w": 46,
+    "h": 46,
+    "text": "social media link",
+    "file": "media_15d9fdee7c931bc0178c1781c81624723f"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 81,
+    "controls": 35,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "beyond search: structuring dita content for ai assistants and llm discovery",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 8,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "the unit of value moved",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "where you already have an advantage",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "six things that actually move the needle",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "a word on llms.txt",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "two audiences, two levels of control",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "the good news",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 48,
+    "y": 165,
+    "w": 12,
+    "h": 15
+   },
+   {
+    "x": 116,
+    "y": 165,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 221,
+    "w": 218,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 259,
+    "w": 228,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 298,
+    "w": 195,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 336,
+    "w": 263,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 375,
+    "w": 135,
+    "h": 40
+   },
+   {
+    "x": 88,
+    "y": 448,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 476,
+    "w": 126,
+    "h": 17
+   },
+   {
+    "x": 214,
+    "y": 476,
+    "w": 13,
+    "h": 17
+   },
+   {
+    "x": 227,
+    "y": 476,
+    "w": 8,
+    "h": 17
+   },
+   {
+    "x": 235,
+    "y": 476,
+    "w": 58,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 606,
+    "w": 10,
+    "h": 20
+   },
+   {
+    "x": 59,
+    "y": 606,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 691,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 715,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 755,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 779,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 803,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 827,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 851,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 875,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 899,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 939,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 963,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 987,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1011,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1035,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1059,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1083,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1107,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1147,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1171,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1195,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1219,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1288,
+    "w": 264,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1344,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1368,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1392,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1432,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1456,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1480,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1504,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1528,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1552,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1592,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1616,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1640,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1664,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1688,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1728,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1752,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1776,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1845,
+    "w": 268,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1874,
+    "w": 149,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1929,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1953,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1977,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2017,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2041,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2065,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2089,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2113,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2137,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2161,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2185,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2209,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2233,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2273,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2297,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2321,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2345,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2369,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2393,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2417,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2457,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2481,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2505,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2529,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2553,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2625,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2649,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2673,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2742,
+    "w": 255,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2771,
+    "w": 183,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2827,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2851,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2875,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2899,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2923,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2947,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2971,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2995,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3019,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3059,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3083,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3107,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3131,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3155,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3179,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3203,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3227,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3267,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3291,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3315,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3339,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3363,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3387,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3411,
+    "w": 36,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3451,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3475,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3499,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3523,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3547,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3571,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3595,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3619,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3659,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3683,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3707,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3731,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3755,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3779,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3803,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3827,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3851,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3891,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3915,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3939,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3963,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3987,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4011,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4035,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4059,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4083,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4107,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4131,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4171,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4195,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4219,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4259,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4283,
+    "w": 222,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4307,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4331,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4355,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4379,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4403,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4427,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4451,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4520,
+    "w": 199,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 4576,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4600,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4624,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4648,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4688,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4712,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4736,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4760,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4784,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4808,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4832,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4856,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4880,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4904,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4928,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4952,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4992,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5016,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5040,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5064,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5133,
+    "w": 221,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5162,
+    "w": 182,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5217,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5241,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5281,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5305,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5329,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5353,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5377,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5401,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5425,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5449,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5489,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5513,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5537,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5561,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5585,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5609,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5633,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5657,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5681,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5705,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5729,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5753,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5793,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5817,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5841,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5865,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5934,
+    "w": 173,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5990,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6014,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6038,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6062,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6086,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6126,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6150,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6174,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6198,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6222,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6246,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6270,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6294,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6334,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6358,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6382,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6588,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6617,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 295,
+    "y": 6617,
+    "w": 7,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6646,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6756,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6798,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6828,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6858,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6888,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6997,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7039,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7069,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7099,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7129,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7159,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7189,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7298,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7341,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7371,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7401,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7431,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7461,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7491,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7600,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7642,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7672,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7702,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7732,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7762,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7792,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7943,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7973,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8003,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8033,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8063,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 8258,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 8258,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 8258,
+    "w": 51,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 278,
+    "y": 23,
+    "w": 37,
+    "h": 19
+   },
+   {
+    "x": 48,
+    "y": 165,
+    "w": 12,
+    "h": 15
+   },
+   {
+    "x": 116,
+    "y": 165,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 221,
+    "w": 218,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 259,
+    "w": 228,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 298,
+    "w": 195,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 336,
+    "w": 263,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 375,
+    "w": 135,
+    "h": 40
+   },
+   {
+    "x": 88,
+    "y": 448,
+    "w": 110,
+    "h": 20
+   },
+   {
+    "x": 88,
+    "y": 476,
+    "w": 205,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 606,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 691,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 715,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 755,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 779,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 803,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 827,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 851,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 875,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 899,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 939,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 963,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 987,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1011,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1035,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1059,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1083,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1107,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1147,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1171,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1195,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1219,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1288,
+    "w": 264,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1344,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1368,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1392,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1432,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1456,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1480,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1504,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1528,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1552,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1592,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1616,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1640,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1664,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1688,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1728,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1752,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1776,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1845,
+    "w": 268,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1874,
+    "w": 149,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 1929,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1953,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1977,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2017,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2041,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2065,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2089,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2113,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2137,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2161,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2185,
+    "w": 216,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2209,
+    "w": 229,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2233,
+    "w": 60,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2273,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2297,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2321,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2345,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2369,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2393,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2417,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2457,
+    "w": 195,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2481,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2505,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2529,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 69,
+    "y": 2553,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2625,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2649,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2673,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2742,
+    "w": 255,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2771,
+    "w": 183,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 2827,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2851,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2875,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2899,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2923,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2947,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2971,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 2995,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3019,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3059,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3083,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3107,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3131,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3155,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3179,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3203,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3227,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3267,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3291,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3315,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3339,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3363,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3387,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3411,
+    "w": 36,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3451,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3475,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3499,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3523,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3547,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3571,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3595,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3619,
+    "w": 210,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3659,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3683,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3707,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3731,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3755,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3779,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3803,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3827,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3851,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3891,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3915,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3939,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3963,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 3987,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4011,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4035,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4059,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4083,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4107,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4131,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4171,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4195,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4219,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4259,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4283,
+    "w": 222,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4307,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4331,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4355,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4379,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4403,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4427,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4451,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4520,
+    "w": 199,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 4576,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4600,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4624,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4648,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4688,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4712,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4736,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4760,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4784,
+    "w": 203,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4808,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4832,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4856,
+    "w": 206,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4880,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4904,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4928,
+    "w": 230,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4952,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 4992,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5016,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5040,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5064,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5133,
+    "w": 221,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5162,
+    "w": 182,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5217,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5241,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5281,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5305,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5329,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5353,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5377,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5401,
+    "w": 220,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5425,
+    "w": 213,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5449,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5489,
+    "w": 219,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5513,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5537,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5561,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5585,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5609,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5633,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5657,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5681,
+    "w": 246,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5705,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5729,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5753,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5793,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5817,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5841,
+    "w": 263,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5865,
+    "w": 155,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 5934,
+    "w": 173,
+    "h": 30
+   },
+   {
+    "x": 45,
+    "y": 5990,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6014,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6038,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6062,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6086,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6126,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6150,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6174,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6198,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6222,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6246,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6270,
+    "w": 232,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6294,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6334,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6358,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 6382,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6588,
+    "w": 235,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6617,
+    "w": 271,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6646,
+    "w": 251,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6756,
+    "w": 72,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6798,
+    "w": 65,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6828,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6858,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6888,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 6997,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7039,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7069,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7099,
+    "w": 178,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7129,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7159,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7189,
+    "w": 163,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7298,
+    "w": 73,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7341,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7371,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7401,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7431,
+    "w": 32,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7461,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7491,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7600,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7642,
+    "w": 70,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7672,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7702,
+    "w": 80,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7732,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7762,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7792,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7943,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 7973,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8003,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8033,
+    "w": 113,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 8063,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 77,
+    "y": 8258,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 8258,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 232,
+    "y": 8258,
+    "w": 51,
+    "h": 17
+   }
+  ]
+ }
+}

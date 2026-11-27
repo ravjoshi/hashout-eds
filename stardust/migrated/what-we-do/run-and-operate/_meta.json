@@ -1,0 +1,125 @@
+{
+  "slug": "what-we-do-run-and-operate",
+  "type": "solution",
+  "renderBranch": "A'",
+  "template": "what-we-do-web-experience",
+  "modules": [
+    "sol-hero",
+    "quotes",
+    "solutions",
+    "expert",
+    "impact",
+    "work"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "block-wrap",
+    "ho-container",
+    "ho-container",
+    "ho-container",
+    "impact-wrap",
+    "ho-container"
+  ],
+  "canonShas": {
+    "header": "8186eba8c9be",
+    "footer": "3ca125d4b79d",
+    "css": "61eb645d06b3"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Run and Operate | Adobe Managed Services | Hashout",
+    "description": "Keep your Adobe platforms reliable, secure and ready to evolve with Hashout. Explore application support, platform operations and continuous improvement.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Run and Operate | Adobe Managed Services | Hashout",
+    "description": "Keep your Adobe platforms reliable, secure and ready to evolve with Hashout. Explore application support, platform operations and continuous improvement.",
+    "url": "https://hashouttech.com/what-we-do/run-and-operate/"
+  },
+  "migratedAt": "2026-11-26T16:07:35Z",
+  "designMdSha": "8170ab01df68",
+  "designJsonSha": "60a43d7a4fa3",
+  "sourceCurrentSha": "67049b51af92",
+  "sourceProposedSha": "f6a6b6aa90c8",
+  "fidelityTier": "sibling",
+  "archetypeSource": "what-we-do-web-experience",
+  "archetypeSha": "c6d351eb6876",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "count-check.py capture main vs migrated main: equal role counts (h1=2 h2=3 p=33 img=27 a=6 button=2 words 606), identical word sequence, heading texts, link targets and image alt set; deviations: 0 structural (foreign sections carried verbatim)",
+    "content-fidelity": "cluster-solution: encoded with the archetype encoder (stardust/.work/cluster-solution/encode.py, reproduces the archetype content byte-for-byte); block-roundtrip --ew 0 structural red; delivered .plain.html 200, one h1, 0 about:error; gate-all preview 1440 + 360 PASS (content criterion 0 red, MISSING 0 / HIDDEN 0, units off 0)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 41,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/industries/health/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/retail-and-ecommerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/high-tech/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/manufacturing-industries/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/higher-ed/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/how-we-do/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/higher-ed/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/high-tech/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/health/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/retail-and-ecommerce/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/industries/manufacturing-industries/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/cookies/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "what-we-do/run-and-operate/index.html",
+  "outputPathDefault": null,
+  "sidecar": "what-we-do/run-and-operate/_meta.json",
+  "driverVersion": "1"
+}

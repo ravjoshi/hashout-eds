@@ -1,0 +1,51 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 403 ms
+unit-geometry @ 1440px, tol 4px — https://hashouttech.com/about/ vs http://localhost:8791/about-proposed.html
+unit 1 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 135,3128 366×466 vs served 135,3128 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "shankar krishnan" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "co-founder and ceo" | 21,399 188×54 | 21,399 188×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 537,3128 366×466 vs served 537,3128 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "shivanand yeurkar" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "co-founder & cto/cdo" | 21,399 215×54 | 21,399 215×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 939,3128 366×466 vs served 939,3128 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "chella kumar" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "vp, growth & digital strategy" | 21,399 254×54 | 21,399 254×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 135,3666 366×466 vs served 135,3666 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "millie mathew" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "vp, enterprise sales (na)" | 21,399 216×54 | 21,399 216×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of leader-card (required) a[class*=LeadershipPlatform_card]=.leader-card: origin 537,3666 366×466 vs served 537,3666 366×466 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.LeadershipPlatform_imageWrap" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| image "srilakshmi v t" | 13,13 340×340 | 13,13 340×340 | 0 | 0 | 0 | 0 | ✓ |
+| text "head of hr" | 21,399 102×54 | 21,399 102×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of contact-card (required) [class*=ContactSection_contactCard__]=.contact-card: origin 135,5786 370×200 vs served 135,5786 370×200 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "16-hr coverage, 5 time zones" | 34,34 302×80 | 34,34 302×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "with global clients" | 34,138 302×28 | 34,138 302×28 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of contact-card (required) [class*=ContactSection_contactCard__]=.contact-card: origin 535,5786 370×200 vs served 535,5786 370×200 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "60+ adobe certified experts" | 34,34 302×80 | 34,34 302×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "with best practices" | 34,138 302×28 | 34,138 302×28 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of contact-card (required) [class*=ContactSection_contactCard__]=.contact-card: origin 935,5786 370×200 vs served 935,5786 370×200 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "local fluency of standards" | 34,34 302×80 | 34,34 302×80 | 0 | 0 | 0 | 0 | ✓ |
+| text "across the globe" | 34,138 302×28 | 34,138 302×28 | 0 | 0 | 0 | 0 | ✓ |
+Units: 8 compared; elements within 21, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/about-1440/units-iter1.json

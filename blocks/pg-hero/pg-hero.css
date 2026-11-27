@@ -1,0 +1,152 @@
+/* pg-hero — program hero V4 (stardust/prototypes/adobe-expertise-aem-sites.css § hero V4) */
+.pg-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: clamp(37.5rem, 100vh - 6.75rem, 63rem);
+  margin: 0 1rem;
+  overflow: hidden;
+}
+
+.pg-hero .pg-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.pg-hero .pg-hero-bg picture {
+  display: contents;
+}
+
+.pg-hero .pg-hero-bg img {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  border-radius: 2rem;
+  object-fit: cover;
+}
+
+.pg-hero .pg-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 84.375rem;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.pg-hero .pg-hero-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pg-hero .pg-hero-title-col {
+  flex: 1;
+  max-width: 100%;
+}
+
+.pg-hero .pg-hero-title :is(h1, h2, h3) {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 135%;
+  letter-spacing: -2%;
+}
+
+.pg-hero .pg-hero-desc-col {
+  flex: 1;
+  width: 100%;
+  max-width: 100%;
+}
+
+.pg-hero .pg-hero-desc p {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0;
+  opacity: 0.9;
+}
+
+.pg-hero .pg-hero-ctas {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 6rem;
+}
+
+.pg-hero .pg-hero-ctas p {
+  display: contents;
+}
+
+.pg-hero .pg-hero-ctas .pg-hero-cta {
+  width: 100%;
+  min-width: auto;
+  padding: 1rem 2.25rem;
+  border-radius: 1rem;
+}
+
+.pg-hero .pg-hero-ctas .pg-hero-cta:hover {
+  transform: translateY(-0.125rem);
+}
+
+.pg-hero .pg-hero-ctas .pg-hero-cta-secondary {
+  border: 0.0625rem solid hsl(0deg 0% 100% / 50%);
+  background: rgb(0 0 0 / 0%);
+}
+
+.pg-hero .pg-hero-ctas .pg-hero-cta-secondary:hover {
+  border-color: #fff;
+  background: hsl(0deg 0% 100% / 10%);
+}
+
+@media (width >= 768px) {
+  .pg-hero {
+    margin: 0 1.5rem;
+  }
+
+  .pg-hero .pg-hero-ctas {
+    flex-direction: row;
+    width: fit-content;
+    margin-top: 2.5rem;
+  }
+
+  .pg-hero .pg-hero-ctas .pg-hero-cta {
+    width: auto;
+  }
+}
+
+@media (width >= 1024px) {
+  .pg-hero .pg-hero-grid {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .pg-hero .pg-hero-title-col {
+    max-width: 50%;
+  }
+
+  .pg-hero .pg-hero-title :is(h1, h2, h3) {
+    font-size: 3.375rem;
+  }
+
+  .pg-hero .pg-hero-desc-col {
+    width: 45%;
+  }
+
+  .pg-hero .pg-hero-desc p {
+    font-size: 1.125rem;
+  }
+}

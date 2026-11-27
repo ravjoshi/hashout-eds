@@ -1,0 +1,25 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+  "reference": {
+    "dir": "stardust/replica/gates/adobe-expertise-aem-sites-360",
+    "capturedAt": "2026-11-26T12:41:58.888Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.03,
+    "variableRows": 116,
+    "maskArg": "932:116"
+  },
+  "note": "reused stardust/replica/gates/adobe-expertise-aem-sites-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "at": "2026-11-26T19:37:04.129Z"
+}

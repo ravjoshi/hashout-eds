@@ -1,0 +1,300 @@
+/* cases — case-study slider cards (stardust/prototypes/index.css § case-study slider cards) */
+.cases {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.cases .cases-title {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.cases .cases-title :is(h1, h2, h3) {
+  font: inherit;
+}
+
+.cases .cases-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  padding: 1.25rem 0;
+  overflow-anchor: none;
+}
+
+.cases .case-card {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  border: 2px solid var(--color-border-blue-tint);
+  border-radius: 1.5rem;
+  background: var(--color-light-blue);
+  cursor: pointer;
+  transition: background 0.4s ease, border-color 0.4s ease;
+}
+
+.cases .case-card:first-child,
+.cases .case-card:hover {
+  border-color: transparent;
+}
+
+.cases .case-card-media {
+  position: relative;
+  z-index: 0;
+  width: calc(100% - 2rem);
+  margin: 1rem 1rem 0;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  opacity: 0;
+  aspect-ratio: 4 / 3;
+  transition: opacity 0.3s ease;
+}
+
+.cases .case-card-logo {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+.cases .case-card-media picture,
+.cases .case-card-collapsed picture {
+  display: contents;
+}
+
+.cases .case-card-media img,
+.cases .case-card-collapsed img {
+  width: auto;
+  max-height: 3.5rem;
+  object-fit: contain;
+}
+
+.cases .case-card-collapsed {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.cases .case-card-chevron {
+  position: absolute;
+  top: 50%;
+  right: 1.5rem;
+  color: var(--color-secondary);
+  transform: translateY(-50%);
+  transition: transform 0.3s ease;
+}
+
+.cases .case-card-expanded {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-height: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--color-light-blue);
+  opacity: 0;
+  pointer-events: none;
+  transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.4s ease;
+}
+
+.cases .case-card-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cases .case-card-company {
+  color: var(--color-secondary);
+  font-family: var(--font-sometype-mono);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 120%;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.cases .case-card-stats {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.cases .case-card-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.cases .case-card-value {
+  color: #000;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 120%;
+}
+
+.cases .case-card-text {
+  color: var(--color-secondary);
+  font-size: 1rem;
+  line-height: 170%;
+}
+
+.cases .case-card-cta {
+  width: 100%;
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+
+.cases .case-card-cta p {
+  margin: 0;
+}
+
+.cases .case-card-active .case-card-media {
+  opacity: 1;
+}
+
+.cases .case-card-active .case-card-collapsed {
+  display: none;
+}
+
+.cases .case-card-active .case-card-expanded {
+  max-height: 62.5rem;
+  padding: 1.5rem;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cases .case-card-active .case-card-chevron {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+@media (width >= 768px) {
+  .cases {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .cases .cases-title {
+    font-size: 3.375rem;
+  }
+}
+
+@media (width >= 900px) {
+  .cases .cases-stage {
+    flex-direction: row;
+    min-height: 35rem;
+  }
+
+  .cases .case-card {
+    min-height: 35rem;
+    transition: flex-grow 0.4s ease, background 0.4s ease, border-color 0.4s ease;
+  }
+
+  .cases .case-card:first-child,
+  .cases .case-card:hover {
+    flex-grow: 3;
+  }
+
+  .cases .cases-stage:has(.case-card:hover) .case-card:first-child:not(:hover) {
+    flex-grow: 1;
+    border-color: var(--color-border-blue-tint);
+  }
+
+  .cases .case-card .case-card-media {
+    position: absolute;
+    inset: 1rem;
+    width: auto;
+    margin: 0;
+    opacity: 0;
+    aspect-ratio: auto;
+    transition: top 0.4s ease, right 0.4s ease, bottom 0.4s ease, left 0.4s ease,
+      opacity 0.3s ease, width 0.4s ease;
+  }
+
+  .cases .case-card:first-child .case-card-media,
+  .cases .case-card:hover .case-card-media {
+    right: auto;
+    width: 34%;
+    opacity: 1;
+  }
+
+  .cases .cases-stage:has(.case-card:hover) .case-card:first-child:not(:hover) .case-card-media {
+    right: 1rem;
+    width: auto;
+    opacity: 0;
+  }
+
+  .cases .case-card .case-card-collapsed {
+    display: flex;
+  }
+
+  .cases .case-card:first-child .case-card-collapsed,
+  .cases .case-card:hover .case-card-collapsed {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .cases .cases-stage:has(.case-card:hover) .case-card:first-child:not(:hover)
+    .case-card-collapsed {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .cases .case-card .case-card-expanded {
+    position: absolute;
+    inset: 0 0 0 38%;
+    max-height: none;
+    padding: 1.5rem;
+    overflow: visible;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(1rem);
+    transition: opacity 0.3s ease, transform 0.3s ease, left 0.4s ease;
+  }
+
+  .cases .case-card:first-child .case-card-expanded,
+  .cases .case-card:hover .case-card-expanded {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .cases .cases-stage:has(.case-card:hover) .case-card:first-child:not(:hover)
+    .case-card-expanded {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(1rem);
+  }
+
+  .cases .case-card-company {
+    font-size: 1rem;
+  }
+
+  .cases .case-card-chevron {
+    display: none;
+  }
+
+  .cases .case-card-value {
+    font-size: 2rem;
+  }
+
+  .cases .case-card-text {
+    font-size: 1.25rem;
+  }
+
+  .cases .case-card-cta {
+    margin-top: 0;
+  }
+}

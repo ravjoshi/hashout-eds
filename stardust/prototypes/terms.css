@@ -1,0 +1,32 @@
+/* terms.css — static (legal page) archetype: terms, privacy, cookies.
+   Lifted from the live legal-page module (/_next/static/css/f0caa12fb27c9eff.css). */
+:root {
+  --color-light-text: #7f8697;
+  --color-border-light: #efefef;
+}
+
+.legal-page-wrap { min-height: 100vh; }
+.legal-page { padding-top: 3rem; padding-bottom: 3rem; font-family: var(--font-satoshi-variable); }
+.legal-page__header { margin-bottom: 3rem; }
+.legal-page__title { margin-bottom: 1rem; font-size: 2rem; font-weight: 600; color: var(--color-secondary); }
+.legal-page__subtitle { font-size: 1rem; font-weight: 400; color: var(--color-light-text); }
+.legal-page__content { line-height: 1.7; color: var(--color-secondary); }
+.legal-page__content h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; font-weight: 600; color: var(--color-secondary); }
+.legal-page__content h3 { margin: 2rem 0 .75rem; font-size: 1.25rem; font-weight: 600; color: var(--color-secondary); }
+.legal-page__content p { margin-bottom: 1.5rem; font-size: 1rem; color: var(--color-secondary); }
+.legal-page__content ol,
+.legal-page__content ul { margin: 1.5rem 0; padding-left: 2rem; }
+.legal-page__content ol li,
+.legal-page__content ul li { margin-bottom: .75rem; font-size: 1rem; color: var(--color-secondary); }
+.legal-page__content strong { font-weight: 600; color: var(--color-secondary); }
+.legal-page__content a { color: var(--color-fiery); text-decoration: underline; }
+.legal-page__content a:hover { color: var(--color-lavender); }
+.legal-page__last-updated { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--color-border-light); font-size: .875rem; color: var(--color-light-text); text-align: center; }
+
+@media (min-width: 768px) {
+  .legal-page__header { margin-bottom: 4rem; }
+  .legal-page__title { font-size: 3.375rem; }
+  .legal-page__subtitle { font-size: 1.125rem; }
+  .legal-page__content h2 { font-size: 2rem; }
+  .legal-page__content h3 { font-size: 1.5rem; }
+}

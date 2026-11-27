@@ -1,0 +1,155 @@
+/* gallery — Gallery (live computed styles, stardust/.work/cluster-program/spec/eds-*.txt) */
+.gallery {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.gallery .gallery-header {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.gallery .gallery-heading {
+  margin-bottom: 1rem;
+}
+
+.gallery .gallery-heading :is(h1, h2, h3) {
+  margin: 0;
+  color: #000;
+  font-family: var(--font-satoshi-variable);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.gallery .gallery-body p {
+  margin: 0;
+  color: var(--color-secondary-75);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.gallery .gallery-card {
+  position: relative;
+  overflow: hidden;
+  padding: 1.25rem;
+  border: 1px solid #efefef;
+  border-radius: 1.75rem;
+}
+
+.gallery .gallery-thumb :is(picture, img),
+.gallery .gallery-video {
+  display: block;
+  width: 100%;
+  height: 16rem;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+.gallery .gallery-grid .gallery-thumb :is(picture, img) {
+  height: 12rem;
+  transition: transform 0.3s ease;
+}
+
+.gallery .gallery-shade {
+  position: absolute;
+  inset: 1px;
+  pointer-events: none;
+}
+
+.gallery .gallery-play-wrap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.gallery .gallery-play {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  margin: 0;
+  padding: 10px;
+  border: 0;
+  border-radius: 100%;
+  background: rgb(0 0 0 / 25%);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.gallery .gallery-play:hover {
+  transform: scale(1.05);
+}
+
+.gallery .gallery-play img {
+  width: 33px;
+  height: 36px;
+}
+
+.gallery .gallery-grid .gallery-card:hover .gallery-thumb img {
+  transform: scale(1.05);
+}
+
+.gallery .gallery-video-link {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+@media (width >= 768px) {
+  .gallery {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .gallery .gallery-header {
+    margin-bottom: 4rem;
+    text-align: center;
+  }
+
+  .gallery .gallery-heading {
+    margin-bottom: 1.5rem;
+  }
+
+  .gallery .gallery-heading :is(h1, h2, h3) {
+    font-size: 3.375rem;
+  }
+
+  .gallery .gallery-body {
+    max-width: 46rem;
+    margin: 0 auto;
+  }
+
+  .gallery .gallery-body p {
+    font-size: 1.125rem;
+  }
+
+  .gallery .gallery-feature .gallery-thumb :is(picture, img),
+  .gallery .gallery-video {
+    height: 37.375rem;
+  }
+
+  .gallery .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery .gallery-grid .gallery-thumb :is(picture, img) {
+    height: 16rem;
+  }
+}

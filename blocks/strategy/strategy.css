@@ -1,0 +1,115 @@
+/* strategy — StrategySolutions (live industries; 7d7c42b698f8bd60.css + utility classes) */
+.strategy {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.strategy [data-aos][data-aos][data-aos-delay="550"].aos-animate {
+  transition-delay: 0.55s;
+}
+
+.strategy [data-aos][data-aos][data-aos-delay="700"].aos-animate {
+  transition-delay: 0.7s;
+}
+
+.strategy [data-aos][data-aos][data-aos-delay="850"].aos-animate {
+  transition-delay: 0.85s;
+}
+
+.strategy [data-aos][data-aos][data-aos-delay="1000"].aos-animate {
+  transition-delay: 1s;
+}
+
+.strategy [data-aos][data-aos][data-aos-delay="1150"].aos-animate {
+  transition-delay: 1.15s;
+}
+
+.strategy .strategy-heading {
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.strategy .strategy-heading :is(h1, h2, h3) {
+  margin: 0;
+  color: var(--color-secondary);
+  font: inherit;
+}
+
+.strategy .strategy-heading strong {
+  background: var(--glow-gradient);
+  background-clip: text;
+  color: transparent;
+  font-weight: inherit;
+  -webkit-text-fill-color: transparent;
+}
+
+.strategy .strategy-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-top: 4rem;
+}
+
+.strategy .strategy-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid #4b4b4b33;
+  border-radius: 1.5rem;
+}
+
+.strategy .strategy-media :is(p, picture) {
+  display: contents;
+}
+
+.strategy .strategy-media img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.strategy .strategy-body {
+  padding: 1.5rem 0;
+}
+
+.strategy .strategy-body :is(h3, p) {
+  margin: 0;
+}
+
+.strategy .strategy-body h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.875rem;
+  font-weight: 500;
+  line-height: 2.25rem;
+}
+
+.strategy .strategy-body p {
+  color: rgb(75 85 99);
+}
+
+@media (width >= 768px) {
+  .strategy {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .strategy .strategy-card {
+    grid-template-columns: 3fr 7fr;
+  }
+}
+
+@media (width >= 1024px) {
+  .strategy .strategy-heading {
+    font-size: 3.375rem;
+  }
+
+  .strategy .strategy-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

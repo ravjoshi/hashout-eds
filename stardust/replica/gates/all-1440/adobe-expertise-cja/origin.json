@@ -1,0 +1,25 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://hashouttech.com/adobe-expertise/cja/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/adobe-expertise-cja",
+    "capturedAt": "2026-11-26T16:19:05.168Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.13,
+    "variableRows": 272,
+    "maskArg": "972:236,6272:36"
+  },
+  "note": "reused stardust/replica/gates/all-1440/adobe-expertise-cja/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "at": "2026-11-26T16:32:25.289Z"
+}

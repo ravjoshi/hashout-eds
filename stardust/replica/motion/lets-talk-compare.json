@@ -1,0 +1,204 @@
+{
+  "live": "stardust/replica/motion/lets-talk.json",
+  "build": "stardust/replica/motion/lets-talk-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 11,
+  "counts": {
+    "behaviors": 26,
+    "parity": 9,
+    "missing": 8,
+    "extra": 2,
+    "tolerance": 1,
+    "dead": 3,
+    "advisory": 3
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "hover",
+      "name": "a[class*=OurLeadership_card] → a.team-card",
+      "state": "parity",
+      "note": "img.transform; 300ms; paired by order",
+      "line": "motion hover a[class*=OurLeadership_card] → a.team-card: parity (img.transform; 300ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=OurLeadership_imageWrapper] → .team-card__media",
+      "state": "parity",
+      "note": "img.transform; 900ms; paired by order",
+      "line": "motion hover [class*=OurLeadership_imageWrapper] → .team-card__media: parity (img.transform; 900ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=ContactSection_contactCard__] → .contact-card",
+      "state": "tolerance",
+      "deltas": [
+        "build adds self.opacity"
+      ],
+      "note": "live changes self.transform; 600ms; paired by order",
+      "line": "motion hover [class*=ContactSection_contactCard__] → .contact-card: build adds self.opacity (live changes self.transform; 600ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "a[class*=ContactSection_contactEmail] → a.contact-card__email",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover a[class*=ContactSection_contactEmail] → a.contact-card__email: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "a.cardHoverGlowWrap → a.cta-card",
+      "state": "parity",
+      "note": "h2.opacity, h2.transform; 400ms; paired by order",
+      "line": "motion hover a.cardHoverGlowWrap → a.cta-card: parity (h2.opacity, h2.transform; 400ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=TestimonialSection_testimonialCard] → .testimonial-card",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=TestimonialSection_testimonialCard] → .testimonial-card: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "button.ContactForm_submit__7W6ht → button.camp-submit",
+      "state": "parity",
+      "note": "self.background; 150ms; paired by order",
+      "line": "motion hover button.ContactForm_submit__7W6ht → button.camp-submit: parity (self.background; 150ms; paired by order)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV1",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV1: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV2",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV2: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "videoBannerGradientV3",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance videoBannerGradientV3: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "glow-loop-1",
+      "state": "extra",
+      "note": "fired on 2 element(s) on build, never on live",
+      "line": "motion entrance glow-loop-1: EXTRA on build (fired on 2 element(s) on build, never on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "glow-loop-2",
+      "state": "extra",
+      "note": "fired on 1 element(s) on build, never on live",
+      "line": "motion entrance glow-loop-2: EXTRA on build (fired on 1 element(s) on build, never on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 300ms",
+      "line": "motion transition background-color: parity (4 event(s) on live, 4 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-image",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 900ms",
+      "line": "motion transition background-image: parity (2 event(s) on live, 2 on build, 900ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "48 event(s) on live, 65 on build, 600ms",
+      "line": "motion transition opacity: parity (48 event(s) on live, 65 on build, 600ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "65 event(s) on live, 65 on build, 600ms",
+      "line": "motion transition transform: parity (65 event(s) on live, 65 on build, 600ms)"
+    },
+    {
+      "cls": "class",
+      "name": "Header_scrolled__gq__C",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class Header_scrolled__gq__C: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "TestimonialSection_active__Wl35C",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class TestimonialSection_active__Wl35C: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "TestimonialSection_inactive___BhlN",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class TestimonialSection_inactive___BhlN: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "aos-animate",
+      "state": "parity",
+      "note": "added 31× on live, 31× on build",
+      "line": "motion class aos-animate: parity (added 31× on live, 31× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lenis",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class lenis: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lenis-scrolling",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class lenis-scrolling: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 6× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 6× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-inactive",
+      "state": "advisory",
+      "note": "added 12× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-inactive: extra on build — advisory (added 12× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-scrolled",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-scrolled: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

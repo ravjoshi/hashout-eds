@@ -1,0 +1,82 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T15:20:57.509Z",
+  "url": "https://hashouttech.com/blog/Demystifying-Adobe&apos;s-Edge-Delivery-Services/",
+  "width": 1440,
+  "vh": 900,
+  "height": 11217,
+  "settle": true,
+  "chunks": 13,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 6,
+    "intervals": 5,
+    "chains": 1,
+    "delays": [
+      2000,
+      5000,
+      6000,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 11217,
+    "pct": 0.04,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    11217,
+    11217
+  ],
+  "noiseFloor": 0.02,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1072,
+      "h": 76,
+      "pct": 7.6
+    }
+  ],
+  "variableShare": 0.68,
+  "maskArg": "1072:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T15:21:47.333Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

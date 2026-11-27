@@ -1,0 +1,106 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T19:16:13.745Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 16,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 14,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 4,
+   "findings": 31,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 3,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 8,
+   "textNodes": 273,
+   "controls": 63,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "p",
+    "path": "div.blog-card-inner > div.blog-card-body > div.blog-card-excerpt > p",
+    "text": "in our fast-paced digital world, where attention spans are s",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.impact-slider",
+    "path": "div.rec-card-content > div.rec-card-main > div.rec-card-quote > p",
+    "text": "“we never felt like hashout was a vendor; we felt like they ",
+    "cutMin": 436,
+    "cutMax": 436
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.impact-slider",
+    "path": "div.rec-card-content > div.rec-card-cta > p.button-wrapper > a.button.primary",
+    "text": "let's talk",
+    "cutMin": 436,
+    "cutMax": 436
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 8,
+   "textNodes": 236,
+   "controls": 48,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 3,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "[class*=TraditionalSystems_traditionalSystemCard]=.system-card — no visible unit on the origin side (4 / 4 DOM matches)",
+   "a.cardHoverGlowWrap.bg-light-blue=.service-card — no visible unit on the origin side (3 / 3 DOM matches)",
+   ".bg-section-background-light a.cardHoverGlowWrap=.blog-card — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

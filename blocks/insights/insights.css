@@ -1,0 +1,129 @@
+/* insights — InsightCards (stardust/prototypes/adobe-expertise-aem-sites.css § insight cards) */
+.insights {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.insights .insights-box {
+  position: relative;
+  padding: 2rem;
+  border: 1px solid var(--color-card-border);
+  border-radius: 2rem;
+  background-color: #fff;
+}
+
+.insights .insights-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.insights .insights-col {
+  display: block;
+}
+
+.insights .insights-heading :is(h1, h2, h3, h4) {
+  margin-bottom: 1.5rem;
+  color: #000;
+  font-family: var(--font-satoshi-variable);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.insights .insights-cta {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 1.5rem;
+}
+
+.insights .insights-cta .btn-primary {
+  width: fit-content;
+}
+
+@media (width >= 768px) {
+  .insights {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .insights .insights-box {
+    padding: 2.25rem 2.25rem 4rem;
+    border-radius: 3rem;
+  }
+
+  .insights .insights-grid {
+    gap: 2rem;
+  }
+
+  .insights .insights-heading :is(h1, h2, h3, h4) {
+    font-size: 2rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .insights .insights-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .insights .insights-cta {
+    justify-content: flex-end;
+  }
+}
+
+/* insights.stacked — heading + body columns (live InsightCards without the twoCol modifier,
+   program siblings ai-engineering / aem-guides): full-bleed box, three-column grid.
+   insights.h3 — h3 question headings (aem-assets). Variant-scoped, additive. */
+.insights.stacked {
+  max-width: none;
+}
+
+.insights.stacked .insights-heading :is(h1, h2, h3, h4) {
+  font-size: 2rem;
+}
+
+.insights.stacked .insights-body p {
+  margin: 0 0 1.5rem;
+  color: var(--color-secondary-75);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.insights.stacked .insights-body p:last-child {
+  margin-bottom: 0;
+}
+
+.insights.h3 .insights-heading :is(h1, h2, h3, h4) {
+  font-size: 1.75rem;
+}
+
+@media (width >= 768px) {
+  .insights.stacked .insights-heading :is(h1, h2, h3, h4) {
+    font-size: 3rem;
+  }
+
+  .insights.stacked .insights-body p {
+    font-size: 1.125rem;
+  }
+
+  .insights.h3 .insights-heading :is(h1, h2, h3, h4) {
+    font-size: 2.25rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .insights.stacked .insights-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+  }
+
+  .insights.stacked .insights-col {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+  }
+}

@@ -1,0 +1,315 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T19:56:34.408Z",
+  "tol": 4,
+  "n": 2,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+  "at": "2026-11-26T12:36:20.112Z",
+  "docH": 6479
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/blog/why-your-tech-stack-needs-to-speak-two-language",
+  "at": "2026-11-26T19:56:34.334Z",
+  "docH": 6479
+ },
+ "results": [
+  {
+   "sel": "[class*=\"BlogDetails_tag\"]=.blog-hero__tag, .blog-hero .blog-hero-tag",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.BlogDetails_banner-content__kjWy2 > div.flex.flex-wrap > div.BlogDetails_tag__8jYAX"
+     },
+     "eds": {
+      "path": "div.blog-hero-content > div.blog-hero-tags > div.blog-hero-tag"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "ai",
+       "boxed": false,
+       "x": 24,
+       "y": 8,
+       "w": 12,
+       "h": 18,
+       "absY": 164,
+       "hidden": false,
+       "fs": 12,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(127, 134, 151)",
+       "bg": null,
+       "position": "static",
+       "key": "text:ai"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 24,
+       "y": 156,
+       "w": 60,
+       "h": 34
+      },
+      "eds": {
+       "x": 24,
+       "y": 156,
+       "w": 60,
+       "h": 34
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.BlogDetails_banner-content__kjWy2 > div.flex.flex-wrap > div.BlogDetails_tag__8jYAX"
+     },
+     "eds": {
+      "path": "div.blog-hero-content > div.blog-hero-tags > div.blog-hero-tag"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "technology",
+       "boxed": false,
+       "x": 24,
+       "y": 8,
+       "w": 87,
+       "h": 18,
+       "absY": 164,
+       "hidden": false,
+       "fs": 12,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(127, 134, 151)",
+       "bg": null,
+       "position": "static",
+       "key": "text:technology"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 92,
+       "y": 156,
+       "w": 135,
+       "h": 34
+      },
+      "eds": {
+       "x": 92,
+       "y": 156,
+       "w": 135,
+       "h": 34
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*=\"BlogDetails_content-section\"] blockquote=.blog-article__body blockquote, .blog-article .blog-article-body blockquote",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > blockquote"
+     },
+     "eds": {
+      "path": "div.blog-article.block > div.blog-article-body > blockquote"
+     },
+     "rows": [
+      {
+       "key": "text:“your website now serves two audiences: ",
+       "role": "text",
+       "text": "“your website now serves two audiences: humans who want inte",
+       "edsText": "“your website now serves two audiences: humans who want inte",
+       "byPosition": false,
+       "origin": {
+        "x": 36,
+        "y": 52,
+        "w": 202,
+        "h": 120
+       },
+       "eds": {
+        "x": 36,
+        "y": 52,
+        "w": 202,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 45,
+       "y": 1486,
+       "w": 270,
+       "h": 196
+      },
+      "eds": {
+       "x": 45,
+       "y": 1486,
+       "w": 270,
+       "h": 196
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "article.BlogDetails_content-container__kLrSm > section.BlogDetails_content-section__dNhPR > blockquote"
+     },
+     "eds": {
+      "path": "div.blog-article.block > div.blog-article-body > blockquote"
+     },
+     "rows": [
+      {
+       "key": "text:“modern spas look rich to humans and emp",
+       "role": "text",
+       "text": "“modern spas look rich to humans and empty to machines.”",
+       "edsText": "“modern spas look rich to humans and empty to machines.”",
+       "byPosition": false,
+       "origin": {
+        "x": 36,
+        "y": 52,
+        "w": 202,
+        "h": 72
+       },
+       "eds": {
+        "x": 36,
+        "y": 52,
+        "w": 202,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 45,
+       "y": 3775,
+       "w": 270,
+       "h": 148
+      },
+      "eds": {
+       "x": 45,
+       "y": 3775,
+       "w": 270,
+       "h": 148
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 2,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

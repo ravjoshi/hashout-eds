@@ -1,0 +1,67 @@
+<body>
+<header></header>
+<main>
+<div>
+<div class="blog-hero"><div><div><p>AI</p><p>TECHNOLOGY</p></div></div><div><div><h1>Beyond Search: Structuring DITA Content for AI Assistants and LLM Discovery</h1></div></div><div><div><img src="https://content.da.live/aemcoder/39f437f2/media/blog/Aravind_Anand_c834cd1d40-77b3c642.jpg" alt="Aravind Anand"></div><div><p>Aravind Anand</p><p>November 20, 2026 &bull; 6 min read</p></div></div></div>
+</div>
+<div>
+<div class="blog-article"><div><div><p>6 MIN READ</p></div></div></div>
+      <p>Something has quietly shifted in how people reach documentation.</p>
+      <p>A few years ago, a user typed keywords into a search box, scanned a results page, opened something promising, and scrolled until they found their answer. The page was the unit of delivery. The human did the rest of the work.</p>
+      <p>Now a growing share of those users ask an assistant instead &mdash; sometimes a general one, sometimes a support chatbot you built yourself. The assistant pulls a few fragments of your content, assembles an answer, and hands it over. Your reader may never see a page of yours at all.</p>
+      <p>That sounds threatening. In practice it's an opportunity, because structured content is unusually well suited to it. But well suited isn't the same as ready.</p>
+      <h2>The Unit of Value Moved</h2>
+      <p>Here's the shift in one line: search delivered pages, and assistants deliver passages.</p>
+      <p>When an assistant answers a question, it isn't reading your manual. It retrieved a handful of fragments that looked relevant, and wrote an answer from those fragments alone. Everything outside them is invisible.</p>
+      <p>So the question stops being "can someone find this page?" and becomes "if a machine pulls this paragraph out on its own, does it still say something true and complete?"</p>
+      <p>That's a demanding test. It's also, almost exactly, the test structured content was designed to pass.</p>
+      <h2>Where You Already Have an Advantage</h2>
+      <p>If your content is already structured (DITA), three things are working in your favour.</p>
+      <ul>
+<li>
+<p>Your content is already in pieces. Each topic covers one thing and has a boundary someone deliberately drew. Teams working with unstructured web content have to invent those boundaries mechanically, usually by chopping pages at arbitrary intervals and hoping the cuts land somewhere sensible.</p>
+</li>
+<li>
+<p>Your content is already typed. A procedure is marked as a procedure. A reference table is marked as a reference table. That distinction is genuinely useful to a retrieval system deciding what kind of question a fragment can answer.</p>
+</li>
+<li>
+<p>Your content already carries metadata. Product, version, audience, and status are attached to the content rather than implied by which folder it sits in.</p>
+</li>
+</ul>
+      <p>None of that helps if it gets stripped out on the way to the reader. Which brings us to the part that needs work.</p>
+      <h2>Six Things That Actually Move the Needle</h2>
+      <p>Write titles that survive being quoted alone. "Overview," "Introduction," and "Step 3" mean nothing outside their context. If a retrieval system shows a title and one paragraph, a title like "Configuring SAML authentication for the cloud deployment" earns its place. This is the single highest-return change most teams can make.</p>
+      <p>Kill the invisible dependencies. "As described above," "this setting," "after completing the previous step." Each one is a promise that the reader has context they may not have. Every topic should be readable cold. Most teams already believe they do this. Pull ten topics at random and check.</p>
+      <p>Answer first, elaborate second. If a topic exists to answer a question, answer it in the opening sentence and then explain. Assistants weight early text heavily, and so do impatient humans. This costs nothing and helps both.</p>
+      <p>Keep facts in text. A specification buried in a diagram, a limit that only appears in a screenshot, a threshold shown only on a chart &mdash; none of it is retrievable. If a number matters, it belongs in a sentence or a properly structured table with real headers, not a table used to lay out a page.</p>
+      <p>Decide which variant the world sees. If you publish several filtered versions of the same content, and more than one is publicly reachable, a retrieval system may pull from the wrong one. Version confusion is the most common way documentation assistants give wrong answers, and it's rarely the model's fault.</p>
+      <p>You can see this in almost any large documentation set that spans versions and deployment models. Ask an assistant about a feature and you'll often get an answer drawn from the wrong deployment, or from a translated copy of a page that's a release or two behind. The content is accurate on its own terms, but the retrieval just had no way to tell which version you meant.</p>
+      <p>Be deliberate: which variant is canonical for public access, and is the rest behind authentication?</p>
+      <p>Make sure metadata survives publishing. Version and product information that exists in your repository but is dropped from the published output can't disambiguate anything. Check what your published pages actually carry. It's a small piece of template work and it prevents a whole class of wrong answers.</p>
+      <h2>A Word on llms.txt</h2>
+      <p>You'll be told you need one. It's a small file at the root of your site, written in plain text, that points AI tools toward your most important content.</p>
+      <p>The honest position, as of 2026: publish one if you like, but don't expect much. An Ahrefs study of roughly 137,000 domains found that the overwhelming majority of published llms.txt files received no AI crawler requests at all during the study window. SE Ranking, auditing 300,000 domains, found that among the fifty most AI-cited sites, exactly one had the file. Google has said publicly it doesn't support it.</p>
+      <p>It costs an afternoon and may yet become a convention worth having. Just don't mistake it for the work. The content itself is the work.</p>
+      <h2>Two Audiences, Two Levels of Control</h2>
+      <p>It's worth separating two scenarios, because they call for different effort.</p>
+      <p>Public AI assistants are largely out of your hands. You can't control what gets retrieved or how it's framed. What you can do is make sure the fragments are clean, self-contained, and correctly versioned, so that whatever gets pulled is at least accurate.</p>
+      <p>Your own assistant is a different matter. If you're building a support chatbot or an in-product helper on your own content, you control the retrieval entirely &mdash; and this is where structured content pays out directly. You can split content along real topic boundaries instead of arbitrary ones, filter by product and version before retrieval rather than hoping the model sorts it out, and trace every answer back to a specific source.</p>
+      <p>That last point matters more than it sounds. When an answer is wrong, you want to know which topic caused it and fix it there once.</p>
+      <h2>The Good News</h2>
+      <p>None of this is exotic. Clear titles, self-contained topics, facts in text, honest metadata &mdash; this is what good technical writing already looks like. AI hasn't introduced a new discipline.</p>
+      <p>What it has done is remove the safety net. A human reader could recover from a vague title by glancing at the page around it. A retrieval system can't. The habits teams have been letting slide for years are now the difference between being quoted correctly and being quoted wrong.</p>
+      <p>Structure was always the point. It just finally has an audience that can't work around its absence.</p>
+</div>
+<div>
+<div class="template-metadata">
+  <div><div>JSON-LD</div><div></div></div>
+  <div><div>Title</div><div></div></div>
+  <div><div>Description</div><div></div></div>
+  <div><div>Image</div><div></div></div>
+  <div><div>Publication-Date</div><div>2026-11-20</div></div>
+  <div><div>Template</div><div>article</div></div>
+</div>
+</div>
+</main>
+<footer></footer>
+</body>

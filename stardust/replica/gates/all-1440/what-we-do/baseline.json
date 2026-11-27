@@ -1,0 +1,80 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-26T16:29:11.066Z",
+  "url": "https://hashouttech.com/what-we-do/",
+  "width": 1440,
+  "vh": 900,
+  "height": 5966,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 3,
+    "chains": 0,
+    "delays": [
+      2000,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5966,
+    "pct": 0.23,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5966,
+    5966
+  ],
+  "noiseFloor": 0.08,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1272,
+      "h": 216,
+      "pct": 3.7
+    }
+  ],
+  "variableShare": 3.62,
+  "maskArg": "1272:216",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-26T16:30:41.909Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

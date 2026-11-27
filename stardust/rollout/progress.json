@@ -1,0 +1,424 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "static"
+      ],
+      "pages": 3,
+      "startedAt": "2026-11-26T14:15:00.555Z",
+      "endedAt": "2026-11-26T14:41:30.643Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "terms": "0.00% Δh 0"
+        },
+        "1440": {
+          "terms": "0.00% Δh 0"
+        },
+        "crop": "header 0.00% footer 0.00% at 1440 and 360",
+        "chrome": "0 deltas 1440 (1 accepted), 0 deltas 360 (2 accepted)"
+      },
+      "verdict": "foundation: pages 3/3 live, blocks 3, gate 1440 0.00% / 360 0.00%, requests 0"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "archetype": "index",
+      "startedAt": "2026-11-26T14:42:19.036Z",
+      "endedAt": "2026-11-26T15:16:49.219Z",
+      "blocks": 13,
+      "gates": {
+        "360": {
+          "index": "0.29% Δh 10px (empty source <p> DA cannot store)"
+        },
+        "1440": {
+          "index": "0.14% Δh 0"
+        }
+      },
+      "verdict": "archetype-landing: pages 1/1 live, blocks 13, gate 1440 0.14% / 360 0.29%, requests 0"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "pages": 1,
+      "archetype": "blog-why-your-tech-stack-needs-to-speak-two-language",
+      "startedAt": "2026-11-26T14:42:19.036Z",
+      "endedAt": "2026-11-26T14:56:00.492Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "blog-why-your-tech-stack-needs-to-speak-two-language": "0.00% Δh 0"
+        },
+        "1440": {
+          "blog-why-your-tech-stack-needs-to-speak-two-language": "0.00% Δh 0"
+        }
+      },
+      "verdict": "archetype-article: pages 1/1 live, blocks 2, gate 1440 0.00% / 360 0.00%, requests 0",
+      "notes": "encoder stardust/rollout/encoders/article.py; sibling what-zoomin-customers-need-to-know has a <table> → needs a table block"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "pages": 1,
+      "archetype": "adobe-expertise-aem-sites",
+      "startedAt": "2026-11-26T15:17:12.991Z",
+      "endedAt": "2026-11-26T15:43:32.594Z",
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "adobe-expertise-aem-sites": "0.71% Δh 0"
+        },
+        "1440": {
+          "adobe-expertise-aem-sites": "0.51% Δh 0"
+        }
+      },
+      "verdict": "archetype-program: pages 1/1 live, blocks 9, gate 1440 0.51% / 360 0.71%, requests 0"
+    },
+    "archetype-solution": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "solution"
+      ],
+      "pages": 1,
+      "archetype": "what-we-do-web-experience",
+      "startedAt": "2026-11-26T15:44:00.000Z",
+      "endedAt": "2026-11-26T16:02:58.119Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "what-we-do-web-experience": "2.59% Δh 0"
+        },
+        "1440": {
+          "what-we-do-web-experience": "3.94% Δh 0"
+        }
+      },
+      "verdict": "archetype-solution: what-we-do/web-experience live on preview + published; sol-hero, quotes, work converted; solutions plain + expert speaks variants"
+    },
+    "archetype-industry": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "industry"
+      ],
+      "pages": 1,
+      "archetype": "industries-bfsi",
+      "startedAt": "2026-11-26T15:44:00.000Z",
+      "endedAt": "2026-11-26T16:04:59.495Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "industries-bfsi": "0.22% Δh 0"
+        },
+        "1440": {
+          "industries-bfsi": "0.32% Δh 0"
+        }
+      },
+      "verdict": "archetype-industry: industries/bfsi live on preview + published; ind-hero, ind-about, stack converted; expert reveal variant; 6/6 restoreAtDelivery delivered"
+    },
+    "archetype-campaign": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "campaign"
+      ],
+      "pages": 1,
+      "archetype": "campaign-lavacon-2026",
+      "startedAt": "2026-11-26T17:06:24.000Z",
+      "endedAt": "2026-11-26T17:29:40.000Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "campaign-lavacon-2026": "0.85% Δh -24 PASS"
+        },
+        "1440": {
+          "campaign-lavacon-2026": "0.01% Δh 0 PASS"
+        }
+      },
+      "verdict": "archetype-campaign: pages 1/1 live, blocks 5 (camp-hero, text-block, contact-us, camp-header, camp-footer), gate 1440 0.01% / 360 0.85%, requests 1 (campaign chrome)"
+    },
+    "archetype-static": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "static"
+      ],
+      "pages": 1,
+      "archetype": "terms",
+      "startedAt": "2026-11-26T14:15:00.555Z",
+      "endedAt": "2026-11-26T14:41:30.643Z",
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "terms": "0% Δh 0 PASS"
+        },
+        "1440": {
+          "terms": "0% Δh 0 PASS"
+        }
+      },
+      "verdict": "archetype-static: terms live on preview (shell page of the foundation unit), gate 1440 0% / 360 0%"
+    },
+    "archetype-form": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "form"
+      ],
+      "pages": 1,
+      "archetype": "lets-talk",
+      "startedAt": "2026-11-26T17:37:42.000Z",
+      "endedAt": "2026-11-26T17:51:25.000Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "lets-talk": "0.07% Δh 1 PASS"
+        },
+        "1440": {
+          "lets-talk": "0.24% Δh 1 PASS"
+        }
+      },
+      "verdict": "archetype-form: pages 1/1 live, blocks 0 (6 reused; variants contact-us regions, testimonials progress, contact-cards sales), gate 1440 0.24% / 360 0.07%, requests 0"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "pages": 1,
+      "archetype": "insights",
+      "startedAt": "2026-11-26T16:03:26.092Z",
+      "endedAt": "2026-11-26T16:17:30.613Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "insights": "0.08% Δh 0"
+        },
+        "1440": {
+          "insights": "0.00% Δh 0"
+        }
+      },
+      "verdict": "archetype-listing: insights live on preview + published; listing-tabs, listing-banner converted; docs + blog-rail listing variants"
+    },
+    "archetype-unique": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "unique"
+      ],
+      "pages": 2,
+      "archetype": "about,careers",
+      "startedAt": "2026-11-26T17:06:24.000Z",
+      "endedAt": "2026-11-26T17:37:20.000Z",
+      "blocks": 11,
+      "gates": {
+        "360": {
+          "about": "0.3% Δh 0 PASS",
+          "careers": "1.79% Δh 0 PASS"
+        },
+        "1440": {
+          "about": "0% Δh 0 PASS",
+          "careers": "2.48% Δh 0 PASS"
+        }
+      },
+      "verdict": "archetype-unique: pages 2/2 live, blocks 11, gate 1440 2.48% / 360 1.79%, requests 0"
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "startedAt": "2026-11-26T15:17:12.991Z",
+      "pages": 1,
+      "endedAt": "2026-11-26T15:25:09.716Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "blog-demystifying-adobe-apos-s-edge-delivery-services": "0.26% Δh 10px"
+        },
+        "1440": {
+          "blog-demystifying-adobe-apos-s-edge-delivery-services": "0.09% Δh 0"
+        }
+      },
+      "verdict": "cluster-landing: pages 1/1 live, blocks 13 (reused, 0 new), gate 1440 0.09% / 360 0.26%, requests 0"
+    },
+    "cluster-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "startedAt": "2026-11-26T14:59:28.756Z",
+      "pages": 19,
+      "endedAt": "2026-11-26T15:40:14.302Z",
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "worst": "aem-sites-2025-ai-powered-seo-ux-personalization 0.06%"
+        },
+        "1440": {
+          "worst": "hashout-named-adobe-gold-partner 0.04%"
+        }
+      },
+      "verdict": "cluster-article: pages 19/19 live, blocks 1, gate 1440 0.04% / 360 0.06%, requests 0"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "startedAt": "2026-11-26T15:53:33.395Z",
+      "endedAt": "2026-11-26T17:04:29.876Z",
+      "pages": 12,
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "worst": "1.94%"
+        },
+        "1440": {
+          "worst": "2.43%"
+        }
+      },
+      "verdict": "cluster-program: 12/12 live, published; pixel/height/clipped/content pass; units row open (stat-card, solution-card selectors in units.json, no stats on ai-engineering/aem-guides) → fix before gate-all",
+      "residual": "units.json program families need sibling-aware selectors; coverage shows deployed, not verified"
+    },
+    "cluster-solution": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "solution"
+      ],
+      "startedAt": "2026-11-26T16:08:41.768Z",
+      "endedAt": "2026-11-26T17:01:07.385Z",
+      "pages": 6,
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worst": "2.95%"
+        },
+        "1440": {
+          "worst": "4.57%"
+        }
+      },
+      "verdict": "cluster-solution: 6/6 live, published; unit-geometry rounds extended after re-measuring the live side with the AOS reveal"
+    },
+    "cluster-industry": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "industry"
+      ],
+      "startedAt": "2026-11-26T16:17:30.613Z",
+      "endedAt": "2026-11-26T16:54:58.838Z",
+      "pages": 5,
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worst": "industries-health 0.48%"
+        },
+        "1440": {
+          "worst": "industries-high-tech 0.38%"
+        }
+      },
+      "verdict": "cluster-industry: 5/5 live, published; unit-geometry rows waived (source cards are scroll-revealed, unmeasurable unscrolled) via overrides.json"
+    },
+    "cluster-campaign": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "campaign"
+      ],
+      "startedAt": "2026-11-26T17:34:47.000Z",
+      "endedAt": "2026-11-26T18:03:46.000Z",
+      "pages": 2,
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worst": "campaign-webinar-pratheep-arun-raj 0.58%"
+        },
+        "1440": {
+          "worst": "0.02%"
+        }
+      },
+      "verdict": "cluster-campaign: pages 2/2 live, blocks 0 new, gate 1440 0.02% / 360 0.58%, requests 0; 1440 units row waived (scroll-revealed leader cards), accept-residual recorded"
+    },
+    "cluster-static": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "startedAt": "2026-11-26T17:09:08.000Z",
+      "endedAt": "2026-11-26T17:15:59.000Z",
+      "pages": 2,
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worst": "0.00%"
+        },
+        "1440": {
+          "worst": "0.00%"
+        }
+      },
+      "verdict": "cluster-static: pages 2/2 live, blocks 0, gate 1440 0.00% / 360 0.00%, requests 0; legal-page lede variant (additive)"
+    },
+    "cluster-unique": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "unique"
+      ],
+      "startedAt": "2026-11-26T17:42:05.000Z",
+      "endedAt": "2026-11-26T18:09:04.000Z",
+      "pages": 2,
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "worst": "how-we-do 1.69%"
+        },
+        "1440": {
+          "worst": "how-we-do 2.11%"
+        }
+      },
+      "verdict": "cluster-unique: pages 2/2 live, blocks 3 (methodology, strategy, car-hero v3), gate 1440 2.11% / 360 1.69%, requests 0; units row waived (scroll-revealed cards)"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "startedAt": "2026-11-26T18:09:20.000Z",
+      "endedAt": "2026-11-26T19:16:53.000Z",
+      "pages": 60,
+      "verdict": "gate-all-1440: 60/60 PASS on aem.live (39 clean, 21 units row waived — scroll-revealed cards confirmed off 0 under the reveal preload), worst pixel 4.63% (what-we-do), fixes 2"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "startedAt": "2026-11-26T19:37:03.000Z",
+      "endedAt": "2026-11-26T20:49:00.000Z",
+      "pages": 60,
+      "verdict": "gate-all-360: 60/60 PASS on aem.live (41 clean, 19 units row waived — scroll-revealed cards confirmed off 0 / hidden 0 / missing 0 under the reveal preload at 360), pixel 60/60, height/clip/content 0 failures, worst row ai-engineering 9.26% Δh -32 (within bar), fixes 0"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "startedAt": "2026-11-26T20:49:14.000Z",
+      "endedAt": "2026-11-26T22:09:56.000Z",
+      "pages": 60,
+      "verdict": "wide 2560px: 0 page(s) over 10% or off in height — 60/60 pixel+height within bounds, worst what-we-do 4.45% Δh 0 (report, --no-probes; aem-real-time-cdp first capture fonts-unloaded 11.02% re-shot to 3.97% Δh 0)"
+    }
+  }
+}

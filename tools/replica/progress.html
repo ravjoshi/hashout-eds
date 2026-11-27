@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-4:checked ~ table .bp-page-4 { display: table-row-group; }
+  #bp-4:checked ~ .pager .bp-range-4 { display: inline; }
+  #bp-4:checked ~ .pager label[for="bp-4"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-5:checked ~ table .bp-page-5 { display: table-row-group; }
+  #bp-5:checked ~ .pager .bp-range-5 { display: inline; }
+  #bp-5:checked ~ .pager label[for="bp-5"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-6:checked ~ table .bp-page-6 { display: table-row-group; }
+  #bp-6:checked ~ .pager .bp-range-6 { display: inline; }
+  #bp-6:checked ~ .pager label[for="bp-6"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-7:checked ~ table .bp-page-7 { display: table-row-group; }
+  #bp-7:checked ~ .pager .bp-range-7 { display: inline; }
+  #bp-7:checked ~ .pager label[for="bp-7"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-8:checked ~ table .bp-page-8 { display: table-row-group; }
+  #bp-8:checked ~ .pager .bp-range-8 { display: inline; }
+  #bp-8:checked ~ .pager label[for="bp-8"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-9:checked ~ table .bp-page-9 { display: table-row-group; }
+  #bp-9:checked ~ .pager .bp-range-9 { display: inline; }
+  #bp-9:checked ~ .pager label[for="bp-9"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-10:checked ~ table .bp-page-10 { display: table-row-group; }
+  #bp-10:checked ~ .pager .bp-range-10 { display: inline; }
+  #bp-10:checked ~ .pager label[for="bp-10"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-11:checked ~ table .bp-page-11 { display: table-row-group; }
+  #bp-11:checked ~ .pager .bp-range-11 { display: inline; }
+  #bp-11:checked ~ .pager label[for="bp-11"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-12:checked ~ table .bp-page-12 { display: table-row-group; }
+  #bp-12:checked ~ .pager .bp-range-12 { display: inline; }
+  #bp-12:checked ~ .pager label[for="bp-12"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://hashouttech.com/" target="_blank" rel="noopener">https://hashouttech.com/</a><br>Preview site: <a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--39f437f2--aemcoder.aem.page/</a><br>Finished: 2026-11-26 22:43 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>Your site is fully migrated: all 60 pages are live on the new platform, match the current design at desktop, mobile and extra-wide screens, and have passed every check on their live addresses. Old addresses forward to the new pages, links, interactive features and search-engine data are in place, and the authoring block library is ready for your team.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>A few business choices remain for you — form delivery, analytics tags, video and case-study hosting — and the current site keeps working the same way until you make them.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 60 pages. 60 of 60 are published on the preview site; 60 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>60 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://hashouttech.com/" target="_blank" rel="noopener">https://hashouttech.com/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/how-we-do/" target="_blank" rel="noopener">https://hashouttech.com/how-we-do/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/how-we-do/" target="_blank" rel="noopener">How We Deliver Digital Success | Hashout Adobe Experts</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/what-we-do/" target="_blank" rel="noopener">https://hashouttech.com/what-we-do/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/industries/" target="_blank" rel="noopener">https://hashouttech.com/industries/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/" target="_blank" rel="noopener">Adobe Experience Solutions Across Industries | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/careers/" target="_blank" rel="noopener">https://hashouttech.com/careers/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/insights/" target="_blank" rel="noopener">https://hashouttech.com/insights/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/insights" target="_blank" rel="noopener">Adobe Digital Experience Partner for Enterprises | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/ai-engineering/" target="_blank" rel="noopener">https://hashouttech.com/ai-engineering/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/lets-talk/" target="_blank" rel="noopener">https://hashouttech.com/lets-talk/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/lets-talk" target="_blank" rel="noopener">Contact Hashout | Global Adobe Experts Across US, India &amp;amp; AU</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/about/" target="_blank" rel="noopener">https://hashouttech.com/about/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/terms/" target="_blank" rel="noopener">https://hashouttech.com/terms/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/terms" target="_blank" rel="noopener">Terms of Service | Hashout Technologies</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/privacy/" target="_blank" rel="noopener">https://hashouttech.com/privacy/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/privacy/" target="_blank" rel="noopener">Privacy Policy | Hashout Technologies</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/cookies/" target="_blank" rel="noopener">https://hashouttech.com/cookies/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/cookies/" target="_blank" rel="noopener">Cookie Policy | Hashout Technologies</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/" target="_blank" rel="noopener">https://hashouttech.com/blog/AEM-sites-2025-AI-powered-seo-ux-personalization/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/AEM-sites-2025-AI-powered-seo-ux-personalization" target="_blank" rel="noopener">AEM Sites 2025: AI-Powered SEO, UX &amp;amp; Personalization</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/" target="_blank" rel="noopener">https://hashouttech.com/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/Adobe-Experience-Manager-6.5-vs-WordPress-Feature-Comparison" target="_blank" rel="noopener">Adobe Experience Manager 6.5 vs WordPress - Feature Comparison</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/AEM-As-a-Cloud-Service-Overview/" target="_blank" rel="noopener">https://hashouttech.com/blog/AEM-As-a-Cloud-Service-Overview/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/AEM-As-a-Cloud-Service-Overview" target="_blank" rel="noopener">Adobe Experience Manager As a Cloud Service - Features and Benefits</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/" target="_blank" rel="noopener">https://hashouttech.com/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/Cloud-enterprise-CMS-Benefits-of-moving-to-AEM" target="_blank" rel="noopener">Cloud enterprise CMS - Benefits of moving to AEM</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/JAMStack-for-Authorable-content-Centric-Sites/" target="_blank" rel="noopener">https://hashouttech.com/blog/JAMStack-for-Authorable-content-Centric-Sites/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/JAMStack-for-Authorable-content-Centric-Sites" target="_blank" rel="noopener">JAMStack for Authorable content - Centric Sites</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/" target="_blank" rel="noopener">https://hashouttech.com/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/7-Benefits-of-Adobe-Experience-Manager-for-the-Healthcare-Industry" target="_blank" rel="noopener">7 Benefits of Adobe Experience Manager for the Healthcare Industry</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/what-we-do/e-commerce/" target="_blank" rel="noopener">https://hashouttech.com/what-we-do/e-commerce/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce/" target="_blank" rel="noopener">Commerce Experience Solutions with Adobe | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">https://hashouttech.com/what-we-do/personalisation-at-scale/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">Personalization at Scale &amp; Omnichannel Journeys | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/what-we-do/tech-docs/" target="_blank" rel="noopener">https://hashouttech.com/what-we-do/tech-docs/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs/" target="_blank" rel="noopener">Enterprise Technical Documentation Solutions | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/what-we-do/web-experience/" target="_blank" rel="noopener">https://hashouttech.com/what-we-do/web-experience/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/what-we-do/b2b-b2c/" target="_blank" rel="noopener">https://hashouttech.com/what-we-do/b2b-b2c/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c/" target="_blank" rel="noopener">B2B &amp; B2C Campaign Solutions for Enterprises | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/Demystifying-Adobe&amp;apos;s-Edge-Delivery-Services/" target="_blank" rel="noopener">https://hashouttech.com/blog/Demystifying-Adobe&amp;apos;s-Edge-Delivery-Services/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/what-zoomin-customers-need-to-know/" target="_blank" rel="noopener">https://hashouttech.com/blog/what-zoomin-customers-need-to-know/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/what-zoomin-customers-need-to-know" target="_blank" rel="noopener">What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/lessons-from-customer-zero/" target="_blank" rel="noopener">https://hashouttech.com/blog/lessons-from-customer-zero/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/lessons-from-customer-zero" target="_blank" rel="noopener">Lessons from &quot;Customer Zero&quot;: How Adobe Solved Its Own AI Visibility Problem</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/the-30-seconds-audit/" target="_blank" rel="noopener">https://hashouttech.com/blog/the-30-seconds-audit/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/the-30-seconds-audit" target="_blank" rel="noopener">The 30-Second Audit: How to See What AI Bots See (And Why It Might Scare You)</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/" target="_blank" rel="noopener">https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/why-your-tech-stack-needs-to-speak-two-language" target="_blank" rel="noopener">The &quot;Dual Audience&quot; Dilemma: Why Your Tech Stack Needs to Speak Two Languages</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/the-ten-blue-links-are-dead/" target="_blank" rel="noopener">https://hashouttech.com/blog/the-ten-blue-links-are-dead/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/the-ten-blue-links-are-dead" target="_blank" rel="noopener">The &quot;Ten Blue Links&quot; Are Dead. Is Your Brand Ready for the Era of Answers?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/beyond-the-chatbot/" target="_blank" rel="noopener">https://hashouttech.com/blog/beyond-the-chatbot/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/beyond-the-chatbot" target="_blank" rel="noopener">Beyond the Chatbot: Preparing Your Infrastructure for the &quot;Agentic Economy&quot;</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/" target="_blank" rel="noopener">https://hashouttech.com/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/Demystifying-AEM-Why-Enterprises-Need-Structured-Content-Not-Just-a-CMS" target="_blank" rel="noopener">Demystifying AEM: Why Enterprises Need Structured Content, Not Just a CMS</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/" target="_blank" rel="noopener">https://hashouttech.com/blog/Cloud-vs-On-Premise-AEM%20Guides-A-Decision-Framework-for-Enterprises/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises" target="_blank" rel="noopener">Cloud vs On-Premise AEM Guides: A Decision Framework for Enterprises</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/" target="_blank" rel="noopener">https://hashouttech.com/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/How-Mature-Enterprises-Operationalize-AEM-Guides-for-Scaled-Documentation" target="_blank" rel="noopener">How Mature Enterprises Operationalize AEM Guides for Scaled Documentation</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/industries/bfsi/" target="_blank" rel="noopener">https://hashouttech.com/industries/bfsi/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/industries/high-tech/" target="_blank" rel="noopener">https://hashouttech.com/industries/high-tech/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/industries/retail-and-ecommerce/" target="_blank" rel="noopener">https://hashouttech.com/industries/retail-and-ecommerce/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/industries/higher-ed/" target="_blank" rel="noopener">https://hashouttech.com/industries/higher-ed/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/industries/health/" target="_blank" rel="noopener">https://hashouttech.com/industries/health/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/aem-guides/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/aem-guides/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">https://hashouttech.com/aem-expertise/aem-real-time-cdp/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/industries/manufacturing-industries/" target="_blank" rel="noopener">https://hashouttech.com/industries/manufacturing-industries/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/campaign/lavacon-2026/" target="_blank" rel="noopener">https://hashouttech.com/campaign/lavacon-2026/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/adobe-experience-platform/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/cja/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/cja/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/adobe-target/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/adobe-target/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/real-time-cdp/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/aem-edge-delivery-services/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/aem-sites/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/aem-sites/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/aem-assets/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/aem-assets/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/aem-forms/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/aem-forms/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/adobe-journey-optimizer/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/what-we-do/run-and-operate/" target="_blank" rel="noopener">https://hashouttech.com/what-we-do/run-and-operate/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate/" target="_blank" rel="noopener">Run and Operate | Adobe Managed Services | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">https://hashouttech.com/adobe-expertise/adobe-analytics/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">https://hashouttech.com/campaign/webinar-pratheep-arun-raj/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">Upcoming Webinar with Pratheep Arun Raj | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/before-you-migrate-aem-guides/" target="_blank" rel="noopener">https://hashouttech.com/blog/before-you-migrate-aem-guides/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/before-you-migrate-aem-guides" target="_blank" rel="noopener">AEM Guides Migration: Before You Migrate | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/hashout-named-adobe-gold-partner/" target="_blank" rel="noopener">https://hashouttech.com/blog/hashout-named-adobe-gold-partner/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/hashout-named-adobe-gold-partner" target="_blank" rel="noopener">Hashout named an Adobe Gold Partner in the Adobe Digital Experience Partner Program</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/dita-content-ai-assistants-llm-discovery/" target="_blank" rel="noopener">https://hashouttech.com/blog/dita-content-ai-assistants-llm-discovery/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/dita-content-ai-assistants-llm-discovery" target="_blank" rel="noopener">DITA Content for AI Assistants and LLM Discovery | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">https://hashouttech.com/campaign/stc-india-summit-2026/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/personalization-in-aem-guides/" target="_blank" rel="noopener">https://hashouttech.com/blog/personalization-in-aem-guides/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/personalization-in-aem-guides" target="_blank" rel="noopener">Personalization in AEM Guides: Two Approaches | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://hashouttech.com/blog/aep-licensing-guardrails-smart-architecture/" target="_blank" rel="noopener">https://hashouttech.com/blog/aep-licensing-guardrails-smart-architecture/</a></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/aep-licensing-guardrails-smart-architecture" target="_blank" rel="noopener">AEP Licensing Guardrails and Smart Architecture | Hashout</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Blog posts</td><td>20</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Event and webinar pages</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Let&#39;s talk page</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Industry pages</td><td>6</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Home page</td><td>2</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Insights page</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Adobe expertise pages</td><td>13</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>What we do pages</td><td>7</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Legal pages</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>About, Careers and other one-off pages</td><td>4</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>56 blocks in 86 variants across 52 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-4" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-5" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-6" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-7" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-8" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-9" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-10" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-11" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-12" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block" rowspan="2">impact<span class="block-pages">26 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-0-0">View 21 pages</button></td></tr>
+          <tr><td><span class="variant">cases</span></td><td><button class="more" popovertarget="blocks-pages-0-1">View 5 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="4">expert<span class="block-pages">25 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 12 pages</button></td></tr>
+          <tr><td><span class="variant">speaks</span><span class="variant">reveal</span></td><td><button class="more" popovertarget="blocks-pages-1-1">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">speaks</span></td><td><button class="more" popovertarget="blocks-pages-1-2">View 6 pages</button></td></tr>
+          <tr><td><span class="variant">speaks</span><span class="variant">body-title</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">Personalization at Scale &amp; Omnichannel Journeys | Hashout</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">solutions<span class="block-pages">19 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 12 pages</button></td></tr>
+          <tr><td><span class="variant">plain</span></td><td><button class="more" popovertarget="blocks-pages-2-1">View 7 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="3">logo-marquee<span class="block-pages">17 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr><td><span class="variant">gradient</span></td><td><button class="more" popovertarget="blocks-pages-3-1">View 13 pages</button></td></tr>
+          <tr><td><span class="variant">gradient</span><span class="variant">shadow</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/" target="_blank" rel="noopener">Adobe Experience Solutions Across Industries | Hashout</a>, <a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td></tr>
+          <tr class="group"><td class="block">systems<span class="block-pages">17 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-4-0">View 17 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block" rowspan="7">feature-grid<span class="block-pages">14 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-5-0">View 9 pages</button></td></tr>
+          <tr><td><span class="variant">list</span></td><td><button class="more" popovertarget="blocks-pages-5-1">View 5 pages</button></td></tr>
+          <tr><td><span class="variant">rows-4-3</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a>, <a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a>, <a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></td></tr>
+          <tr><td><span class="variant">no-icon</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a>, <a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></td></tr>
+          <tr><td><span class="variant">compact</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a></td></tr>
+          <tr><td><span class="variant">split-heading</span><span class="variant">rows-4-3</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></td></tr>
+          <tr><td><span class="variant">rows-4-3-4</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">insights<span class="block-pages">13 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-6-0">View 10 pages</button></td></tr>
+          <tr><td><span class="variant">stacked</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a>, <a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></td></tr>
+          <tr><td><span class="variant">h3</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></td></tr>
+          <tr class="group"><td class="block">pg-hero<span class="block-pages">13 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-7-0">View 13 pages</button></td></tr>
+          <tr class="group"><td class="block">stats<span class="block-pages">13 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-8-0">View 13 pages</button></td></tr>
+          <tr class="group"><td class="block">blog-article<span class="block-pages">12 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-9-0">View 12 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block">blog-hero<span class="block-pages">12 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-10-0">View 12 pages</button></td></tr>
+          <tr class="group"><td class="block">bonus<span class="block-pages">12 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-11-0">View 12 pages</button></td></tr>
+          <tr class="group"><td class="block">cta-card<span class="block-pages">11 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-12-0">View 11 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">docs<span class="block-pages">11 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-13-0">View 10 pages</button></td></tr>
+          <tr><td><span class="variant">listing</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/insights" target="_blank" rel="noopener">Adobe Digital Experience Partner for Enterprises | Hashout</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">services<span class="block-pages">11 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-14-0">View 10 pages</button></td></tr>
+          <tr><td><span class="variant">no-icon</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-4">
+          <tr class="group"><td class="block" rowspan="2">blog-rail<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-15-0">View 9 pages</button></td></tr>
+          <tr><td><span class="variant">listing</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/insights" target="_blank" rel="noopener">Adobe Digital Experience Partner for Enterprises | Hashout</a></td></tr>
+          <tr class="group"><td class="block">work<span class="block-pages">8 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-16-0">View 8 pages</button></td></tr>
+          <tr class="group"><td class="block">quotes<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-17-0">View 7 pages</button></td></tr>
+          <tr class="group"><td class="block">sol-hero<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-18-0">View 7 pages</button></td></tr>
+          <tr class="group"><td class="block">stack<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-19-0">View 7 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-5">
+          <tr class="group"><td class="block">ind-about<span class="block-pages">6 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-20-0">View 6 pages</button></td></tr>
+          <tr class="group"><td class="block">ind-hero<span class="block-pages">6 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-21-0">View 6 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">leaders<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td></tr>
+          <tr><td><span class="variant">speakers</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a> <span class="blocks-count">×2</span>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">Upcoming Webinar with Pratheep Arun Raj | Hashout</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a></td></tr>
+          <tr class="group"><td class="block">camp-footer<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">Upcoming Webinar with Pratheep Arun Raj | Hashout</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a></td></tr>
+          <tr class="group"><td class="block">camp-header<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">Upcoming Webinar with Pratheep Arun Raj | Hashout</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-6">
+          <tr class="group"><td class="block">camp-hero<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">Upcoming Webinar with Pratheep Arun Raj | Hashout</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">car-hero<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/how-we-do/" target="_blank" rel="noopener">How We Deliver Digital Success | Hashout Adobe Experts</a>, <a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td></tr>
+          <tr><td><span class="variant">v3</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/" target="_blank" rel="noopener">Adobe Experience Solutions Across Industries | Hashout</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">contact-cards<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td></tr>
+          <tr><td><span class="variant">highlight</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td></tr>
+          <tr><td><span class="variant">sales</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/lets-talk" target="_blank" rel="noopener">Contact Hashout | Global Adobe Experts Across US, India &amp;amp; AU</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">faq<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr><td><span class="variant">no-kicker</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td></tr>
+          <tr class="group"><td class="block">hero<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-7">
+          <tr class="group"><td class="block" rowspan="2">legal-page<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/terms" target="_blank" rel="noopener">Terms of Service | Hashout Technologies</a></td></tr>
+          <tr><td><span class="variant">lede</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/privacy/" target="_blank" rel="noopener">Privacy Policy | Hashout Technologies</a>, <a href="https://main--39f437f2--aemcoder.aem.page/cookies/" target="_blank" rel="noopener">Cookie Policy | Hashout Technologies</a></td></tr>
+          <tr class="group"><td class="block">map-loc<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a>, <a href="https://main--39f437f2--aemcoder.aem.page/lets-talk" target="_blank" rel="noopener">Contact Hashout | Global Adobe Experts Across US, India &amp;amp; AU</a>, <a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td></tr>
+          <tr class="group"><td class="block">showcase<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">testimonials<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a>, <a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></td></tr>
+          <tr><td><span class="variant">progress</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/lets-talk" target="_blank" rel="noopener">Contact Hashout | Global Adobe Experts Across US, India &amp;amp; AU</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">text-block<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a>, <a href="https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">Upcoming Webinar with Pratheep Arun Raj | Hashout</a></td></tr>
+          <tr><td><span class="variant">left</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/webinar-pratheep-arun-raj/" target="_blank" rel="noopener">Upcoming Webinar with Pratheep Arun Raj | Hashout</a> <span class="blocks-count">×3</span></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">no-bg</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a> <span class="blocks-count">×4</span></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">no-bg</span><span class="variant">trailing-gap</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/stc-india-summit-2026/" target="_blank" rel="noopener">Meet Hashout at STC India Annual Summit 2026 | 4 and 5 December, Bengaluru</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-8">
+          <tr class="group"><td class="block">text-cta<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr class="group"><td class="block">alert-strip<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr class="group"><td class="block">capabilities<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr class="group"><td class="block">cases<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">contact-us<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a></td></tr>
+          <tr><td><span class="variant">regions</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/lets-talk" target="_blank" rel="noopener">Contact Hashout | Global Adobe Experts Across US, India &amp;amp; AU</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-9">
+          <tr class="group"><td class="block">industries<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a>, <a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">team<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/lets-talk" target="_blank" rel="noopener">Contact Hashout | Global Adobe Experts Across US, India &amp;amp; AU</a></td></tr>
+          <tr><td><span class="variant">nav</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td></tr>
+          <tr class="group"><td class="block">ab-matrix<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td></tr>
+          <tr class="group"><td class="block">arch<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td></tr>
+          <tr class="group"><td class="block">car-gallery<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-10">
+          <tr class="group"><td class="block">culture<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td></tr>
+          <tr class="group"><td class="block">feature-cards<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></td></tr>
+          <tr class="group"><td class="block">gallery<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></td></tr>
+          <tr class="group"><td class="block">jobs<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/careers" target="_blank" rel="noopener">Careers at Hashout | Join Adobe Architects &amp;amp; Innovators</a></td></tr>
+          <tr class="group"><td class="block">listing-banner<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/insights" target="_blank" rel="noopener">Adobe Digital Experience Partner for Enterprises | Hashout</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-11">
+          <tr class="group"><td class="block">listing-tabs<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/insights" target="_blank" rel="noopener">Adobe Digital Experience Partner for Enterprises | Hashout</a></td></tr>
+          <tr class="group"><td class="block">methodology<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/how-we-do/" target="_blank" rel="noopener">How We Deliver Digital Success | Hashout Adobe Experts</a></td></tr>
+          <tr class="group"><td class="block">strategy<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/industries/" target="_blank" rel="noopener">Adobe Experience Solutions Across Industries | Hashout</a></td></tr>
+          <tr class="group"><td class="block">table<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/blog/what-zoomin-customers-need-to-know" target="_blank" rel="noopener">What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites</a></td></tr>
+          <tr class="group"><td class="block">vb-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/about" target="_blank" rel="noopener">About Hashout | Adobe Digital Experience Partner</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-12">
+          <tr class="group"><td class="block">widget<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 56</span><span class="bp-range bp-range-2">Blocks 6–10 of 56</span><span class="bp-range bp-range-3">Blocks 11–15 of 56</span><span class="bp-range bp-range-4">Blocks 16–20 of 56</span><span class="bp-range bp-range-5">Blocks 21–25 of 56</span><span class="bp-range bp-range-6">Blocks 26–30 of 56</span><span class="bp-range bp-range-7">Blocks 31–35 of 56</span><span class="bp-range bp-range-8">Blocks 36–40 of 56</span><span class="bp-range bp-range-9">Blocks 41–45 of 56</span><span class="bp-range bp-range-10">Blocks 46–50 of 56</span><span class="bp-range bp-range-11">Blocks 51–55 of 56</span><span class="bp-range bp-range-12">Block 56 of 56</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label><label for="bp-4" class="spectrum-button spectrum-button--quiet">4</label><label for="bp-5" class="spectrum-button spectrum-button--quiet">5</label><label for="bp-6" class="spectrum-button spectrum-button--quiet">6</label><label for="bp-7" class="spectrum-button spectrum-button--quiet">7</label><label for="bp-8" class="spectrum-button spectrum-button--quiet">8</label><label for="bp-9" class="spectrum-button spectrum-button--quiet">9</label><label for="bp-10" class="spectrum-button spectrum-button--quiet">10</label><label for="bp-11" class="spectrum-button spectrum-button--quiet">11</label><label for="bp-12" class="spectrum-button spectrum-button--quiet">12</label></div></nav>
+      <div popover id="blocks-pages-0-0" class="blocks-popover" aria-labelledby="blocks-pages-0-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-0-title">impact <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 21 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/how-we-do/" target="_blank" rel="noopener">How We Deliver Digital Success | Hashout Adobe Experts</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce/" target="_blank" rel="noopener">Commerce Experience Solutions with Adobe | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">Personalization at Scale &amp; Omnichannel Journeys | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs/" target="_blank" rel="noopener">Enterprise Technical Documentation Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c/" target="_blank" rel="noopener">B2B &amp; B2C Campaign Solutions for Enterprises | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/campaign/lavacon-2026" target="_blank" rel="noopener">Meet Hashout at LavaCon 2026 | AEM Guides at Scale</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate/" target="_blank" rel="noopener">Run and Operate | Adobe Managed Services | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-0-1" class="blocks-popover" aria-labelledby="blocks-pages-0-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-1-title">impact <span class="variant-inline">cases</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">expert <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 12 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-1" class="blocks-popover" aria-labelledby="blocks-pages-1-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-1-title">expert <span class="variant-inline">speaks reveal</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-2" class="blocks-popover" aria-labelledby="blocks-pages-1-2-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-2-title">expert <span class="variant-inline">speaks</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-2" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce/" target="_blank" rel="noopener">Commerce Experience Solutions with Adobe | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs/" target="_blank" rel="noopener">Enterprise Technical Documentation Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c/" target="_blank" rel="noopener">B2B &amp; B2C Campaign Solutions for Enterprises | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate/" target="_blank" rel="noopener">Run and Operate | Adobe Managed Services | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">solutions <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 12 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-1" class="blocks-popover" aria-labelledby="blocks-pages-2-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-1-title">solutions <span class="variant-inline">plain</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce/" target="_blank" rel="noopener">Commerce Experience Solutions with Adobe | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">Personalization at Scale &amp; Omnichannel Journeys | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs/" target="_blank" rel="noopener">Enterprise Technical Documentation Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c/" target="_blank" rel="noopener">B2B &amp; B2C Campaign Solutions for Enterprises | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate/" target="_blank" rel="noopener">Run and Operate | Adobe Managed Services | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-1" class="blocks-popover" aria-labelledby="blocks-pages-3-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-1-title">logo-marquee <span class="variant-inline">gradient</span></h3>
+            <p class="blocks-count">Used on 13 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-0" class="blocks-popover" aria-labelledby="blocks-pages-4-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-0-title">systems <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 17 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-0" class="blocks-popover" aria-labelledby="blocks-pages-5-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-0-title">feature-grid <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 9 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-1" class="blocks-popover" aria-labelledby="blocks-pages-5-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-1-title">feature-grid <span class="variant-inline">list</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-6-0" class="blocks-popover" aria-labelledby="blocks-pages-6-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-6-0-title">insights <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-6-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-7-0" class="blocks-popover" aria-labelledby="blocks-pages-7-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-7-0-title">pg-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 13 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-7-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/ai-engineering/" target="_blank" rel="noopener">AI-First Engineering, By Design | Hashout Technologies</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-8-0" class="blocks-popover" aria-labelledby="blocks-pages-8-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-8-0-title">stats <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 13 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-8-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-0" class="blocks-popover" aria-labelledby="blocks-pages-9-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-0-title">blog-article <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 12 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/what-zoomin-customers-need-to-know" target="_blank" rel="noopener">What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/lessons-from-customer-zero" target="_blank" rel="noopener">Lessons from &quot;Customer Zero&quot;: How Adobe Solved Its Own AI Visibility Problem</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/the-30-seconds-audit" target="_blank" rel="noopener">The 30-Second Audit: How to See What AI Bots See (And Why It Might Scare You)</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/why-your-tech-stack-needs-to-speak-two-language" target="_blank" rel="noopener">The &quot;Dual Audience&quot; Dilemma: Why Your Tech Stack Needs to Speak Two Languages</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/the-ten-blue-links-are-dead" target="_blank" rel="noopener">The &quot;Ten Blue Links&quot; Are Dead. Is Your Brand Ready for the Era of Answers?</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/beyond-the-chatbot" target="_blank" rel="noopener">Beyond the Chatbot: Preparing Your Infrastructure for the &quot;Agentic Economy&quot;</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises" target="_blank" rel="noopener">Cloud vs On-Premise AEM Guides: A Decision Framework for Enterprises</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/before-you-migrate-aem-guides" target="_blank" rel="noopener">AEM Guides Migration: Before You Migrate | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/hashout-named-adobe-gold-partner" target="_blank" rel="noopener">Hashout named an Adobe Gold Partner in the Adobe Digital Experience Partner Program</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/dita-content-ai-assistants-llm-discovery" target="_blank" rel="noopener">DITA Content for AI Assistants and LLM Discovery | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/personalization-in-aem-guides" target="_blank" rel="noopener">Personalization in AEM Guides: Two Approaches | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/aep-licensing-guardrails-smart-architecture" target="_blank" rel="noopener">AEP Licensing Guardrails and Smart Architecture | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-10-0" class="blocks-popover" aria-labelledby="blocks-pages-10-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-10-0-title">blog-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 12 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-10-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/what-zoomin-customers-need-to-know" target="_blank" rel="noopener">What Zoomin Customers Need to Know: Future-Proof Your Documentation with Adobe Experience Manager Guides and Sites</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/lessons-from-customer-zero" target="_blank" rel="noopener">Lessons from &quot;Customer Zero&quot;: How Adobe Solved Its Own AI Visibility Problem</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/the-30-seconds-audit" target="_blank" rel="noopener">The 30-Second Audit: How to See What AI Bots See (And Why It Might Scare You)</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/why-your-tech-stack-needs-to-speak-two-language" target="_blank" rel="noopener">The &quot;Dual Audience&quot; Dilemma: Why Your Tech Stack Needs to Speak Two Languages</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/the-ten-blue-links-are-dead" target="_blank" rel="noopener">The &quot;Ten Blue Links&quot; Are Dead. Is Your Brand Ready for the Era of Answers?</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/beyond-the-chatbot" target="_blank" rel="noopener">Beyond the Chatbot: Preparing Your Infrastructure for the &quot;Agentic Economy&quot;</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises" target="_blank" rel="noopener">Cloud vs On-Premise AEM Guides: A Decision Framework for Enterprises</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/before-you-migrate-aem-guides" target="_blank" rel="noopener">AEM Guides Migration: Before You Migrate | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/hashout-named-adobe-gold-partner" target="_blank" rel="noopener">Hashout named an Adobe Gold Partner in the Adobe Digital Experience Partner Program</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/dita-content-ai-assistants-llm-discovery" target="_blank" rel="noopener">DITA Content for AI Assistants and LLM Discovery | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/personalization-in-aem-guides" target="_blank" rel="noopener">Personalization in AEM Guides: Two Approaches | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/aep-licensing-guardrails-smart-architecture" target="_blank" rel="noopener">AEP Licensing Guardrails and Smart Architecture | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-11-0" class="blocks-popover" aria-labelledby="blocks-pages-11-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-11-0-title">bonus <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 12 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-11-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/aem-expertise/aem-real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a> <span class="blocks-count">×3</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-journey-optimizer/" target="_blank" rel="noopener">Adobe Journey Optimizer Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a> <span class="blocks-count">×2</span></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-12-0" class="blocks-popover" aria-labelledby="blocks-pages-12-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-12-0-title">cta-card <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 11 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-12-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/" target="_blank" rel="noopener">Adobe Experience Solutions Across Industries | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/lets-talk" target="_blank" rel="noopener">Contact Hashout | Global Adobe Experts Across US, India &amp;amp; AU</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-13-0" class="blocks-popover" aria-labelledby="blocks-pages-13-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-13-0-title">docs <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-13-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-guides/" target="_blank" rel="noopener">AEM Guides | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/cja/" target="_blank" rel="noopener">Customer Journey Analytics Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-target/" target="_blank" rel="noopener">Adobe Target Personalization &amp; Experimentation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/real-time-cdp/" target="_blank" rel="noopener">Adobe Real-Time CDP Implementation Partner | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-sites" target="_blank" rel="noopener">Enterprise AEM Sites Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-assets/" target="_blank" rel="noopener">Enterprise AEM Assets Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-forms/" target="_blank" rel="noopener">Enterprise AEM Forms Implementation | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-analytics/" target="_blank" rel="noopener">Adobe Analytics Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-14-0" class="blocks-popover" aria-labelledby="blocks-pages-14-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-14-0-title">services <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-14-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/" target="_blank" rel="noopener">Adobe Experience Solutions Across Industries | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/adobe-experience-platform/" target="_blank" rel="noopener">Adobe Experience Platform Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-15-0" class="blocks-popover" aria-labelledby="blocks-pages-15-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-15-0-title">blog-rail <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 9 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-15-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/" target="_blank" rel="noopener">Adobe Experience Solutions Across Industries | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/blog/demystifying-adobe-apos-s-edge-delivery-services" target="_blank" rel="noopener">Hashout Technologies | AI-First Adobe Solution Partner</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-16-0" class="blocks-popover" aria-labelledby="blocks-pages-16-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-16-0-title">work <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 8 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-16-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/how-we-do/" target="_blank" rel="noopener">How We Deliver Digital Success | Hashout Adobe Experts</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce/" target="_blank" rel="noopener">Commerce Experience Solutions with Adobe | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">Personalization at Scale &amp; Omnichannel Journeys | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs/" target="_blank" rel="noopener">Enterprise Technical Documentation Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c/" target="_blank" rel="noopener">B2B &amp; B2C Campaign Solutions for Enterprises | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate/" target="_blank" rel="noopener">Run and Operate | Adobe Managed Services | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-17-0" class="blocks-popover" aria-labelledby="blocks-pages-17-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-17-0-title">quotes <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-17-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce/" target="_blank" rel="noopener">Commerce Experience Solutions with Adobe | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">Personalization at Scale &amp; Omnichannel Journeys | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs/" target="_blank" rel="noopener">Enterprise Technical Documentation Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c/" target="_blank" rel="noopener">B2B &amp; B2C Campaign Solutions for Enterprises | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate/" target="_blank" rel="noopener">Run and Operate | Adobe Managed Services | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-18-0" class="blocks-popover" aria-labelledby="blocks-pages-18-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-18-0-title">sol-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-18-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/e-commerce/" target="_blank" rel="noopener">Commerce Experience Solutions with Adobe | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/personalisation-at-scale/" target="_blank" rel="noopener">Personalization at Scale &amp; Omnichannel Journeys | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/tech-docs/" target="_blank" rel="noopener">Enterprise Technical Documentation Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/web-experience" target="_blank" rel="noopener">Web Experience Solutions with Adobe AEM | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/b2b-b2c/" target="_blank" rel="noopener">B2B &amp; B2C Campaign Solutions for Enterprises | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/what-we-do/run-and-operate/" target="_blank" rel="noopener">Run and Operate | Adobe Managed Services | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-19-0" class="blocks-popover" aria-labelledby="blocks-pages-19-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-19-0-title">stack <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-19-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/adobe-expertise/aem-edge-delivery-services/" target="_blank" rel="noopener">AEM Edge Delivery Services (EDS) Implementation | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-20-0" class="blocks-popover" aria-labelledby="blocks-pages-20-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-20-0-title">ind-about <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-20-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-21-0" class="blocks-popover" aria-labelledby="blocks-pages-21-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-21-0-title">ind-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-21-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/bfsi" target="_blank" rel="noopener">BFSI Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/high-tech/" target="_blank" rel="noopener">High-Tech Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/retail-and-ecommerce/" target="_blank" rel="noopener">Retail &amp; E-Commerce Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/higher-ed/" target="_blank" rel="noopener">Higher Education Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/health/" target="_blank" rel="noopener">Healthcare Digital Experience Solutions | Hashout</a></li>
+          <li><a href="https://main--39f437f2--aemcoder.aem.page/industries/manufacturing-industries/" target="_blank" rel="noopener">Manufacturing Digital Experience Solutions | Hashout</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

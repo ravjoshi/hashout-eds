@@ -1,0 +1,19 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T21:32:51.800Z",
+ "units": {
+  "verdict": {
+   "units": 7,
+   "within": 11,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 1,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   "a[class*=LeadershipPlatform_card]=.leader-card — no visible unit on the origin side (3 / 3 DOM matches)"
+  ]
+ }
+}

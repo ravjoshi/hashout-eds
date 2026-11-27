@@ -1,0 +1,241 @@
+/* arch — image + statement card (stardust/prototypes/about.css § image + statement card) */
+.arch {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem var(--gutter);
+}
+
+.arch [data-aos][data-aos][data-aos-delay="50"].aos-animate {
+  transition-delay: 0.05s;
+}
+
+.arch [data-aos][data-aos][data-aos-delay="250"].aos-animate {
+  transition-delay: 0.25s;
+}
+
+.arch .arch-box {
+  min-height: fit-content;
+  overflow: hidden;
+  border: 1px solid #d7d7d7;
+  border-radius: 32px;
+}
+
+.arch .arch-inner {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+.arch .arch-media {
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-height: 60vh;
+  overflow: hidden;
+  padding: 1rem 1rem 0;
+}
+
+.arch .arch-media-box {
+  position: relative;
+  width: 100%;
+}
+
+.arch .arch-media-box :is(p, picture) {
+  display: contents;
+}
+
+.arch .arch-media-box img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+  object-fit: cover;
+}
+
+.arch .arch-body {
+  flex-grow: 1;
+  min-height: 40%;
+  padding: 2.25rem 1rem;
+}
+
+.arch .arch-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 0 auto;
+}
+
+.arch .arch-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+  width: 100%;
+}
+
+.arch .arch-col-lead {
+  justify-content: space-between;
+}
+
+.arch .arch-col-copy {
+  justify-content: space-evenly;
+  line-height: 2.5rem;
+}
+
+.arch .arch-title {
+  color: var(--color-secondary);
+  font-family: var(--font-satoshi-variable);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.arch .arch-title :is(h1, h2, h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.arch .arch-title strong {
+  background: linear-gradient(261.11deg, #e2edff 0%, #92b9f6 34%, #9f54e3 68%, #f0481d 100%);
+  background-clip: text;
+  color: transparent;
+  font-weight: inherit;
+  -webkit-text-fill-color: transparent;
+}
+
+.arch .arch-text {
+  color: var(--color-secondary);
+  font-family: var(--font-satoshi-variable);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.arch .arch-text p {
+  margin: 0;
+}
+
+.arch .arch-partner {
+  display: none;
+  gap: 1.5rem;
+}
+
+.arch .arch-partner-lg {
+  display: none;
+}
+
+.arch .arch-partner-lg .arch-partner {
+  display: flex;
+  flex-direction: column;
+}
+
+.arch .arch-partner-sm {
+  display: block;
+}
+
+.arch .arch-logo :is(p, picture) {
+  display: contents;
+}
+
+.arch .arch-logo img {
+  display: block;
+  max-width: 14rem;
+  height: auto;
+  object-fit: contain;
+}
+
+.arch .arch-partner-sm .arch-logo img {
+  max-width: 8rem;
+}
+
+.arch .arch-since {
+  font-family: var(--font-sometype-mono);
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.75rem;
+}
+
+.arch .arch-since p {
+  margin: 0;
+}
+
+.arch .arch-since strong {
+  font-weight: 700;
+}
+
+.arch .arch-partner-sm .arch-since {
+  padding-top: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+@media (width >= 768px) {
+  .arch {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .arch .arch-body {
+    padding: 2.25rem 3rem;
+  }
+
+  .arch .arch-row {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .arch .arch-col {
+    width: 50%;
+  }
+
+  .arch .arch-col-copy {
+    gap: 3rem;
+  }
+
+  .arch .arch-title {
+    font-size: 54px;
+  }
+
+  .arch .arch-text {
+    font-size: 1.5rem;
+    line-height: 1.625;
+  }
+
+  .arch .arch-partner-md {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .arch .arch-partner-sm {
+    display: none;
+  }
+
+  .arch .arch-partner-lg .arch-partner {
+    align-items: flex-start;
+  }
+}
+
+@media (width >= 1024px) {
+  .arch .arch-media {
+    order: 9999;
+    margin-bottom: 1rem;
+    padding-top: 0;
+  }
+
+  .arch .arch-col-lead {
+    margin-bottom: 6rem;
+  }
+
+  .arch .arch-partner-md {
+    display: none;
+  }
+
+  .arch .arch-partner-lg {
+    display: block;
+  }
+
+  .arch .arch-partner-lg .arch-partner {
+    flex-direction: row;
+    align-items: center;
+  }
+}

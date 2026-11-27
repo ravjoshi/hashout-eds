@@ -1,0 +1,52 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 949 ms
+unit-geometry @ 1440px, tol 4px — https://hashouttech.com/lets-talk/ vs http://localhost:8791/lets-talk-proposed.html
+unit 1 of team-card (required) a[class*=OurLeadership_card]=.team-card: origin 135,1241 400×566 vs served 135,1241 400×566 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.OurLeadership_imageWrapper__" | 13,13 374×420 | 13,13 374×420 | 0 | 0 | 0 | 0 | ✓ |
+| image "shankar krishnan" | 13,13 374×420 | 13,13 374×420 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.OurLeadership_linkedin" | 343,501 36×36 | 343,501 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| image "linkedin" | 343,501 36×36 | 343,501 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "co-founder and ceo" | 21,505 322×28 | 21,505 322×28 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of team-card (required) a[class*=OurLeadership_card]=.team-card: origin 547,1241 400×566 vs served 547,1241 400×566 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.OurLeadership_imageWrapper__" | 13,13 374×420 | 13,13 374×420 | 0 | 0 | 0 | 0 | ✓ |
+| image "chella kumar" | 13,13 374×420 | 13,13 374×420 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.OurLeadership_linkedin" | 343,501 36×36 | 343,501 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| image "linkedin" | 343,501 36×36 | 343,501 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "vp, growth & digital strategy" | 21,505 322×28 | 21,505 322×28 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of team-card (required) a[class*=OurLeadership_card]=.team-card: origin 959,1241 400×566 vs served 959,1241 400×566 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.OurLeadership_imageWrapper__" | 13,13 374×420 | 13,13 374×420 | 0 | 0 | 0 | 0 | ✓ |
+| image "millie" | 13,13 374×420 | 13,13 374×420 | 0 | 0 | 0 | 0 | ✓ |
+| text "millie mathew" | 21,433 358×68 | 21,433 358×68 | 0 | 0 | 0 | 0 | ✓ |
+| button "button:button.OurLeadership_linkedin" | 343,501 36×36 | 343,501 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| image "linkedin" | 343,501 36×36 | 343,501 36×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "vp, enterprise sales (na)" | 21,505 322×28 | 21,505 322×28 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of contact-card (required) [class*=ContactSection_contactCard]=.contact-card: origin 135,2893 370×372 vs served 135,2893 370×372 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "us sales" | 34,34 302×40 | 34,34 302×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "16192 coastal hwy, lewes, de 19958, " | 34,98 302×56 | 34,98 302×56 | 0 | 0 | 0 | 0 | ✓ |
+| text "+1 (703) 622-1689" | 34,270 302×28 | 34,270 302×28 | 0 | 0 | 0 | 0 | ✓ |
+| link "millie.mathew@hashouttech.com" | 34,310 302×28 | 34,310 302×28 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of contact-card (required) [class*=ContactSection_contactCard]=.contact-card: origin 169,2927 302×176 vs served 535,2893 370×372 → Δx +366 Δy -34 Δw +68 Δh +196  ✗ unit size; 2 elements: 0 within 4px, 2 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "us sales" ≈ "india sales" (by position) | 0,0 302×40 | 34,34 302×40 | +34 | +34 | 0 | 0 | ✗ |
+| text "16192 coastal hwy, lewes, de 19958, " ≈ "indiqube aura, below" (by position) | 0,64 302×56 | 34,98 302×112 | +34 | +34 | 0 | +56 | ✗ |
+| text "+91 98867 00898" | — | 34,270 302×28 | | | | | 🟡 extra |
+| link "chella.kumar@hashouttech.com" | — | 34,310 302×28 | | | | | 🟡 extra |
+unit 3 of contact-card (required) [class*=ContactSection_contactCard]=.contact-card: origin 535,2893 370×372 vs served 935,2893 370×372 → Δx +400 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "india sales" ≈ "australia sales" (by position) | 34,34 302×40 | 34,34 302×40 | 0 | 0 | 0 | 0 | ✓ |
+| text "indiqube aura, below ibis hotel, 26/" ≈ "suite 475 585 little" (by position) | 34,98 302×112 | 34,98 302×56 | 0 | 0 | 0 | -56 | ✗ |
+| text "+91 98867 00898" ≈ "+61 478 136 437" (by position) | 34,270 302×28 | 34,270 302×28 | 0 | 0 | 0 | 0 | ✓ |
+| link "chella.kumar@hashouttech.com" | 34,310 302×28 | 34,310 302×28 | 0 | 0 | 0 | 0 | ✓ |
+Units: 6 compared; elements within 23, off 3, hidden 0, missing 0 → FAIL
+json → stardust/replica/gates/lets-talk-1440/units-iter1.json

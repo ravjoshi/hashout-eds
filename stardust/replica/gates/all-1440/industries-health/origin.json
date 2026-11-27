@@ -1,0 +1,25 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://hashouttech.com/industries/health/",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/industries-health",
+    "capturedAt": "2026-11-26T16:30:56.239Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.69,
+    "variableRows": 1176,
+    "maskArg": "52:736,1172:76,1272:76,1372:96,1492:96,1612:96"
+  },
+  "note": "reused stardust/replica/gates/all-1440/industries-health/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "Satoshi Fallback",
+    "Sometype Mono Fallback"
+  ],
+  "deadFaces": [
+    "satoshi fallback|400|normal",
+    "satoshi fallback|500|normal",
+    "satoshi fallback|700|normal",
+    "sometype mono fallback|400 500|normal"
+  ],
+  "at": "2026-11-26T16:34:20.480Z"
+}

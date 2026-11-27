@@ -1,0 +1,102 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-26T18:30:03.416Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 8,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 27,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 2,
+   "findings": 17,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 13,
+   "textNodes": 131,
+   "controls": 80,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.team-track.aos-init",
+    "path": "div.team-breakout > div.team-track.aos-init > div.team-slot > a.team-card",
+    "text": "schedule a call millie mathewvp, enterprise sales (na)schedu",
+    "cutMin": 341,
+    "cutMax": 341
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.team-track.aos-init",
+    "path": "a.team-card > div.team-card-info > div.team-card-name > p",
+    "text": "millie mathew",
+    "cutMin": 116,
+    "cutMax": 116
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "p",
+    "path": "div.team-card-info > div.team-card-role-row > div.team-card-role > p",
+    "text": "vp, enterprise sales (na)",
+    "cutMin": 185,
+    "cutMax": 185
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 47,
+   "controls": 44,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 30,
+   "within": 85,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

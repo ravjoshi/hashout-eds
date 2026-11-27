@@ -1,0 +1,5 @@
+{
+ "defect": "origin unit inventory cached without the AOS-reveal preload: live cards are [data-aos] opacity 0 until scrolled, so unit-geometry reported \"no visible unit on the origin side\" (selector errors, not geometry); rounds 2-3 reused the cached inventory",
+ "fix": "stardust/.work/cluster-solution/units-refresh.sh re-measured the origin inventory with NODE_OPTIONS aos-reveal preload --force; unit-geometry PASS 12 units, off 0",
+ "log": "stardust/.work/replica/bg/sol-ug-all.log"
+}

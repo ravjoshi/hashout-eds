@@ -1,0 +1,382 @@
+/* expert — ExpertConnect (stardust/prototypes/adobe-expertise-aem-sites.css § expert connect) */
+.expert {
+  width: 100%;
+  max-width: 107rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+.expert .expert-box {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-height: 25rem;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background: url("expert-bg.webp") no-repeat 50% / cover;
+}
+
+.expert .expert-inner {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 73.875rem;
+  margin: 0 auto;
+  padding: 2.5rem 0.625rem 0;
+}
+
+.expert .expert-person-col {
+  display: flex;
+  flex: 1;
+  order: 1;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.expert .expert-person {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 11.25rem;
+  aspect-ratio: 4 / 5;
+  filter: grayscale(1);
+  transition: filter 0.3s ease;
+}
+
+.expert .expert-person picture {
+  display: contents;
+}
+
+.expert .expert-person img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.expert .expert-card-col {
+  display: flex;
+  flex: 0;
+  flex-direction: column;
+  align-self: center;
+  order: 2;
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+.expert .expert-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background: #fff;
+  box-shadow: 0 0 10px 0 #0000000d;
+  text-align: center;
+  backdrop-filter: blur(20px);
+}
+
+.expert .expert-head {
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.expert .expert-heading :is(h1, h2, h3, h4) {
+  margin-bottom: 0.5rem;
+  color: #000;
+  font-family: var(--font-satoshi-variable);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.expert .expert-heading :is(h1, h2, h3, h4):last-child {
+  margin-bottom: 0;
+}
+
+.expert .expert-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.expert .expert-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.expert .expert-placeholder {
+  display: none;
+}
+
+.expert .expert-input {
+  width: 100%;
+  padding: 0.875rem 1.25rem;
+  border-radius: 0.75rem;
+  outline: none;
+  background: #f9f9f9;
+  color: #000;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  transition: background 0.3s ease;
+}
+
+.expert .expert-input::placeholder {
+  color: var(--color-secondary-75);
+  opacity: 1;
+}
+
+.expert .expert-cta.btn-primary {
+  padding: 1rem 10px;
+}
+
+@media (width >= 361px) {
+  .expert .expert-person {
+    max-width: 15rem;
+  }
+}
+
+@media (width >= 768px) {
+  .expert {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .expert .expert-box {
+    min-height: 29rem;
+    border-radius: 2rem;
+  }
+
+  .expert .expert-inner {
+    flex-direction: row;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .expert .expert-person-col {
+    justify-content: flex-start;
+  }
+
+  .expert .expert-person {
+    max-width: 21.875rem;
+  }
+
+  .expert .expert-card-col {
+    flex: 1;
+    align-items: flex-start;
+    margin-bottom: 0;
+  }
+
+  .expert .expert-card {
+    max-width: 25rem;
+    padding: 1.5rem;
+  }
+
+  .expert .expert-heading :is(h1, h2, h3, h4) {
+    font-size: 2rem;
+  }
+
+  .expert .expert-cta.btn-primary {
+    padding: 16px 36px;
+  }
+}
+
+/* speaks variant — live OurExpert (stardust/prototypes/what-we-do-web-experience.css § expert) */
+.expert.speaks {
+  max-width: var(--max-width);
+  padding: 3rem var(--gutter);
+}
+
+.expert.speaks [data-aos][data-aos][data-aos-duration="200"] {
+  transition-duration: 0.2s;
+}
+
+.expert.speaks .expert-speaks-heading :is(h1, h2, h3) {
+  padding-bottom: 3rem;
+  color: rgb(17 24 39);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.expert.speaks .expert-speaks-card {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgb(209 213 219);
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.expert.speaks .expert-speaks-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 1.5rem 1rem;
+}
+
+.expert.speaks .expert-speaks-media {
+  display: flex;
+  width: 100%;
+  max-width: 21.875rem;
+  height: 13.75rem;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: url("expert-speaks-bg.png") 50% / cover no-repeat;
+}
+
+.expert.speaks .expert-speaks-media picture {
+  display: contents;
+}
+
+.expert.speaks .expert-speaks-media img {
+  margin-top: 0;
+  margin-right: 0;
+  padding-top: 2rem;
+  object-fit: contain;
+}
+
+.expert.speaks .expert-speaks-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 100%;
+  color: #000;
+}
+
+.expert.speaks .expert-speaks-logo picture {
+  display: contents;
+}
+
+/* the live logo is attribute-sized (80 x 60) */
+.expert.speaks .expert-speaks-logo img {
+  width: 80px;
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.expert.speaks .expert-speaks-quote p {
+  position: relative;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 120%;
+  text-align: left;
+}
+
+.expert.speaks .expert-speaks-foot {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.expert.speaks .expert-speaks-person {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.expert.speaks .expert-speaks-name p {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 2rem;
+}
+
+.expert.speaks .expert-speaks-role p {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+}
+
+@media (width >= 768px) {
+  .expert.speaks {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+
+  .expert.speaks .expert-speaks-heading :is(h1, h2, h3) {
+    padding-bottom: 4.5rem;
+    font-size: 3.375rem;
+  }
+
+  .expert.speaks .expert-speaks-row {
+    flex-direction: row;
+    gap: 3rem;
+    padding: 3rem;
+  }
+
+  .expert.speaks .expert-speaks-media {
+    width: 50%;
+    height: auto;
+  }
+
+  .expert.speaks .expert-speaks-media img {
+    padding-top: 6rem;
+    object-fit: cover;
+  }
+
+  .expert.speaks .expert-speaks-quote p {
+    font-size: 2rem;
+  }
+
+  .expert.speaks .expert-speaks-foot {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* reveal variant (with speaks) — live OurExpert on industry pages: scroll-scrubbed quote
+   characters (stardust/prototypes/industries-bfsi.css § expert quote card) */
+.expert.speaks.reveal .expert-speaks-logo:empty {
+  display: none;
+}
+
+.expert.speaks.reveal .expert-reveal-word,
+.expert.speaks.reveal .expert-reveal-char {
+  display: inline-block;
+}
+
+/* body copy in the card head (live ExpertConnect body markdown, e.g. AEP / Real-Time CDP).
+   Additive: renders only when body copy is authored. */
+.expert .expert-head .expert-body p {
+  margin: 0;
+  color: var(--color-secondary-75);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (width >= 768px) {
+  .expert .expert-head .expert-body p {
+    font-size: 1.125rem;
+  }
+}
+
+/* speaks + body-title — the live title <p> sits inside the heading <h2> and takes its type */
+.expert.speaks.body-title .expert-speaks-heading p {
+  padding-bottom: 3rem;
+  color: rgb(17 24 39);
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+}
+
+@media (width >= 768px) {
+  .expert.speaks.body-title .expert-speaks-heading p {
+    padding-bottom: 4.5rem;
+    font-size: 3.375rem;
+  }
+}

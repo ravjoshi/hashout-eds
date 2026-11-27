@@ -1,0 +1,1014 @@
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[aos-reveal] preload active: [data-aos] forced to end state in every context
+[live-session] waiting to pace live navigations to hashouttech.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 99 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/campaign-lavacon-2026-1440/vdiff-iter2/
+
+build red flags (advisory): 
+  • FLUSH-LEFT TEXT: <p> ""Hashout is an integral part" sits at left -436px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 7399,
+  "textLen": 5951,
+  "images": [
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "180x26",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "182x48",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CalendarBlank.svg",
+    "natural": "36x36",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MapPin.svg",
+    "natural": "36x36",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Image_1_04b7a4238e.jpeg",
+    "natural": "520x640",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "raj_adepu_84b638fe83.png",
+    "natural": "800x800",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "IMG_20251005_WA_0005_1_919323959f.png",
+    "natural": "396x408",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Millie_profile_pic_5d028aac0e.png",
+    "natural": "404x454",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png",
+    "natural": "396x420",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "123x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "76x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_557ee288c4.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "166x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_34ec5a7650.jpg",
+    "natural": "153x170",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_038c7eab1e.png",
+    "natural": "598x720",
+    "rendered": "520x626",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png",
+    "natural": "172x81",
+    "rendered": "165x36",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MO_Vipul_Nirwani_297744bcbb.png",
+    "natural": "297x257",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_3_b3e31a7f1f.png",
+    "natural": "598x720",
+    "rendered": "468x563",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "149x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_34ec5a7650.jpg",
+    "natural": "153x170",
+    "rendered": "50x50",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_1_c26fd83519.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "149x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "400x400",
+    "rendered": "50x50",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-left.svg",
+    "natural": "56x57",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-right.svg",
+    "natural": "56x57",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "map_pin.svg",
+    "natural": "36x37",
+    "rendered": "30x31",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "email.svg",
+    "natural": "36x37",
+    "rendered": "30x31",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "From Broken Scrapes to",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "AI-Ready Docs",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Is this your problem?If any of t",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're evaluating a new CCMS",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're moving from another CCMS",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your documentation spans busines",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're already on AEM Guides",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Publishing is still a bottleneck",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're preparing for AI",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured Speakers",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "54px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "At the booth",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "54px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Told by the people who worked wi",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "48px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Our Impact",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Still deciding whether to bring ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "36px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Reserve your conversation",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "AEM GUIDES CAPABILITIES",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "\"Hashout is an integral part",
+    "left": -436
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "grid",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "ServicesSection_sectionHeading__I8fjv",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "md:p-0",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "TextBlock_textBlock__heading__t3woT",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "TextBlock_textBlock__body__7nFPZ",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "TestimonialSection_testimonialsGrid__q2R1j",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "CarouselSlider_carouselTitle__1UJ0d",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "rounded-[36px]",
+    "width": 1124,
+    "left": 158
+   },
+   {
+    "sel": "rounded-[36px]",
+    "width": 1012,
+    "left": 1386
+   },
+   {
+    "sel": "rounded-[36px]",
+    "width": 1012,
+    "left": -958
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 7399,
+  "textLen": 5951,
+  "images": [
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "180x26",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "182x48",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CalendarBlank.svg",
+    "natural": "36x36",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MapPin.svg",
+    "natural": "36x36",
+    "rendered": "24x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Image_1_04b7a4238e.svg",
+    "natural": "520x640",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "raj_adepu_84b638fe83.png",
+    "natural": "800x800",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "IMG_20251005_WA_0005_1_919323959f.png",
+    "natural": "396x408",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Millie_profile_pic_5d028aac0e.png",
+    "natural": "404x454",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Gemini_Generated_Image_1sn6um1sn6um1sn6_1_3d3b5b8ab4.png",
+    "natural": "396x420",
+    "rendered": "340x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "123x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_logo_69dcc12d9d.png",
+    "natural": "140x70",
+    "rendered": "76x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "swinburne_557ee288c4.jpeg",
+    "natural": "400x400",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "166x37",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_34ec5a7650.jpg",
+    "natural": "153x170",
+    "rendered": "48x48",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_038c7eab1e.png",
+    "natural": "598x720",
+    "rendered": "520x626",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Screenshot_2025_08_11_at_5_42_15_PM_1_0121986d22.png",
+    "natural": "172x81",
+    "rendered": "165x36",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MO_Vipul_Nirwani_297744bcbb.png",
+    "natural": "297x257",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_3_b3e31a7f1f.png",
+    "natural": "598x720",
+    "rendered": "468x563",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "image_44_19b3ae64d2.png",
+    "natural": "166x37",
+    "rendered": "149x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "straumann_34ec5a7650.jpg",
+    "natural": "153x170",
+    "rendered": "50x50",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frame_48097377_1_c26fd83519.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "citrix_7e1a152c5b.png",
+    "natural": "800x248",
+    "rendered": "149x32",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beth_be3572de09.jpeg",
+    "natural": "400x400",
+    "rendered": "50x50",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-left.svg",
+    "natural": "56x57",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel-right.svg",
+    "natural": "56x57",
+    "rendered": "56x56",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "map_pin.svg",
+    "natural": "36x37",
+    "rendered": "30x31",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "email.svg",
+    "natural": "36x37",
+    "rendered": "30x31",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Hashout_Logo_SVG_fc3b3ba449.svg",
+    "natural": "180x26",
+    "rendered": "167x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobe_logo_655_f86d7f840c.png",
+    "natural": "655x173",
+    "rendered": "167x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "linked_In_57b6e8445c.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "twitter_c1607611fc.svg",
+    "natural": "49x49",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iso_27001_ac461745c1.png",
+    "natural": "86x86",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "soc2_43ca94b69a.png",
+    "natural": "85x85",
+    "rendered": "85x85",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "From Broken Scrapes to",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "AI-Ready Docs",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Is this your problem?If any of t",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're evaluating a new CCMS",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're moving from another CCMS",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your documentation spans busines",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're already on AEM Guides",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Publishing is still a bottleneck",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "You're preparing for AI",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured Speakers",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "54px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "At the booth",
+    "color": "rgb(17, 24, 39)",
+    "fontSize": "54px",
+    "family": "Apple Color Emoji",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Told by the people who worked wi",
+    "color": "rgb(22, 22, 22)",
+    "fontSize": "48px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Our Impact",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Still deciding whether to bring ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "36px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Reserve your conversation",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "54px",
+    "family": "Satoshi Variable",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Let's Talk",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "AEM GUIDES CAPABILITIES",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "\"Hashout is an integral part",
+    "left": -436
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "camp-hero__grid",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "services__heading",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "services__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "text-block__heading",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "text-block__body",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "leaders__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "leaders__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "testimonials__grid",
+    "width": 1170,
+    "left": 135
+   },
+   {
+    "sel": "impact__title",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "rec-card",
+    "width": 1124,
+    "left": 158
+   },
+   {
+    "sel": "rec-card",
+    "width": 1012,
+    "left": 1386
+   },
+   {
+    "sel": "rec-card",
+    "width": 1012,
+    "left": -958
+   }
+  ]
+ }
+}

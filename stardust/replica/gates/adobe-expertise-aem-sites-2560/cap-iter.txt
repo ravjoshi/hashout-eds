@@ -1,0 +1,23 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://hashouttech.com/adobe-expertise/aem-sites/
+  modules  13 sections: capped 1210 ×8, 1712 ×1, 1540 ×1, 1350 ×1, 1124 ×1 · full-bleed ×1
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > div > main
+build  http://localhost:8791/adobe-expertise-aem-sites-proposed.html
+  modules  13 sections: capped 1210 ×8, 1712 ×1, 1540 ×1, 1350 ×1, 1124 ×1 · full-bleed ×1
+  contentMaxWidth 1210px (module) · shellMaxWidth fluid · root body > main.program
+rows
+  ✓ content cap: live 1210px = build 1210px (±20, shared module cap)
+  ✓ module 1/13: 1350px = 1350px
+  ✓ module 2/13: full-bleed on both
+  ✓ module 3/13: 1210px = 1210px
+  ✓ module 4/13: 1540px = 1540px
+  ✓ module 5/13: 1210px = 1210px
+  ✓ module 6/13: 1210px = 1210px
+  ✓ module 7/13: 1124px = 1124px
+  ✓ module 8/13: 1210px = 1210px
+  ✓ module 9/13: 1210px = 1210px
+  ✓ module 10/13: 1210px = 1210px
+  ✓ module 11/13: 1210px = 1210px
+  ✓ module 12/13: 1712px = 1712px
+  ✓ module 13/13: 1210px = 1210px
+cap-probe: PASS at 2560 — 0 of 14 rows failed (evidence stardust/replica/gates/adobe-expertise-aem-sites-2560/cap-iter.json)

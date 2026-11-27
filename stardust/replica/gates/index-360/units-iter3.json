@@ -1,0 +1,2218 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T12:21:06.937Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/",
+  "at": "2026-11-26T12:14:16.383Z",
+  "docH": 16511
+ },
+ "eds": {
+  "url": "http://localhost:8791/index-proposed.html",
+  "at": "2026-11-26T12:21:06.871Z",
+  "docH": 16511
+ },
+ "results": [
+  {
+   "sel": ".bg-section-background-light a.cardHoverGlowWrap=.blog-card",
+   "family": "blog-card",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.h-full.aos-init > a.cardHoverGlowWrap.block"
+     },
+     "eds": {
+      "path": "div.blog-rail__grid > div.aos-init > a.blog-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "image:demystifying aem: why enterprises need s",
+       "role": "image",
+       "text": "demystifying aem: why enterprises need structured content, n",
+       "edsText": "demystifying aem: why enterprises need structured content, n",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 280,
+        "h": 192
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 280,
+        "h": 192,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:demystifying aem: why enterprises need s",
+       "role": "heading",
+       "text": "demystifying aem: why enterprises need structured content, n",
+       "edsText": "demystifying aem: why enterprises need structured content, n",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 240,
+        "w": 256,
+        "h": 144
+       },
+       "eds": {
+        "x": 32,
+        "y": 240,
+        "w": 256,
+        "h": 144,
+        "sel": "h3.blog-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:most enterprise content challenges are n",
+       "role": "text",
+       "text": "most enterprise content challenges are not cms problems. the",
+       "edsText": "most enterprise content challenges are not cms problems. the",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 392,
+        "w": 256,
+        "h": 60
+       },
+       "eds": {
+        "x": 32,
+        "y": 392,
+        "w": 256,
+        "h": 60,
+        "sel": "p.blog-card__excerpt",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:business",
+       "role": "text",
+       "text": "business",
+       "edsText": "business",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 468,
+        "w": 97,
+        "h": 37
+       },
+       "eds": {
+        "x": 32,
+        "y": 468,
+        "w": 97,
+        "h": 37,
+        "sel": "span.blog-card__tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      },
+      {
+       "key": "text:technology",
+       "role": "text",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 137,
+        "y": 468,
+        "w": 113,
+        "h": 37
+       },
+       "eds": {
+        "x": 137,
+        "y": 468,
+        "w": 113,
+        "h": 37,
+        "sel": "span.blog-card__tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 10906,
+       "w": 320,
+       "h": 537
+      },
+      "eds": {
+       "x": 20,
+       "y": 10906,
+       "w": 320,
+       "h": 537
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.h-full.aos-init > a.cardHoverGlowWrap.block"
+     },
+     "eds": {
+      "path": "div.blog-rail__grid > div.aos-init > a.blog-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "image:what zoomin customers need to know: futu",
+       "role": "image",
+       "text": "what zoomin customers need to know: future-proof your docume",
+       "edsText": "what zoomin customers need to know: future-proof your docume",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 280,
+        "h": 192
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 280,
+        "h": 192,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:what zoomin customers need to know: futu",
+       "role": "heading",
+       "text": "what zoomin customers need to know: future-proof your docume",
+       "edsText": "what zoomin customers need to know: future-proof your docume",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 240,
+        "w": 256,
+        "h": 252
+       },
+       "eds": {
+        "x": 32,
+        "y": 240,
+        "w": 256,
+        "h": 252,
+        "sel": "h3.blog-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:in the fast-evolving enterprise document",
+       "role": "text",
+       "text": "in the fast-evolving enterprise documentation landscape, sal",
+       "edsText": "in the fast-evolving enterprise documentation landscape, sal",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 500,
+        "w": 256,
+        "h": 60
+       },
+       "eds": {
+        "x": 32,
+        "y": 500,
+        "w": 256,
+        "h": 60,
+        "sel": "p.blog-card__excerpt",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:technology",
+       "role": "text",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 576,
+        "w": 113,
+        "h": 37
+       },
+       "eds": {
+        "x": 32,
+        "y": 576,
+        "w": 113,
+        "h": 37,
+        "sel": "span.blog-card__tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 11455,
+       "w": 320,
+       "h": 645
+      },
+      "eds": {
+       "x": 20,
+       "y": 11455,
+       "w": 320,
+       "h": 645
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.h-full.aos-init > a.cardHoverGlowWrap.block"
+     },
+     "eds": {
+      "path": "div.blog-rail__grid > div.aos-init > a.blog-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "image:the \"dual audience\" dilemma: why your te",
+       "role": "image",
+       "text": "the \"dual audience\" dilemma: why your tech stack needs to sp",
+       "edsText": "the \"dual audience\" dilemma: why your tech stack needs to sp",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 280,
+        "h": 192
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 280,
+        "h": 192,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:the \"dual audience\" dilemma: why your te",
+       "role": "heading",
+       "text": "the \"dual audience\" dilemma: why your tech stack needs to sp",
+       "edsText": "the \"dual audience\" dilemma: why your tech stack needs to sp",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 240,
+        "w": 256,
+        "h": 144
+       },
+       "eds": {
+        "x": 32,
+        "y": 240,
+        "w": 256,
+        "h": 144,
+        "sel": "h3.blog-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:modern web architecture faces a paradox.",
+       "role": "text",
+       "text": "modern web architecture faces a paradox. to delight human cu",
+       "edsText": "modern web architecture faces a paradox. to delight human cu",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 392,
+        "w": 256,
+        "h": 60
+       },
+       "eds": {
+        "x": 32,
+        "y": 392,
+        "w": 256,
+        "h": 60,
+        "sel": "p.blog-card__excerpt",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:ai",
+       "role": "text",
+       "text": "ai",
+       "edsText": "ai",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 468,
+        "w": 48,
+        "h": 37
+       },
+       "eds": {
+        "x": 32,
+        "y": 468,
+        "w": 48,
+        "h": 37,
+        "sel": "span.blog-card__tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      },
+      {
+       "key": "text:technology",
+       "role": "text",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 88,
+        "y": 468,
+        "w": 113,
+        "h": 37
+       },
+       "eds": {
+        "x": 88,
+        "y": 468,
+        "w": 113,
+        "h": 37,
+        "sel": "span.blog-card__tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 12112,
+       "w": 320,
+       "h": 537
+      },
+      "eds": {
+       "x": 20,
+       "y": 12112,
+       "w": 320,
+       "h": 537
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "a.cardHoverGlowWrap.bg-light-blue=.service-card",
+   "family": "service-card",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.md:p-0.grid > div.aos-init > a.cardHoverGlowWrap.rounded-[24px]"
+     },
+     "eds": {
+      "path": "div.services__grid > div.aos-init > a.service-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "heading:web experience",
+       "role": "heading",
+       "text": "web experience",
+       "edsText": "web experience",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 35,
+        "w": 272,
+        "h": 36
+       },
+       "eds": {
+        "x": 24,
+        "y": 35,
+        "w": 272,
+        "h": 36,
+        "sel": "h2.service-card__title.aos-init",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:user-first, scalable websites with adobe",
+       "role": "text",
+       "text": "user-first, scalable websites with adobe experience manager",
+       "edsText": "user-first, scalable websites with adobe experience manager",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 79,
+        "w": 272,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 79,
+        "w": 272,
+        "h": 120,
+        "sel": "p.service-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:web experience",
+       "role": "image",
+       "text": "web experience",
+       "edsText": "web experience",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 186,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 256,
+        "y": 186,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 7642,
+       "w": 320,
+       "h": 250
+      },
+      "eds": {
+       "x": 20,
+       "y": 7642,
+       "w": 320,
+       "h": 250
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.md:p-0.grid > div.aos-init > a.cardHoverGlowWrap.rounded-[24px]"
+     },
+     "eds": {
+      "path": "div.services__grid > div.aos-init > a.service-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "heading:commerce experience",
+       "role": "heading",
+       "text": "commerce experience",
+       "edsText": "commerce experience",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 35,
+        "w": 272,
+        "h": 36
+       },
+       "eds": {
+        "x": 24,
+        "y": 35,
+        "w": 272,
+        "h": 36,
+        "sel": "h2.service-card__title.aos-init",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:frictionless buying journeys powered by ",
+       "role": "text",
+       "text": "frictionless buying journeys powered by adobe commerce",
+       "edsText": "frictionless buying journeys powered by adobe commerce",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 79,
+        "w": 272,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 79,
+        "w": 272,
+        "h": 120,
+        "sel": "p.service-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:commerce experience",
+       "role": "image",
+       "text": "commerce experience",
+       "edsText": "commerce experience",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 186,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 256,
+        "y": 186,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 7898,
+       "w": 320,
+       "h": 250
+      },
+      "eds": {
+       "x": 20,
+       "y": 7898,
+       "w": 320,
+       "h": 250
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.md:p-0.grid > div.aos-init > a.cardHoverGlowWrap.rounded-[24px]"
+     },
+     "eds": {
+      "path": "div.services__grid > div.aos-init > a.service-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "heading:b2b & b2c campaigns",
+       "role": "heading",
+       "text": "b2b & b2c campaigns",
+       "edsText": "b2b & b2c campaigns",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 35,
+        "w": 272,
+        "h": 36
+       },
+       "eds": {
+        "x": 24,
+        "y": 35,
+        "w": 272,
+        "h": 36,
+        "sel": "h2.service-card__title.aos-init",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:lead-gen, nurture, and engagement flows ",
+       "role": "text",
+       "text": "lead-gen, nurture, and engagement flows that convert",
+       "edsText": "lead-gen, nurture, and engagement flows that convert",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 79,
+        "w": 272,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 79,
+        "w": 272,
+        "h": 120,
+        "sel": "p.service-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:b2b & b2c campaigns",
+       "role": "image",
+       "text": "b2b & b2c campaigns",
+       "edsText": "b2b & b2c campaigns",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 186,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 256,
+        "y": 186,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 8154,
+       "w": 320,
+       "h": 250
+      },
+      "eds": {
+       "x": 20,
+       "y": 8154,
+       "w": 320,
+       "h": 250
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "a[class*='IconCards_card']=.icon-card",
+   "family": "icon-card",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.p-6.lg:p-10 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.industries.aos-init > div.industries__grid > a.icon-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.inline-flex.p-3#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 17,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 17,
+        "y": 17,
+        "w": 48,
+        "h": 48,
+        "sel": "div.icon-card__logo",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:high tech",
+       "role": "image",
+       "text": "high tech",
+       "edsText": "high tech",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 24,
+        "h": 24,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 44,
+       "y": 5717,
+       "w": 272,
+       "h": 132
+      },
+      "eds": {
+       "x": 44,
+       "y": 5717,
+       "w": 272,
+       "h": 132
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.p-6.lg:p-10 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.industries.aos-init > div.industries__grid > a.icon-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.inline-flex.p-3#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 17,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 17,
+        "y": 17,
+        "w": 48,
+        "h": 48,
+        "sel": "div.icon-card__logo",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:manufacturing",
+       "role": "image",
+       "text": "manufacturing",
+       "edsText": "manufacturing",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 24,
+        "h": 24,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 44,
+       "y": 5865,
+       "w": 272,
+       "h": 132
+      },
+      "eds": {
+       "x": 44,
+       "y": 5865,
+       "w": 272,
+       "h": 132
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.p-6.lg:p-10 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.industries.aos-init > div.industries__grid > a.icon-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.inline-flex.p-3#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 17,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 17,
+        "y": 17,
+        "w": 48,
+        "h": 48,
+        "sel": "div.icon-card__logo",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:healthcare and life sciences",
+       "role": "image",
+       "text": "healthcare and life sciences",
+       "edsText": "healthcare and life sciences",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 24,
+        "h": 24,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:healthcare & life sciences",
+       "role": "text",
+       "text": "healthcare & life sciences",
+       "edsText": "healthcare & life sciences",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 89,
+        "w": 238,
+        "h": 52
+       },
+       "eds": {
+        "x": 17,
+        "y": 89,
+        "w": 238,
+        "h": 52,
+        "sel": "p.icon-card__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/26/500",
+        "eds": "20/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 44,
+       "y": 6013,
+       "w": 272,
+       "h": 158
+      },
+      "eds": {
+       "x": 44,
+       "y": 6013,
+       "w": 272,
+       "h": 158
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*='Accordion_accordionItem']=.faq__item",
+   "family": "faq-item",
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:what services does hashout provide for e",
+       "role": "button",
+       "text": "what services does hashout provide for enterprises?",
+       "edsText": "what services does hashout provide for enterprises?",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 10012,
+       "w": 320,
+       "h": 134
+      },
+      "eds": {
+       "x": 20,
+       "y": 10012,
+       "w": 320,
+       "h": 134
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:which industries does hashout specialize",
+       "role": "button",
+       "text": "which industries does hashout specialize in?",
+       "edsText": "which industries does hashout specialize in?",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 56
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 56,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 36,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 36,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 10162,
+       "w": 320,
+       "h": 106
+      },
+      "eds": {
+       "x": 20,
+       "y": 10162,
+       "w": 320,
+       "h": 106
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.pb-4 > div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border"
+     },
+     "eds": {
+      "path": "div.faq__list > div.faq__row.aos-init > div.faq__item"
+     },
+     "rows": [
+      {
+       "key": "button:how does hashout help enterprises accele",
+       "role": "button",
+       "text": "how does hashout help enterprises accelerate digital transfo",
+       "edsText": "how does hashout help enterprises accelerate digital transfo",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 270,
+        "h": 84,
+        "sel": "button.faq__question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:open",
+       "role": "image",
+       "text": "open",
+       "edsText": "open",
+       "byPosition": false,
+       "origin": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35
+       },
+       "eds": {
+        "x": 261,
+        "y": 50,
+        "w": 34,
+        "h": 35,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 10284,
+       "w": 320,
+       "h": 134
+      },
+      "eds": {
+       "x": 20,
+       "y": 10284,
+       "w": 320,
+       "h": 134
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "a[class*='ConnectedCapabilityCards_plainTag']=.capability-tag",
+   "family": "capability-tag",
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.flex.flex-col > div.flex.flex-col > a.flex.items-center"
+     },
+     "eds": {
+      "path": "div.capability-card > div.capability-card__tags > a.capability-tag"
+     },
+     "rows": [
+      {
+       "key": "text:aem sites",
+       "role": "text",
+       "text": "aem sites",
+       "edsText": "aem sites",
+       "byPosition": false,
+       "origin": {
+        "x": 14,
+        "y": 17,
+        "w": 81,
+        "h": 22
+       },
+       "eds": {
+        "x": 14,
+        "y": 17,
+        "w": 81,
+        "h": 22,
+        "sel": "span.capability-tag__label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/600",
+        "eds": "16/22/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 53,
+       "y": 1947,
+       "w": 254,
+       "h": 56
+      },
+      "eds": {
+       "x": 53,
+       "y": 1947,
+       "w": 254,
+       "h": 56
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.flex.flex-col > div.flex.flex-col > a.flex.items-center"
+     },
+     "eds": {
+      "path": "div.capability-card > div.capability-card__tags > a.capability-tag"
+     },
+     "rows": [
+      {
+       "key": "text:aem edge delivery services",
+       "role": "text",
+       "text": "aem edge delivery services",
+       "edsText": "aem edge delivery services",
+       "byPosition": false,
+       "origin": {
+        "x": 14,
+        "y": 14,
+        "w": 190,
+        "h": 45
+       },
+       "eds": {
+        "x": 14,
+        "y": 14,
+        "w": 190,
+        "h": 45,
+        "sel": "span.capability-tag__label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/600",
+        "eds": "16/22/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 53,
+       "y": 2011,
+       "w": 254,
+       "h": 73
+      },
+      "eds": {
+       "x": 53,
+       "y": 2011,
+       "w": 254,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.flex.flex-col > div.flex.flex-col > a.flex.items-center"
+     },
+     "eds": {
+      "path": "div.capability-card > div.capability-card__tags > a.capability-tag"
+     },
+     "rows": [
+      {
+       "key": "text:aem assets",
+       "role": "text",
+       "text": "aem assets",
+       "edsText": "aem assets",
+       "byPosition": false,
+       "origin": {
+        "x": 14,
+        "y": 17,
+        "w": 97,
+        "h": 22
+       },
+       "eds": {
+        "x": 14,
+        "y": 17,
+        "w": 97,
+        "h": 22,
+        "sel": "span.capability-tag__label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/600",
+        "eds": "16/22/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 53,
+       "y": 2092,
+       "w": 254,
+       "h": 56
+      },
+      "eds": {
+       "x": 53,
+       "y": 2092,
+       "w": 254,
+       "h": 56
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[class*='MatrixCard_dataWithHighlightsCard']=.stats__card",
+   "family": "stat-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "section.w-full.ho-container > div.MatrixCard_dataWithHighlightsGrid__IRZ1e > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.ho-container > div.stats__grid > div.stats__card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "text:75+",
+       "role": "text",
+       "text": "75+",
+       "edsText": "75+",
+       "byPosition": false,
+       "origin": {
+        "x": 33,
+        "y": 25,
+        "w": 64,
+        "h": 40
+       },
+       "eds": {
+        "x": 33,
+        "y": 25,
+        "w": 64,
+        "h": 40,
+        "sel": "div.stats__value",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/40/600",
+        "eds": "36/40/600"
+       }
+      },
+      {
+       "key": "text:adobe certified experts",
+       "role": "text",
+       "text": "adobe certified experts",
+       "edsText": "adobe certified experts",
+       "byPosition": false,
+       "origin": {
+        "x": 33,
+        "y": 73,
+        "w": 151,
+        "h": 20
+       },
+       "eds": {
+        "x": 33,
+        "y": 73,
+        "w": 151,
+        "h": 20,
+        "sel": "div.stats__label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/500",
+        "eds": "14/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 6905,
+       "w": 320,
+       "h": 118
+      },
+      "eds": {
+       "x": 20,
+       "y": 6905,
+       "w": 320,
+       "h": 118
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "section.w-full.ho-container > div.MatrixCard_dataWithHighlightsGrid__IRZ1e > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.ho-container > div.stats__grid > div.stats__card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "text:200+",
+       "role": "text",
+       "text": "200+",
+       "edsText": "200+",
+       "byPosition": false,
+       "origin": {
+        "x": 33,
+        "y": 25,
+        "w": 96,
+        "h": 40
+       },
+       "eds": {
+        "x": 33,
+        "y": 25,
+        "w": 96,
+        "h": 40,
+        "sel": "div.stats__value",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/40/600",
+        "eds": "36/40/600"
+       }
+      },
+      {
+       "key": "text:successful implementations",
+       "role": "text",
+       "text": "successful implementations",
+       "edsText": "successful implementations",
+       "byPosition": false,
+       "origin": {
+        "x": 33,
+        "y": 73,
+        "w": 175,
+        "h": 20
+       },
+       "eds": {
+        "x": 33,
+        "y": 73,
+        "w": 175,
+        "h": 20,
+        "sel": "div.stats__label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/500",
+        "eds": "14/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 7047,
+       "w": 320,
+       "h": 118
+      },
+      "eds": {
+       "x": 20,
+       "y": 7047,
+       "w": 320,
+       "h": 118
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "section.w-full.ho-container > div.MatrixCard_dataWithHighlightsGrid__IRZ1e > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.ho-container > div.stats__grid > div.stats__card.aos-init"
+     },
+     "rows": [
+      {
+       "key": "text:100%",
+       "role": "text",
+       "text": "100%",
+       "edsText": "100%",
+       "byPosition": false,
+       "origin": {
+        "x": 33,
+        "y": 25,
+        "w": 100,
+        "h": 40
+       },
+       "eds": {
+        "x": 33,
+        "y": 25,
+        "w": 100,
+        "h": 40,
+        "sel": "div.stats__value",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/40/600",
+        "eds": "36/40/600"
+       }
+      },
+      {
+       "key": "text:client retention",
+       "role": "text",
+       "text": "client retention",
+       "edsText": "client retention",
+       "byPosition": false,
+       "origin": {
+        "x": 33,
+        "y": 73,
+        "w": 101,
+        "h": 20
+       },
+       "eds": {
+        "x": 33,
+        "y": 73,
+        "w": 101,
+        "h": 20,
+        "sel": "div.stats__label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/500",
+        "eds": "14/20/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 7188,
+       "w": 320,
+       "h": 118
+      },
+      "eds": {
+       "x": 20,
+       "y": 7188,
+       "w": 320,
+       "h": 118
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 18,
+  "within": 45,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

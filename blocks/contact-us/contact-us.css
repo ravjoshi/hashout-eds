@@ -1,0 +1,247 @@
+/* contact-us — ContactUs + ContactForm
+   (stardust/prototypes/campaign-lavacon-2026.css § contact block + form controls) */
+.contact-us {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  margin-top: -81px;
+  padding: 4rem 0;
+  overflow: visible;
+  background: url('./banner-bg-mobile.webp') 100% 100% no-repeat;
+  background-color: #fff;
+  background-size: contain;
+}
+
+.contact-us > .ho-container {
+  width: 100%;
+}
+
+.contact-us .contact-us-card {
+  padding: 1rem;
+  border: 1px solid #e3e3e3;
+  border-radius: 28px;
+  background: #fff;
+  font-family: var(--font-satoshi-variable);
+}
+
+.contact-us .contact-us-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  column-gap: 130px;
+}
+
+.contact-us .contact-us-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.contact-us .contact-us-left > * + * {
+  margin-top: 2rem;
+}
+
+.contact-us .contact-us-title :is(h1, h2, h3) {
+  margin-bottom: 0.625rem;
+  font-size: 3.375rem;
+  font-weight: 300;
+  line-height: 64px;
+}
+
+.contact-us .contact-us-title strong {
+  background: linear-gradient(261.11deg, #e2edff -33.93%, #92b9f6 0.19%, #9f54e3 33.68%,
+    #f0481d 66.23%);
+  background-clip: text;
+  color: transparent;
+  font-size: 40px;
+  font-weight: inherit;
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-us .contact-us-title-rest {
+  color: rgb(17 24 39);
+  font-size: 40px;
+}
+
+.contact-us .contact-us-lead p {
+  color: var(--color-secondary);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.625;
+}
+
+.contact-us .contact-us-addr {
+  display: none;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+  color: var(--color-secondary);
+  font-size: 1rem;
+}
+
+.contact-us .contact-us-addr-text > * + * {
+  margin-top: 1rem;
+}
+
+.contact-us .contact-us-addr p,
+.contact-us .contact-us-mail p {
+  color: rgb(75 85 99);
+}
+
+.contact-us .contact-us-mail {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.contact-us .contact-us-icon :is(picture, img) {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+/* contact form controls */
+.contact-us .camp-hidden {
+  display: none;
+}
+
+.contact-us .contact-form {
+  font-size: 1rem;
+}
+
+.contact-us .contact-form > * + *,
+.contact-us .contact-form-checks > * + * {
+  margin-top: 1rem;
+}
+
+.contact-us .camp-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-us .camp-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  outline: none;
+  background: #f9f9f9;
+  color: #000;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.contact-us .camp-input::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+.contact-us .camp-input:focus {
+  box-shadow: 0 0 0 2px var(--color-secondary);
+}
+
+.contact-us .camp-input[aria-invalid='true'] {
+  box-shadow: 0 0 0 1px #ef4444;
+}
+
+.contact-us .camp-input-area {
+  display: block;
+  resize: none;
+}
+
+.contact-us .contact-form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.contact-us .camp-check {
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+  margin: 0.25rem 0 0;
+  border-radius: 0.375rem;
+  font-family: inherit;
+  font-size: 100%;
+  line-height: inherit;
+  accent-color: var(--color-secondary);
+}
+
+.contact-us .contact-form-check-text p {
+  color: rgb(75 85 99);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.contact-us .camp-submit {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  border-radius: 16px;
+  background: #111827;
+  color: #fff;
+  font-family: var(--font-sometype-mono);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.contact-us .camp-submit:hover {
+  background: #1f2937;
+}
+
+.contact-us .camp-submit strong {
+  font-weight: inherit;
+}
+
+.contact-us .contact-form-status {
+  color: var(--dark-void);
+  font-size: 0.875rem;
+}
+
+.contact-us .contact-form-status:empty {
+  display: none;
+}
+
+/* regions variant (lets-talk): the region label opening each address group is dark */
+.contact-us.regions .contact-us-addr-group > p:first-child {
+  color: rgb(17 24 39);
+}
+
+@media (width >= 768px) {
+  .contact-us {
+    height: clamp(100vh, 100%, 100vh);
+    background: url('./banner-bg.webp') 100% 100% no-repeat;
+    background-color: var(--color-light-blue);
+    background-size: contain;
+  }
+
+  .contact-us .contact-us-card {
+    padding: 3rem;
+  }
+
+  .contact-us .contact-us-lead p {
+    font-size: 24px;
+  }
+
+  .contact-us .contact-us-addr {
+    display: flex;
+  }
+}
+
+@media (width >= 1024px) {
+  .contact-us .contact-us-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

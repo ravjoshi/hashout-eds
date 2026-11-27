@@ -1,0 +1,85 @@
+<body>
+  <header></header>
+  <main>
+    <div>
+      <div class="blog-hero"><div><div><p>BUSINESS</p><p>TECHNOLOGY</p></div></div><div><div><h1>Before You Migrate: What Really Happens When Content Moves into AEM Guides</h1></div></div><div><div><img src="https://content.da.live/aemcoder/39f437f2/media/blog/Aravind_Anand_c834cd1d40-77b3c642.jpg" alt="Aravind Anand"></div><div><p>Aravind Anand</p><p>November 2, 2026 &bull; 6 min read</p></div></div></div>
+    </div>
+    <div>
+      <div class="blog-article"><div><div><p>6 MIN READ</p></div></div></div>
+      <p>&ldquo;Can&rsquo;t we just run our documents through a converter?&rdquo;</p>
+      <p>It&rsquo;s one of the first questions that comes up in almost every conversation about moving to AEM Guides. And honestly, it&rsquo;s a fair one.</p>
+      <p>Adobe provides conversion tools for Word, FrameMaker, HTML, InDesign, and custom XML. So why not convert everything, import it, and move on?</p>
+      <p>After working through enough migration projects, I&rsquo;ve learned one thing: conversion is not migration. In fact, conversion is often the easy part. The real work begins when the converter exposes how your content was actually created, maintained, and reused over the years.</p>
+      <p>Here&rsquo;s what teams should know before they start.</p>
+      <h2>A Converter Can Only Be as Consistent as Your Source</h2>
+      <p>Conversion tools are good at reading formatting and inferring meaning. A paragraph styled as &ldquo;Note&rdquo; becomes a note. A &ldquo;Heading 2&rdquo; starts a new section. Simple enough&mdash;provided everyone applied styles consistently for the past decade.</p>
+      <p>That&rsquo;s rarely how things work in the real world.</p>
+      <p>Instead, we find notes that are just bold text in a shaded box. Numbered steps typed manually. Tables used to line things up on a page. Three different heading styles that all mean the same thing because three different authors created them.</p>
+      <p>The converter can&rsquo;t see the history behind those choices. It makes its best guess, and you inherit the result.</p>
+      <p>That&rsquo;s why our first step is always an honest assessment of the source. Before converting at scale, we take a sample of the messiest documents&mdash;not the polished ones everyone loves to show in a demo&mdash;and see what breaks.</p>
+      <p>That sample often tells you more about the real migration timeline than any initial estimate.</p>
+      <h2>Your Documents Were Written as Documents. AEM Guides Thinks in Content.</h2>
+      <p>This is the shift that surprises teams most.</p>
+      <p>In AEM Guides, content is organized into smaller, self-contained pieces. One topic explains a concept. Another describes a task. A third contains a reference table. These pieces can then be assembled into manuals, help sites, or PDFs.</p>
+      <p>That&rsquo;s the structured content approach known as DITA.</p>
+      <p>Legacy content, on the other hand, was almost always written as a continuous document. A chapter might explain a concept, walk through a procedure, add a warning, and finish with specifications&mdash;all held together by phrases like &ldquo;as mentioned above.&rdquo;</p>
+      <p>With default conversion settings, a tool may split the document at headings and treat the resulting pieces as general explanatory content. You can tune the mappings, but your procedures may still arrive with all their words intact and none of their purpose recognized.</p>
+      <p>Where should the document split? Is this a task, a concept, or a reference topic? How do you rewrite &ldquo;as mentioned above&rdquo; so the new topic makes sense on its own?</p>
+      <p>Those are editorial decisions, not conversion settings.</p>
+      <p>Budget writers&rsquo; time for this work. More importantly, involve people who actually know the product.</p>
+      <h2>Copy-and-Paste Reuse Comes Out into the Open</h2>
+      <p>Most legacy content has plenty of reuse. It&rsquo;s just not managed reuse.</p>
+      <p>The same safety warning appears in forty documents. Installation steps show up in five manuals, each with slightly different wording. And nobody can quite explain whether the difference is intentional&mdash;or whether a fix simply never made it into the other four.</p>
+      <p>Migration forces you to ask those uncomfortable questions.</p>
+      <p>It&rsquo;s also where some of the biggest long-term benefits emerge. When a warning exists once and is referenced everywhere, updating it means one edit instead of forty. Your translation vendor translates it once, too.</p>
+      <p>Our advice? Find and consolidate duplicates before conversion wherever possible. Cleaning up afterwards is slower, more tedious, and often much harder to coordinate.</p>
+      <h2>The Hidden Logic Is the Hardest Part to See</h2>
+      <p>Legacy systems carry a surprising amount of logic that never appears on the page.</p>
+      <p>FrameMaker may use conditional text to handle different product models. Home-grown platforms often hide variants in folder names, file naming conventions, or template variables buried in the content. Enterprise tools such as RWS add proprietary markers on top of otherwise standard DITA structure.</p>
+      <p>All of that logic needs to become one consistent way of marking variants in AEM Guides.</p>
+      <p>That means agreeing on a common vocabulary:</p>
+      <ul>
+<li>
+<p>Which audiences?</p>
+</li>
+<li>
+<p>Which products?</p>
+</li>
+<li>
+<p>Which regions?</p>
+</li>
+<li>
+<p>How should each value be spelled?</p>
+</li>
+</ul>
+      <p>Get this right early, and it becomes the backbone of publishing different versions later. Get it wrong, and you could be cleaning up inconsistent labels across thousands of files.</p>
+      <h2>Links Break Last&mdash;and Hurt the Most</h2>
+      <p>If there&rsquo;s one part of migration that gets underestimated again and again, it&rsquo;s cross-references.</p>
+      <p>In a legacy system, a link to &ldquo;Section 4.2&rdquo; or another document works because the system knows where the target lives, often through its own internal identifiers. Those identifiers don&rsquo;t automatically mean anything to AEM Guides.</p>
+      <p>Keeping links intact requires a complete mapping of old targets to new locations. That mapping needs to be built from the entire body of content, not document by document.</p>
+      <p>The order in which you load content matters, too. AEM Guides tracks references between files using internal IDs assigned as content comes in.</p>
+      <p>Can you repair links after everything is loaded? Yes. But it&rsquo;s the kind of work that quietly eats weeks.</p>
+      <p>Plan your link strategy before the first bulk import.</p>
+      <h3>Images Deserve Their Own Migration Plan</h3>
+      <p>Images are easy to ignore&mdash;until the end of the project, when they suddenly become everyone&rsquo;s problem.</p>
+      <p>Expect duplicates saved under different names, low-resolution screenshots exported years ago, and illustrations whose editable source files left with someone who no longer works there.</p>
+      <p>Moving image files is the easy part. Deciding which version is the master, whether it&rsquo;s good enough for both print and web, and how it should be reused deserves its own line in the migration plan.</p>
+      <h2>What We Recommend</h2>
+      <p>Start with a pilot built from a representative slice of your content, including the ugly parts.</p>
+      <p>Clean up and consolidate before converting, not after. Agree on your variant vocabulary and link strategy before the first bulk import. And validate early and often.</p>
+      <p>A problem caught in fifty files might cost an afternoon. The same problem discovered in fifty thousand files can become a project of its own.</p>
+      <h2>The Opportunity Behind the Effort</h2>
+      <p>Here&rsquo;s what makes all of this worth it.</p>
+      <p>A migration is one of the few times an organization looks at all its content at once. Teams that treat it as a redesign&mdash;not just a file transfer&mdash;usually come out with fewer, cleaner topics, a clearer model for product and audience variations, lower translation spend, and writers who spend their days creating content instead of hunting for the fifth copy of a warning.</p>
+      <p>The converter moves your content. The migration is your chance to fix it.</p>
+    </div>
+    <div>
+      <div class="metadata">
+        <div>
+          <div>JSON-LD</div>
+          <div>{"@context":"https://schema.org","@type":"BlogPosting","headline":"Before You Migrate: What Really Happens When Content Moves into AEM Guides","description":"Conversion is only the beginning. Plan for the editorial, structural, and linking work behind a successful AEM Guides migration.","image":{"@type":"ImageObject","url":"https://favorable-car-4949e1f525.media.strapiapp.com/migration_e229d1c88a.png","width":1254,"height":1254},"datePublished":"2026-11-02","dateModified":"2026-11-02","author":{"@type":"Person","name":"Aravind Anand"},"publisher":{"@type":"Organization","name":"Hashout Technologies","logo":{"@type":"ImageObject","url":"https://www.hashouttech.com/logo.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.hashouttech.com/blog/before-you-migrate-aem-guides"}}</div>
+        </div><div><div>Title</div><div>AEM Guides Migration: Before You Migrate | Hashout</div></div><div><div>Description</div><div>Conversion is only the beginning. Plan for the editorial, structural, and linking work behind a successful AEM Guides migration.</div></div><div><div>Image</div><div><img src="https://content.da.live/aemcoder/39f437f2/media/blog/migration_e229d1c88a.png" alt="AEM Guides Migration: Before You Migrate | Hashout"></div></div><div><div>Publication-Date</div><div>2026-11-02</div></div><div><div>Template</div><div>article</div></div></div>
+    </div>
+  </main>
+  <footer></footer>
+</body>

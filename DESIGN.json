@@ -1,0 +1,5203 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-26T11:16:55.246Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.46.8"
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T11:16:55.246Z",
+  "title": "Design System: Hashout Technologies (current state, descriptive)",
+  "extensions": {
+    "colorMeta": {
+      "void": {
+        "role": "primary",
+        "displayName": "Dark Void",
+        "canonical": "#161616",
+        "source": "--color-secondary / --dark-void"
+      },
+      "ink": {
+        "role": "text",
+        "displayName": "Ink",
+        "canonical": "#000000"
+      },
+      "navy": {
+        "role": "secondary",
+        "displayName": "Deep Navy",
+        "canonical": "#0a142f"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff"
+      },
+      "light-blue": {
+        "role": "neutral",
+        "displayName": "Light Blue Ground",
+        "canonical": "#f4f9ff"
+      },
+      "chip-blue": {
+        "role": "surface",
+        "displayName": "Chip Blue",
+        "canonical": "#e2edff"
+      },
+      "fiery": {
+        "role": "accent",
+        "displayName": "Fiery Glow",
+        "canonical": "#f0481d"
+      },
+      "lavender": {
+        "role": "accent",
+        "displayName": "Lavender",
+        "canonical": "#9f54e3",
+        "note": "gradient stop only"
+      },
+      "electric-eel": {
+        "role": "accent",
+        "displayName": "Electric Eel",
+        "canonical": "#92b9f6",
+        "note": "gradient stop only"
+      },
+      "border": {
+        "role": "border",
+        "displayName": "Border",
+        "canonical": "#e5e7eb"
+      },
+      "text-muted": {
+        "role": "text-muted",
+        "displayName": "Muted Text",
+        "canonical": "#777777"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (h1)",
+        "purpose": "Hero headlines, 80px/88px Satoshi 500, -0.8px tracking"
+      },
+      "headline": {
+        "displayName": "Section headline (h2)",
+        "purpose": "54px/1.2 Satoshi 500"
+      },
+      "title": {
+        "displayName": "Card/sub-section title (h3)",
+        "purpose": "32px (28px in cards) Satoshi 500"
+      },
+      "label": {
+        "displayName": "Mono label",
+        "purpose": "Sometype Mono, uppercase CTA/eyebrow labels"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Satoshi 400, 16–20px"
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-md",
+        "value": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px",
+        "purpose": "cards (Tailwind shadow-md)"
+      },
+      {
+        "name": "card-sm",
+        "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+        "purpose": "small cards/chips (Tailwind shadow)"
+      },
+      {
+        "name": "halo",
+        "value": "rgba(0, 0, 0, 0.05) 0px 0px 10px 0px",
+        "purpose": "--color-box-shadow: soft halo cards"
+      }
+    ],
+    "gradients": [
+      {
+        "name": "--poly-gradient",
+        "value": "linear-gradient(238deg,#f0481d 8.69%,#9f54e3 38.22%,#92b9f6 68.6%,#e2edff 99.55%)"
+      },
+      {
+        "name": "--poly-gradient-blur",
+        "value": "blur(45px)"
+      },
+      {
+        "name": "--glow-gradient",
+        "value": "linear-gradient(261.11deg,#e2edff -33.93%,#92b9f6 0.19%,#9f54e3 33.68%,#f0481d 66.23%)"
+      },
+      {
+        "name": "--banner-gradient",
+        "value": "linear-gradient(93deg,#e2edff 10.99%,#92b9f6 37.69%,#9f54e3 63.89%,#f0481d 89.37%)"
+      },
+      {
+        "name": "--gradient-marquee-vertical",
+        "value": "linear-gradient(90deg,transparent 0,#f0481d 0%,rgba(159,84,227,0.6980392157) 59%,#92b9f6 100%,#93bdff 100%,transparent 100%)"
+      },
+      {
+        "name": "--card-glow-gradient",
+        "value": "linear-gradient(268.22deg,#f0481d 12%,rgba(159,84,227,0.7) 30.67%,#92b9f6 49.88%,#93bdff 69.46%)"
+      },
+      {
+        "name": "--brand-highlight-gradient",
+        "value": "linear-gradient(92.91deg,#f0481d 18.43%,#9f54e3 43.9%,#92b9f6 103.68%)"
+      }
+    ],
+    "motion": [
+      {
+        "name": "aos-reveal",
+        "value": "AOS fade/slide, 400ms ease-out, once",
+        "purpose": "scroll reveals on marketing blocks (not reduced-motion aware)"
+      }
+    ],
+    "componentStyle": {
+      "buttons": {
+        "primary": {
+          "background": "#161616",
+          "color": "#ffffff (label span; anchor computes #000)",
+          "borderRadius": "16px",
+          "padding": "12px 20px",
+          "fontWeight": 400,
+          "fontFamily": "Sometype Mono / Satoshi",
+          "textTransform": "uppercase labels authored in caps",
+          "shadow": null,
+          "hoverDelta": "none observed",
+          "count": 262,
+          "example": "TALK TO AN EXPERT"
+        },
+        "pill": {
+          "background": "#161616",
+          "color": "#ffffff",
+          "borderRadius": "200px",
+          "padding": "0px 24px",
+          "example": "SCHEDULE A CALL",
+          "count": 8
+        },
+        "secondary": {
+          "background": "transparent",
+          "color": "#000000",
+          "borderRadius": "16px",
+          "padding": "16px 24px",
+          "border": "1px solid #000",
+          "hoverDelta": "background → #f4f9ff",
+          "example": "Explore AI Services"
+        },
+        "ghostOnDark": {
+          "background": "transparent",
+          "color": "#ffffff",
+          "borderRadius": "16px",
+          "padding": "16px 36px",
+          "border": "1px solid rgba(255,255,255,.5)",
+          "hoverDelta": "background rgba(255,255,255,.1), border #fff",
+          "example": "VIEW CASE STUDIES",
+          "count": 13
+        },
+        "chip": {
+          "background": "#f4f9ff",
+          "color": "#000000",
+          "borderRadius": "14px",
+          "padding": "14px",
+          "example": "AEM Sites",
+          "count": 18
+        }
+      },
+      "dualCTAPattern": "primary-then-secondary-outline (hero: TALK TO AN EXPERT + Explore …)",
+      "cards": {
+        "background": "#ffffff",
+        "borderRadius": "24px",
+        "padding": "24px",
+        "shadow": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px",
+        "border": "1px solid #b0ccef (industry tiles) | none"
+      },
+      "inputs": {
+        "background": "#f9f9f9 (--color-input-bg)",
+        "borderRadius": "12px",
+        "border": "1px solid #e5e7eb",
+        "note": "lets-talk / campaign forms"
+      },
+      "hover": [
+        {
+          "kind": "button",
+          "from": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgba(255, 255, 255, 0.5)"
+          },
+          "to": {
+            "backgroundColor": "rgba(255, 255, 255, 0.1)",
+            "borderColor": "rgb(255, 255, 255)"
+          },
+          "count": 26
+        },
+        {
+          "kind": "button",
+          "from": {
+            "backgroundColor": "rgb(22, 22, 22)"
+          },
+          "to": {
+            "backgroundColor": "rgb(0, 0, 0)"
+          },
+          "count": 10
+        },
+        {
+          "kind": "button",
+          "from": {
+            "backgroundColor": "rgb(17, 24, 39)"
+          },
+          "to": {
+            "backgroundColor": "rgb(31, 41, 55)"
+          },
+          "count": 8
+        },
+        {
+          "kind": "link",
+          "from": {
+            "color": "rgb(240, 72, 29)"
+          },
+          "to": {
+            "color": "rgb(159, 84, 227)"
+          },
+          "count": 6
+        },
+        {
+          "kind": "button",
+          "from": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(0, 0, 0)"
+          },
+          "to": {
+            "backgroundColor": "rgb(244, 249, 255)",
+            "borderColor": "rgb(22, 22, 22)"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "motifs": {
+      "borderRadius": {
+        "primary": "12px",
+        "secondary": "16px",
+        "tertiary": "24px",
+        "pill": "9999px",
+        "areaMode": "28px",
+        "primarySources": [
+          "index"
+        ],
+        "occurrences": {
+          "12px": 1691,
+          "16px": 1053,
+          "24px": 963,
+          "20px": 270,
+          "28px": 265,
+          "8px": 220,
+          "36px": 204,
+          "2px": 162,
+          "9999px": 147,
+          "32px": 127,
+          "50%": 110,
+          "24px 24px 0px 0px": 60,
+          "80px 80px 0px 0px": 60,
+          "30px": 57,
+          "100%": 46,
+          "200px": 44,
+          "80px": 39,
+          "14px": 36,
+          "405px": 14,
+          "48px": 13,
+          "40px": 10,
+          "4px": 4,
+          "10px": 2
+        }
+      },
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px",
+          "count": 932,
+          "uses": "cards (Tailwind shadow-md)",
+          "sources": [
+            "about",
+            "adobe-expertise-adobe-analytics"
+          ]
+        },
+        {
+          "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+          "count": 464,
+          "uses": "small cards/chips (Tailwind shadow)",
+          "sources": [
+            "index",
+            "adobe-expertise-adobe-analytics"
+          ]
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.05) 0px 0px 10px 0px",
+          "count": 220,
+          "uses": "--color-box-shadow: soft halo cards",
+          "sources": [
+            "adobe-expertise-adobe-analytics",
+            "adobe-expertise-adobe-experience-platform"
+          ]
+        }
+      ],
+      "gradients": [
+        {
+          "value": "linear-gradient(238deg, rgb(240, 72, 29) 8.69%, rgb(159, 84, 227) 38.22%, rgb(146, 185, 246) 68.6%, rgb(226, 237, 255) 99.55%)",
+          "count": 206,
+          "sources": [
+            "index",
+            "about",
+            "adobe-expertise-adobe-analytics"
+          ]
+        },
+        {
+          "value": "linear-gradient(261.11deg, rgb(226, 237, 255) -33.93%, rgb(146, 185, 246) 0.19%, rgb(159, 84, 227) 33.68%, rgb(240, 72, 29) 66.23%)",
+          "count": 178,
+          "sources": [
+            "index",
+            "adobe-expertise-adobe-analytics",
+            "adobe-expertise-adobe-experience-platform"
+          ]
+        },
+        {
+          "value": "linear-gradient(90deg, rgb(240, 72, 29) 0px, rgb(159, 84, 227) 60%, rgb(146, 185, 246) 95%, rgb(226, 237, 255) 100%)",
+          "count": 70,
+          "sources": [
+            "adobe-expertise-aem-edge-delivery-services"
+          ]
+        },
+        {
+          "value": "linear-gradient(90deg, rgba(244, 249, 255, 0) 0px, rgb(244, 249, 255) 100%)",
+          "count": 48,
+          "sources": [
+            "adobe-expertise-adobe-analytics",
+            "adobe-expertise-adobe-experience-platform",
+            "adobe-expertise-adobe-journey-optimizer"
+          ]
+        },
+        {
+          "value": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgb(240, 72, 29) 15%, rgba(159, 84, 227, 0.698) 50%, rgb(146, 185, 246) 70%, rgb(147, 189, 255) 85%, rgba(0, 0, 0, 0) 100%)",
+          "count": 36,
+          "sources": [
+            "about",
+            "adobe-expertise-adobe-analytics",
+            "adobe-expertise-adobe-experience-platform"
+          ]
+        },
+        {
+          "value": "linear-gradient(261.11deg, rgb(226, 237, 255) 0%, rgb(146, 185, 246) 34%, rgb(159, 84, 227) 68%, rgb(240, 72, 29) 100%)",
+          "count": 28,
+          "sources": [
+            "index",
+            "about",
+            "ai-engineering"
+          ]
+        }
+      ],
+      "gradientTokens": {
+        "--poly-gradient": "linear-gradient(238deg,#f0481d 8.69%,#9f54e3 38.22%,#92b9f6 68.6%,#e2edff 99.55%)",
+        "--poly-gradient-blur": "blur(45px)",
+        "--glow-gradient": "linear-gradient(261.11deg,#e2edff -33.93%,#92b9f6 0.19%,#9f54e3 33.68%,#f0481d 66.23%)",
+        "--banner-gradient": "linear-gradient(93deg,#e2edff 10.99%,#92b9f6 37.69%,#9f54e3 63.89%,#f0481d 89.37%)",
+        "--gradient-marquee-vertical": "linear-gradient(90deg,transparent 0,#f0481d 0%,rgba(159,84,227,0.6980392157) 59%,#92b9f6 100%,#93bdff 100%,transparent 100%)",
+        "--card-glow-gradient": "linear-gradient(268.22deg,#f0481d 12%,rgba(159,84,227,0.7) 30.67%,#92b9f6 49.88%,#93bdff 69.46%)",
+        "--brand-highlight-gradient": "linear-gradient(92.91deg,#f0481d 18.43%,#9f54e3 43.9%,#92b9f6 103.68%)"
+      },
+      "patterns": [
+        {
+          "name": "gradient-text-emphasis",
+          "evidence": "hero/heading spans with --brand-highlight-gradient (fiery → lavender → electric-eel): \"Then we deliver, AI-first.\""
+        },
+        {
+          "name": "poly-gradient-glow",
+          "evidence": "--poly-gradient + blur(45px) lavender/coral glows behind sections and cards (206 + 178 occurrences)"
+        },
+        {
+          "name": "hero-gradient-card",
+          "evidence": "HeroBanner V4 rounded gradient hero card on 13 program pages"
+        },
+        {
+          "name": "video-hero",
+          "evidence": "VideoBanner full-bleed autoplay muted MP4 hero with purple tint on 6 industry pages + about"
+        },
+        {
+          "name": "barcode-gradient-strip",
+          "evidence": "HeroBanner V2 light hero with vertical gradient bars (--gradient-marquee-vertical) on what-we-do/how-we-do/careers"
+        },
+        {
+          "name": "social-proof-logos",
+          "evidence": "client-logo-strip module on 16 pages"
+        },
+        {
+          "name": "testimonial-carousel",
+          "evidence": "impact-testimonial-carousel (\"Our Impact\") on 21 pages"
+        },
+        {
+          "name": "stat-row",
+          "evidence": "stats-matrix (\"By the Numbers\", 75+/200+/100%) on 13 pages"
+        },
+        {
+          "name": "card-grid",
+          "evidence": "insight-cards / customer-success-documents / services-grid"
+        },
+        {
+          "name": "cta-band",
+          "evidence": "cta-duo-talk-careers (Let's Talk / Explore Careers) + expert-connect cards"
+        },
+        {
+          "name": "stack-cards-scroll",
+          "evidence": "StackCards sticky scroll stack on 6 industry pages + EDS page"
+        },
+        {
+          "name": "footer-mega",
+          "evidence": "rounded light footer panel, 4 link columns, partner badge, ISO/SOC seals, gradient wash bottom row"
+        },
+        {
+          "name": "nav-mega",
+          "evidence": "header dropdowns What We Do / Adobe Expertise / Industries / Company with chevrons"
+        }
+      ],
+      "animation": {
+        "library": "AOS (animate-on-scroll) — data-aos fade/slide reveals, 400ms ease-out",
+        "reducedMotionHonoured": false,
+        "note": "capture forced AOS end state (see _crawl-log.json#captureNotes)"
+      }
+    },
+    "voice": {
+      "heroHeadline": "We understand enterprise complexity. Then we deliver, AI-first.",
+      "heroHeadlineRaw": "We understand enterprise complexity.Then we deliver, AI-first.",
+      "heroSubcopy": "Hashout helps enterprises modernize content, data, and customer journeys across the Adobe Experience Cloud, with specialist teams built for the work behind the transformation.",
+      "tagline": "Hashout is an Adobe Solution Partner, delivering AI-first AEM and Adobe Experience Cloud implementations for enterprises worldwide.",
+      "heroImage": {
+        "url": "https://favorable-car-4949e1f525.media.strapiapp.com/Hashout_Gold_Partner_Hero_1200x900_535499b038.png",
+        "alt": "Feature",
+        "source": "img",
+        "domPath": "hero feature card (rotating)",
+        "localPath": "stardust/current/assets/media/Hashout_Gold_Partner_Hero_1200x900_535499b038-85322c43.png",
+        "intrinsic": {
+          "w": 1200,
+          "h": 900
+        }
+      },
+      "heroMedium": null,
+      "heroMediumNote": "home hero is static (gradient-text headline + rotating feature card). Moving hero media exists on industry pages + about: VideoBanner autoplay/loop/muted MP4 (e.g. industries-bfsi 2516162_hd_1920_1080_24fps2.mp4).",
+      "primaryCTALabel": "TALK TO AN EXPERT",
+      "ctaSamples": [
+        "TALK TO AN EXPERT",
+        "Explore AI Services",
+        "Schedule a Call",
+        "VIEW CASE STUDIES",
+        "Let's Talk"
+      ],
+      "navItems": [
+        "What We Do",
+        "Adobe Expertise",
+        "AI Engineering",
+        "Industries",
+        "Company",
+        "Insights",
+        "Careers"
+      ],
+      "footerHeadings": [
+        "Company",
+        "What We Do",
+        "Industries",
+        "Adobe Expertise"
+      ],
+      "firstParagraph": "Hashout helps enterprises modernize content, data, and customer journeys across the Adobe Experience Cloud, with specialist teams built for the work behind the transformation.",
+      "tone": {
+        "guess": "bold-direct",
+        "evidence": "short declarative claims with numbers (\"We Cut Page Load Times by 94%\"), second-person questions, enterprise vocabulary, AI-first framing"
+      }
+    },
+    "voiceTable": {
+      "ctaFrequency": [
+        {
+          "label": "Terms",
+          "pages": 59
+        },
+        {
+          "label": "Privacy",
+          "pages": 59
+        },
+        {
+          "label": "Cookies",
+          "pages": 59
+        },
+        {
+          "label": "What We Do",
+          "pages": 56
+        },
+        {
+          "label": "Adobe Expertise",
+          "pages": 56
+        },
+        {
+          "label": "AI Engineering",
+          "pages": 56
+        },
+        {
+          "label": "Industries",
+          "pages": 56
+        },
+        {
+          "label": "Company",
+          "pages": 56
+        },
+        {
+          "label": "Insights",
+          "pages": 56
+        },
+        {
+          "label": "Careers",
+          "pages": 56
+        },
+        {
+          "label": "TALK TO AN EXPERT",
+          "pages": 56
+        },
+        {
+          "label": "About Us",
+          "pages": 56
+        }
+      ],
+      "headingsUppercasePercent": 0,
+      "distinctHeadings": 652,
+      "distinctCtaLabels": 182
+    },
+    "systemComponents": [
+      {
+        "name": "site-header",
+        "kind": "header",
+        "occurrences": 56,
+        "exampleSlug": "about",
+        "exampleSelector": "header",
+        "examplePages": [
+          "about",
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-experience-platform",
+          "adobe-expertise-adobe-journey-optimizer",
+          "adobe-expertise-adobe-target"
+        ],
+        "headingSequence": [],
+        "ctaLabels": [
+          "TALK TO AN EXPERT"
+        ]
+      },
+      {
+        "name": "site-footer",
+        "kind": "footer",
+        "occurrences": 56,
+        "exampleSlug": "about",
+        "exampleSelector": "footer",
+        "examplePages": [
+          "about",
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-experience-platform",
+          "adobe-expertise-adobe-journey-optimizer",
+          "adobe-expertise-adobe-target"
+        ],
+        "headingSequence": [
+          "Your digital partner for Exceptional Experiences today, tomorrow, always",
+          "Company",
+          "What We Do",
+          "Industries",
+          "Adobe Expertise"
+        ],
+        "ctaLabels": [
+          "Terms",
+          "Privacy",
+          "Cookies"
+        ]
+      },
+      {
+        "name": "campaign-header",
+        "kind": "header",
+        "occurrences": 3,
+        "exampleSlug": "campaign-lavacon-2026",
+        "exampleSelector": "header",
+        "examplePages": [
+          "campaign-lavacon-2026",
+          "campaign-stc-india-summit-2026",
+          "campaign-webinar-pratheep-arun-raj"
+        ],
+        "headingSequence": [],
+        "ctaLabels": []
+      },
+      {
+        "name": "campaign-footer",
+        "kind": "footer",
+        "occurrences": 3,
+        "exampleSlug": "campaign-lavacon-2026",
+        "exampleSelector": "footer",
+        "examplePages": [
+          "campaign-lavacon-2026",
+          "campaign-stc-india-summit-2026",
+          "campaign-webinar-pratheep-arun-raj"
+        ],
+        "headingSequence": [],
+        "ctaLabels": [
+          "Terms",
+          "Privacy",
+          "Cookies"
+        ]
+      },
+      {
+        "name": "cta-duo-talk-careers",
+        "kind": "cta-band",
+        "occurrences": 10,
+        "exampleSlug": "index",
+        "exampleSelector": ".dynamic-page-content > .block-wrapper:nth-child(30)",
+        "examplePages": [
+          "index",
+          "industries-bfsi",
+          "industries-health",
+          "industries-high-tech",
+          "industries-higher-ed"
+        ]
+      },
+      {
+        "name": "impact-testimonial-carousel",
+        "kind": "other",
+        "occurrences": 21,
+        "exampleSlug": "adobe-expertise-adobe-analytics",
+        "exampleSelector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+        "examplePages": [
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-target",
+          "adobe-expertise-aem-assets",
+          "adobe-expertise-aem-forms",
+          "adobe-expertise-aem-sites"
+        ]
+      },
+      {
+        "name": "expert-connect",
+        "kind": "other",
+        "occurrences": 12,
+        "exampleSlug": "adobe-expertise-adobe-analytics",
+        "exampleSelector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+        "examplePages": [
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-experience-platform",
+          "adobe-expertise-adobe-journey-optimizer",
+          "adobe-expertise-adobe-target",
+          "adobe-expertise-aem-assets"
+        ]
+      },
+      {
+        "name": "client-logo-strip",
+        "kind": "other",
+        "occurrences": 16,
+        "exampleSlug": "about",
+        "exampleSelector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+        "examplePages": [
+          "about",
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-experience-platform",
+          "adobe-expertise-adobe-journey-optimizer",
+          "adobe-expertise-adobe-target"
+        ]
+      },
+      {
+        "name": "bg:impact_glass_bg.svg",
+        "kind": "background-motif",
+        "occurrences": 21,
+        "examplePages": [
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-target",
+          "adobe-expertise-aem-assets",
+          "adobe-expertise-aem-forms",
+          "adobe-expertise-aem-sites"
+        ],
+        "url": "https://hashouttech.com/impact_glass_bg.svg",
+        "localPath": "stardust/current/assets/media/impact_glass_bg-579f93ff.svg"
+      },
+      {
+        "name": "bg:bg-grad-and-glass.webp",
+        "kind": "background-motif",
+        "occurrences": 12,
+        "examplePages": [
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-experience-platform",
+          "adobe-expertise-adobe-journey-optimizer",
+          "adobe-expertise-adobe-target",
+          "adobe-expertise-aem-assets"
+        ],
+        "url": "https://hashouttech.com/bg-grad-and-glass.webp",
+        "localPath": "stardust/current/assets/media/bg-grad-and-glass-6ae3f501.webp"
+      },
+      {
+        "name": "bg:Hardlight.webp",
+        "kind": "background-motif",
+        "occurrences": 2,
+        "examplePages": [
+          "ai-engineering",
+          "index"
+        ],
+        "url": "https://hashouttech.com/Hardlight.webp",
+        "localPath": "stardust/current/assets/media/Hardlight-4df19c83.webp"
+      },
+      {
+        "name": "bg:banner-bg.webp",
+        "kind": "background-motif",
+        "occurrences": 13,
+        "examplePages": [
+          "campaign-lavacon-2026",
+          "campaign-stc-india-summit-2026",
+          "campaign-webinar-pratheep-arun-raj",
+          "careers",
+          "how-we-do"
+        ],
+        "url": "https://hashouttech.com/banner-bg.webp",
+        "localPath": "stardust/current/assets/media/banner-bg-de71e26a.webp"
+      },
+      {
+        "name": "bg:banner-bg-optimized.webp",
+        "kind": "background-motif",
+        "occurrences": 2,
+        "examplePages": [
+          "campaign-stc-india-summit-2026",
+          "index"
+        ],
+        "url": "https://hashouttech.com/banner-bg-optimized.webp",
+        "localPath": "stardust/current/assets/media/banner-bg-optimized-890f9087.webp"
+      },
+      {
+        "name": "bg:deafult-bg.1ef9a60c.png",
+        "kind": "background-motif",
+        "occurrences": 2,
+        "examplePages": [
+          "careers",
+          "lets-talk"
+        ],
+        "url": "https://hashouttech.com/_next/static/media/deafult-bg.1ef9a60c.png",
+        "localPath": "stardust/current/assets/media/deafult-bg_1ef9a60c-84a28b51.png"
+      },
+      {
+        "name": "bg:background.png",
+        "kind": "background-motif",
+        "occurrences": 13,
+        "examplePages": [
+          "industries-bfsi",
+          "industries-health",
+          "industries-high-tech",
+          "industries-higher-ed",
+          "industries-manufacturing-industries"
+        ],
+        "url": "https://hashouttech.com/background.png",
+        "localPath": "stardust/current/assets/media/background-1ba36ece.png"
+      }
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.481,
+        1.688,
+        1.6
+      ],
+      "matchedScale": null,
+      "sizesPx": [
+        80,
+        54,
+        32,
+        20
+      ]
+    },
+    "register": "brand",
+    "pageTypes": [
+      {
+        "type": "unique",
+        "count": 4,
+        "rep": null,
+        "slugs": [
+          "about",
+          "careers",
+          "how-we-do",
+          "industries"
+        ]
+      },
+      {
+        "type": "program",
+        "count": 13,
+        "rep": "adobe-expertise-aem-sites",
+        "slugs": [
+          "adobe-expertise-adobe-analytics",
+          "adobe-expertise-adobe-experience-platform",
+          "adobe-expertise-adobe-journey-optimizer",
+          "adobe-expertise-adobe-target",
+          "adobe-expertise-aem-assets",
+          "adobe-expertise-aem-edge-delivery-services",
+          "adobe-expertise-aem-forms",
+          "adobe-expertise-aem-guides",
+          "adobe-expertise-aem-sites",
+          "adobe-expertise-cja",
+          "adobe-expertise-real-time-cdp",
+          "aem-expertise-aem-real-time-cdp",
+          "ai-engineering"
+        ]
+      },
+      {
+        "type": "article",
+        "count": 20,
+        "rep": "blog-why-your-tech-stack-needs-to-speak-two-language",
+        "slugs": [
+          "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+          "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+          "blog-aem-as-a-cloud-service-overview",
+          "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+          "blog-aep-licensing-guardrails-smart-architecture",
+          "blog-before-you-migrate-aem-guides",
+          "blog-beyond-the-chatbot",
+          "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+          "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+          "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+          "blog-dita-content-ai-assistants-llm-discovery",
+          "blog-hashout-named-adobe-gold-partner",
+          "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+          "blog-jamstack-for-authorable-content-centric-sites",
+          "blog-lessons-from-customer-zero",
+          "blog-personalization-in-aem-guides",
+          "blog-the-30-seconds-audit",
+          "blog-the-ten-blue-links-are-dead",
+          "blog-what-zoomin-customers-need-to-know",
+          "blog-why-your-tech-stack-needs-to-speak-two-language"
+        ]
+      },
+      {
+        "type": "landing",
+        "count": 2,
+        "rep": "index",
+        "slugs": [
+          "blog-demystifying-adobe-apos-s-edge-delivery-services",
+          "index"
+        ]
+      },
+      {
+        "type": "campaign",
+        "count": 3,
+        "rep": "campaign-lavacon-2026",
+        "slugs": [
+          "campaign-lavacon-2026",
+          "campaign-stc-india-summit-2026",
+          "campaign-webinar-pratheep-arun-raj"
+        ]
+      },
+      {
+        "type": "static",
+        "count": 3,
+        "rep": "terms",
+        "slugs": [
+          "cookies",
+          "privacy",
+          "terms"
+        ]
+      },
+      {
+        "type": "industry",
+        "count": 6,
+        "rep": "industries-bfsi",
+        "slugs": [
+          "industries-bfsi",
+          "industries-health",
+          "industries-high-tech",
+          "industries-higher-ed",
+          "industries-manufacturing-industries",
+          "industries-retail-and-ecommerce"
+        ]
+      },
+      {
+        "type": "listing",
+        "count": 1,
+        "rep": "insights",
+        "slugs": [
+          "insights"
+        ]
+      },
+      {
+        "type": "form",
+        "count": 1,
+        "rep": "lets-talk",
+        "slugs": [
+          "lets-talk"
+        ]
+      },
+      {
+        "type": "solution",
+        "count": 7,
+        "rep": "what-we-do-web-experience",
+        "slugs": [
+          "what-we-do-b2b-b2c",
+          "what-we-do-e-commerce",
+          "what-we-do-personalisation-at-scale",
+          "what-we-do-run-and-operate",
+          "what-we-do-tech-docs",
+          "what-we-do-web-experience",
+          "what-we-do"
+        ]
+      }
+    ],
+    "modules": [
+      {
+        "id": "candidate-f819d7d",
+        "name": "site-header",
+        "sourceComponent": "Header",
+        "pageCount": 56,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 4
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-aem-as-a-cloud-service-overview",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-aep-licensing-guardrails-smart-architecture",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-before-you-migrate-aem-guides",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-beyond-the-chatbot",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-dita-content-ai-assistants-llm-discovery",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-hashout-named-adobe-gold-partner",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-jamstack-for-authorable-content-centric-sites",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-lessons-from-customer-zero",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-personalization-in-aem-guides",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-the-30-seconds-audit",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-the-ten-blue-links-are-dead",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-what-zoomin-customers-need-to-know",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "careers",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "cookies",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "how-we-do",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "index",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "industries-health",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "industries",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "insights",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "lets-talk",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "privacy",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "terms",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do",
+            "selector": "header",
+            "heading": null
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-a928d4c",
+        "name": "site-footer",
+        "sourceComponent": "Footer",
+        "pageCount": 56,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-7-benefits-of-adobe-experience-manager-for-the-healthcare-industry",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-adobe-experience-manager-6-5-vs-wordpress-feature-comparison",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-aem-as-a-cloud-service-overview",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-aem-sites-2025-ai-powered-seo-ux-personalization",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-aep-licensing-guardrails-smart-architecture",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-before-you-migrate-aem-guides",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-beyond-the-chatbot",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-cloud-enterprise-cms-benefits-of-moving-to-aem",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-cloud-vs-on-premise-aem-20guides-a-decision-framework-for-enterprises",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-demystifying-aem-why-enterprises-need-structured-content-not-just-a-cms",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-dita-content-ai-assistants-llm-discovery",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-hashout-named-adobe-gold-partner",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-how-mature-enterprises-operationalize-aem-guides-for-scaled-documentation",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-jamstack-for-authorable-content-centric-sites",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-lessons-from-customer-zero",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-personalization-in-aem-guides",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-the-30-seconds-audit",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-the-ten-blue-links-are-dead",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-what-zoomin-customers-need-to-know",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "blog-why-your-tech-stack-needs-to-speak-two-language",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "careers",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "cookies",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "how-we-do",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "index",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "industries-health",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "industries",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "insights",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "lets-talk",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "privacy",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "terms",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do",
+            "selector": "footer",
+            "heading": null
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-0aa22c9",
+        "name": "hero-banner",
+        "sourceComponent": "HeroBanner",
+        "pageCount": 23,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Adobe Analytics Reporting Your Teams Trust Enough to Act On"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Your Partner for Real-Time Customer Data, From Architecture to Activation"
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Make Every Journey Respond to the Customer in Front of You"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Your Partner for Personalization and Experimentation at Enterprise Scale"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Digital Asset Management That Scales With Your Content, Not Against ItEnterprise"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "The Team Behind India's First BFSI AEM EDS Implementation"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "We Build, Run, and Scale Enterprise Forms So Your Team Doesn't Have To"
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "The Right Partner for Enterprise Content with AEM Guides"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Enterprise Experiences, Powered by AEM, Delivered by Hashout"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Deep Adobe Expertise, Built Around Unified Customer Analytics"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "We Turn Real-Time CDP From a Data Warehouse Into an Activation Engine"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Turn Fragmented Customer Data Into Audiences You Can Use"
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "AI-First Engineering, By Design."
+          },
+          {
+            "slug": "careers",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Why become an Adobe Architect?"
+          },
+          {
+            "slug": "how-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "How we deliver measurable digital success"
+          },
+          {
+            "slug": "industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Adobe wasn’t built for one industry. Neither are we"
+          },
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Driving Scale, Speed & Segmentation Across Enterprise Campaigns"
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Documentation That Engineers Trust, and Teams Actually Use"
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Unified Profiles. Omnichannel Journeys. Intelligence That Drives Action."
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Run and Operate Your Adobe Platforms with Confidence A Web Experience Designed f"
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Redefining Enterprise Technical Documentation"
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "A Web Experience Designed for Modern Challenges"
+          },
+          {
+            "slug": "what-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "A Web Experience Designed for Modern Challenges"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-07556a2",
+        "name": "impact-testimonial-carousel",
+        "sourceComponent": "CarouselSlider",
+        "pageCount": 21,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "how-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Impact"
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Impact"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-7ea44c2",
+        "name": "solutions-intro",
+        "sourceComponent": "SolutionsSection",
+        "pageCount": 19,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 3
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "what-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-f2e84de",
+        "name": "problem-solution-grid",
+        "sourceComponent": "TraditionalSystems",
+        "pageCount": 17,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 7
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "What We Deliver on Adobe Analytics"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Every System. One Real-Time Customer Profile."
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Every Touchpoint. One Orchestrated Journey."
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "What We Deliver on Adobe Target"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Multiple Brands. Multiple Channels. One Asset Foundation."
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "One Architecture. Every Market. Built to Run Light."
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "What We Deliver on AEM Forms"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "A Single AEM Foundation, Across Every Brand and Market"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "What We Deliver on CJA"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Every Channel. One Real-Time Audience."
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Multiple Tools. Multiple Clients. One Engineering Standard."
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Where Traditional Systems Struggle"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Where Traditional Systems Struggle"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Where Traditional Systems Fall Short"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Where Traditional Systems Fall Short"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Where Traditional Systems Struggle"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Where Traditional Systems Fall Short"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-cd3cbaa",
+        "name": "client-logo-strip",
+        "sourceComponent": "ClientBannerImageGallery",
+        "pageCount": 16,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 20
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "Clients that Trust Us Again and Again"
+          },
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Trusted by enterprise teams"
+          },
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": null
+          },
+          {
+            "slug": "industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Clients that Trust Us Again and Again"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-56d48ac",
+        "name": "stats-matrix",
+        "sourceComponent": "MatrixCard",
+        "pageCount": 13,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 4
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "By the Numbers"
+          },
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(20)",
+            "heading": "Built with enterprises across the globe"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-807251d",
+        "name": "insight-cards",
+        "sourceComponent": "InsightCards",
+        "pageCount": 13,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 3
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Do two teams ever report different numbers for the same metric?"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "How many systems does your team check before answering \"who is this customer\"?"
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "How much of each campaign is rebuilt from scratch?"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "How many tests are actually running right now, and do you know?"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Can your team find an asset in under a minute?"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Is EDS Only a Speed Project, or a Publishing Model Change?"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "How long does a simple form change actually take your team?"
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "On “Zoomin” and Planning Your Next Move?"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Is Your AEM Platform Making Change Harder?"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "How many tools does it take to answer one full-funnel question?"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "How long does it take a new segment to actually go live?"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Are Your Journeys Connected or Merely Automated?"
+          },
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "Rolling Out Copilot, But Seeing Inconsistent Results?"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-674655f",
+        "name": "expert-quote-card",
+        "sourceComponent": "OurExpert",
+        "pageCount": 13,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Our Expert Speaks"
+          },
+          {
+            "slug": "what-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Our Expert Speaks"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-d569eb9",
+        "name": "bonus-feature-band",
+        "sourceComponent": "BonusSection",
+        "pageCount": 12,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "How We Prepare AEP for Adobe's Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Why EDS as a Solution?"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Accelerate Experience Production With Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "How We Prepare Real-Time CDP for Adobe's Agentic AI"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": null
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "Agentic AI"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Governed AI for AEM Sites"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-dfed246",
+        "name": "expert-connect",
+        "sourceComponent": "ExpertConnect",
+        "pageCount": 12,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": null
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(15)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "Talk to Our Adobe Real-Time CDP Expert"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Talk to our"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-fac557b",
+        "name": "how-we-differ",
+        "sourceComponent": "Anon",
+        "pageCount": 11,
+        "signal": "heading-fingerprint + DOM position (signals 1+6)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 4
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "How We’re Different"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "How We’re Different"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-164fcd5",
+        "name": "customer-success-documents",
+        "sourceComponent": "DocumentCards",
+        "pageCount": 10,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 4
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-analytics",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Customer Success"
+          },
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(14)",
+            "heading": "Customer Success Stories"
+          },
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Customer Success"
+          },
+          {
+            "slug": "adobe-expertise-aem-assets",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Customer Success"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(16)",
+            "heading": "Customer Success"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Customer Success"
+          },
+          {
+            "slug": "adobe-expertise-aem-guides",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Customer Success: Motilal Oswal"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Customer Success"
+          },
+          {
+            "slug": "adobe-expertise-cja",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Customer Success"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(12)",
+            "heading": "Customer Success Stories"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-b72cbf7",
+        "name": "services-grid",
+        "sourceComponent": "ServicesSection",
+        "pageCount": 10,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 3
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "The Foundation Behind Real-Time CDP, AJO, and CJA"
+          },
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "Is this your problem?If any of these sound familiar, let's talk."
+          },
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(23)",
+            "heading": "Delivered with precision across sectors"
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Services Tailored for Healthcare"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Services Tailored for Healthcare"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Services Tailored for High Tech"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Services Tailored for Higher-Ed"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Services Tailored for Manufacturing Industry"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Our Services Tailored for Retail and Commerce"
+          },
+          {
+            "slug": "industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "What we do"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-c163463",
+        "name": "cta-duo-talk-careers",
+        "sourceComponent": "Button",
+        "pageCount": 10,
+        "signal": "heading-fingerprint + DOM position (signals 1+6)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(30)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "lets-talk",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Let's Talk"
+          },
+          {
+            "slug": "what-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Let's Talk"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-f9af198",
+        "name": "work-with-us-steps",
+        "sourceComponent": "WorkWithUs",
+        "pageCount": 9,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 3
+          }
+        ],
+        "instances": [
+          {
+            "slug": "careers",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Our Culture at Hashout"
+          },
+          {
+            "slug": "how-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "How you work with us"
+          },
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "How you work with us"
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "How you work with us"
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "How you work with us"
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "How you work with us"
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "How you work with us"
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "How you work with us"
+          },
+          {
+            "slug": "what-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "How you work with us"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-3e95519",
+        "name": "blog-teaser-grid",
+        "sourceComponent": "Button",
+        "pageCount": 8,
+        "signal": "heading-fingerprint + DOM position (signals 1+6)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 6
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(29)",
+            "heading": "Blogs"
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Blogs"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Blogs"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Blogs"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Blogs"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Blogs"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Blogs"
+          },
+          {
+            "slug": "industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Blogs"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-5cf1579",
+        "name": "video-hero-banner",
+        "sourceComponent": "VideoBanner",
+        "pageCount": 7,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "video",
+            "type": "video",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Engineering Digital Outcomes at Scale"
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Reimagining Trust, Empathy and compliance for BFSI"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "In healthcare, every interaction must balance empathy, precision and compliance"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "In High-Tech, Every Digital Interaction Must Fuse Innovation, Speed, & Trust"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "In Higher-Ed, every touch-point must showcase innovation, uniqueness and equity"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Enabling Manufacturing with Agility, Accuracy & Resilience"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Every Digital Moment Must Deliver Personalization, Agility, and Trust"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-bf10c9c",
+        "name": "stack-cards",
+        "sourceComponent": "StackCards",
+        "pageCount": 7,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 6
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "One Architecture. Every Market. Built to Run Light."
+          },
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "How We Transform BFSI Experiences"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "How Hashout Helps Remagining Digital Care"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Reimagining the High-Tech Experience"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Reimagining the Student Experience"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Future ready for digitally enabled Manufacturing"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Reimagining the Retail Journey"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-70b9eb8",
+        "name": "quotes-section",
+        "sourceComponent": "QuotesSection",
+        "pageCount": 7,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 3
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-we-do-b2b-b2c",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "Roadblocks we clear"
+          },
+          {
+            "slug": "what-we-do-e-commerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "What you are up against"
+          },
+          {
+            "slug": "what-we-do-personalisation-at-scale",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "The challenges we solve"
+          },
+          {
+            "slug": "what-we-do-run-and-operate",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "What you are up against"
+          },
+          {
+            "slug": "what-we-do-tech-docs",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "If you’re scaling your product, these will hit home"
+          },
+          {
+            "slug": "what-we-do-web-experience",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "What you are up against"
+          },
+          {
+            "slug": "what-we-do",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "What you are up against"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-208034b",
+        "name": "industry-about",
+        "sourceComponent": "IndustryAboutUs",
+        "pageCount": 6,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 20
+          }
+        ],
+        "instances": [
+          {
+            "slug": "industries-bfsi",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "At Hashout, we help BFSI leaders architect digital ecosystems that unite complia"
+          },
+          {
+            "slug": "industries-health",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "At Hashout, we deliver digital ecosystems that balances clinical standards while"
+          },
+          {
+            "slug": "industries-high-tech",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "At Hashout, We Empower High-Tech Companies to Engineer Scalable Digital Ecosyste"
+          },
+          {
+            "slug": "industries-higher-ed",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "At Hashout, we help Higher-Ed Institutions architect Digital Ecosystems that emp"
+          },
+          {
+            "slug": "industries-manufacturing-industries",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "At Hashout, we help Manufacturing leaders build Digital Ecosystems that power sm"
+          },
+          {
+            "slug": "industries-retail-and-ecommerce",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "At Hashout, We Empower Retailers to Build Digital Ecosystems That Transform Shop"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-09bff90",
+        "name": "case-study-stats-carousel",
+        "sourceComponent": "CarouselSlider",
+        "pageCount": 5,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-experience-platform",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "We Cut Page Load Times by 94% for Motilal Oswal"
+          },
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "We Cut Page Load Times by 94% for Motilal Oswal"
+          },
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "We Cut Page Load Times by 94% for Motilal Oswal"
+          },
+          {
+            "slug": "adobe-expertise-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "We Cut Page Load Times by 94% for Motilal Oswal"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "We Cut Page Load Times by 94% for Motilal Oswal"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-48f860e",
+        "name": "leadership-platform",
+        "sourceComponent": "LeadershipPlatform",
+        "pageCount": 4,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 7
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Leadership with Platform Depth"
+          },
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Featured Speakers"
+          },
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "At the booth"
+          },
+          {
+            "slug": "campaign-stc-india-summit-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "Meet us at the Hashout booth on 5 December"
+          },
+          {
+            "slug": "campaign-webinar-pratheep-arun-raj",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Your speaker"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-ab00a26",
+        "name": "run-maintain-band",
+        "sourceComponent": "Anon",
+        "pageCount": 4,
+        "signal": "heading-fingerprint + DOM position (signals 1+6)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-target",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "AEM Run & Maintain"
+          },
+          {
+            "slug": "adobe-expertise-aem-forms",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "AEM Run & Maintain"
+          },
+          {
+            "slug": "adobe-expertise-aem-sites",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(10)",
+            "heading": "AEM Run & Maintain"
+          },
+          {
+            "slug": "aem-expertise-aem-real-time-cdp",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "AEM Run & Maintain"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-a25d523",
+        "name": "map-locations",
+        "sourceComponent": "MapLocation",
+        "pageCount": 3,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Clients Across"
+          },
+          {
+            "slug": "careers",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Strategically Located"
+          },
+          {
+            "slug": "lets-talk",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(3)",
+            "heading": "Our Locations"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-bec0a31",
+        "name": "contact-section",
+        "sourceComponent": "ContactSection",
+        "pageCount": 3,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 3
+          }
+        ],
+        "instances": [
+          {
+            "slug": "about",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "16-hr Coverage, 5 Time Zones"
+          },
+          {
+            "slug": "careers",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "US"
+          },
+          {
+            "slug": "lets-talk",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(4)",
+            "heading": "US Sales"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-fc13e48",
+        "name": "testimonial-section",
+        "sourceComponent": "TestimonialSection",
+        "pageCount": 3,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-adobe-journey-optimizer",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(13)",
+            "heading": "Told by the people who worked with us"
+          },
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(6)",
+            "heading": "Told by the people who worked with us"
+          },
+          {
+            "slug": "lets-talk",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": "Partners to Partners"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-6080969",
+        "name": "campaign-header",
+        "sourceComponent": "Campaigneader",
+        "pageCount": 3,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "campaign-stc-india-summit-2026",
+            "selector": "header",
+            "heading": null
+          },
+          {
+            "slug": "campaign-webinar-pratheep-arun-raj",
+            "selector": "header",
+            "heading": null
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-92d7593",
+        "name": "campaign-footer",
+        "sourceComponent": "CampaignFooter",
+        "pageCount": 3,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 4
+          }
+        ],
+        "instances": [
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "campaign-stc-india-summit-2026",
+            "selector": "footer",
+            "heading": null
+          },
+          {
+            "slug": "campaign-webinar-pratheep-arun-raj",
+            "selector": "footer",
+            "heading": null
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-8046333",
+        "name": "campaign-contact-form",
+        "sourceComponent": "CampaignContactForm",
+        "pageCount": 3,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "form",
+            "type": "form",
+            "required": true
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 3
+          }
+        ],
+        "instances": [
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "From Broken Scrapes to"
+          },
+          {
+            "slug": "campaign-stc-india-summit-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Meet Hashout at STC India Annual Summit 2026"
+          },
+          {
+            "slug": "campaign-webinar-pratheep-arun-raj",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Join our next live webinar"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-5b47b90",
+        "name": "gallery",
+        "sourceComponent": "Gallery",
+        "pageCount": 2,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "adobe-expertise-aem-edge-delivery-services",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(7)",
+            "heading": "Real Lighthouse Scores, From Live Client Sites"
+          },
+          {
+            "slug": "careers",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "We’re Hiring Dreamers, Doers, and Builders"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-b97603a",
+        "name": "feature-showcase",
+        "sourceComponent": "FeatureShowcase",
+        "pageCount": 2,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 4
+          }
+        ],
+        "instances": [
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "THE LIFECYCLEFour practices, running continuously across delivery"
+          },
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(11)",
+            "heading": "HOW WE BUILDAI-First Engineering, By Design."
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-e0fa985",
+        "name": "text-cta-band",
+        "sourceComponent": "TextCta",
+        "pageCount": 2,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "ai-engineering",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(14)",
+            "heading": "Your Adobe ecosystem has questions. Let's turn them into an action plan."
+          },
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(26)",
+            "heading": "Your Adobe ecosystem has questions. Let's turn them into an action plan."
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-fa04fac",
+        "name": "contact-us-form",
+        "sourceComponent": "ContactUs",
+        "pageCount": 2,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "form",
+            "type": "form",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "campaign-lavacon-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(9)",
+            "heading": "Reserve your conversation"
+          },
+          {
+            "slug": "lets-talk",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(1)",
+            "heading": "Reach Out to us"
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-66684bd",
+        "name": "banner-feature-cards",
+        "sourceComponent": "BannerWithFeatureCards",
+        "pageCount": 2,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "campaign-stc-india-summit-2026",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Summit tickets and Day 1 track selection"
+          },
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": "We understand enterprise complexity.Then we deliver, AI-first."
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-f81655a",
+        "name": "leadership-cards",
+        "sourceComponent": "OurLeadership",
+        "pageCount": 2,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": false,
+            "observedCount": 7
+          }
+        ],
+        "instances": [
+          {
+            "slug": "careers",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(5)",
+            "heading": null
+          },
+          {
+            "slug": "lets-talk",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(2)",
+            "heading": null
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-afb103d",
+        "name": "faq-accordion",
+        "sourceComponent": "Accordion",
+        "pageCount": 2,
+        "signal": "CSS-module component class in rendered DOM + cross-page heading/CTA repeats (signals 1+2)",
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "careers",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(8)",
+            "heading": "Everything You Need to Know Before You Apply"
+          },
+          {
+            "slug": "index",
+            "selector": ".dynamic-page-content > .block-wrapper:nth-child(28)",
+            "heading": "We’ve got answers—and action plans."
+          }
+        ],
+        "status": "candidate"
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "1210px",
+      "probeWidth": 2560,
+      "shellMaxWidth": "1210px",
+      "caps": [
+        {
+          "kind": "shell",
+          "px": 1210,
+          "via": "max-width",
+          "selector": "div > main > div.min-h-screen > div.ho-container.ho-spacing",
+          "pages": [
+            "https://hashouttech.com/terms/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1712,
+          "via": "max-width",
+          "selector": "div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing > section",
+          "pages": [
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1540,
+          "via": "max-width",
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "pages": [
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1340,
+          "via": "max-width",
+          "selector": "div.block-wrapper.mx-auto > section.VideoBanner_videoBanner__jIq0W.flex > div > div.VideoBanner_container__A_zhk",
+          "pages": [
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1280,
+          "via": "max-width",
+          "selector": "div.dynamic-page-content > div.block-wrapper.w-full > div.w-full.flex > div.p-5.max-w-7xl",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1210,
+          "via": "max-width",
+          "selector": "div.dynamic-page-content > div.block-wrapper.w-full > div.relative.w-full > div",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/insights/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1170,
+          "via": "max-width",
+          "selector": "div.min-h-screen > div.dynamic-page-content > div.block-wrapper.mx-auto > div.mx-auto.py-20",
+          "pages": [
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1124,
+          "via": "max-width",
+          "selector": "div > div > div > div.CarouselSlider_center__9fZ6m",
+          "pages": [
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1072,
+          "via": "fixed",
+          "selector": "div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border > div.overflow-hidden.transition-all > div.mt-3.text-base",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1034,
+          "via": "fixed",
+          "selector": "div.block-wrapper.ho-container > div.p-6.rounded-3xl > div.flex.flex-col > h2.text-heading2.font-medium",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1012,
+          "via": "fixed",
+          "selector": "div > div > div > div.CarouselSlider_right__VMN_Y",
+          "pages": [
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 975,
+          "via": "max-width",
+          "selector": "section.VideoBanner_videoBanner__jIq0W.flex > div > div.VideoBanner_container__A_zhk > p.VideoBanner_description__w5O_E",
+          "pages": [
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 952,
+          "via": "fixed",
+          "selector": "article > section > ul > li",
+          "pages": [
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 896,
+          "via": "max-width",
+          "selector": "div.block-wrapper.w-full > div.relative.w-full > div > div.max-w-4xl.mx-auto",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 846,
+          "via": "max-width",
+          "selector": "div.ho-container > div.relative.z-10 > div > h1.mx-auto.leading-tight",
+          "pages": [
+            "https://hashouttech.com/insights/",
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 805,
+          "via": "fixed",
+          "selector": "article > section > h2 > span",
+          "pages": [
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 773,
+          "via": "fixed",
+          "selector": "div.relative.w-full > div > div.max-w-4xl.mx-auto > h2.text-heading2.font-medium",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/industries/bfsi/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 736,
+          "via": "max-width",
+          "selector": "div.block-wrapper.ho-container > div.aos-init > div > div",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 692,
+          "via": "fixed",
+          "selector": "div.block-wrapper.w-full > div.w-full.flex > div.p-5.max-w-7xl > div.flex.flex-col",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 644,
+          "via": "fixed",
+          "selector": "div.relative.w-full > div > div.grid.grid-cols-1 > div.grid.grid-cols-1",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 606,
+          "via": "fixed",
+          "selector": "div.flex.flex-col > div.Accordion_accordionItem__F6ry_.border > button.w-full.flex > span.text-lg.font-medium",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/careers/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 570,
+          "via": "fixed",
+          "selector": "div.p-5.max-w-7xl > div.flex.flex-col > h1.font-satoshi.font-medium > span",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/insights/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 544,
+          "via": "max-width",
+          "selector": "div.w-full.flex > div.p-5.max-w-7xl > div.flex.flex-col > p.font-normal.leading-normal",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 500,
+          "via": "max-width",
+          "selector": "div.block-wrapper.w-full > div.w-full.flex > div.p-5.max-w-7xl > div.relative.w-full",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 470,
+          "via": "fixed",
+          "selector": "div.JobCard_jobCardGrid__f_s2l.p-md > div.flex.flex-col > div.JobCard_card__wh2ng.bg-white > p.JobCard_title__d61kV.text-heading3",
+          "pages": [
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 448,
+          "via": "fixed",
+          "selector": "div.w-full.flex > div.p-5.max-w-7xl > div.flex.flex-col > div.flex.flex-col",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 427,
+          "via": "other",
+          "selector": "div.block-wrapper.ho-spacing > div.flex.flex-col > h2.text-heading3.font-medium > strong",
+          "pages": [
+            "https://hashouttech.com/industries/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 406,
+          "via": "fixed",
+          "selector": "div.grid.grid-cols-1 > div.flex.flex-col > h2.text-heading2.font-medium > span",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/insights/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 377,
+          "via": "fixed",
+          "selector": "div.aos-init > div.mb-8.text-left > h2.text-heading2.font-bold > span.inline.rich-title-strikethrough",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/insights/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 353,
+          "via": "fixed",
+          "selector": "div.block-wrapper.ho-container > div.p-6.rounded-3xl > div.grid.grid-cols-1 > a.group.flex",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 316,
+          "via": "fixed",
+          "selector": "div > div.grid.grid-cols-1 > div.grid.grid-cols-1 > div.flex.flex-col",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/careers/",
+            "https://hashouttech.com/lets-talk/",
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 275,
+          "via": "fixed",
+          "selector": "div.relative.z-10 > div.p-6 > h2.font-medium.mb-2 > span.inline.rich-title-default",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/how-we-do/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 250,
+          "via": "fixed",
+          "selector": "section.w-full.ho-container > div > div.flex.flex-col > div.text-sm.font-medium",
+          "pages": [
+            "https://hashouttech.com/",
+            "https://hashouttech.com/industries/",
+            "https://hashouttech.com/insights/",
+            "https://hashouttech.com/about/",
+            "https://hashouttech.com/what-we-do/web-experience/",
+            "https://hashouttech.com/industries/bfsi/",
+            "https://hashouttech.com/campaign/lavacon-2026/",
+            "https://hashouttech.com/adobe-expertise/aem-sites/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://hashouttech.com/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1280
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": null
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 6,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 7,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 8,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 9,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 10,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.bg-section-background-light",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 11,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/",
+          "section": 12,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": null
+        },
+        {
+          "url": "https://hashouttech.com/how-we-do/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/how-we-do/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.mx-auto",
+          "px": 1280
+        },
+        {
+          "url": "https://hashouttech.com/how-we-do/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1124
+        },
+        {
+          "url": "https://hashouttech.com/how-we-do/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 427
+        },
+        {
+          "url": "https://hashouttech.com/industries/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.bg-section-background-light",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 1170
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 6,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/careers/",
+          "section": 7,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/insights/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/insights/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/lets-talk/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/lets-talk/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 1170
+        },
+        {
+          "url": "https://hashouttech.com/lets-talk/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/lets-talk/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/lets-talk/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/lets-talk/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/about/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.mx-auto",
+          "px": 1340
+        },
+        {
+          "url": "https://hashouttech.com/about/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 412
+        },
+        {
+          "url": "https://hashouttech.com/about/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 242
+        },
+        {
+          "url": "https://hashouttech.com/about/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/about/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/about/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/about/",
+          "section": 6,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/terms/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.ho-container.ho-spacing > div.legal-page__header",
+          "px": null
+        },
+        {
+          "url": "https://hashouttech.com/terms/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.ho-container.ho-spacing > div.legal-page__content",
+          "px": null
+        },
+        {
+          "url": "https://hashouttech.com/terms/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.ho-container.ho-spacing > div.legal-page__last-updated",
+          "px": null
+        },
+        {
+          "url": "https://hashouttech.com/what-we-do/web-experience/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/what-we-do/web-experience/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/what-we-do/web-experience/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1540
+        },
+        {
+          "url": "https://hashouttech.com/what-we-do/web-experience/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/what-we-do/web-experience/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1124
+        },
+        {
+          "url": "https://hashouttech.com/what-we-do/web-experience/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+          "section": 0,
+          "selector": "div.dynamic-page-content > div.block-wrapper.w-full > div > div.BlogDetails_hero-banner___jWR1",
+          "px": 1152
+        },
+        {
+          "url": "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+          "section": 1,
+          "selector": "div.dynamic-page-content > div.block-wrapper.w-full > div > div",
+          "px": 1170
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.mx-auto",
+          "px": 1340
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.mx-auto",
+          "px": 1170
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 6,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1124
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 7,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.bg-section-background-light",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/industries/bfsi/",
+          "section": 8,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 6,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1124
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 7,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/campaign/lavacon-2026/",
+          "section": 8,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 0,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1350
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 1,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": null
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 2,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 3,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1540
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 4,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 5,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 6,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.w-full",
+          "px": 1124
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 7,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 8,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 9,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 10,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 11,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing",
+          "px": 1712
+        },
+        {
+          "url": "https://hashouttech.com/adobe-expertise/aem-sites/",
+          "section": 12,
+          "selector": "main > div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-container",
+          "px": 1210
+        }
+      ],
+      "capRegister": [
+        "contentMaxWidth differs between archetypes: 1210 (https://hashouttech.com/), 1210 (https://hashouttech.com/how-we-do/), 1210 (https://hashouttech.com/industries/), 1210 (https://hashouttech.com/careers/), 1210 (https://hashouttech.com/insights/), 1210 (https://hashouttech.com/lets-talk/), 1210 (https://hashouttech.com/about/), 1210 (https://hashouttech.com/terms/), 1210 (https://hashouttech.com/what-we-do/web-experience/), 1170 (https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/), 1210 (https://hashouttech.com/industries/bfsi/), 1210 (https://hashouttech.com/campaign/lavacon-2026/), 1210 (https://hashouttech.com/adobe-expertise/aem-sites/) — decide per template in the inconsistency register",
+        "shellMaxWidth differs between archetypes: fluid (https://hashouttech.com/), fluid (https://hashouttech.com/how-we-do/), fluid (https://hashouttech.com/industries/), fluid (https://hashouttech.com/careers/), fluid (https://hashouttech.com/insights/), fluid (https://hashouttech.com/lets-talk/), fluid (https://hashouttech.com/about/), 1210 (https://hashouttech.com/terms/), fluid (https://hashouttech.com/what-we-do/web-experience/), fluid (https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/), fluid (https://hashouttech.com/industries/bfsi/), fluid (https://hashouttech.com/campaign/lavacon-2026/), fluid (https://hashouttech.com/adobe-expertise/aem-sites/)",
+        "module cap 1712px on a single section (div.min-h-screen > div.dynamic-page-content > div.block-wrapper.ho-spacing > section, https://hashouttech.com/adobe-expertise/aem-sites/) — intent or mistake? register it",
+        "module cap 427px on a single section (div.block-wrapper.ho-spacing > div.flex.flex-col > h2.text-heading3.font-medium > strong, https://hashouttech.com/industries/) — intent or mistake? register it"
+      ],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-11-26T11:16:59.537Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://hashouttech.com/",
+          "https://hashouttech.com/how-we-do/",
+          "https://hashouttech.com/industries/",
+          "https://hashouttech.com/careers/",
+          "https://hashouttech.com/insights/",
+          "https://hashouttech.com/lets-talk/",
+          "https://hashouttech.com/about/",
+          "https://hashouttech.com/terms/",
+          "https://hashouttech.com/what-we-do/web-experience/",
+          "https://hashouttech.com/blog/why-your-tech-stack-needs-to-speak-two-language/",
+          "https://hashouttech.com/industries/bfsi/",
+          "https://hashouttech.com/campaign/lavacon-2026/",
+          "https://hashouttech.com/adobe-expertise/aem-sites/"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Dark pill-ish CTA (TALK TO AN EXPERT).",
+      "html": "<a class=\"ds-btn-primary\" href=\"/lets-talk/\">TALK TO AN EXPERT</a>",
+      "css": ".ds-btn-primary{background:#161616;color:#fff;border-radius:16px;padding:12px 20px;font:400 16px/1.5 \"Satoshi Variable\",system-ui,sans-serif;text-decoration:none}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outline CTA beside the primary in heroes.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Explore AI Services</a>",
+      "css": ".ds-btn-secondary{background:transparent;color:#000;border:1px solid #000;border-radius:16px;padding:16px 24px}.ds-btn-secondary:hover{background:#f4f9ff;border-color:#161616}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Light-blue capability chips (AEM Sites, …).",
+      "html": "<a class=\"ds-chip\" href=\"#\">AEM Sites</a>",
+      "css": ".ds-chip{background:#f4f9ff;color:#000;border-radius:14px;padding:14px}"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White rounded card with soft shadow.",
+      "html": "<div class=\"ds-card\"><h3>Title</h3><p>Copy</p></div>",
+      "css": ".ds-card{background:#fff;border-radius:24px;padding:24px;box-shadow:rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Enterprise-light with a fiery-to-lavender gradient signature",
+    "overview": "Light, airy enterprise marketing system on white and pale-blue grounds, black/void type in Satoshi, a mono uppercase label voice, and one signature move: the fiery (#f0481d) → lavender (#9f54e3) → electric-eel (#92b9f6) gradient used for text emphasis, blurred glows, hero cards and bar-code strips.",
+    "keyCharacteristics": [
+      "Satoshi Variable for everything; Sometype Mono for CTA labels",
+      "large 80/54/32px headings at weight 500",
+      "rounded 12–24px cards, 9999px pills",
+      "gradient emphasis + soft lavender glows",
+      "AOS scroll reveals"
+    ],
+    "dos": [],
+    "donts": []
+  }
+}

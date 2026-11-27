@@ -1,0 +1,1491 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-26T18:59:56.825Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://hashouttech.com/industries/manufacturing-industries/",
+  "at": "2026-11-26T18:59:28.792Z",
+  "docH": 11248
+ },
+ "eds": {
+  "url": "https://main--39f437f2--aemcoder.aem.live/industries/manufacturing-industries",
+  "at": "2026-11-26T18:59:56.750Z",
+  "docH": 11248
+ },
+ "results": [
+  {
+   "sel": "[class*=TraditionalSystems_traditionalSystemCard]=.system-card",
+   "family": "industry-system-card",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.relative.TraditionalSystems_traditionalSystemsGrid___p7EJ > div.TraditionalSystems_traditionalSystemWrapper__Rd4gj.aos-init > div.TraditionalSystems_traditionalSystemCard__lAlo1"
+     },
+     "eds": {
+      "path": "div.systems-grid > div.systems-cell.aos-init > div.system-card"
+     },
+     "rows": [
+      {
+       "key": "image:linkbreak.svg",
+       "role": "image",
+       "text": "linkbreak.svg",
+       "edsText": "linkbreak.svg",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:siloed data and operations",
+       "role": "heading",
+       "text": "siloed data and operations",
+       "edsText": "siloed data and operations",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 48
+       },
+       "eds": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 48,
+        "sel": "h3#siloed-data-and-operations",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/48/500",
+        "eds": "32/48/500"
+       }
+      },
+      {
+       "key": "text:disconnected erp, mes, and crm systems l",
+       "role": "text",
+       "text": "disconnected erp, mes, and crm systems limit visibility, slo",
+       "edsText": "disconnected erp, mes, and crm systems limit visibility, slo",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 180,
+        "w": 473,
+        "h": 128
+       },
+       "eds": {
+        "x": 48,
+        "y": 180,
+        "w": 473,
+        "h": 128,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/32/400",
+        "eds": "20/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 2117,
+       "w": 569,
+       "h": 404
+      },
+      "eds": {
+       "x": 135,
+       "y": 2117,
+       "w": 569,
+       "h": 404
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.relative.TraditionalSystems_traditionalSystemsGrid___p7EJ > div.TraditionalSystems_traditionalSystemWrapper__Rd4gj.aos-init > div.TraditionalSystems_traditionalSystemCard__lAlo1"
+     },
+     "eds": {
+      "path": "div.systems-grid > div.systems-cell.systems-cell-end > div.system-card"
+     },
+     "rows": [
+      {
+       "key": "image:linkbreak.svg",
+       "role": "image",
+       "text": "linkbreak.svg",
+       "edsText": "linkbreak.svg",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:manual processes lead to inefficiency",
+       "role": "heading",
+       "text": "manual processes lead to inefficiency",
+       "edsText": "manual processes lead to inefficiency",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 96
+       },
+       "eds": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 96,
+        "sel": "h3#manual-processes-lead-to-inefficiency",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/48/500",
+        "eds": "32/48/500"
+       }
+      },
+      {
+       "key": "text:reliance on spreadsheets and manual data",
+       "role": "text",
+       "text": "reliance on spreadsheets and manual data entry slows down pr",
+       "edsText": "reliance on spreadsheets and manual data entry slows down pr",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 228,
+        "w": 473,
+        "h": 128
+       },
+       "eds": {
+        "x": 48,
+        "y": 228,
+        "w": 473,
+        "h": 128,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/32/400",
+        "eds": "20/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 2117,
+       "w": 569,
+       "h": 404
+      },
+      "eds": {
+       "x": 736,
+       "y": 2117,
+       "w": 569,
+       "h": 404
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.relative.TraditionalSystems_traditionalSystemsGrid___p7EJ > div.TraditionalSystems_traditionalSystemWrapper__Rd4gj.aos-init > div.TraditionalSystems_traditionalSystemCard__lAlo1"
+     },
+     "eds": {
+      "path": "div.systems-grid > div.systems-cell.aos-init > div.system-card"
+     },
+     "rows": [
+      {
+       "key": "image:trenddown.svg",
+       "role": "image",
+       "text": "trenddown.svg",
+       "edsText": "trenddown.svg",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:tech constrains innovation",
+       "role": "heading",
+       "text": "tech constrains innovation",
+       "edsText": "tech constrains innovation",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 48
+       },
+       "eds": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 48,
+        "sel": "h3#tech-constrains-innovation",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/48/500",
+        "eds": "32/48/500"
+       }
+      },
+      {
+       "key": "text:outdated equipment and software make int",
+       "role": "text",
+       "text": "outdated equipment and software make integrating iot, ai, an",
+       "edsText": "outdated equipment and software make integrating iot, ai, an",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 180,
+        "w": 473,
+        "h": 128
+       },
+       "eds": {
+        "x": 48,
+        "y": 180,
+        "w": 473,
+        "h": 128,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/32/400",
+        "eds": "20/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 2553,
+       "w": 569,
+       "h": 372
+      },
+      "eds": {
+       "x": 135,
+       "y": 2553,
+       "w": 569,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.relative.TraditionalSystems_traditionalSystemsGrid___p7EJ > div.TraditionalSystems_traditionalSystemWrapper__Rd4gj.aos-init > div.TraditionalSystems_traditionalSystemCard__lAlo1"
+     },
+     "eds": {
+      "path": "div.systems-grid > div.systems-cell.systems-cell-end > div.system-card"
+     },
+     "rows": [
+      {
+       "key": "image:hourglasslow.png",
+       "role": "image",
+       "text": "hourglasslow.png",
+       "edsText": "hourglasslow.png",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36
+       },
+       "eds": {
+        "x": 48,
+        "y": 48,
+        "w": 36,
+        "h": 36,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:cybersecurity & compliance risks",
+       "role": "heading",
+       "text": "cybersecurity & compliance risks",
+       "edsText": "cybersecurity & compliance risks",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 96
+       },
+       "eds": {
+        "x": 48,
+        "y": 108,
+        "w": 473,
+        "h": 96,
+        "sel": "h3#cybersecurity--compliance-risks",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/48/500",
+        "eds": "32/48/500"
+       }
+      },
+      {
+       "key": "text:expanding digital footprints expose fact",
+       "role": "text",
+       "text": "expanding digital footprints expose factories to new threats",
+       "edsText": "expanding digital footprints expose factories to new threats",
+       "byPosition": false,
+       "origin": {
+        "x": 48,
+        "y": 228,
+        "w": 473,
+        "h": 96
+       },
+       "eds": {
+        "x": 48,
+        "y": 228,
+        "w": 473,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/32/400",
+        "eds": "20/32/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 736,
+       "y": 2553,
+       "w": 569,
+       "h": 372
+      },
+      "eds": {
+       "x": 736,
+       "y": 2553,
+       "w": 569,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "a.cardHoverGlowWrap.bg-light-blue=.service-card",
+   "family": "industry-service-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.md:p-0.grid > div.aos-init > a.cardHoverGlowWrap.rounded-[24px]"
+     },
+     "eds": {
+      "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "heading:run and operate",
+       "role": "heading",
+       "text": "run and operate",
+       "edsText": "run and operate",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 35,
+        "w": 338,
+        "h": 36
+       },
+       "eds": {
+        "x": 24,
+        "y": 35,
+        "w": 338,
+        "h": 36,
+        "sel": "h2#run-and-operate",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:devops and managed services with zero gu",
+       "role": "text",
+       "text": "devops and managed services with zero guesswork",
+       "edsText": "devops and managed services with zero guesswork",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 79,
+        "w": 338,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 79,
+        "w": 338,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:run and operate",
+       "role": "image",
+       "text": "run and operate",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 310,
+        "y": 174,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 310,
+        "y": 174,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 6955,
+       "w": 386,
+       "h": 250
+      },
+      "eds": {
+       "x": 135,
+       "y": 6955,
+       "w": 386,
+       "h": 250
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.md:p-0.grid > div.aos-init > a.cardHoverGlowWrap.rounded-[24px]"
+     },
+     "eds": {
+      "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "heading:technical documentation",
+       "role": "heading",
+       "text": "technical documentation",
+       "edsText": "technical documentation",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 35,
+        "w": 338,
+        "h": 36
+       },
+       "eds": {
+        "x": 24,
+        "y": 35,
+        "w": 338,
+        "h": 36,
+        "sel": "h2#technical-documentation",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:precision-authored guides to power produ",
+       "role": "text",
+       "text": "precision-authored guides to power product adoption",
+       "edsText": "precision-authored guides to power product adoption",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 79,
+        "w": 338,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 79,
+        "w": 338,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:technical documentation",
+       "role": "image",
+       "text": "technical documentation",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 310,
+        "y": 174,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 310,
+        "y": 174,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 527,
+       "y": 6955,
+       "w": 386,
+       "h": 250
+      },
+      "eds": {
+       "x": 527,
+       "y": 6955,
+       "w": 386,
+       "h": 250
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.md:p-0.grid > div.aos-init > a.cardHoverGlowWrap.rounded-[24px]"
+     },
+     "eds": {
+      "path": "div.services-grid > div.aos-init.aos-animate > a.service-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "heading:marketing automation",
+       "role": "heading",
+       "text": "marketing automation",
+       "edsText": "marketing automation",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 35,
+        "w": 338,
+        "h": 36
+       },
+       "eds": {
+        "x": 24,
+        "y": 35,
+        "w": 338,
+        "h": 36,
+        "sel": "h2#marketing-automation",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:execute high-velocity marketing, persona",
+       "role": "text",
+       "text": "execute high-velocity marketing, personalized at scale",
+       "edsText": "execute high-velocity marketing, personalized at scale",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 79,
+        "w": 338,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 79,
+        "w": 338,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:marketing automation",
+       "role": "image",
+       "text": "marketing automation",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 310,
+        "y": 174,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 310,
+        "y": 174,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 919,
+       "y": 6955,
+       "w": 386,
+       "h": 250
+      },
+      "eds": {
+       "x": 919,
+       "y": 6955,
+       "w": 386,
+       "h": 250
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".bg-section-background-light a.cardHoverGlowWrap=.blog-card",
+   "family": "industry-blog-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.h-full.aos-init > a.cardHoverGlowWrap.block"
+     },
+     "eds": {
+      "path": "div.blog-rail-grid > div.aos-init.aos-animate > a.blog-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "image:adobe experience manager 6.5 vs wordpres",
+       "role": "image",
+       "text": "adobe experience manager 6.5 vs wordpress - feature comparis",
+       "edsText": "adobe experience manager 6.5 vs wordpress - feature comparis",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 342,
+        "h": 192
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 342,
+        "h": 192,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:adobe experience manager 6.5 vs wordpres",
+       "role": "heading",
+       "text": "adobe experience manager 6.5 vs wordpress - feature comparis",
+       "edsText": "adobe experience manager 6.5 vs wordpress - feature comparis",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 240,
+        "w": 318,
+        "h": 108
+       },
+       "eds": {
+        "x": 32,
+        "y": 240,
+        "w": 318,
+        "h": 108,
+        "sel": "h3#adobe-experience-manager-65-vs-wordpress---feature-comparison",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:for many years wordpress has been the mo",
+       "role": "text",
+       "text": "for many years wordpress has been the most popular cms platf",
+       "edsText": "for many years wordpress has been the most popular cms platf",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 356,
+        "w": 318,
+        "h": 60
+       },
+       "eds": {
+        "x": 32,
+        "y": 356,
+        "w": 318,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:technology",
+       "role": "text",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 432,
+        "w": 113,
+        "h": 37
+       },
+       "eds": {
+        "x": 32,
+        "y": 432,
+        "w": 113,
+        "h": 37,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 9385,
+       "w": 382,
+       "h": 501
+      },
+      "eds": {
+       "x": 135,
+       "y": 9385,
+       "w": 382,
+       "h": 501
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.h-full.aos-init > a.cardHoverGlowWrap.block"
+     },
+     "eds": {
+      "path": "div.blog-rail-grid > div.aos-init.aos-animate > a.blog-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "image:adobe experience manager as a cloud serv",
+       "role": "image",
+       "text": "adobe experience manager as a cloud service - features and b",
+       "edsText": "adobe experience manager as a cloud service - features and b",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 342,
+        "h": 192
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 342,
+        "h": 192,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:adobe experience manager as a cloud serv",
+       "role": "heading",
+       "text": "adobe experience manager as a cloud service - features and b",
+       "edsText": "adobe experience manager as a cloud service - features and b",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 240,
+        "w": 318,
+        "h": 108
+       },
+       "eds": {
+        "x": 32,
+        "y": 240,
+        "w": 318,
+        "h": 108,
+        "sel": "h3#adobe-experience-manager-as-a-cloud-service---features-and-benefits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:aem as a cloud service is a new and rede",
+       "role": "text",
+       "text": "aem as a cloud service is a new and redesigned offering from",
+       "edsText": "aem as a cloud service is a new and redesigned offering from",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 356,
+        "w": 318,
+        "h": 60
+       },
+       "eds": {
+        "x": 32,
+        "y": 356,
+        "w": 318,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:technology",
+       "role": "text",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 432,
+        "w": 113,
+        "h": 37
+       },
+       "eds": {
+        "x": 32,
+        "y": 432,
+        "w": 113,
+        "h": 37,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 529,
+       "y": 9385,
+       "w": 382,
+       "h": 501
+      },
+      "eds": {
+       "x": 529,
+       "y": 9385,
+       "w": 382,
+       "h": 501
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.grid.grid-cols-1 > div.h-full.aos-init > a.cardHoverGlowWrap.block"
+     },
+     "eds": {
+      "path": "div.blog-rail-grid > div.aos-init.aos-animate > a.blog-card.glow-card"
+     },
+     "rows": [
+      {
+       "key": "image:demystifying adobe's edge delivery servi",
+       "role": "image",
+       "text": "demystifying adobe's edge delivery services",
+       "edsText": "demystifying adobe's edge delivery services",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 342,
+        "h": 192
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 342,
+        "h": 192,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:demystifying adobe's edge delivery servi",
+       "role": "heading",
+       "text": "demystifying adobe's edge delivery services",
+       "edsText": "demystifying adobe's edge delivery services",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 240,
+        "w": 318,
+        "h": 72
+       },
+       "eds": {
+        "x": 32,
+        "y": 240,
+        "w": 318,
+        "h": 72,
+        "sel": "h3#demystifying-adobes-edge-delivery-services",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/500",
+        "eds": "24/36/500"
+       }
+      },
+      {
+       "key": "text:in our fast-paced digital world, where a",
+       "role": "text",
+       "text": "in our fast-paced digital world, where attention spans are s",
+       "edsText": "in our fast-paced digital world, where attention spans are s",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 320,
+        "w": 318,
+        "h": 60
+       },
+       "eds": {
+        "x": 32,
+        "y": 320,
+        "w": 318,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:technology",
+       "role": "text",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 432,
+        "w": 113,
+        "h": 37
+       },
+       "eds": {
+        "x": 32,
+        "y": 432,
+        "w": 113,
+        "h": 37,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/500",
+        "eds": "14/21/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 923,
+       "y": 9385,
+       "w": 382,
+       "h": 501
+      },
+      "eds": {
+       "x": 923,
+       "y": 9385,
+       "w": 382,
+       "h": 501
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 10,
+  "within": 33,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

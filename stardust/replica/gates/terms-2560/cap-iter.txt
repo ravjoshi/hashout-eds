@@ -1,0 +1,15 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://hashouttech.com/terms/
+  shell     1210px  max-width div > main > div.min-h-screen > div.ho-container.ho-spacing  (tier 2, holds 100% of the text)
+  modules  3 sections: none capped · full-bleed ×3
+  contentMaxWidth 1210px (shell) · shellMaxWidth 1210px · root body > div > main
+build  http://localhost:8791/terms-proposed.html
+  shell     1210px  max-width body > main > div.legal-page-wrap > div.ho-container.legal-page  (tier 2, holds 100% of the text)
+  modules  3 sections: none capped · full-bleed ×3
+  contentMaxWidth 1210px (shell) · shellMaxWidth 1210px · root body > main
+rows
+  ✓ wrapper cap: live 1210px = build 1210px (±20)
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: full-bleed on both
+  ✓ module 3/3: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/terms-2560/cap-iter.json)
